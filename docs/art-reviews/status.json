@@ -1,0 +1,51 @@
+{
+  "state": "incomplete",
+  "stopReason": "User one-hour work budget elapsed; no new image generation after cutoff",
+  "branch": "codex/three-franchise-adventures",
+  "stories": [
+    {
+      "id": "echoes-of-hoth",
+      "pages": 160,
+      "words": 35113,
+      "sceneOriginals": 35,
+      "gameWebPs": 35,
+      "referenceWebPs": 20,
+      "referencePlan": 20
+    },
+    {
+      "id": "isla-nublar-after-hours",
+      "pages": 160,
+      "words": 38416,
+      "sceneOriginals": 0,
+      "gameWebPs": 0,
+      "referenceWebPs": 14,
+      "referencePlan": 14
+    },
+    {
+      "id": "the-last-broadcast",
+      "pages": 160,
+      "words": 40760,
+      "sceneOriginals": 52,
+      "gameWebPs": 11,
+      "referenceWebPs": 12,
+      "referencePlan": 15
+    }
+  ],
+  "independentReview": {
+    "requestedModel": "gpt-6.1-sol",
+    "requestedReasoning": "xhigh",
+    "recordedSettingsVerified": false,
+    "assets": 133,
+    "checks": 266,
+    "passedBoth": 95,
+    "needCorrection": 38
+  },
+  "requiredFollowUp": [
+    "Correct all critic findings and have two independent Sol extra-high reviewers check each final image hash again",
+    "Generate and review remaining scene art:125 Hoth,160 Jurassic,108 Doctor originals still missing",
+    "Finish three additional Doctor reference boards and review them",
+    "Complete Jurassic continuity certification after reference mappings; recertify Doctor creative changes including E16 entry bridge",
+    "Export all final prompts; run art tests, build, mobile/browser regressions and review gate before delivery"
+  ],
+  "externalActions": "No push, merge or publication"
+}

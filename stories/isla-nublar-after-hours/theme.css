@@ -1,0 +1,31 @@
+[data-story='isla-nublar-after-hours'] {
+  --bg: #101e19;
+  --surface: #192e25;
+  --ink: #f1eedc;
+  --muted: #b2bfa7;
+  --accent: #efbd55;
+  --accent-2: #7bc1a7;
+}
+[data-story='isla-nublar-after-hours'][data-era='stores'],
+[data-story='isla-nublar-after-hours'][data-era='annex'] {
+  --bg: #211e15;
+  --surface: #312d1e;
+  --muted: #c3b99a;
+  --accent: #ffc36b;
+}
+[data-story='isla-nublar-after-hours'][data-era='culvert'] {
+  --bg: #111d26;
+  --surface: #1b3039;
+  --muted: #a6bfc1;
+  --accent: #e8c679;
+  --accent-2: #7dcbb8;
+}
+[data-story='isla-nublar-after-hours'][data-era='station'],
+[data-story='isla-nublar-after-hours'][data-era='inlet'] {
+  --bg: #162b29;
+  --surface: #203e38;
+  --ink: #f0f1dc;
+  --muted: #b2cabc;
+  --accent: #f5cc69;
+  --accent-2: #8dd7cb;
+}

@@ -12,6 +12,9 @@ A web choose-your-own-adventure engine with swappable **story packs**. Each stor
 | *The Midnight Signal* (original) | `midnight-signal` | Complete and illustrated |
 | *The Lantern Archive* (original) | `lantern-archive` | Complete and illustrated |
 | *The Glasshouse Express* (original) | `glasshouse-express` | Complete and illustrated |
+| *Echoes of Hoth* (Star Wars) | `echoes-of-hoth` | Drafted; art and independent image approvals incomplete |
+| *Isla Nublar: After Hours* (Jurassic Park) | `isla-nublar-after-hours` | Drafted; art and independent image approvals incomplete |
+| *The Last Broadcast* (Doctor Who) | `the-last-broadcast` | Drafted; art and independent approvals incomplete |
 
 When more than one story is installed, the front page shows a story picker.
 
@@ -28,7 +31,7 @@ When more than one story is installed, the front page shows a story picker.
 - **100% coherent on every possible path.** This is the user's top requirement. The checker and the continuity reviewer enforce it (see "Story change gate").
 - Multiple endings, both good and bad, each clearly labelled good or bad on the ending screen and in the endings gallery. One is marked best.
 - Family-friendly, in the spirit of the source. Bad endings are failures, not graphic harm.
-- Medium length: about 50 pages, with a 15–25 minute playthrough.
+- Medium length: about 50 pages, with a 15–25 minute playthrough. The three extended franchise adventures below have their own longer contract.
 - Light, hidden state tracking, so branches can merge back together while the text still reflects what happened.
 - **Understandable by someone who has never seen the source material.** Briefly explain any source knowledge the plot depends on, in the story's own voice. Nods to the source are fine as long as following the plot doesn't depend on them.
 - The player is an original character, not the franchise hero. They have no name and their gender is never stated.
@@ -74,7 +77,7 @@ Every change to `stories/*/story.ts` must pass both:
 
    When it finds nothing, it stamps `stories/<id>/.continuity-review` with the file's hash.
 
-A Stop hook (`.claude/settings.json` → `scripts/story-review-gate.mjs`) blocks a Claude Code turn from finishing while any story's hash doesn't match its stamp. Fix whatever the reviewer reports and re-run it until it passes. Never stamp by hand. Commit the stamp file along with the story change. Image-prompt-only edits also change the hash and need a (quick) review.
+A Stop hook (`.claude/settings.json` → `scripts/story-review-gate.mjs`) blocks a Claude Code turn from finishing while any story's hash doesn't match its stamp. The hash covers all top-level TypeScript modules in a split story pack, including art definitions; original single-file stamps retain their format. Fix whatever the reviewer reports and re-run it until it passes. Never stamp by hand. Commit the stamp file along with the story change. Image-prompt-only edits also change the hash and need a (quick) review.
 
 ## Layout
 
@@ -226,3 +229,17 @@ A Stop hook (`.claude/settings.json` → `scripts/story-review-gate.mjs`) blocks
 - **Meter:** EMBER BRICKS, a fuel count, starts 100/90/80. The best route costs 70 and leaves 30/20/10; Medium permits one ten-brick slip and Hard none. Marigold burns coal separately. The depot and radio visits each spend five and save five later.
 - Hesper stays at the Terminus; radio and telephone voices do not add visible cast. Shared tunnel and summit images omit plant-state details that differ after chilling or over-stoking.
 - **Status:** revision 1, 44 pages, ten endings (five good including one best, five bad). Independent continuity review passed; all 18 reference sheets and 44 Astra scene illustrations are approved. Mobile best-route and combined image coverage checks pass.
+
+---
+
+## Extended franchise adventures
+
+Before editing these packs, read the corresponding bible and its route-validation notes. They are intentionally longer than the original eight games: 160 substantial pages each, at least 32,000 narrative words, and a complete best route of 99–113 pages. Preserve the established franchise rules and the bibles' distinction between canonical facts and original episode details.
+
+| Pack | Bible | Locked illustration style |
+|---|---|---|
+| `echoes-of-hoth` | `docs/echoes-of-hoth/story-outline.md` | Painted space-opera concept art; textured gouache/oil brushwork, cold Hoth blues and amber equipment light. |
+| `isla-nublar-after-hours` | `docs/isla-nublar-after-hours/story-outline.md` | Natural-history adventure illustration; transparent watercolor and precise pencil/ink, humid greens, rain and grounded 1993 film creature designs. |
+| `the-last-broadcast` | `docs/the-last-broadcast/story-outline.md` | 1970s British sci-fi paperback illustration; expressive black ink, flat gouache, offset screenprint shapes, violet/teal/coral and paper grain. |
+
+Keep each game's style distinct. Its reviewed reference sheets lock recurring characters, clothing, key props, creatures and locations; the scene's arrival state determines which of those subjects may appear. Split story packs keep their scene modules beside `story.ts`, and every module is covered by the continuity-review gate.

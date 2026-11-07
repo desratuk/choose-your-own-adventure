@@ -1,0 +1,43 @@
+[data-story='the-last-broadcast'] {
+  --bg: #161125;
+  --surface: #242039;
+  --ink: #f7efd9;
+  --muted: #bdafc9;
+  --accent: #ed927f;
+  --accent-2: #79c7be;
+}
+[data-story='the-last-broadcast'][data-era='village'] {
+  --bg: #1b172c;
+  --surface: #2e263b;
+  --muted: #c6b8c8;
+  --accent: #f4ad87;
+  --accent-2: #80c2bd;
+}
+[data-story='the-last-broadcast'][data-era='moor'] {
+  --bg: #15172c;
+  --surface: #25283f;
+  --muted: #afbbd1;
+  --accent: #e49ca0;
+  --accent-2: #8ad3cb;
+}
+[data-story='the-last-broadcast'][data-era='exchange'] {
+  --bg: #102725;
+  --surface: #1a3934;
+  --muted: #b2c9ba;
+  --accent: #f1b38f;
+  --accent-2: #a0d9ba;
+}
+[data-story='the-last-broadcast'][data-era='quarry'] {
+  --bg: #20152c;
+  --surface: #34233f;
+  --muted: #c0afcc;
+  --accent: #f09b9b;
+  --accent-2: #7fd1cf;
+}
+[data-story='the-last-broadcast'][data-era='relay'] {
+  --bg: #181b2c;
+  --surface: #252e3e;
+  --muted: #b8c5d1;
+  --accent: #f3b17e;
+  --accent-2: #85d3bf;
+}

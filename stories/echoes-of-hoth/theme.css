@@ -1,0 +1,32 @@
+[data-story='echoes-of-hoth'] {
+  --bg: #101f30;
+  --surface: #1c3347;
+  --ink: #f0f5f5;
+  --muted: #b3c7d2;
+  --accent: #ffc16c;
+  --accent-2: #92dfed;
+}
+
+[data-story='echoes-of-hoth'][data-era='surface'] {
+  --bg: #153047;
+  --surface: #23445b;
+  --muted: #bfd7e3;
+  --accent: #ffd28b;
+  --accent-2: #b4edf0;
+}
+
+[data-story='echoes-of-hoth'][data-era='transport'] {
+  --bg: #17222d;
+  --surface: #2a3742;
+  --muted: #bfccd4;
+  --accent: #ffc16c;
+  --accent-2: #a9dedf;
+}
+
+[data-story='echoes-of-hoth'][data-era='space'] {
+  --bg: #0d1727;
+  --surface: #1c2b40;
+  --muted: #b9c7df;
+  --accent: #ffd58f;
+  --accent-2: #9ddce9;
+}

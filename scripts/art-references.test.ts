@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { stories } from '../stories';
@@ -15,6 +16,13 @@ for (const story of stories) {
       assert.ok(image.length > 12, `Empty WebP: ${file}`);
     }
   });
+  if (['echoes-of-hoth', 'isla-nublar-after-hours', 'the-last-broadcast'].includes(story.id)) {
+    test(`${story.id}: every extended-game page has its own illustration`, () => {
+      const hashes = story.pages.map((page) => createHash('sha256')
+        .update(readFileSync(`stories/${story.id}/images/${page.id}.webp`)).digest('hex'));
+      assert.equal(new Set(hashes).size, story.pages.length, 'Repeated images cannot substitute for the extended illustration set');
+    });
+  }
 }
 
 test('all installed stories have reviewed sheets covering every recurring subject', () => {

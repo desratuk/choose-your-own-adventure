@@ -2,7 +2,7 @@
 // Continuity-review gate for story packs.
 //
 //   node scripts/story-review-gate.mjs            Check: exit 2 (blocking, for the Claude Code Stop hook)
-//                                                if any story.ts changed since its last passed review.
+//                                                if any story module changed since its last passed review.
 //   node scripts/story-review-gate.mjs --stamp ID Record that story ID passed review. Only the
 //                                                story-continuity-reviewer agent should run this.
 import { createHash } from 'node:crypto';
@@ -10,7 +10,17 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const root = join(import.meta.dirname, '..', 'stories');
-const hash = (id) => createHash('sha256').update(readFileSync(join(root, id, 'story.ts'))).digest('hex');
+const hash = (id) => {
+  const dir = join(root, id);
+  const files = readdirSync(dir).filter((file) => file.endsWith('.ts')).sort();
+  const digest = createHash('sha256');
+  // Preserve existing approvals for the original, single-file story packs.
+  if (files.length === 1 && files[0] === 'story.ts') {
+    return digest.update(readFileSync(join(dir, 'story.ts'))).digest('hex');
+  }
+  for (const file of files) digest.update(file + '\0').update(readFileSync(join(dir, file))).update('\0');
+  return digest.digest('hex');
+};
 const stampFile = (id) => join(root, id, '.continuity-review');
 
 const [flag, id] = process.argv.slice(2);

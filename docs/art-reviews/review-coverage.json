@@ -1,0 +1,2004 @@
+{
+  "modelsRequested": [
+    "gpt-6.1-sol"
+  ],
+  "reasoningRequested": "xhigh",
+  "recordedSettingsVerified": false,
+  "assets": [
+    {
+      "key": "echoes-of-hoth/reference/sella",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/kesh",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "8f389474c372397b9fbd9f91cc4b84bbf11658d009f0547e2f6cb2158781ce09"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "8f389474c372397b9fbd9f91cc4b84bbf11658d009f0547e2f6cb2158781ce09"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/r4",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/yoke",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/repeater",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "f6ac7ec02c80ac65b913d67e9328225ff6026e2d7a27d90672e5d0a63da06d7f"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "f6ac7ec02c80ac65b913d67e9328225ff6026e2d7a27d90672e5d0a63da06d7f"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/couplers",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "2e2a89d1795444b49da5d95e0463fc8b49eba734ae9ed47fd28f94a23f79c15b"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "2e2a89d1795444b49da5d95e0463fc8b49eba734ae9ed47fd28f94a23f79c15b"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/wayfarer",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "77cdfe1e5b65e5026219eb112d4c549d22b6c09045fcde893779d953bd52a55f"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "77cdfe1e5b65e5026219eb112d4c549d22b6c09045fcde893779d953bd52a55f"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/corridor",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/coolantRoom",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/surveyMast",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/relayRoom",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/refuge",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/bridge",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A01",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "936b634094e60980a941055b64709817ae15b1c8d3c9d3c4219d6bfbb0f0323e"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "936b634094e60980a941055b64709817ae15b1c8d3c9d3c4219d6bfbb0f0323e"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A03",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "048b5652f03d2bfbfac90935c837a554b362d2767b619dd8a346182582ae8878"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "048b5652f03d2bfbfac90935c837a554b362d2767b619dd8a346182582ae8878"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A04",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "3c4af68a46085febb0bff26fe83d1a3fa548dc864d3f9295dd3cb00485092c6e"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "3c4af68a46085febb0bff26fe83d1a3fa548dc864d3f9295dd3cb00485092c6e"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A06",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "548fb5c7344466dc04c6a553907595a6d6f119dc3d1872b4715af343a07b7ae9"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "548fb5c7344466dc04c6a553907595a6d6f119dc3d1872b4715af343a07b7ae9"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A07",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "55bd024d7ffe7f5ed9fab1a0a12bca7f3d40b395b83042e4d61ad7472f53653f"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "55bd024d7ffe7f5ed9fab1a0a12bca7f3d40b395b83042e4d61ad7472f53653f"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A09",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "5a743f2fa5a06c8136347e89403d582c3e9e0ce1b19f0df9df27591130a885b7"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "5a743f2fa5a06c8136347e89403d582c3e9e0ce1b19f0df9df27591130a885b7"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A10",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "d3db8078b794f355c8c9ea91d218869df850b97847a6ca266c1229c48b8f01ad"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "d3db8078b794f355c8c9ea91d218869df850b97847a6ca266c1229c48b8f01ad"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A12",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "9bc8780c9bd8e2becc202ebd52d5cac1c1676b4dcf63ff7aa74dac5e52a7560c"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "9bc8780c9bd8e2becc202ebd52d5cac1c1676b4dcf63ff7aa74dac5e52a7560c"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A13",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "23ce6a9c85d50be84842744b41175100d8e06a734674ac5feb329d6589a9fc3e"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "23ce6a9c85d50be84842744b41175100d8e06a734674ac5feb329d6589a9fc3e"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A15",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "5a5352778cdc1e554bf952ea2da393b98cf9fec67ce91c21a89b8c22f982165b"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "5a5352778cdc1e554bf952ea2da393b98cf9fec67ce91c21a89b8c22f982165b"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A16",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "f3ab46b15036525b92672d0ddb1a65920d25b72891e4acba8e7c135f02d025ee"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "f3ab46b15036525b92672d0ddb1a65920d25b72891e4acba8e7c135f02d025ee"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A18",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "19397291217312a19ff314177ba743a6c711d715e92fe88707898536a13fa907"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "19397291217312a19ff314177ba743a6c711d715e92fe88707898536a13fa907"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A19",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "1e5ca281cad56020fc703f8f4723d1c5f9602c9e1660453e19bd949cf6f06e83"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "1e5ca281cad56020fc703f8f4723d1c5f9602c9e1660453e19bd949cf6f06e83"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B01",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "e26ba2a839b3a6f4379020cc792bb89538361cea110665386485042d68b3bb93"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "e26ba2a839b3a6f4379020cc792bb89538361cea110665386485042d68b3bb93"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B02",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "22f6860bceb9de0a2eb04e9e3b21461136b80471bd87b255665a5ca22b26f7ce"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "22f6860bceb9de0a2eb04e9e3b21461136b80471bd87b255665a5ca22b26f7ce"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B04",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "f02a0553dd8b51544ba232131e5b6bed28a06da0367f2b8831114e32be000180"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "f02a0553dd8b51544ba232131e5b6bed28a06da0367f2b8831114e32be000180"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B05",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "bcbb6c4740cbb232f65a69695642647e8d14cb9afef369669e8e40aeccc438c1"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "bcbb6c4740cbb232f65a69695642647e8d14cb9afef369669e8e40aeccc438c1"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B07",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "bb6fe7f8b2c73a435c7b3c5ad423680ee5974b0765ad2880d6ad86a786bc41c7"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "bb6fe7f8b2c73a435c7b3c5ad423680ee5974b0765ad2880d6ad86a786bc41c7"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B08",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "8394fa1da1485f4f930f0d56f095370abd29a6043d31d2a4def9740ba8913655"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "8394fa1da1485f4f930f0d56f095370abd29a6043d31d2a4def9740ba8913655"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B10",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "c25bbe7b108fb8a167fc5672d87cae51dcba363f9fd371098f3ce030ed131a8b"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "c25bbe7b108fb8a167fc5672d87cae51dcba363f9fd371098f3ce030ed131a8b"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B11",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "b466145dc1fc92af129e1b01130ce7bd638d9e072f97c4ffe6f3dab8e9627aa8"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "b466145dc1fc92af129e1b01130ce7bd638d9e072f97c4ffe6f3dab8e9627aa8"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B13",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "3a149b17e9a616eb4bfd3895f36fa2edef430ea141bac1085eca49a1a4867a20"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "3a149b17e9a616eb4bfd3895f36fa2edef430ea141bac1085eca49a1a4867a20"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B14",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "c13460d624e99bb80cf0670794c0c8f7d66f773d0c53de5d5ba9e59d45b55507"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "c13460d624e99bb80cf0670794c0c8f7d66f773d0c53de5d5ba9e59d45b55507"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/player-workwear",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "26cd32b9fc53bfe435f068392b90f3807889c3829d44da5179102b9bf259b3f1"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "26cd32b9fc53bfe435f068392b90f3807889c3829d44da5179102b9bf259b3f1"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/mara-velez",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/tomas-reed",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/brachiosaurus-1993",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/dilophosaurus-1993",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/hand-radio",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/south-weather-station",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/inlet-gantry",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/stair-shoring",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "5cb8fbefdfe934274be2e15ca8de1a681b29ce7ce8a9334aada8fa1cb59e7856"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "5cb8fbefdfe934274be2e15ca8de1a681b29ce7ce8a9334aada8fa1cb59e7856"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/maintenance-launch",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/miriam",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/arthur",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/tardis",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "bcb5502a05830ffa3d99cd30c33c41990a90d4098bab92485e716bce399e50ba"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "bcb5502a05830ffa3d99cd30c33c41990a90d4098bab92485e716bce399e50ba"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/recorder",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/relay",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/exchange",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "859fb6da53a45ef11024b38432f7fda27004f183a901bd3bbe62dd1ca5a44fa1"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "859fb6da53a45ef11024b38432f7fda27004f183a901bd3bbe62dd1ca5a44fa1"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/console",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/surveycase",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "4cc6e7cc1023fed70c44918ae6944137b438c90c22e2dcbd837d95c645157968"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "4cc6e7cc1023fed70c44918ae6944137b438c90c22e2dcbd837d95c645157968"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A02",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "661cdd9153e8574d3865d9f163f6adaa23263fa69a401e6f37578568eaccc41e"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "661cdd9153e8574d3865d9f163f6adaa23263fa69a401e6f37578568eaccc41e"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A03",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "5947c351eb61bc97ee3103e805f3e5db20c213e921c70010450d1760073ba94a"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "5947c351eb61bc97ee3103e805f3e5db20c213e921c70010450d1760073ba94a"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A05",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "1f88eca65c3ec10652978d5a5719dda0450abef3c18dae9b43d4e1c7bbe6e221"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "1f88eca65c3ec10652978d5a5719dda0450abef3c18dae9b43d4e1c7bbe6e221"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A06",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "6bedaa330f4c3ae1e71ae2a43998aa33cc269a3eb0b835dac926db3bd8639713"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "6bedaa330f4c3ae1e71ae2a43998aa33cc269a3eb0b835dac926db3bd8639713"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A08",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "4637ed5982920ef6bd05a7e25aa8bc17bde9c048266c6c0f78d742ea1b7a9594"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "4637ed5982920ef6bd05a7e25aa8bc17bde9c048266c6c0f78d742ea1b7a9594"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A09",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "a2e712131dd47cea5af577ac402e546abb36ed9cb905754ac617774b19bcf649"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "a2e712131dd47cea5af577ac402e546abb36ed9cb905754ac617774b19bcf649"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A11",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "63d38921db4b6f069ca76930e33da3e2179efe3c48a141a07f7407acf333a500"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "63d38921db4b6f069ca76930e33da3e2179efe3c48a141a07f7407acf333a500"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A12",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "7f43176e58596425c9d2fd70dd5939fa371e3709f0d0db62efc6b0fc735e2e06"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "7f43176e58596425c9d2fd70dd5939fa371e3709f0d0db62efc6b0fc735e2e06"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B02",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "0fb0d690e4ae7bc6be772958a91743758dc638140f14cb81e0ad40a698a6f381"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "0fb0d690e4ae7bc6be772958a91743758dc638140f14cb81e0ad40a698a6f381"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B03",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "5123a816d111fd88853648c19c6a94766efcad51c477c9ac2f442687448e77a6"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "5123a816d111fd88853648c19c6a94766efcad51c477c9ac2f442687448e77a6"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B05",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B06",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "f6176fc44979ae544a026dac54d278a7c94791aede8fbae6b3dcfed676cd9deb"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "f6176fc44979ae544a026dac54d278a7c94791aede8fbae6b3dcfed676cd9deb"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B08",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "0fff02e7b732c0940dcb706709b2ca8082aec470bf0380b197b92b9ffc659494"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "0fff02e7b732c0940dcb706709b2ca8082aec470bf0380b197b92b9ffc659494"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B09",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "f9041ab3e5d748b76ac80ee1dda987153f1b7afe3a6d1e70575707f35c03f6ce"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "f9041ab3e5d748b76ac80ee1dda987153f1b7afe3a6d1e70575707f35c03f6ce"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B11",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "45aa0204f33b6bc01c51ecfbf3ef9e63d719b2d24638929ebb297dcf73a4fdc2"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "45aa0204f33b6bc01c51ecfbf3ef9e63d719b2d24638929ebb297dcf73a4fdc2"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B12",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "d59d9c297e0acee653d8b2c01512c3843c5e6b0974fed389436b687a88ec5f48"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "d59d9c297e0acee653d8b2c01512c3843c5e6b0974fed389436b687a88ec5f48"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B14",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "25b6da8fdc234a839983d4b9d17b5e3fd46c44ad812956ac0f1ec6f1606542b5"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "25b6da8fdc234a839983d4b9d17b5e3fd46c44ad812956ac0f1ec6f1606542b5"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B15",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "fbba4b8b161895541f844697d9766d6aa630630548f6e7293513863ba452d004"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "fbba4b8b161895541f844697d9766d6aa630630548f6e7293513863ba452d004"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C01",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "05a75eb96674f8e60a00e097b4fff2e060be7f12e1f4612f4399bc0c58e0edc1"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "05a75eb96674f8e60a00e097b4fff2e060be7f12e1f4612f4399bc0c58e0edc1"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C02",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "1873fd07674deb36fde133d5d00aa394a1c38525f7dd56cf564e8c7bb0e671da"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "1873fd07674deb36fde133d5d00aa394a1c38525f7dd56cf564e8c7bb0e671da"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C04",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "0ce8ec896b563ab2d2ef0544f6d272e556a8b40bb98427463ba19fa3b57b4a99"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "0ce8ec896b563ab2d2ef0544f6d272e556a8b40bb98427463ba19fa3b57b4a99"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C05",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "435ac795cc600a22219fb12158147a7e1c776b1efbf3bc523fbc6bbb0c6d7de2"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "435ac795cc600a22219fb12158147a7e1c776b1efbf3bc523fbc6bbb0c6d7de2"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C07",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "52feaf2d41d67a682158660175f9da386e5474fd352708983eecb432cbfee92a"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "52feaf2d41d67a682158660175f9da386e5474fd352708983eecb432cbfee92a"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C08",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "ea1550c6e1b0ae8fe44dbde584868c0baf29e450f1a74e6b0417131c2863cc55"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "ea1550c6e1b0ae8fe44dbde584868c0baf29e450f1a74e6b0417131c2863cc55"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C10",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "ba8b5e535b62d667bf3a9351b63f2de26b7826b527f72826087ea718183ef258"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "ba8b5e535b62d667bf3a9351b63f2de26b7826b527f72826087ea718183ef258"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C11",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "b92dae0d031672c2d849c19c874eed194e647f63501fdcae9352331d501e0911"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "b92dae0d031672c2d849c19c874eed194e647f63501fdcae9352331d501e0911"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C13",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "14809893c74e1b95929a117f4f8bc164c96634ce62d84018d171113ccfc5f3d6"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "14809893c74e1b95929a117f4f8bc164c96634ce62d84018d171113ccfc5f3d6"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C14",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "045a81dd9dcfc51cdd1f69d90d99e3ae7be1372acda2f588226cead4ae6a0974"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "045a81dd9dcfc51cdd1f69d90d99e3ae7be1372acda2f588226cead4ae6a0974"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C16",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "15c344e881a0409efbc527411300a28e812bb8cbdce514de23d1f1b45c0786b8"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "15c344e881a0409efbc527411300a28e812bb8cbdce514de23d1f1b45c0786b8"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D01",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "3f8d3e182454e1a338cf70bbd8eed25224b1b80c08e64434c2a0d5e4d87342e7"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "3f8d3e182454e1a338cf70bbd8eed25224b1b80c08e64434c2a0d5e4d87342e7"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D03",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "pass",
+          "sha256": "4ece091689674e4cfabd11ba93f2521fb968b3e69f3dff201fc7cf4ec8548499"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "4ece091689674e4cfabd11ba93f2521fb968b3e69f3dff201fc7cf4ec8548499"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D04",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "b1f221baa421ac5daddc87cdf42869761b4fc212204a7bd8b87ec8b0c93f891d"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "b1f221baa421ac5daddc87cdf42869761b4fc212204a7bd8b87ec8b0c93f891d"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D06",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "8f41f29cb086a0a77fa392b0b331cd8c7f8dccda678fd04df8a5a7e615efd6de"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "8f41f29cb086a0a77fa392b0b331cd8c7f8dccda678fd04df8a5a7e615efd6de"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D07",
+      "reviews": [
+        {
+          "reviewer": "critic-one",
+          "result": "fail",
+          "sha256": "5bfe0eea4c31ecded71e3e1f7263f5b98c25faa27f41277670d310d3be617398"
+        },
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "5bfe0eea4c31ecded71e3e1f7263f5b98c25faa27f41277670d310d3be617398"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/player",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/drav",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "6016a7360c53657490a9bec72f4acf0cca847f708ba3ca2fe45b01e184078155"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "6016a7360c53657490a9bec72f4acf0cca847f708ba3ca2fe45b01e184078155"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/wafer",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/comlink",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/ledgerRoom",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/cradle",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/couplingDeck",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A02",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "4fef3da85abbd7b86ccf5fb141ffcc2b45e00f20ea18dc826c118d3184d4d1b8"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "4fef3da85abbd7b86ccf5fb141ffcc2b45e00f20ea18dc826c118d3184d4d1b8"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A05",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "b4a8cbb879ee0277bdfb635a39226ac201f5c4488b4c3d5a487d3d759ef0bdb9"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "b4a8cbb879ee0277bdfb635a39226ac201f5c4488b4c3d5a487d3d759ef0bdb9"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A08",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "48b099c2a5913e0e0dfb1478064cc69734cba04446d8bf6530ca9c88b777ca6f"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "48b099c2a5913e0e0dfb1478064cc69734cba04446d8bf6530ca9c88b777ca6f"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A11",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "bb9a5df77d266fc2df5fad24d8d93da9db86f4093845a2ba4b84d2a74d51bd3d"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "bb9a5df77d266fc2df5fad24d8d93da9db86f4093845a2ba4b84d2a74d51bd3d"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A14",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "2cad0ec1ceb98fbf315708c2675cc0b54427a3ed6a885e7d57f7e5cd504a0ffb"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "2cad0ec1ceb98fbf315708c2675cc0b54427a3ed6a885e7d57f7e5cd504a0ffb"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A17",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "6c9e69f3dec221ea3e8000967dd34b4e729efc83ac0fb29be8d2af1e256e4baa"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "6c9e69f3dec221ea3e8000967dd34b4e729efc83ac0fb29be8d2af1e256e4baa"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A20",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "fbaee0b3ede4555addbceb758c61db47762e032a663dfd320e90bc3f3b6dcc42"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "fbaee0b3ede4555addbceb758c61db47762e032a663dfd320e90bc3f3b6dcc42"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B03",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "8b9a9a6af24d752346bd5ed8e03cf0abdb1fc66668173e19291981be9e13890e"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "8b9a9a6af24d752346bd5ed8e03cf0abdb1fc66668173e19291981be9e13890e"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B06",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "bb2018e9228447a2141bad880db2a461d8e92ee28a30183615d95224ed0c4e2e"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "bb2018e9228447a2141bad880db2a461d8e92ee28a30183615d95224ed0c4e2e"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B09",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "4d9d67a2426d86c91d2c1bbd10c0913ca41bd1a763c1db67d1448b79d279e3ec"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "4d9d67a2426d86c91d2c1bbd10c0913ca41bd1a763c1db67d1448b79d279e3ec"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B12",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "32e83be704b56a90264d9e2b0921810949100faeedff7e95904ed5ff2129f659"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "32e83be704b56a90264d9e2b0921810949100faeedff7e95904ed5ff2129f659"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B15",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "68f513f75e8dce9e5aa313c3a1bb62c1bf124e99fe6c6377e1d81bcb84be605d"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "68f513f75e8dce9e5aa313c3a1bb62c1bf124e99fe6c6377e1d81bcb84be605d"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/lin-chen",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/gallimimus-1993",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "a1efdf2b10f03bdeaa829fffd96284ff9b39ded7b081fab52e39949d73588313"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "a1efdf2b10f03bdeaa829fffd96284ff9b39ded7b081fab52e39949d73588313"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/rescue-bag",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/maintenance-trolley",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/doctor",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/krail",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/plug",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "40ad8753ac33fa5eb213c40e505905e5a0bb973e7a2ee92427feea473e4ab0a4"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "40ad8753ac33fa5eb213c40e505905e5a0bb973e7a2ee92427feea473e4ab0a4"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/scout",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A01",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "7b7f15673017a2ccee657bae9f2c0aeb936d0512c7552895de56e06538c31eba"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "7b7f15673017a2ccee657bae9f2c0aeb936d0512c7552895de56e06538c31eba"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A04",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "19533ae4b4a331c782bf24b44244f386ad8f8e7c7b1a28ffb2cd43e4d69ed6da"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "19533ae4b4a331c782bf24b44244f386ad8f8e7c7b1a28ffb2cd43e4d69ed6da"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A07",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "6d19f6a17bcaeba954afc1011cfa5b89c884c50274fe889945cd08d7402e0d44"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "6d19f6a17bcaeba954afc1011cfa5b89c884c50274fe889945cd08d7402e0d44"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A10",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "e090c634fd3359cc3755e7877896285a1dec5c69d263d2695f3e6ccca076dca0"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "e090c634fd3359cc3755e7877896285a1dec5c69d263d2695f3e6ccca076dca0"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B01",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "d768e61642acb5dcf22b970c0b98b0fe186916b1b28331ac3b3dae7d92374273"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "d768e61642acb5dcf22b970c0b98b0fe186916b1b28331ac3b3dae7d92374273"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B04",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "b41fe86b1a6382671e9069d3ca1daa464451bb375f44b307b27ca6e3ff04e13e"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "b41fe86b1a6382671e9069d3ca1daa464451bb375f44b307b27ca6e3ff04e13e"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B07",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "fec4d74530a74afd5396d66a1cce1f48a646144005f419b793968faf2ade6e22"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "fec4d74530a74afd5396d66a1cce1f48a646144005f419b793968faf2ade6e22"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B10",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "6b9c714b1d7832cffbff737b923c6f19e4635c78b6076c54ea3cdf2609d29c12"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "6b9c714b1d7832cffbff737b923c6f19e4635c78b6076c54ea3cdf2609d29c12"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B13",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "ca389bffa4fafe46f1091956bd37b5aadd7e9d8e9ea9be2707cb7b8678a48727"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "ca389bffa4fafe46f1091956bd37b5aadd7e9d8e9ea9be2707cb7b8678a48727"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B16",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "76569097eb2d14d745ab980f4db59fdefed8e9587ceed9e56fa0159bb33a44cf"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "76569097eb2d14d745ab980f4db59fdefed8e9587ceed9e56fa0159bb33a44cf"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C03",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "1b273f954a6ffe8738facb86abcef34f944b2f58f88d89efd5954de5710a42d3"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "1b273f954a6ffe8738facb86abcef34f944b2f58f88d89efd5954de5710a42d3"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C06",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "d341ac885620569c14a787f217afd62cfa64f5f87e69149a21cd765967b62fdd"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "d341ac885620569c14a787f217afd62cfa64f5f87e69149a21cd765967b62fdd"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C09",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "50b615ef358b1e077a25a431232dff67a688cd9da99cad4d7dd2a464ac3ff4f3"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "50b615ef358b1e077a25a431232dff67a688cd9da99cad4d7dd2a464ac3ff4f3"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C12",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "84e376192249c8238466937c29b32a740b39cb895f7e95fcd2c45d6d44b1ad2b"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "84e376192249c8238466937c29b32a740b39cb895f7e95fcd2c45d6d44b1ad2b"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C15",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "43a5c5fd3ee5d62cdba6e72d1051b1c93148716530976ccaf50e4cffd3cca00c"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "43a5c5fd3ee5d62cdba6e72d1051b1c93148716530976ccaf50e4cffd3cca00c"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D02",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "pass",
+          "sha256": "6b080304817c1d8877e8893cd7abef64752f60045796e05646bb0bf3ff6be4e7"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "pass",
+          "sha256": "6b080304817c1d8877e8893cd7abef64752f60045796e05646bb0bf3ff6be4e7"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D05",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "ea187587a9db0612dd0daf25491af51dfba1682fc773a92001f4d50e4b031cbd"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "ea187587a9db0612dd0daf25491af51dfba1682fc773a92001f4d50e4b031cbd"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D08",
+      "reviews": [
+        {
+          "reviewer": "critic-two",
+          "result": "fail",
+          "sha256": "677a3cbd730f28d37bd4cbc71d5fc8cba59a7b2f543933e4d874e02341b8b9f3"
+        },
+        {
+          "reviewer": "critic-three",
+          "result": "fail",
+          "sha256": "677a3cbd730f28d37bd4cbc71d5fc8cba59a7b2f543933e4d874e02341b8b9f3"
+        }
+      ]
+    }
+  ]
+}
