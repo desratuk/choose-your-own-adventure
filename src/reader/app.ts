@@ -21,11 +21,16 @@ const DIFFICULTIES: { id: Difficulty; name: string; note: string }[] = [
   { id: 'hard', name: 'Hard', note: 'No undo. Every choice is final.' },
 ];
 
-/** `chooseAnother` is set when other stories exist; it returns to the story picker. */
-export function startReader(root: HTMLElement, story: Story, chooseAnother?: () => void) {
+/** Map previews use the normal reader and undo stack, but never read or write a player's run. */
+export function startReader(
+  root: HTMLElement,
+  story: Story,
+  chooseAnother?: () => void,
+  preview?: { snapshot: Snapshot; exit: () => void },
+) {
   const difficulties = DIFFICULTIES.map((d) => ({ ...d, note: story.difficultyNotes?.[d.id] ?? d.note }));
-  let run: Run | null = loadRun(story.id);
-  const outdatedRun = !!run && ((run.revision ?? 1) !== (story.revision ?? 1)
+  let run: Run | null = preview ? { difficulty: 'easy', current: preview.snapshot, history: [] } : loadRun(story.id);
+  const outdatedRun = !preview && !!run && ((run.revision ?? 1) !== (story.revision ?? 1)
     || !story.pages.some((p) => p.id === run!.current.pageId));
   // A save from an older version of the story may point at a page that no longer exists.
   if (outdatedRun) run = null;
@@ -35,6 +40,10 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
   // Keep historical records in storage, but count only endings in this revision.
   const foundEndings = () => loadEndings(story.id).filter((id) => endings.some((p) => p.id === id));
 
+  function persist() {
+    if (!preview) saveRun(story.id, run);
+  }
+
   function firstSnapshot(difficulty: Difficulty): Snapshot {
     const page = getPage(story, story.start);
     return { pageId: page.id, state: startState(story, difficulty), era: page.era, time: page.time ?? '', lastDeparted: null };
@@ -43,7 +52,7 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
   function startRun(difficulty: Difficulty) {
     const start = () => {
       run = { revision: story.revision ?? 1, difficulty, current: firstSnapshot(difficulty), history: [] };
-      saveRun(story.id, run);
+      persist();
       showPage();
     };
     if (!run || getPage(story, run.current.pageId).ending) return start();
@@ -213,7 +222,7 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
     root.dataset.era = page.era;
     document.documentElement.dataset.era = page.era;
     syncThemeColor();
-    if (page.ending) recordEnding(story.id, page.id);
+    if (page.ending && !preview) recordEnding(story.id, page.id);
 
     const paragraphs = renderText(story, page, snap.state).map((t) => `<p>${formatText(t)}</p>`).join('');
     const choices = visibleChoices(page, snap.state);
@@ -249,8 +258,9 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
                 }</button>`
               : `<span class="muted small">Hard mode: no undo</span>`
           }
-          ${hasTemporaryProgress(story.id) ? '<span class="save-warning" role="status">Unsaved · lost on reload</span>' : ''}
-          <button class="btn small" data-act="menu">Menu</button>
+          ${preview ? '<span class="muted small">Preview</span>' :
+            hasTemporaryProgress(story.id) ? '<span class="save-warning" role="status">Unsaved · lost on reload</span>' : ''}
+          <button class="btn small" data-act="menu">${preview ? 'Back to map' : 'Menu'}</button>
         </nav>
       </div>`;
 
@@ -270,10 +280,10 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
       btn.addEventListener('click', () => pick(choice));
     });
     root.querySelector('[data-act="undo"]')?.addEventListener('click', undo);
-    root.querySelector('[data-act="menu"]')!.addEventListener('click', showMenu);
+    root.querySelector('[data-act="menu"]')!.addEventListener('click', preview?.exit ?? showMenu);
     root.querySelector('[data-act="again"]')?.addEventListener('click', () => {
       run = null;
-      saveRun(story.id, null);
+      persist();
       showTitle();
     });
     root.querySelector('[data-act="gallery"]')?.addEventListener('click', showEndings);
@@ -296,7 +306,7 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
     const limit = UNDO_LIMIT[run!.difficulty];
     run!.history = limit ? [...run!.history, prev].slice(-limit) : [];
     run!.current = next;
-    saveRun(story.id, run);
+    persist();
     if (travelling) {
       root.inert = true;
       await playTransition(story, root, time);
@@ -310,7 +320,7 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
     if (busy || !run!.history.length) return;
     run!.current = run!.history[run!.history.length - 1];
     run!.history = run!.history.slice(0, -1);
-    saveRun(story.id, run);
+    persist();
     showPage();
   }
 
@@ -329,14 +339,14 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
   }
 
   function endingCard(page: Page) {
-    const found = foundEndings().length;
     return `
       <section class="ending-card ${page.ending!.kind}${page.ending!.best ? ' best' : ''}">
         <p class="stamp">${endingLabel(page)}</p>
         <p class="the-end">The end</p>
-        <p class="muted">You’ve found ${found} of ${endings.length} endings.</p>
+        ${preview ? '<p class="muted">Previews don’t count towards your collection.</p>' : `
+        <p class="muted">You’ve found ${foundEndings().length} of ${endings.length} endings.</p>
         <button class="btn primary" data-act="again">Play again</button>
-        <button class="btn" data-act="gallery">See your endings</button>
+        <button class="btn" data-act="gallery">See your endings</button>`}
       </section>`;
   }
 

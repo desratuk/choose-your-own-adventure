@@ -131,7 +131,7 @@ Open http://localhost:5173.
 | `npm run story-dump -- <id>` | Prints a story as plain text with its branching logic, for review. |
 
 - `?story=<id>` opens a specific story, skipping the picker.
-- **Author tool (contains spoilers):** `?story=<id>&map` shows the whole story as a map, with the checker's report, each page's logic, and "play from here". With only one story installed, `/?map` works too.
+- **Author tool (contains spoilers):** `?story=<id>&map` shows the whole story as a map, with the checker's report, each page's logic, and its illustration. Jump to a page and use **Preview from here** to try its choices with unlimited undo. Previews leave saved games and collected endings untouched. With several stories installed, `/?map` opens a story picker.
 
 ## How it fits together
 
