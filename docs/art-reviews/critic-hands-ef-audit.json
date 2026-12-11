@@ -1,0 +1,458 @@
+{
+  "reviewer": "hoth-hands-ef",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": false,
+  "story": "echoes-of-hoth",
+  "scope": "E01–F20. Glove and companion hand identity, anatomy, scale, perspective, and physical contact.",
+  "method": "Scanned both acts in order and inspected all 40 original game WebPs at native 1200×800. Compared the player and Drav reference sheets, pose against nearby surfaces or props, and composition notes against unclear contacts. For three scenes replaced by this producer, the report pins the archived original and lists the replacement separately for independent review.",
+  "references": [
+    {
+      "file": "stories/echoes-of-hoth/art-src/references/player.png",
+      "sha256": "2310c3e9a59cefbaaa175797b7d7e7d2f178db78427073ed44adea9ff40d1a4b"
+    },
+    {
+      "file": "stories/echoes-of-hoth/art-src/references/drav.png",
+      "sha256": "1ff53af61270b64b20ff4ebf36a358e787d197df3117b98197b626cd8827e9dc"
+    }
+  ],
+  "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ef-production.json",
+  "reviewedAt": "2026-11-09T00:54:15.971Z",
+  "summary": {
+    "scenesInspected": 40,
+    "clear": 35,
+    "newRepairFindings": [
+      "E01",
+      "F20"
+    ],
+    "supersededByOwnProduction": [
+      "E05",
+      "F08",
+      "F17"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "E01",
+      "file": "stories/echoes-of-hoth/images/E01.webp",
+      "sha256": "34cf2012d489614d6c15b1c74fc7025a7c48e5d05d3b021825358619b348b218",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E01.png",
+      "sourceSha256": "868295903f4f83b267f203b27d7bf22e61a57187fdb5306ec9609ecc159dee17",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "repair",
+      "evidence": "The left fingertips and thumb hover below the desk lip, leaving empty air between the glove and the surface the composition calls for it to rest on. Its large near-field silhouette compounds the depth mismatch. Put the left glove on the reachable lip with a contact shadow while the right stays near the paper."
+    },
+    {
+      "id": "E02",
+      "file": "stories/echoes-of-hoth/images/E02.webp",
+      "sha256": "9551c1f6f77d4d475f5d6848fff5708b2bae1d1b9f8638085297fa550fb0b372",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E02.png",
+      "sourceSha256": "a487adc39afc549a955af9a864ede840269068fcf18ec24f0298ab46b6df4320",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "A single thumb opposes four visible fingers around the comlink. The near crop explains its size against the vault."
+    },
+    {
+      "id": "E03",
+      "file": "stories/echoes-of-hoth/images/E03.webp",
+      "sha256": "9fc91f097508fb977e4dc1fa1e041f28706d725f611723de13116ce281de2e93",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E03.png",
+      "sourceSha256": "894b23494d479ba941b17fce5d8ef6d3cb735c5be7655693712501e970b5d583",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The two opposing thumbs contact the repeater face, while the case occludes the curled fingers. Both cuffs connect to slate sleeves."
+    },
+    {
+      "id": "E04",
+      "file": "stories/echoes-of-hoth/images/E04.webp",
+      "sha256": "b8efe35790e7a376e9319b12b001e8f22d2b3dbb7a47374337840b0981994d7c",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E04.png",
+      "sourceSha256": "cb84832bce6f19bc87352ba4bfda93376b0dd8f9f826caf464dedb99cb8826b7",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The right hand hovers over the playback lid as specified, with one thumb below the grouped fingers and a short cuff."
+    },
+    {
+      "id": "E05",
+      "file": "stories/echoes-of-hoth/art-src/corrections/before-continuity-hoth-hands-E05-v1/E05.webp",
+      "sha256": "c266e53af011472da99f68e378283b8304c989287b3e942198e0f06c8a58bedc",
+      "sourceFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-hoth-hands-E05-v1/E05.png",
+      "sourceSha256": "029e1e6c8424475eddba1065889c539a721a2d4e4626857adac297982062dca9",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "superseded-by-own-production",
+      "evidence": "The original wide desk view uses two broad gloves across separated parts of the crescent. The near-right glove overlaps much of the key area and reads too large at the desk plane.",
+      "replacement": {
+        "file": "stories/echoes-of-hoth/images/E05.webp",
+        "sha256": "248c54718477802fb4e5241ab90a5c787b071038ecc37c59985802883d054de8",
+        "sourceFile": "stories/echoes-of-hoth/art-src/E05.png",
+        "sourceSha256": "10f3d351d6622c94b55369c5bda481b256f2244e92bd0b445ff7019d9bf71ae4",
+        "independentReviewRequired": true
+      }
+    },
+    {
+      "id": "E06",
+      "file": "stories/echoes-of-hoth/images/E06.webp",
+      "sha256": "d64a3db0d539ce39fe06ff748846620ca084e6ea73cec18874c9ae4d785556ec",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E06.png",
+      "sourceSha256": "92ee619e1ae2fd26c1f79daa6412e347f5b079dcfdcf4fe6df559a159e8e62cc",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left hand braces the panel edge. The right thumb and curled fingers support the plug without intersecting the metal tip."
+    },
+    {
+      "id": "E07",
+      "file": "stories/echoes-of-hoth/images/E07.webp",
+      "sha256": "ed37819d7c2d037666cf5cee4e14564507b691adda2915f06f87b8699a8e8297",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E07.png",
+      "sourceSha256": "02d7d9881b7fad0024030ad95f7e2362ccc22f2e7eef44c55e4b58f3d43ccb07",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The right index reaches the panel, with the rest of the right fingers curled. Four separate fingertips curl around the comlink held closer in the left hand."
+    },
+    {
+      "id": "E08",
+      "file": "stories/echoes-of-hoth/images/E08.webp",
+      "sha256": "122eac8d8f58f447a751d7e08f73b5e79e3ede11923c4b578d32263732d36ea2",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E08.png",
+      "sourceSha256": "3a675ff82cbabba4da98fb937c5d97549b5b85c25bf7d1f84c683dc9b2d2e474",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The two thumbs press the card front and index fingers wrap behind, with other digits occluded by the paper and grip."
+    },
+    {
+      "id": "E09",
+      "file": "stories/echoes-of-hoth/images/E09.webp",
+      "sha256": "e5b33d13409ee2cfca6908d0846a7892655f441bd30d38fdadcbbd7f8f54901a",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E09.png",
+      "sourceSha256": "2307fd672d69049803e9b22485a96a5d4b32362652dad27066afcdca3cc1753e",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "Four left fingertips lie along the card and desk, with the left thumb near the corner. The right thumb and index support the printer roll."
+    },
+    {
+      "id": "E10",
+      "file": "stories/echoes-of-hoth/images/E10.webp",
+      "sha256": "df9c9ee907961a0fc4eaba1dd93af47d150fd1eae2964635795d51c192011b90",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E10.png",
+      "sourceSha256": "64f7a61b8e7e65f95c2379d6d042c3d7e1d8a45750843b1b604f143155a2661b",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left hand braces the box while the right index touches the top button. Remaining right fingers are curled close to the device."
+    },
+    {
+      "id": "E11",
+      "file": "stories/echoes-of-hoth/images/E11.webp",
+      "sha256": "b4e4cbe76ce9976ee58578c1e21439417a4e949d32d259ebad0db9c2e6082a31",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E11.png",
+      "sourceSha256": "009bc172f3f8d4a8c0ff93e5353da5a4312986acd1f08c7bdad87c5df801b6f0",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left palm contacts the wall panel with four fingertips and one thumb. The nearer right fingers and thumb wrap the handrail."
+    },
+    {
+      "id": "E12",
+      "file": "stories/echoes-of-hoth/images/E12.webp",
+      "sha256": "bb12618546e717392ba5c00ffa9768400c5ab9a33a57723ae26d12108ecedc0c",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E12.png",
+      "sourceSha256": "e444bead0f826df7ea791b8b4c15958dd05019b5e9f4c1d407f20216ce9dcd0d",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The open seamed left palm supports the call box. The right hand shows the quilted back with a compact plug pinch."
+    },
+    {
+      "id": "E13",
+      "file": "stories/echoes-of-hoth/images/E13.webp",
+      "sha256": "d28aeeb3e32d14d25e8633d4b88e2f4d79845aa8f7c32aa253732417da93998c",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E13.png",
+      "sourceSha256": "9635f7a2ed90864bdad62c96e4755e0922090aa56ff68a4597f03d3861851c6c",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "Thumbs and naturally occluded index fingers hold the card in front of the box. Both wrists align with the card plane."
+    },
+    {
+      "id": "E14",
+      "file": "stories/echoes-of-hoth/images/E14.webp",
+      "sha256": "143a9fa3a45ddf84081672caaa890c70ec54f1f7cbb041762f8f1eb320e61365",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E14.png",
+      "sourceSha256": "b54f997d7723956a68e86a8c366b55afecec5ce9e33e439943280a5fdcab90b8",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "Drav has the matching cream coat, rust scarf and anatomical left medical patch. His hands are below the crop."
+    },
+    {
+      "id": "E15",
+      "file": "stories/echoes-of-hoth/images/E15.webp",
+      "sha256": "e7f63cdd0d3266c3fe20c09fab0badf6bf9b8175be775f9768b177902e5bd11a",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E15.png",
+      "sourceSha256": "605f27effecefd6ec40d7cbf8aff6cc251ce18b26dc79353f8034ededa76ee0b",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left index hovers near the button with a distinct opposing thumb. The right hand supports the card without covering the identifying mark."
+    },
+    {
+      "id": "E16",
+      "file": "stories/echoes-of-hoth/images/E16.webp",
+      "sha256": "498fb7039905eb7b9cc63d93a22ce44f09c5b73e00de18b1d2d31352ea9464e7",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E16.png",
+      "sourceSha256": "43c789cadd46b6819f6437125878d48b492f81d68312071098deb4d5c9ef2480",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "Drav’s bare hands match the character reference. Both hands visibly grasp the bag buckle, and his left sleeve carries the medical patch."
+    },
+    {
+      "id": "E17",
+      "file": "stories/echoes-of-hoth/images/E17.webp",
+      "sha256": "8eb8aa5b5931c9709eb714ceae92d8e72fc445f644b0c9d3412f95babff7d61c",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E17.png",
+      "sourceSha256": "3c5ae0689b08f616814ae801ff705dec1faa430179eb9e9db2f06cce463286fc",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The pouch sits on the near rail. The two glove backs and opposing thumbs align with the pouch grip."
+    },
+    {
+      "id": "E18",
+      "file": "stories/echoes-of-hoth/images/E18.webp",
+      "sha256": "aef73c5f1d6cc25819ad0961a74dc0da89ba6438d113778c7547f9548c5828e7",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E18.png",
+      "sourceSha256": "d1d4afcc8210ad24e33e67bb2d6ef2898ca0980c44ec361947a96c5974bb4677",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The thumbs and fingers brace the same nearby rail. The right thumb falls behind the rail and glove silhouette."
+    },
+    {
+      "id": "E19",
+      "file": "stories/echoes-of-hoth/images/E19.webp",
+      "sha256": "a1088a0c887dc0ded6d97bb9fe08935d634cb1b3c4376d5fe73005e699599d10",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E19.png",
+      "sourceSha256": "b819f6137c817c6dee468a126dbd5fceecd1f1c3ecb97653650bf0cba98b12b5",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left index curls behind the paper and the left thumb meets the near face. The right glove steadies the strip near the fan without crossing the guard."
+    },
+    {
+      "id": "E20",
+      "file": "stories/echoes-of-hoth/images/E20.webp",
+      "sha256": "b98997f1a26bc67e2ff9e2b59eff633297429d2a8ab71d61d5f89245065d04d2",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E20.png",
+      "sourceSha256": "63a47e7b8b5cff93333efd956041687bb56688ffd6c029f67e1c59515b8a5207",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left glove stays off frame. The visible right thumb opposes the curved fingers around the foreground rail."
+    },
+    {
+      "id": "F01",
+      "file": "stories/echoes-of-hoth/images/F01.webp",
+      "sha256": "4d8d2b8a69d93aa82a84529402aa2aef64d19409ff92a6641e554658021e0411",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F01.png",
+      "sourceSha256": "856dab6790dfbe5c88e5654a74ae69cc95633620771195beca0b3aef84aae566",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "Drav’s bare right hand carries the closed bag, and the left hangs freely under the left-sleeve patch. Outfit matches the board."
+    },
+    {
+      "id": "F02",
+      "file": "stories/echoes-of-hoth/images/F02.webp",
+      "sha256": "a7807f6031a36a55951f5919a898fa4a6fe57debbb3624577dc4fc1ae5b823d9",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F02.png",
+      "sourceSha256": "947e8343e43d78e0eeec5c18f057b660680fa064322519708b4e47af2ffd3f35",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "Left index and thumb pinch the latch tab on opposite sides. Three remaining fingertips curl below it."
+    },
+    {
+      "id": "F03",
+      "file": "stories/echoes-of-hoth/images/F03.webp",
+      "sha256": "b1cd31947bede4cd5fc71e46bec5575f6885fc2989aa469679b63f04c96db134",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F03.png",
+      "sourceSha256": "d9694a5c541e09cc655870fe9411b2ffcd1518a306261e2e6d4f75b8f9445f74",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left index points at the blue coupler, and the right glove braces the near lower frame with four visible fingertips and one thumb."
+    },
+    {
+      "id": "F04",
+      "file": "stories/echoes-of-hoth/images/F04.webp",
+      "sha256": "f0fe43b5f57142fd46403c680f25ed397ec61ab71ff64ae26bec2f2c89d649e4",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F04.png",
+      "sourceSha256": "75d3ab4328eccbc3921567e899d7dfca460978bfe3693dabe29bf8074afc4b88",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "Drav’s bare hands rest on the railing and bag at natural reach. The patch, coat and scarf match his board."
+    },
+    {
+      "id": "F05",
+      "file": "stories/echoes-of-hoth/images/F05.webp",
+      "sha256": "22157a59e7db90c048343d2fc831ec9fac61cd29f5f890f5417c399befa4742e",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F05.png",
+      "sourceSha256": "c2871f7138a2fbf44500c094f555f8af58c054d2b5fa6bca555d63a65c70cbc8",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left thumb presses the blue latch while the index braces above it. The right fingertips rest on the lower casing lip."
+    },
+    {
+      "id": "F06",
+      "file": "stories/echoes-of-hoth/images/F06.webp",
+      "sha256": "fd4768a4c0eea86e6a1ac8f3a51169f18b0c4bf5d668cf7d14855fd3ad8ba014",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F06.png",
+      "sourceSha256": "d1f357a1239bbf2eba1eb0d3783dedc9ca7ed31bf7c1d2b45cc2b91c9c13d279",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The enlarged hand is close to the camera and physically supports the card. The room and fixtures recede behind it."
+    },
+    {
+      "id": "F07",
+      "file": "stories/echoes-of-hoth/images/F07.webp",
+      "sha256": "913ce29bbb554bb825d56d660dae0383a2879efe4125fec72aa603c2310017c6",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F07.png",
+      "sourceSha256": "c4a0245d7751bdaf8b249bcb96b63466e6b220d79aba8e8e341c0c0df1660dab",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The palm-up left glove supports the underside of the repeater. The right index presses the cream button without crossing the antenna."
+    },
+    {
+      "id": "F08",
+      "file": "stories/echoes-of-hoth/art-src/corrections/before-continuity-hoth-hands-F08-v1/F08.webp",
+      "sha256": "fde44f6c8c41c9dea0f52442ac9156fa0f3e5cc367398a4d98d741c63861a25b",
+      "sourceFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-hoth-hands-F08-v1/F08.png",
+      "sourceSha256": "536279dfa4f14e0be7225a14b22f31aaba61ceaca0a201cfb8cd5c62a999a019",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "superseded-by-own-production",
+      "evidence": "The original camera stands across most of the refuge while the sleeve stretches to the door free edge. The reach exceeds a plausible arm length at this depth.",
+      "replacement": {
+        "file": "stories/echoes-of-hoth/images/F08.webp",
+        "sha256": "8a01a841c96daaa2158a0af19ed10643a8a2180ca9863f8d21e89f7f2bbd647f",
+        "sourceFile": "stories/echoes-of-hoth/art-src/F08.png",
+        "sourceSha256": "06e4e9a1545e69717dcf14609797667d59da961e88fd51487bc38ee5cbd158e2",
+        "independentReviewRequired": true
+      }
+    },
+    {
+      "id": "F09",
+      "file": "stories/echoes-of-hoth/images/F09.webp",
+      "sha256": "520d928d966049f16f5ddd596b39ab3199bccc90d1343831d02b5a6e5c9435fa",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F09.png",
+      "sourceSha256": "6b91246ab239456db62c47e2d63850597c5d09e1c711bbf78386435572213a39",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "Both hands grip the same near rail. Frost and overlap obscure the curled tips, and the thumb placements follow each wrist."
+    },
+    {
+      "id": "F10",
+      "file": "stories/echoes-of-hoth/images/F10.webp",
+      "sha256": "b8572adb590816c748e8eb6fbc65294258fe58deb9dd1f72130b08ef8890da62",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F10.png",
+      "sourceSha256": "cdfd346388a49567e35f0b9ffbb5c759a926bf34cb15767e6bf92f9bb79f76b7",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left thumb and fingers engage the near recessed door handle, with a short ivory cuff. The open gate sits within reach."
+    },
+    {
+      "id": "F11",
+      "file": "stories/echoes-of-hoth/images/F11.webp",
+      "sha256": "12fa335e3c9dc06355233881dbecaa7b7c506ef69da0142fed35c5bbcba6ea1a",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F11.png",
+      "sourceSha256": "072e2e559f5d15390fcbb7d4a1c1719248b51fa15d5b0da86dfccbe26f9922d5",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left hand pinches the paper while four right fingertips and one thumb rest on the nearer ledge."
+    },
+    {
+      "id": "F12",
+      "file": "stories/echoes-of-hoth/images/F12.webp",
+      "sha256": "d08ffbc19bd28dc1f46baaecfc8a63170c5271efb0005b4696e2c840e45624ef",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F12.png",
+      "sourceSha256": "ec3dd7ca27713f8171ec86befc2b00f527f45925bb6c1ddb6e2904d2ef6b7885",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left glove grips the closer rail while the right glove rests against the nearby control surround. Four right fingers and one thumb are distinct."
+    },
+    {
+      "id": "F13",
+      "file": "stories/echoes-of-hoth/images/F13.webp",
+      "sha256": "2515902a49afdfe8374006fdf8d01465fc2c1341e8635275251dcdc95505c2a6",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F13.png",
+      "sourceSha256": "653f6cdad02160cb7fb4f7fb9820b93f65dccb44e6df9692dc24fa364734b1dc",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "Four right fingers and one thumb follow the wall plane, with the index contacting the lower control."
+    },
+    {
+      "id": "F14",
+      "file": "stories/echoes-of-hoth/images/F14.webp",
+      "sha256": "286f025a4d9e6e27c7b7ff6fb004714a57e165790c428d353107f682faac60ff",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F14.png",
+      "sourceSha256": "796ed38eaf396569e5d6ca5c173f08c66ff4c867ba81af14c95f0b91c055e2e9",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "Two glove silhouettes wrap the nearer rail at normal shoulder reach. Their palms and cuffs match the viewing angle."
+    },
+    {
+      "id": "F15",
+      "file": "stories/echoes-of-hoth/images/F15.webp",
+      "sha256": "f450abf892a1c3b45754d78fd545bbbd4d98164e95f82806e15c0daab47b3c44",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F15.png",
+      "sourceSha256": "60de5f7437159b0993a4258ab43d1a4516c51c2ee1978ff0b28a7646b6436cf9",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left fingertips brace the panel cover. The right thumb and index pinch its lower latch with three curled fingertips behind."
+    },
+    {
+      "id": "F16",
+      "file": "stories/echoes-of-hoth/images/F16.webp",
+      "sha256": "28ff6236ee8b2901d97b0d7d7e8fcb37e48a0e8c3fa56778c19549bee0db4a9e",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F16.png",
+      "sourceSha256": "3d3dff0c71413a5ff73f5697a1b17a2ad7c2f047c0b9a79212263c6d9e538e03",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left glove holds the nearer rail. The curled digits remain naturally occluded by the metal and thumb."
+    },
+    {
+      "id": "F17",
+      "file": "stories/echoes-of-hoth/art-src/corrections/before-continuity-hoth-hands-F17-v4/F17.webp",
+      "sha256": "9481622967da77759d128055d5f0c08c0a00b8d0b37721cb41929fe7309211c8",
+      "sourceFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-hoth-hands-F17-v4/F17.png",
+      "sourceSha256": "52012a671c7a9487d70e2af40fd72a9377af18acfc5b4ae53b54756a7b72d3aa",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "superseded-by-own-production",
+      "evidence": "The original prominent left grip crowds the small gate edge. A second large right glove braces the floor and gives the two wrists conflicting working heights.",
+      "replacement": {
+        "file": "stories/echoes-of-hoth/images/F17.webp",
+        "sha256": "2c4ecdf13daaded13671fef9e4802d2defc7874c3e97fe157497e3a0de9fc1fd",
+        "sourceFile": "stories/echoes-of-hoth/art-src/F17.png",
+        "sourceSha256": "ff8a5eb69e55b039b5c2288ae22a7ba744955542098ac6bbbfb3697ae8120dcf",
+        "independentReviewRequired": true
+      }
+    },
+    {
+      "id": "F18",
+      "file": "stories/echoes-of-hoth/images/F18.webp",
+      "sha256": "f690794ebc66c5272a5a520f60af7413963a5db33d95d1e347428b159accfbc3",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F18.png",
+      "sourceSha256": "36db85b0b72f2e5d39089c14f6b8cc5eaabcc46acb93457426c834f0c724e7bf",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The right glove makes contact with the close right bulkhead. Its four fingers include a partially overlapped index, and one thumb rests on the frame."
+    },
+    {
+      "id": "F19",
+      "file": "stories/echoes-of-hoth/images/F19.webp",
+      "sha256": "56c3e5b61c5074bd4b596d5725c1f71435151710ca6df372d20c0f5b4920d811",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F19.png",
+      "sourceSha256": "22f5a4e041280a96b7145ed296c8b20088caf8fa9a60f68dc21d38a5eedaa314",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "clear",
+      "evidence": "The left thumb and fingers hold the yoke corner. The right thumb and index meet the loose lead while the remaining right fingers curl below."
+    },
+    {
+      "id": "F20",
+      "file": "stories/echoes-of-hoth/images/F20.webp",
+      "sha256": "66008ecd6f5177972cfe075bedd153c29383b2d7ecdcfa538abf3abd0e547fc2",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F20.png",
+      "sourceSha256": "8e45e4681d74130d2d8e1783f798d8e20b702c0b64ae7cdabfa96338a7fb63ae",
+      "inspectedAt": "1200×800 native WebP",
+      "result": "repair",
+      "evidence": "The left index hooks down in open space well inside the hatch, separated from the solid jamb. The thumb touches the sill, but the cupped hand has no object between the digits. Rest four fingertips on the actual sill or wrap the hand around the solid jamb edge."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "reviewer": "critic-three",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "at": "2026-11-07T02:25:02.082055+00:00",
+  "assets": [
+    {
+      "key": "the-last-broadcast/reference/surveycase",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp",
+      "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/references/surveycase.png",
+      "sourceSha256": "89ab9cdb2a9ee77c00590aab0638bab57e73987e5ef394d4c9fbe1058824342b",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "resolvesFindingsFrom": [
+        "critic-three-resumed-doctor.json",
+        "critic-three-case-recheck.json"
+      ],
+      "explanation": "Fresh native-resolution inspection: round lid aperture is now centred about (1360,206), near the hinge and about 84\u201386% across the local lid width, consistent with the fixed seal\u2019s roughly 82\u201385% position across the perspective body plane. Closing the hinge now maps the hole over the seal within the illustrated aperture/frame tolerance. The three square glazed apertures occupy the corresponding central row and can close over the three fixed body windows. The open lid has transparent apertures, not duplicated displays or seal controls; the body retains exactly three windows and one copper seal. Closed and open views agree."
+    }
+  ],
+  "counts": {
+    "pass": 1,
+    "fail": 0,
+    "stale": 0
+  },
+  "notes": [
+    "Final and canonical-source SHA256 reread and match requested 4283218b\u2026eeaa7 / 89ab9cdb\u20264342b.",
+    "Previous failure reports remain unchanged."
+  ]
+}

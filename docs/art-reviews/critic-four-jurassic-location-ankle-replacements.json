@@ -1,0 +1,243 @@
+{
+  "reviewer": "critic-four",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "scope": "Full scene and reference review, with separate set-level location adjudication where assigned.",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/E09",
+      "id": "E09",
+      "file": "stories/isla-nublar-after-hours/images/E09.webp",
+      "sha256": "07dbaff05c725e3b94129966bd89fd1c567117b829f6e6aba752b84c07f23bd0",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E09.png",
+      "sourceSha256": "777e375dc77e2aa2af203e6a5248fa5bf9acf6a038d19c5ed87aa3afe80576b2",
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/R10.webp",
+          "sha256": "006c119a56eeaf90cebe9afdf034a58b6ea044e2896f33508cf7f7f4c23dcfcd"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/E11.webp",
+          "sha256": "adce2a82fdd8fc738246288d055b2a914bd7d5536349b35689cce0048b8e9e82"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F09.webp",
+          "sha256": "2fdd9e66ddfe9a7be5837577052fff8cefcf1b2957d041583b9eb96cdcf1a750"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:54:43.905349+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "anchors": [
+        "R10",
+        "E11",
+        "F09"
+      ],
+      "observations": [
+        "The right boot, at viewer left, is entirely above the wet landing with daylight beneath heel and toe. Tomas keeps his normally tied left boot planted. The outer cream wrap, two open upper eyelet rows and loose lace ends match the right-ankle board and E11.",
+        "Lin supports his right upper arm. Her boots and stance remain clear and the second helper is out of the composition. The cream south leaf is visibly hinged at the right jamb and held at the wall catch. The landing and rail correspond to R10, with the lower stair cropped."
+      ],
+      "resolvesFindingsFrom": [
+        "critic-four-jurassic-location-audit-one.json"
+      ],
+      "previousSha256": "789e0b22dd1cb09c64749c4f5ae13e13d2ba36910d865bb339f74c19954623d7"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E10",
+      "id": "E10",
+      "file": "stories/isla-nublar-after-hours/images/E10.webp",
+      "sha256": "85abe4f1bc6535a889cf49bb429758434c948f316de6cb10eb97ea42a6a4aad5",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E10.png",
+      "sourceSha256": "f422b187ad5a8e4d2a763d774e01fef71287edc826413c8cb66aab673a1a66e3",
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/E09.webp",
+          "sha256": "07dbaff05c725e3b94129966bd89fd1c567117b829f6e6aba752b84c07f23bd0"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/E11.webp",
+          "sha256": "adce2a82fdd8fc738246288d055b2a914bd7d5536349b35689cce0048b8e9e82"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:54:44.015387+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "anchors": [
+        "E09",
+        "E11"
+      ],
+      "observations": [
+        "Tomas's planted left boot is down on the first tread below the threshold landing. The sole of his raised right boot is visible and entirely clear of the timber, with the cast shadow separated below. The cream wrap lies outside his right cuff and the two open upper eyelet rows and long loose ends continue from E09 and E11.",
+        "Lin retains her right-side grip, her staggered rubber boots fit the descent, and the second helper remains cropped. The right-hinged south leaf remains at the same catch. The shot excludes the bottom blocks and full stair flight."
+      ],
+      "resolvesFindingsFrom": [
+        "critic-four-jurassic-location-audit-one.json"
+      ],
+      "previousSha256": "a16cae030b5df6280a872838cdc4766e58752fee3fb1c5e68f0ddd086fac6af9"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E13",
+      "id": "E13",
+      "file": "stories/isla-nublar-after-hours/images/E13.webp",
+      "sha256": "286c2be71c7076230a363bb1df1f36edb71963b694c9473b59ebea9e6244df80",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E13.png",
+      "sourceSha256": "7758161e5ba17588f1e36b78c53152bd80d204105cc95170f08f175ebb943a31",
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/E12.webp",
+          "sha256": "b75fcab460de7ec7466a38afed3bf70675e1e41a77e2a5741cd5d1a743b637d5"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/E14.webp",
+          "sha256": "21c1aae22d2c1332b6744af2637d3bdf843e5647ccd1a29ac8b1029239153075"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F13.webp",
+          "sha256": "fe4319e76c4ea57bfa1143dc6775999ce64d8a580b258e3de0f7de62bb9e1f12"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G07.webp",
+          "sha256": "99437ba06cbe5be30edab1bc8a5def9831892f3b1ac30a068fcb7f50afe57caf"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:54:44.129457+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "anchors": [
+        "E12",
+        "E14",
+        "F13",
+        "G07"
+      ],
+      "observations": [
+        "The raised wrapped right boot has a continuous gap from the gravel and the normally laced left sole bears Tomas's weight. Two right upper eyelet rows remain empty and the trailing laces are distinct from the sole. Lin supports the right arm, with the second helper outside the crop.",
+        "The broad track, separate runoff ditch, corrugated shelter and fixed bench match the bank approach and the following shelter in E14/F13/G07. No extra figure or equipment intrudes into the approach."
+      ],
+      "resolvesFindingsFrom": [
+        "critic-four-jurassic-location-audit-one.json"
+      ],
+      "previousSha256": "fd6db2080b5a1391944d4f428a97dd3defd6788f459ebaac24baa2718c4ea7e7"
+    }
+  ],
+  "locationGroups": {
+    "south-stair": {
+      "scenes": [
+        "E09",
+        "E10"
+      ],
+      "anchors": [
+        "R10",
+        "E11"
+      ]
+    },
+    "bank-and-sheltered-benches": {
+      "scenes": [
+        "E13"
+      ],
+      "anchors": [
+        "E12",
+        "E14",
+        "F13"
+      ]
+    },
+    "tomas-right-ankle": {
+      "scenes": [
+        "E09",
+        "E10",
+        "E13"
+      ],
+      "anchors": [
+        "E11",
+        "F09",
+        "F13",
+        "G07"
+      ]
+    }
+  },
+  "outstandingIds": [],
+  "totals": {
+    "pass": 3,
+    "fail": 0,
+    "uncertain": 0,
+    "unreviewed": 0
+  }
+}

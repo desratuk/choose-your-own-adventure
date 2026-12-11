@@ -1,0 +1,156 @@
+{
+  "at": "2026-11-07T02:33:30.879083+00:00",
+  "review": "Producer provenance audit only; independent visual reviews tracked separately.",
+  "pairs": [
+    {
+      "id": "doctor",
+      "source": "stories/the-last-broadcast/art-src/references/doctor.png",
+      "sourceSha256": "71e58ecadbe8cfb464c2921b4a13a5d7590ab22648d759d6769bcae24ffe349a",
+      "webp": "stories/the-last-broadcast/references/doctor.webp",
+      "webpSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "miriam",
+      "source": "stories/the-last-broadcast/art-src/references/miriam.png",
+      "sourceSha256": "befaeeecaeade1487b36c17e8e185dadab98fed660df7323ae585a9b3a64ba30",
+      "webp": "stories/the-last-broadcast/references/miriam.webp",
+      "webpSha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "arthur",
+      "source": "stories/the-last-broadcast/art-src/references/arthur.png",
+      "sourceSha256": "56b9e550324f1d514bd3bc0762b894dc31af102863764736218147902fbe32f3",
+      "webp": "stories/the-last-broadcast/references/arthur.webp",
+      "webpSha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "krail",
+      "source": "stories/the-last-broadcast/art-src/references/krail.png",
+      "sourceSha256": "1fd239bfd18a0b7d18c202f8981e1d0c26392b51f1a8d02b62a48f93a5da46c6",
+      "webp": "stories/the-last-broadcast/references/krail.webp",
+      "webpSha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "tardis",
+      "source": "stories/the-last-broadcast/art-src/references/tardis.png",
+      "sourceSha256": "84e004a03dbfd29691413872f2486558f0e36f8f9e1611d0986b568ab6a71e03",
+      "webp": "stories/the-last-broadcast/references/tardis.webp",
+      "webpSha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "recorder",
+      "source": "stories/the-last-broadcast/art-src/references/recorder.png",
+      "sourceSha256": "e856ce4ee6499b767bc635afbce1619230007807a4b8a7775d1c40afd16cda74",
+      "webp": "stories/the-last-broadcast/references/recorder.webp",
+      "webpSha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "plug",
+      "source": "stories/the-last-broadcast/art-src/references/plug.png",
+      "sourceSha256": "70647a5579a71db428aab4228bbc04ee06f4fbef2495b7519bb3fe11d502607b",
+      "webp": "stories/the-last-broadcast/references/plug.webp",
+      "webpSha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "relay",
+      "source": "stories/the-last-broadcast/art-src/references/relay.png",
+      "sourceSha256": "843c687cdfe05dcbc4993af321498d9c671803bb5fb49301ead30ff46046f81f",
+      "webp": "stories/the-last-broadcast/references/relay.webp",
+      "webpSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "exchange",
+      "source": "stories/the-last-broadcast/art-src/references/exchange.png",
+      "sourceSha256": "cfa05b12c3ca59cd81ace1bd414c5def6cac945ba4fc09b7605014eac7fddad8",
+      "webp": "stories/the-last-broadcast/references/exchange.webp",
+      "webpSha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "scout",
+      "source": "stories/the-last-broadcast/art-src/references/scout.png",
+      "sourceSha256": "5dd0d73b6c5436b57090f39e0747561d2f2a1779425666052e3daef72a4dd0d3",
+      "webp": "stories/the-last-broadcast/references/scout.webp",
+      "webpSha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "console",
+      "source": "stories/the-last-broadcast/art-src/references/console.png",
+      "sourceSha256": "f1dffeaf8d19d82f8cf92f68a096cfb3d647ed87fe30f8e44b27042981225fd3",
+      "webp": "stories/the-last-broadcast/references/console.webp",
+      "webpSha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "surveycase",
+      "source": "stories/the-last-broadcast/art-src/references/surveycase.png",
+      "sourceSha256": "89ab9cdb2a9ee77c00590aab0638bab57e73987e5ef394d4c9fbe1058824342b",
+      "webp": "stories/the-last-broadcast/references/surveycase.webp",
+      "webpSha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "surveyprinter",
+      "source": "stories/the-last-broadcast/art-src/references/surveyprinter.png",
+      "sourceSha256": "b2c6e032bb7bd6947f2b23e7a5bd3b988adfcfae189fd389d178a888b7ccfd89",
+      "webp": "stories/the-last-broadcast/references/surveyprinter.webp",
+      "webpSha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "quarry",
+      "source": "stories/the-last-broadcast/art-src/references/quarry.png",
+      "sourceSha256": "f8aba2768a38361de265390a36c9b5bed8921f0749e93156143de2a95a19b62f",
+      "webp": "stories/the-last-broadcast/references/quarry.webp",
+      "webpSha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    },
+    {
+      "id": "relay-interior",
+      "source": "stories/the-last-broadcast/art-src/references/relay-interior.png",
+      "sourceSha256": "55d8dbfd0fa93185e15205c1aebe05601eb9d7c5a691de66c50ab4d4875fc5ec",
+      "webp": "stories/the-last-broadcast/references/relay-interior.webp",
+      "webpSha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0",
+      "conversion": "cwebp -q88; no resize",
+      "exactRecompressionMatch": true,
+      "producerReviewed": true
+    }
+  ]
+}

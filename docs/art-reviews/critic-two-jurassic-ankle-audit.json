@@ -1,0 +1,1799 @@
+{
+  "reviewer": "critic-two",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "scope": "Dedicated anatomical-right continuity audit of currently exported Jurassic Park scenes and the Tomas Reed reference board.",
+  "countsTowardFullSceneApproval": false,
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/R08",
+      "kind": "scene",
+      "id": "R08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R08.webp",
+      "sha256": "935b07564da82c83dca0f19bdb4f6a8faf85866ce4d7c56a7965f5cc755d40f2",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R08.png",
+      "sourceSha256": "c8c4889fa6254ef16f3905e98c42acfb11e0992c4b85b98f155c29654da3f16d",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "lin",
+        "tomas"
+      ],
+      "title": "People Beyond Their Voices",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R08.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Front three-quarter. The extended viewer-left thigh begins under Tomas's right side of the waistband and traces directly to the wrapped shin."
+      ],
+      "ankleAudit": {
+        "region": "WebP x90–602/y397–752.",
+        "anatomicalSide": "right",
+        "wrapPosition": "outside-cuff",
+        "rightBoot": "open upper eyelets and two free ends",
+        "leftBoot": "laced",
+        "support": "The right heel rests on the folded coat on the low stool."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R09",
+      "kind": "scene",
+      "id": "R09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R09.webp",
+      "sha256": "b87f8c9f82a0af0437541b8ef9b53096d815e9c59b5510fd884c8033866ef983",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R09.png",
+      "sourceSha256": "df74012bbe32fab8dfbc8ee1e79270dba9371f017c1176fdf83ff572542b3fca",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "lin",
+        "tomas"
+      ],
+      "title": "A Stop Means a Stop",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R09.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Source x393–505/y885–925. WebP x304–397/y690–722.",
+          "detail": "The wrapped right boot extends below the stool seat with its sole at floor level. The folded coat is behind the ankle instead of visibly supporting the heel.",
+          "fix": "Raise and set the right heel onto the folded coat, with the left boot alone bearing on the floor. Keep the front-facing anatomical-right orientation."
+        }
+      ],
+      "observations": [
+        "Nearly frontal. The viewer-left knee traces to the right hip and cream wrap, separate from the bent left leg."
+      ],
+      "ankleAudit": {
+        "region": "WebP x224–681/y355–738.",
+        "anatomicalSide": "right",
+        "wrapPosition": "outside-cuff",
+        "rightBoot": "open throat, three empty upper eyelets, two ends untied",
+        "leftBoot": "laced",
+        "support": "The coat is behind the ankle. Its intended heel-support contact is absent in the installed version."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R12",
+      "kind": "scene",
+      "id": "R12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R12.webp",
+      "sha256": "9300fd44df54cb4f9055d44b0be63c0d5ab27bd63a3013736156de83d3a0f916",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R12.png",
+      "sourceSha256": "5f4cb2a43b5cfa05b50a13454bb5ffd3d451ad81a285bbfb5d403d5d1fc6b6e7",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "lin",
+        "tomas",
+        "rescueBag"
+      ],
+      "title": "Work Divided by Agreement",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R12.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Front three-quarter. Viewer-left near thigh under the right arm traces to the wrapped ankle; the opposite knee bends toward the unwrapped foot beside the bag."
+      ],
+      "ankleAudit": {
+        "region": "WebP x62–448/y380–699.",
+        "anatomicalSide": "right",
+        "wrapPosition": "outside-cuff",
+        "rightBoot": "empty upper eyelets and open throat with loose ends",
+        "leftBoot": "laced",
+        "support": "The right boot and ankle rest on a folded coat on the low stool."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R14",
+      "kind": "scene",
+      "id": "R14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R14.webp",
+      "sha256": "afed06381539a71519a053c01046507b03ae50efaa1835615bf57d02cc35e12a",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R14.png",
+      "sourceSha256": "8e16a2a52d8150ca997dda8f57f8b2481a428a168c30aa60c8351925a7d9e7e1",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "lin",
+        "tomas"
+      ],
+      "title": "Steps or Wheels",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R14.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R14.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Front three-quarter facing left. Near left thigh follows the foreground arm and ends at the viewer-right boot. The farther right thigh extends toward viewer-left onto the support."
+      ],
+      "ankleAudit": {
+        "region": "WebP x610–1078/y440–776.",
+        "anatomicalSide": "right",
+        "wrapPosition": "outside-cuff",
+        "rightBoot": "open upper boot and two free ends",
+        "leftBoot": "laced",
+        "support": "The right heel rests visibly on the coat-covered stool."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E01",
+      "kind": "scene",
+      "id": "E01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E01.webp",
+      "sha256": "36a7aca44a617e811db3353ea4132f587103505c391b4d82f717b30938723e54",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E01.png",
+      "sourceSha256": "f9f2542867bdfd3768dd35e22b8059bb550456314f4cdb8d9fdaeec1e1dffb6a",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "lin",
+        "tomas"
+      ],
+      "title": "The Stair Plan Begins",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E01.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "High front-right view. The near thigh attached to Tomas's anatomical right side extends toward the bottom left and carries the wrap."
+      ],
+      "ankleAudit": {
+        "region": "WebP x215–510/y427–747.",
+        "anatomicalSide": "right",
+        "wrapPosition": "outside-cuff",
+        "rightBoot": "empty upper eyelets and loose ends",
+        "leftBoot": "laced",
+        "support": "The right heel is on the coat-covered stool."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E08",
+      "kind": "scene",
+      "id": "E08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E08.webp",
+      "sha256": "10aca0609ce04fcaf2377c41b198629be97f24c64868124bdde2f911b56c0c6e",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E08.png",
+      "sourceSha256": "d3f5ff38d7143b5f9da143593f9bf9adf3cf97d670f121961bb190fb67715a2b",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "lin",
+        "tomas",
+        "rescueBag"
+      ],
+      "title": "Standing Is a Separate Job",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E08.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Source x633–714/y654–693. WebP x494–559/y510–542.",
+          "detail": "A broad bare-skin band separates the rolled right khaki cuff from the cream wrap. The wrap is below the cuff instead of covering the cuff edge.",
+          "fix": "Extend khaki fabric behind the top of the cream wrap so the wrap visibly encircles the right cuff. Preserve open right boot and supported heel."
+        }
+      ],
+      "observations": [
+        "Right-front three-quarter toward viewer-right. The near thigh follows the side of the nearer vest panel to the wrap, and the far thigh leads to the laced boot."
+      ],
+      "ankleAudit": {
+        "region": "WebP x424–770/y400–710.",
+        "anatomicalSide": "right",
+        "wrapPosition": "skin gap above wrap",
+        "rightBoot": "open tongue, empty upper eyelets and two free ends",
+        "leftBoot": "laced",
+        "support": "The illustration captures the seated moment before removal of the coat. The right heel is on the coat."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E09",
+      "kind": "scene",
+      "id": "E09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E09.webp",
+      "sha256": "8947bc2dd1971bb18009e453e6270ef568e888dd4b77b4ee6205b1a59886951d",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E09.png",
+      "sourceSha256": "d33b60d413bf44e52ceb650a9e2f45dd37ee694477aa4406ea6a3ffa93f68ca1",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "cast": [
+        "lin",
+        "tomas",
+        "station",
+        "shoring"
+      ],
+      "title": "Three People at the Threshold",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E09.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Source x675–725/y728–774. WebP x528–565/y568–605.",
+          "detail": "A U-shaped lace spans the right boot immediately below the wrap, and both loose ends exit the upper eyelet area. The boot is untied with its upper throat still threaded.",
+          "fix": "Open the right boot throat and leave the top two eyelet rows visibly empty, with the ends loose. Leave the left boot laced and preserve Lin's right-side support."
+        }
+      ],
+      "observations": [
+        "Frontal standing figure. Viewer-left thigh beneath the right side of the belt leads straight to the sole wrapped ankle."
+      ],
+      "ankleAudit": {
+        "region": "WebP x508–650/y326–638.",
+        "anatomicalSide": "right",
+        "wrapPosition": "outside-cuff",
+        "rightBoot": "untied but threaded across the throat through the upper eyelet region",
+        "leftBoot": "laced",
+        "support": "Lin visibly stabilizes his right upper arm during the threshold pause. The player has moved ahead to establish footing in this beat."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E12",
+      "kind": "scene",
+      "id": "E12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E12.webp",
+      "sha256": "20b1eddfa8533e6f4c44b11426b14e9492d95a9a07e0cd9b23f4dfe9948bda44",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E12.png",
+      "sourceSha256": "aacbd76fca1571c98c84166155ae5a4336f3770864de56b6a687d9af0af3c53f",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "lin",
+        "tomas"
+      ],
+      "title": "The First Bench",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E12.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Front three-quarter. The viewer-left leg leads from Tomas's right hip and knee to the wrap, separate from the left leg on the ground."
+      ],
+      "ankleAudit": {
+        "region": "WebP x99–576/y363–735.",
+        "anatomicalSide": "right",
+        "wrapPosition": "outside-cuff",
+        "rightBoot": "open throat, empty upper rows and free lace ends",
+        "leftBoot": "laced",
+        "support": "The right boot heel contacts the folded coat and low rail assembly specified by the page."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E14",
+      "kind": "scene",
+      "id": "E14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E14.webp",
+      "sha256": "79795a2631ba7ef3c0fbeac36f815fd7e6f10fef96333415eb695575e9a92d98",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E14.png",
+      "sourceSha256": "ef17e537a7b554cca2f7fc0fff45249b3abb72229218393cc98ccecca501a4d8",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "mara",
+        "lin",
+        "tomas"
+      ],
+      "title": "Four in One Place",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E14.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E14.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Source x220–277/y620–643. WebP x173–217/y484–503.",
+          "detail": "A thin pink-brown strip of bare ankle is visible across the front between the rolled right cuff and the cream wrap.",
+          "fix": "Continue khaki fabric beneath the wrap's upper edge so the cream band is clearly outside the trouser cuff."
+        }
+      ],
+      "observations": [
+        "Front view. The raised viewer-left knee and wrapped ankle follow the anatomical right hip, while the other boot stands on the ground."
+      ],
+      "ankleAudit": {
+        "region": "WebP x138–434/y403–730.",
+        "anatomicalSide": "right",
+        "wrapPosition": "thin exposed strip above wrap",
+        "rightBoot": "open tongue, empty upper eyelets and loose ends",
+        "leftBoot": "laced",
+        "support": "The right boot is supported on the folded olive layer on the low stool."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z05",
+      "kind": "scene",
+      "id": "Z05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z05.webp",
+      "sha256": "5ee6ba860730f164b3c3278728900e95ea02999e6bd21106e253034267e618a9",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z05.png",
+      "sourceSha256": "113495386e374ff8807891c00ba270b115063c48cf80f223c90b30888627f5f6",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "lin",
+        "tomas"
+      ],
+      "title": "Good Ending: A Longer Rescue",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z05.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Frontal pose. The viewer-left extended leg originates at the right hip and is the only wrapped leg."
+      ],
+      "ankleAudit": {
+        "region": "WebP x485–1095/y373–768.",
+        "anatomicalSide": "right",
+        "wrapPosition": "outside-cuff across front, with shading along the inner edge",
+        "rightBoot": "splayed tongue, several empty upper eyelets and free ends",
+        "leftBoot": "laced",
+        "support": "The folded blanket physically supports the right lower calf. The low stool supports the blanket."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z06",
+      "kind": "scene",
+      "id": "Z06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z06.webp",
+      "sha256": "7685fa9f922a12a5fdfca9f30fa880f3571bd701c0c855c0945ad54460684ec8",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z06.png",
+      "sourceSha256": "93e53708da6f47bd813837c3d68da21d2d0ef7ed7608e563fee81530b2e80efd",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "mara",
+        "lin",
+        "tomas",
+        "rescueBag"
+      ],
+      "title": "Good Ending: The High Refuge",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z06.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Source x1057–1080/y703–755. WebP x826–844/y550–590.",
+          "detail": "Along the inner edge, an exposed warm-brown skin strip separates the cuff from the wrap. The wrap should cover the cuff around this side as well.",
+          "fix": "Continue the khaki fabric inside the cuff opening behind the wrap along the inner right calf. Preserve support and boot lacing."
+        }
+      ],
+      "observations": [
+        "Frontal three-quarter. The viewer-left leg traces from the right half of the seat to the wrap, and the other leg hangs down separately."
+      ],
+      "ankleAudit": {
+        "region": "WebP x631–1098/y425–764.",
+        "anatomicalSide": "right",
+        "wrapPosition": "small exposed strip along the inner side between cuff and wrap",
+        "rightBoot": "open tongue, empty upper eyelets and loose ends",
+        "leftBoot": "laced",
+        "support": "The right calf visibly rests on the folded striped blanket and low stool."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z08",
+      "kind": "scene",
+      "id": "Z08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z08.webp",
+      "sha256": "59225e537b9c774201e5dffd6c7bfa0913e6d63c2b9a46abe8112bd1fe91e63c",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z08.png",
+      "sourceSha256": "935fba903258c4589505c61a18b45b2384a20c7568d5c13bf000fb16a9d58066",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "cast": [
+        "mara",
+        "lin",
+        "tomas",
+        "launch"
+      ],
+      "title": "Good Ending: Four Away",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z08.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Right-side three-quarter profile. The near thigh begins at the hip beside the closer right arm and extends continuously onto the low support. The far left leg bends behind the near boot."
+      ],
+      "ankleAudit": {
+        "region": "WebP x148–420/y431–641.",
+        "anatomicalSide": "right",
+        "wrapPosition": "outside-cuff",
+        "rightBoot": "open tongue with empty upper eyelets and two hanging ends",
+        "leftBoot": "occluded by the extended right boot and Lin's position",
+        "support": "The right calf sits directly on the folded gray blanket on the low platform."
+      },
+      "coverage": "left-boot-laces-occluded"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z10",
+      "kind": "scene",
+      "id": "Z10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z10.webp",
+      "sha256": "5fcc5c50ad05e33c413b537f72befe269cb2ede10c542c35f4a7b8a9ff3add95",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z10.png",
+      "sourceSha256": "15da6e0726c7deceec1a08feb1d188d6bf776d10acd79de0aeba6d2c16588680",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "cast": [
+        "mara",
+        "lin",
+        "tomas",
+        "launch"
+      ],
+      "title": "Best Ending: All Four, All Clear",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z10.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Front three-quarter. The viewer-left extended thigh joins the right hip under the near vest edge and carries the wrap. The viewer-right boot belongs to the bent left leg."
+      ],
+      "ankleAudit": {
+        "region": "WebP x644–1095/y481–761.",
+        "anatomicalSide": "right",
+        "wrapPosition": "outside-cuff at top, with a short exposed strip below the wrap above the boot",
+        "rightBoot": "open tongue, empty upper eyelets and two free ends",
+        "leftBoot": "laced",
+        "support": "The right calf is visibly carried by the folded striped blanket. The boot projects beyond the support."
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/tomas-reed",
+      "kind": "reference",
+      "id": "tomas-reed",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+      "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/references/tomas-reed.png",
+      "sourceSha256": "30addebd4ad61944b862cfd8f18db77f32a9e55038f8ab5e396249a1bfcb70df",
+      "referenceHashes": [],
+      "cast": [
+        "tomas"
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/references/tomas-reed.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Frontal and front-three-quarter right boots, board x462–510/y433–483 and x668–714/y433–483.",
+          "detail": "The right boot has loose ends, but the lace remains threaded through upper rows immediately below the wrap. The dedicated injured-boot study has a splayed throat and two visibly empty upper eyelet rows.",
+          "fix": "Match the injured-boot detail in both frontal figures. Unthread the top two rows and leave two free lace ends, with the left boot still laced."
+        }
+      ],
+      "observations": [
+        "The front view wraps viewer-left, the right-facing front three-quarter and right profile wrap the near leg, the back three-quarter and rear wrap viewer-right. All five align with anatomical right."
+      ],
+      "ankleAudit": {
+        "region": "Standing studies across board x450–1295/y10–490 and wrap/boot callouts x460–1000/y800–1000.",
+        "anatomicalSide": "right",
+        "wrapPosition": "outside-cuff",
+        "rightBoot": "inconsistent",
+        "leftBoot": "laced in frontal studies",
+        "support": "not applicable to standing reference board"
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P02",
+      "kind": "scene",
+      "id": "P02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P02.webp",
+      "sha256": "be8fe989417df8428469ba61a6bef3580cb2a1192182974be13a863fd61905cd",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P02.png",
+      "sourceSha256": "f136c91e7b0243ce65fa65813d060cb065d7c0dd056460d6ebc8273f4ec645c3",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "cast": [
+        "mara"
+      ],
+      "title": "Four Spaces on the Board",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P02.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "prose-only",
+      "observations": [
+        "Mara and the four blank muster spaces are visible. Tomas is named in prose."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P03",
+      "kind": "scene",
+      "id": "P03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P03.webp",
+      "sha256": "7af97b8552a0824616ed9d4d86d52ec0fbbb166746dccbcff2ee22b3191d1def",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P03.png",
+      "sourceSha256": "0323e272d377e825543dbbdc66cc3d666b78b2b2e5a8953d8294b1f1cb27fe47",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "cast": [
+        "mara",
+        "radio"
+      ],
+      "title": "A Voice Beyond the Hill",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P03.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-only",
+      "observations": [
+        "Mara and two radios are visible. Tomas speaks over the radio from the station."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P06",
+      "kind": "scene",
+      "id": "P06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P06.webp",
+      "sha256": "55040e950937a8ac293dc061167d1cfd3f6ca219ec14e7514142a467e93ca141",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P06.png",
+      "sourceSha256": "c79beeb321b164666a3285b60b2119365a61bfa02082304e2e9b14df5b9d69a7",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ],
+      "cast": [
+        "mara",
+        "radio",
+        "rescueBag"
+      ],
+      "title": "Things That Stay Useful",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P06.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-report",
+      "observations": [
+        "Lin reports Tomas's status. The image shows Mara with the rescue bag and radios."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P07",
+      "kind": "scene",
+      "id": "P07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P07.webp",
+      "sha256": "38fa01547c6a091e8b77b3116cdf6f98c3e1ae9aac867cdde02eb5cbd1255ffb",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P07.png",
+      "sourceSha256": "83b95fd209b43260f26060b21b3bf74cb036380fc184aebfe41379de7ca69cc3",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "cast": [
+        "mara",
+        "radio"
+      ],
+      "title": "Who Has Actually Heard",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P07.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-only",
+      "observations": [
+        "Mara holds the radio at South Stores while Tomas speaks from the station."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P09",
+      "kind": "scene",
+      "id": "P09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P09.webp",
+      "sha256": "f7696386fb6ac9ea5699274332acdede9367f1801219af330b5611a820e73394",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P09.png",
+      "sourceSha256": "bb69f7669dafd8ca5e2bd702c33edec90981ed55f56154078c8991e4090b18c5",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "cast": [
+        "mara",
+        "radio"
+      ],
+      "title": "The Small Boat",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P09.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-report",
+      "observations": [
+        "Mara listens to Lin. No person is visible outside the South Stores frame."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P11",
+      "kind": "scene",
+      "id": "P11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P11.webp",
+      "sha256": "bc5444f8f1d3e5192642e85c0bf8282fbed0a0407763bfb9762462fe16ff9204",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P11.png",
+      "sourceSha256": "02cfc8e9486e768b0fcfa74e789f22d3a71e57dde98ee0d41a59198afd05bf4a",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "cast": [
+        "mara"
+      ],
+      "title": "What the Yard Can Tell",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P11.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-report",
+      "observations": [
+        "Lin checks in from the station. The figure beneath the awning is Mara."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A05",
+      "kind": "scene",
+      "id": "A05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A05.webp",
+      "sha256": "3463fdf40d14c3429108e82fb9f664715fdf36c62d07b991259c196647b635b8",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A05.png",
+      "sourceSha256": "68fc57e798dd120c509b4d72d08fd6d22a1bd5d2b804d8e750f1b9ec84821a29",
+      "referenceHashes": [],
+      "cast": [],
+      "title": "The Cabinet Across the Leak",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A05.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "prose-only",
+      "observations": [
+        "The empty records office shows the leak and cabinet. Tomas is still the destination."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A13",
+      "kind": "scene",
+      "id": "A13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A13.webp",
+      "sha256": "45b8cc372077afb387390d11687fcde334043827932fe604f46337213df80c69",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A13.png",
+      "sourceSha256": "d47cf2e167ee113e709d72688c4a427e939f3e0ed01acf7596a08a3de3cdd437",
+      "referenceHashes": [],
+      "cast": [],
+      "title": "A Different Kind of Roar",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A13.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-report",
+      "observations": [
+        "The empty hillside shelter frames a station status report."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A16",
+      "kind": "scene",
+      "id": "A16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A16.webp",
+      "sha256": "d83bdb8a68abd7564324a955f45e161399887b42f3101c022c1f90bf3b017b40",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A16.png",
+      "sourceSha256": "f2cef1649e58cb579879df2f30059779c7fb70aa074dee5d7c5f6ca8c8a77f5e",
+      "referenceHashes": [],
+      "cast": [],
+      "title": "The Lunch You Do Have",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A16.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-report",
+      "observations": [
+        "Only the rest-niche supplies and stairs are visible while Lin gives the station report."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A19",
+      "kind": "scene",
+      "id": "A19",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A19.webp",
+      "sha256": "18a5ef28822465bfd2cca3f3a8036a1b20cb3ee922f19e8b3800402da12aee2d",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A19.png",
+      "sourceSha256": "b785bc2f4fa834338c147da2bf9cf3aec847b8a616d1d04e6b5ec46e1ea2ac75",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "cast": [
+        "radio"
+      ],
+      "title": "A Useful Report",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A19.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-report",
+      "observations": [
+        "The radio is alone on the junction bench. Lin reports Tomas's activity from the station."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B08",
+      "kind": "scene",
+      "id": "B08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B08.webp",
+      "sha256": "54464191bdcbd02fa347d484050489cf3cbb5ba83dcdab05f77e1c0bdb02a330",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B08.png",
+      "sourceSha256": "dfb0c486d4fc72149b398878f1e13769666c5386b48999cf563e87862ec99bb2",
+      "referenceHashes": [],
+      "cast": [],
+      "title": "One Event Is Not a Pattern",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B08.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-report",
+      "observations": [
+        "Only the test drain, rock and leaves are in frame while Lin reports Tomas's support."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B16",
+      "kind": "scene",
+      "id": "B16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B16.webp",
+      "sha256": "1d6014a1bfd4f50f8714e94b329764c4029fa315129a0a40f685c000eaa3dc4d",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B16.png",
+      "sourceSha256": "8969ae566cb093f681058cd8c721e5f5c901220c5951cbb2012f32cb8890b87d",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ],
+      "cast": [
+        "rescueBag"
+      ],
+      "title": "Counting Ordinary Things",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B16.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-report",
+      "observations": [
+        "The niche shows supplies. Lin reports that Tomas has loosened his boot upstairs."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B19",
+      "kind": "scene",
+      "id": "B19",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B19.webp",
+      "sha256": "45b3676f632726b87f68c6714708134bce12ab65cb2a3755e5166eb041dcd649",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B19.png",
+      "sourceSha256": "7084ae29d52f26d9d1f107f758c85eda834fad699bf9a850bbc0b91e11ec3b5d",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "cast": [
+        "radio"
+      ],
+      "title": "No All-Clear for a Forest",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B19.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-report",
+      "observations": [
+        "Only the junction radio is visible. Lin reports that Tomas is still upstairs."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/M01",
+      "kind": "scene",
+      "id": "M01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M01.webp",
+      "sha256": "5eadf21b9202ff1a1afd69377b0aed5c5e031ecb27b8f4a147d44544604356bf",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/M01.png",
+      "sourceSha256": "40c59818c292b193e7277ae39a12434b2f6636031ab3e9cf6e2255f2277c02ee",
+      "referenceHashes": [],
+      "cast": [],
+      "title": "The Maintenance Junction",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M01.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-report",
+      "observations": [
+        "The junction is empty. Mara confirms where Tomas is."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/M05",
+      "kind": "scene",
+      "id": "M05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M05.webp",
+      "sha256": "7b038a7cc7b4f16f99d62363285cfd1b2517cb5099e33c94f43a5055bc86c8b5",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/M05.png",
+      "sourceSha256": "88ddfc7db20e3553752af8b56dba749aae3ebd61ec015155a9cea4c754233f72",
+      "referenceHashes": [],
+      "cast": [],
+      "title": "What the Upright Hid",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M05.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-only",
+      "observations": [
+        "The close view is of the split timber. Tomas is heard over the radio from the station."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/M06",
+      "kind": "scene",
+      "id": "M06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M06.webp",
+      "sha256": "2c4781a6ab5f857f7e47cf4fa7747a36eb9f7406cfb1ac3f71f3753190050a2a",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/M06.png",
+      "sourceSha256": "50687c721e2625d5fbaf48e514da162e6b58496e416df6eab0faa69b421ecacc",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "cast": [
+        "radio"
+      ],
+      "title": "Advice from a Chair",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M06.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "radio-only",
+      "observations": [
+        "The radio is alone on the junction bench. Tomas speaks from his upstairs chair."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C01",
+      "kind": "scene",
+      "id": "C01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C01.webp",
+      "sha256": "f1b49127ec3f018983ff6d58f2475b00226fe8eab472fca5eaf9640f128e6694",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C01.png",
+      "sourceSha256": "cce29a5b58c4a242610e19b89d123d5c6986ae18a9697e8b6ed0e2337e93c167",
+      "referenceHashes": [],
+      "cast": [],
+      "title": "The Concrete Throat",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C01.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "prose-only",
+      "observations": [
+        "The culvert walkway is empty. Tomas is referred to as the source of earlier advice."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R01",
+      "kind": "scene",
+      "id": "R01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R01.webp",
+      "sha256": "e021a72d48e7a8c2082a752f8bb254f7d471f5af2cd5ed3b6ee755704bf87c78",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R01.png",
+      "sourceSha256": "ea32fbfdf5eea7fc7eeef6cd044703cb8b8d67506dc7106e46dab11cec3e8e9e",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "station"
+      ],
+      "title": "The Local Relay",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R01.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "offscreen-at-location",
+      "observations": [
+        "The station is distant and no figure appears on its exterior or through its window."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R02",
+      "kind": "scene",
+      "id": "R02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R02.webp",
+      "sha256": "d7a736bd48e455d9598c9d844c4f68cc6d46a1be14340b300f79c223ac8d9368",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R02.png",
+      "sourceSha256": "dbf0ace6dc13323cf707e132c5e015425eda4798b02536ccc4f087fa4b416b5e",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [],
+      "title": "A Wire with Two Ends",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R02.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "telephone-only",
+      "observations": [
+        "Only relay equipment is visible. Tomas can be heard over the field telephone."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R03",
+      "kind": "scene",
+      "id": "R03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R03.webp",
+      "sha256": "d47e4233262b7ef9f9a09c07b0932edc8ba3bbf06c151dace302f791755e9aaf",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R03.png",
+      "sourceSha256": "01039662815bf66ba988b4446eb2a1c74685f7011047ecba46970fc83641491e",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [],
+      "title": "The Captain Can Decline",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R03.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "prose-only",
+      "observations": [
+        "The fixed shore radio is shown while the group names are reported."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R05",
+      "kind": "scene",
+      "id": "R05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R05.webp",
+      "sha256": "095cafdb6f4d1261a736a4dc0fbbaa7c6a3ddfa7c39964fdde95113d4d59c195",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R05.png",
+      "sourceSha256": "074471b9555190c07a3e494b5343ec531d568374678bf12e02046fe488332f8b",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "station"
+      ],
+      "title": "The Way a Worker Arrives",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R05.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "prose-only",
+      "observations": [
+        "The station platform and its windows show no figure. Tomas is mentioned while comparing routes."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R07",
+      "kind": "scene",
+      "id": "R07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R07.webp",
+      "sha256": "f33f601d3491d6b39d39414b289b1362ae4fdbce8c4d315971b6ab4deb64e79f",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R07.png",
+      "sourceSha256": "47550304cbe628e98a8bdd1e91043b12c682221337bc9ff3c12f4c44e66c9b94",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [],
+      "title": "The Bolt Behind the Leaves",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R07.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "intentional-framing",
+      "observations": [
+        "The close view ends outside the hatch at the ladder mounting, before the interior encounter described later in the page."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R10",
+      "kind": "scene",
+      "id": "R10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R10.webp",
+      "sha256": "556de3d3a218f9f64a2b51d6d8154b3df0f67539aabfdc74b52b7f4fa4511e9a",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R10.png",
+      "sourceSha256": "24317cb0b72a8bc8c849141752d119e686f723c64e71d202f5c1e4d92765878f",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "cast": [
+        "lin",
+        "station"
+      ],
+      "title": "The Stair from Above",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R10.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "offscreen-at-location",
+      "observations": [
+        "Lin is the only person at the south doorway. Tomas remains inside and comments from his chair."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R11",
+      "kind": "scene",
+      "id": "R11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R11.webp",
+      "sha256": "617d254c8a0d703b2ebd0272df081289070d82642329c5254af51b5c9c818908",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R11.png",
+      "sourceSha256": "79bbce051ef014af519d4ae6fc1f0d3dbb39bc6bf572fc657727dd25b8939ad9",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "cast": [
+        "lin",
+        "station",
+        "trolley"
+      ],
+      "title": "The Platform from Inside",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R11.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "offscreen-at-location",
+      "observations": [
+        "Only Lin appears in the west doorway. Tomas is inside and out of the image."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R13",
+      "kind": "scene",
+      "id": "R13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R13.webp",
+      "sha256": "37f6143e2e77fe3d5a38586d06291d5786db78760972df89fcdc35a8a1c1a7bd",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R13.png",
+      "sourceSha256": "c6bc7b82538b7e8743f477c7b19eaf0be2fc1ff38012f58ef589ad51bdfa7a79",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "cast": [],
+      "title": "The Launch at the Mouth",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R13.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "intentional-framing",
+      "observations": [
+        "The image looks out through the window. The interior conversation with Tomas is outside the frame."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E02",
+      "kind": "scene",
+      "id": "E02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E02.webp",
+      "sha256": "c2d35ab512a21107775664a8d927a81e28bb4b0e33999de05a77b6eadcf03381",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E02.png",
+      "sourceSha256": "f5b9e88d5f31255ab9d488c31f753a45ecb363f694a696311654dbae93dc7d78",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "cast": [
+        "lin",
+        "station",
+        "shoring"
+      ],
+      "title": "The Blocks Intended for It",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E02.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "offscreen-at-location",
+      "observations": [
+        "Lin and the selected blocks are outside. Tomas calls from upstairs."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E03",
+      "kind": "scene",
+      "id": "E03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E03.webp",
+      "sha256": "77c093b73c092641f4ec7b3958502b7dd477196af6a0b1cc67730d088c2c57f1",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E03.png",
+      "sourceSha256": "b4448a389aedf5380f20b5ec0ccb48a49245de9e12651d25def767355bd77f65",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "cast": [
+        "shoring"
+      ],
+      "title": "Under the Thin Mud",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E03.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "offscreen-at-location",
+      "observations": [
+        "The framing shows the empty stair, closed upper door and support blocks. Tomas calls from above."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E04",
+      "kind": "scene",
+      "id": "E04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E04.webp",
+      "sha256": "8260f23f516d562b71d19f4dc2a65bacecbd817efbedbf90e4e2679d2c202039",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E04.png",
+      "sourceSha256": "53d23312ac7c183bfbf0d22b39ec690a76b5e5136fd4f1f906f4fc2bb32ed1e3",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "cast": [
+        "lin",
+        "shoring"
+      ],
+      "title": "Nobody Becomes a Brace",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E04.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "intentional-framing",
+      "observations": [
+        "The close shot crops out the top of the staircase and station doorway where prose places Tomas. Lin is the only visible person."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E06",
+      "kind": "scene",
+      "id": "E06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E06.webp",
+      "sha256": "e45322b892dde9a38f201106c39b3fc2de40f2cd54c4252ec6115f83fc7861c3",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E06.png",
+      "sourceSha256": "fb09e2e78d875dcdccb17bf3ca50c0c3f4ee7c3ee61ae94e293e1f9954ed645d",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "cast": [
+        "shoring"
+      ],
+      "title": "The Test You Actually Need",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E06.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "offscreen-at-location",
+      "observations": [
+        "The image focuses on the lower supports. Tomas stays upstairs."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z01",
+      "kind": "scene",
+      "id": "Z01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z01.webp",
+      "sha256": "9baaf925f739e71ebabdb8bb674d8221cbf652cdffbad0f4af7ee2701ca49b02",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z01.png",
+      "sourceSha256": "8635296cf7b8ddb9749ff3d5e0bd1f192bd970a72d6c5bc61de15ad928c01ea8",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "cast": [
+        "mara"
+      ],
+      "title": "Good Ending: Keeping the Account",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z01.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "prose-only",
+      "observations": [
+        "Mara is at South Stores. Tomas's condition and later transfer are recounted in prose."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z02",
+      "kind": "scene",
+      "id": "Z02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z02.webp",
+      "sha256": "74091605d65052d0057433cef4591effaf274bc8471050b7882d28cb870e59b8",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z02.png",
+      "sourceSha256": "451ed408af02b5c54d30e5ab4cc4c7a2daca3106bdc31358ea0faff97ea78c76",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "cast": [
+        "gantry"
+      ],
+      "title": "Bad Ending: The Catch That Was Not Holding",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z02.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "prose-only",
+      "observations": [
+        "Only the gantry linkage is visible. The return to Tomas occurs later in prose."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z03",
+      "kind": "scene",
+      "id": "Z03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z03.webp",
+      "sha256": "ac37307b158d3e66fb8cf041bc375f1ff4910fc046fc1c1fb60cc1b603ec70ad",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z03.png",
+      "sourceSha256": "456be85b8bc68115e3f31fc247fbe2761ae96ebb608a9055e2bc50e52e66acdf",
+      "referenceHashes": [],
+      "cast": [],
+      "title": "Bad Ending: The Lower Shelf",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z03.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "prose-only",
+      "observations": [
+        "The culvert shelf is empty. Tomas remains at the station."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z04",
+      "kind": "scene",
+      "id": "Z04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z04.webp",
+      "sha256": "c0e283d507b83a639a88b1f522832fcbff89817a9ee543b6b7374baf39568fdd",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z04.png",
+      "sourceSha256": "b7ae9b05975c0b8833c486d15df275e21b4d07ab5b2ea27c011ab9197b526c47",
+      "referenceHashes": [],
+      "cast": [],
+      "title": "Bad Ending: Sharing the Service Lane",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z04.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "prose-only",
+      "observations": [
+        "The lane and closed gate are empty. Tomas remains at the station."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z07",
+      "kind": "scene",
+      "id": "Z07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z07.webp",
+      "sha256": "8cb2b00096435e49e59ac8cfa054add6ea30fd0208d201e2e80e27c9f3ca82af",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z07.png",
+      "sourceSha256": "6b6c9f56cf478b445c7e0aaec85383f518fffb2c16ed619b3661c9254fbf8f8f",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "cast": [
+        "gantry"
+      ],
+      "title": "Bad Ending: No Reserve for the Boat",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z07.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "offscreen-at-location",
+      "observations": [
+        "The gantry and recess are empty. The group sits at a sheltered bench outside the frame."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z09",
+      "kind": "scene",
+      "id": "Z09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z09.webp",
+      "sha256": "0ce617969eb9e93e920ae2132469c2b51ba7deaa655209fb09d6537d4607be69",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z09.png",
+      "sourceSha256": "8397c0bcb259b0c5748de3706ad5ee60f7bd895419df4fea0c1cc3ff9531f494",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "cast": [
+        "radio"
+      ],
+      "title": "Bad Ending: A Message Is Not a Reply",
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z09.webp"
+      ],
+      "result": "not-applicable",
+      "issues": [],
+      "coverage": "intentional-framing",
+      "observations": [
+        "The close image contains the radio, cropped empty bench and distant gantry. The attempted stand occurs in the prose and Tomas does not appear."
+      ]
+    }
+  ],
+  "corpusScreening": {
+    "exportedWebpCount": 98,
+    "castListedSceneIds": [
+      "R08",
+      "R09",
+      "R12",
+      "R14",
+      "E01",
+      "E08",
+      "E09",
+      "E12",
+      "E14",
+      "Z05",
+      "Z06",
+      "Z08",
+      "Z10"
+    ],
+    "additionalUnlistedDepictions": [],
+    "nativeExcludedSceneIds": [
+      "P02",
+      "P03",
+      "P06",
+      "P07",
+      "P09",
+      "P11",
+      "A05",
+      "A13",
+      "A16",
+      "A19",
+      "B08",
+      "B16",
+      "B19",
+      "M01",
+      "M05",
+      "M06",
+      "C01",
+      "R01",
+      "R02",
+      "R03",
+      "R05",
+      "R07",
+      "R10",
+      "R11",
+      "R13",
+      "E02",
+      "E03",
+      "E04",
+      "E06",
+      "Z01",
+      "Z02",
+      "Z03",
+      "Z04",
+      "Z07",
+      "Z09"
+    ],
+    "identityScreenOnlySceneIds": [
+      "P01",
+      "P04",
+      "P05",
+      "P08",
+      "P10",
+      "P12",
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A14",
+      "A15",
+      "A17",
+      "A18",
+      "A20",
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07",
+      "B09",
+      "B10",
+      "B11",
+      "B12",
+      "B13",
+      "B14",
+      "B15",
+      "B17",
+      "B18",
+      "B20",
+      "M02",
+      "M03",
+      "M04",
+      "M07",
+      "M08",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "R04",
+      "R06"
+    ],
+    "method": "Read cast and narrative from the exported scene jobs. Screened all non-cast WebPs in contact sheets for unlisted identity. Individually inspected each narrative-linked non-cast WebP and both native exports for each cast-listed scene and the board. The report classifies the absence of Tomas separately from obscured boot detail."
+  },
+  "checkedAt": "2026-11-07T10:40:46.026276+00:00"
+}

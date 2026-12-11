@@ -77,7 +77,7 @@ You point out the rear gate and the water flasks. The Doctor continues talking t
 The workers move beyond the shelter doorway and out of your narrow view along the wall. Arthur follows far enough to check their footing. You remain at the door until you have seen the hut's empty interior.
 
 Two people have left. The door is open. Neither fact yet says they have reached the school.`),
-s('G08','Out Is Not Arrived','quarry',['arthur'],`Arthur pauses beside the quarry-office telephone, pencil above an unfinished field report; shelter door open in distant blurred background.`, `At the quarry office, Arthur prepares the release report. The shelter is empty, Patel and Evans are walking toward the rear gate, and the agreed field circuit is still drawing against Briar Fell's reserve. He asks you to give Miriam the status while he checks the workers' pace.
+s('G08','Out Is Not Arrived','quarry',['arthur'],`Arthur pauses beside the quarry-office telephone, pencil above an unfinished field report. Through the window the distant corrugated shelter is seen from its blank office-facing side, with its door facing away.`, `At the quarry office, Arthur prepares the release report. The shelter is empty, Patel and Evans are walking toward the rear gate, and the agreed field circuit is still drawing against Briar Fell's reserve. He asks you to give Miriam the status while he checks the workers' pace.
 
 You could say the rescue is complete. That would let the exchange reduce the local patch, freeing attention and power for the final relay work. It is true that the workers are no longer locked in. It is also easy to assume the garage escort will do the rest without needing another call.
 

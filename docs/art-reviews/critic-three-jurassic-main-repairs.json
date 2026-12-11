@@ -1,0 +1,662 @@
+{
+  "reviewer": "critic-three",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "recordedSettingsVerified": false,
+  "at": "2026-11-07T21:51:36.936170+00:00",
+  "scope": "Independent native review of repaired current scene exports and exact reference boards.",
+  "exportVerification": "cwebp -quiet -q 75 -resize 1200 800",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/M08",
+      "id": "M08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M08.webp",
+      "sha256": "88de10f0d1d8b6664fb0f9958b5a13a7263ac8f7795b4b476150a8403edbf998",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/M08.png",
+      "sourceSha256": "c57a2c733a836ab6b6bb14f337274de5cf3febaa2e9df3ce0eb7e01ab4f447dc",
+      "sourceExportMatches": true,
+      "producerRecords": [
+        {
+          "record": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/ridge-M08-exact-junction-shelter.json",
+          "sourceSha256Matches": true,
+          "webpSha256Matches": null
+        }
+      ],
+      "referenceHashes": [],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M01.webp",
+          "sha256": "6639d6285b1fa5b33d5ded72ce112fec163aa2e355a709b9fbc029aba3a97500"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M02.webp",
+          "sha256": "1aab08f7d2f06b0349ce368bfc6d11b30c825929dc375b02d1b4f92e94bfa1af"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M03.webp",
+          "sha256": "2581ba2d68aa8ec427ceb946b6f125067bf694d8901467e656b4a607eef48e9b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M07.webp",
+          "sha256": "38ef5ec8bca52fdd8c102136aa73a276fc565c10514c3f16bea5b8f0321d34a1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M03.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/M07.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          145,
+          140,
+          135,
+          130,
+          125,
+          105,
+          100,
+          95,
+          90,
+          85,
+          80
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Left jamb at the culvert mouth",
+          "detail": "The unoccluded jamb has no fixed red/yellow/green water gauge. M02 and M07 show it attached to this jamb, and M08 prose has the player deciding based on the gauge they just read.",
+          "fix": "Restore the narrow three-band gauge on the established left jamb while retaining the corrected shelter and seven-riser flight."
+        }
+      ],
+      "explanation": "The added open shelter matches M01's four posts, dark caged lamp, conduit box and single concrete bench. Seven riser faces lead to the first ridge landing, and the culvert's right-hand walkway and rail are intact."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D13",
+      "id": "D13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D13.webp",
+      "sha256": "5b4d3f7de41906da10b43c26b2fe48e18d89a547cc11753a2b4fdeaee6038fcf",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D13.png",
+      "sourceSha256": "54748ea8ab0708309b83ec74f98cdcd2cbc61efda9881dd19677359d13fbfc5e",
+      "sourceExportMatches": true,
+      "producerRecords": [
+        {
+          "record": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/ridge-D13-six-gate-bars.json",
+          "sourceSha256Matches": true,
+          "webpSha256Matches": null
+        }
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D12.webp",
+          "sha256": "4fd343b47915da58611789d959eddf90d5dbcf0456860ad41828153ea22d9165"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D13.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D13.png"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Six separate thin bars remain inside the gate frame. The hinges now read on the viewer-right from the service side, corresponding to D12's viewer-left hinges from the opposite side. The hooded worker's two boots and the lower landing remain separate from the service lane."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E02",
+      "id": "E02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E02.webp",
+      "sha256": "210a204278d29daaabcf5c5a1b6b70eaf8e33b2fa1fac9ce2b78bbeb904f85ad",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E02.png",
+      "sourceSha256": "46e8d88e818088d4eceb8cd86aa9958a182a96723d8db3e120caee4aecbeb660",
+      "sourceExportMatches": true,
+      "producerRecords": [
+        {
+          "record": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/stair-E02-cropped-cream-panel.json",
+          "sourceSha256Matches": true,
+          "webpSha256Matches": null
+        }
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E03.webp",
+          "sha256": "77c093b73c092641f4ec7b3958502b7dd477196af6a0b1cc67730d088c2c57f1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E03.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          95,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35,
+          30,
+          25,
+          20,
+          15
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false,
+          true
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "The cropped south door is cream, with its hinge at the right edge. Five exposed stair treads sit below the landing. Lin's hands rest on separate knees and both boots are grounded. The two loose blocks each have the transverse U-shaped seat shown on the shoring board."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F05",
+      "id": "F05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F05.webp",
+      "sha256": "90b76caa6fbc4b801674ed4c1fb8af8005f28ac20e6f7c798285c1e3e8ddca3f",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F05.png",
+      "sourceSha256": "80ed2463f6132b22f427f870e0f77a9879e9a9f19bc011a02def17a0638fe64a",
+      "sourceExportMatches": true,
+      "producerRecords": [
+        {
+          "record": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/platform-F05-correct-rear-brake-side.json",
+          "sourceSha256Matches": true,
+          "webpSha256Matches": null
+        }
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F03.webp",
+          "sha256": "d3a0700c1be3e2b669cf7cd36a69f415a2ba48430b7898433d4e54c6070ec115"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F07.webp",
+          "sha256": "4fe41c96b7ee5c290a31f0676fec2ef4ee224429bdc2a5dbf046eb7447f1f2a1"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F08.webp",
+          "sha256": "60320a30b14ca3b533db2bf3516e64dcd95f8c471980a7486c2ed5b1d1371ea3"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F03.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F08.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          95,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35,
+          30,
+          25,
+          20,
+          15
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false,
+          true
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "The rear U-handle is nearest the camera, so the trolley's established right-side brake appears on the viewer's left, as in the rear board view. Its linkage reaches that rear hub. Both locating slots are empty and all four wheels are discernible."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F10",
+      "id": "F10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F10.webp",
+      "sha256": "88e2e842a104db990a28b23b04886db0be4461321a37f5461ef99a1fa5cbd12a",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F10.png",
+      "sourceSha256": "4065f0e61b6c0d36729d51d322c4ff48a7ba61a6b5696d1c6fcf4b4a02c5fc7e",
+      "sourceExportMatches": true,
+      "producerRecords": [
+        {
+          "record": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/platform-F10-open-gate-on-right.json",
+          "sourceSha256Matches": true,
+          "webpSha256Matches": null
+        }
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F07.webp",
+          "sha256": "4fe41c96b7ee5c290a31f0676fec2ef4ee224429bdc2a5dbf046eb7447f1f2a1"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F09.webp",
+          "sha256": "2fdd9e66ddfe9a7be5837577052fff8cefcf1b2957d041583b9eb96cdcf1a750"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F11.webp",
+          "sha256": "306a9e70e9c23e10fc6cc42669df86edbdeb5193cb286ef4bc457690e50123d2"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F10.png"
+      ],
+      "arrivals": {
+        "margin": [
+          95,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35,
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false,
+          true
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Tomas's extended wrapped leg traces from his anatomical right hip to the padded calf. Its heel stays clear, the tongue reaches the wrap, both upper eyelet rows are empty and two free ends hang. The healthy left boot is tied and planted. The gate leaf is swung open along the viewer-right guard."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F11",
+      "id": "F11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F11.webp",
+      "sha256": "306a9e70e9c23e10fc6cc42669df86edbdeb5193cb286ef4bc457690e50123d2",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F11.png",
+      "sourceSha256": "09ec4f051593a2e3806bf8792a8f26f1b3b4cc3342d72802b2c16e756943946a",
+      "sourceExportMatches": true,
+      "producerRecords": [
+        {
+          "record": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/platform-F11-two-locating-grooves.json",
+          "sourceSha256Matches": true,
+          "webpSha256Matches": null
+        }
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F05.webp",
+          "sha256": "90b76caa6fbc4b801674ed4c1fb8af8005f28ac20e6f7c798285c1e3e8ddca3f"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F07.webp",
+          "sha256": "4fe41c96b7ee5c290a31f0676fec2ef4ee224429bdc2a5dbf046eb7447f1f2a1"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F08.webp",
+          "sha256": "60320a30b14ca3b533db2bf3516e64dcd95f8c471980a7486c2ed5b1d1371ea3"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F10.webp",
+          "sha256": "88e2e842a104db990a28b23b04886db0be4461321a37f5461ef99a1fa5cbd12a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F11.png"
+      ],
+      "arrivals": {
+        "margin": [
+          95,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35,
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false,
+          true
+        ]
+      },
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Right rear trolley hub beneath the red lever",
+          "detail": "The brake linkage descends to the handle's mounting bracket and stops. The unobstructed hub has no actuating arm connecting it to that bracket. The trolley board and F05/F07 show the mechanical link continuing to the rear hub, and the trolley is supposed to be secured by the brake at this stop.",
+          "fix": "Connect the existing lever rod to the visible rear hub with the board's short angled actuating link. Preserve the two locating grooves and supported right ankle."
+        }
+      ],
+      "explanation": "Only two parallel cream grooves remain, with the seat legs properly located. Tomas's anatomical-right calf rests on the blanket, his heel is clear, the boot tongue closes the skin gap, the top eyelet rows are open, and two lace ends hang."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G04",
+      "id": "G04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G04.webp",
+      "sha256": "12ff2eb7f855842a776ef38783cbf47422ce7e0b5785fdf20cb9de206d9f3a6c",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/G04.png",
+      "sourceSha256": "2c1d5bfd81a109c20ace43738bfd84d73c9a17baf9079c12b34eb8b2ba3276de",
+      "sourceExportMatches": true,
+      "producerRecords": [
+        {
+          "record": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/gantry-G04-no-bottom-rollers.json",
+          "sourceSha256Matches": true,
+          "webpSha256Matches": null
+        }
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G02.webp",
+          "sha256": "6d045947a76e7b0ec651e63cb860232cd5923f2db9bcea551635b7904a0944cc"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G06.webp",
+          "sha256": "131f9f18163d7c37cf0ca03aa5b3ae60606135bfecf3495326228c7ee6bc061c"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G04.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/G04.png"
+      ],
+      "arrivals": {
+        "margin": [
+          75,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35,
+          30,
+          25,
+          20,
+          15,
+          10,
+          5
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false,
+          true
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Both guide rails end in rigid slotted feet with bolted rectangular brackets. The round shapes under the raised mesh are water drops. The screen rides between the inclined guides above the open current, and the leaf and dark rock are distinct."
+    }
+  ],
+  "totals": {
+    "pass": 5,
+    "fail": 2,
+    "uncertain": 0
+  },
+  "outstanding": [],
+  "locationGroups": [
+    {
+      "location": "Maintenance junction and ridge stair",
+      "scenes": [
+        "M08"
+      ],
+      "anchors": [
+        "M01",
+        "M02",
+        "M03",
+        "M07"
+      ]
+    },
+    {
+      "location": "Valley pedestrian gate and service stairs",
+      "scenes": [
+        "D13"
+      ],
+      "anchors": [
+        "D12"
+      ]
+    },
+    {
+      "location": "South Weather Station south stair and shoring",
+      "scenes": [
+        "E02"
+      ],
+      "anchors": [
+        "E03"
+      ]
+    },
+    {
+      "location": "South Weather Station west platform and bank turn",
+      "scenes": [
+        "F05",
+        "F10",
+        "F11"
+      ],
+      "anchors": [
+        "F03",
+        "F07",
+        "F08",
+        "F09"
+      ]
+    },
+    {
+      "location": "Inlet gantry and west pier",
+      "scenes": [
+        "G04"
+      ],
+      "anchors": [
+        "G02",
+        "G06"
+      ]
+    }
+  ]
+}

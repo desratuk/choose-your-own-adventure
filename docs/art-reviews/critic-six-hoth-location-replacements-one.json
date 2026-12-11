@@ -1,0 +1,1337 @@
+{
+  "reviewer": "critic-six",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "echoes-of-hoth",
+  "scope": "Three revised location boards and 39 pending scene exports. D06, D07 and D08 are in a separate batch. A08, A10, A13 and G19 were viewed as comparison anchors.",
+  "method": "Independently inspected each exact WebP decoded at native pixel dimensions, its storyboard and prose, and all required reference boards. Checked anatomy, contact, visible cast and prop states before comparing each place across the assigned views. Location comparisons and full scene approval are recorded separately.",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "locationGroups": [
+    {
+      "id": "corridor",
+      "invariant": "Scalloped ice, paired service conduits, dark floor strips and rectangular amber ceiling lamps identify the support passage.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A01.webp",
+          "sha256": "2a915f1fefce9c7a38627b8b32d6cb2c8bde241918ff272aa8616ebdaaa0a14d"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ]
+    },
+    {
+      "id": "ledger",
+      "invariant": "Curved gray desk, square transit screen, tag wires and a narrow grated freight lift share the ice alcove.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A02.webp",
+          "sha256": "b926c2dc2240f973c0c4e76861c79decfce954b4e8d04dd1c654f5100bab7d05"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A05.webp",
+          "sha256": "fbb04cf9d767028882d0a2f77b24552b70e4512b0cec878e3a1e62df54e50328"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "invariant": "A08 establishes the reader with an upright recess, stepped shoulders and two rows of square controls. The wafer remains seated in A09 and the recess is empty with controls dark in A10.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A08.webp",
+          "sha256": "48b099c2a5913e0e0dfb1478064cc69734cba04446d8bf6530ca9c88b777ca6f"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A10.webp",
+          "sha256": "d3db8078b794f355c8c9ea91d218869df850b97847a6ca266c1229c48b8f01ad"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ]
+    },
+    {
+      "id": "heater",
+      "invariant": "The portable amber heater stands beside the departure tags in the support passage.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A13.webp",
+          "sha256": "2800003b01a541f20c4ff5ae03da688abcc290665eb41adfa6d6dbe0b5d205aa"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ]
+    },
+    {
+      "id": "cradle",
+      "invariant": "A grated crossing curves around the Wayfarer berth. There are three low amber pedestals. The tower ladder is right of the inspection window when seen from the loading deck, and the aft-side opening is separate from the departure lane.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C18.webp",
+          "sha256": "a9be61eef970b709c43ff8a989f805539ad7071a0f5e9ff106a184f76c71a8b3"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D09.webp",
+          "sha256": "ead1534a7cdc878169e8556ac5aa05018b19914dec9280f40202270ae6b13eee"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wayfarer.webp",
+          "sha256": "77cdfe1e5b65e5026219eb112d4c549d22b6c09045fcde893779d953bd52a55f"
+        }
+      ]
+    },
+    {
+      "id": "refuge",
+      "invariant": "The yellow door is immediately right of the guarded duct on the same wall from inside. The blue benches are on opposing walls and the red locker stays on the left.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F06.webp",
+          "sha256": "fd4768a4c0eea86e6a1ac8f3a51169f18b0c4bf5d668cf7d14855fd3ad8ba014"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "f61825faeb1b7f4dc4fee9552034ef3ace6a3223bd21b5f3024114caba0e4524"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "invariant": "From the berth, nearby scalloped ice fills the outer panes. Amber lamps down the lane lead to the small rectangular exit in the center pane. G19 uses a separate side observation window.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/G19.webp",
+          "sha256": "6927f4c50a5e6c9b433fe1382f08ee1fb8dc200533de5d293d1ab4272dfcf124"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G20.webp",
+          "sha256": "9698a67a9139d2e84461fc4ecbe6743104e84f07c09eb39e2ef9cee03310ef97"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/H12.webp",
+          "sha256": "739c38b5c7bd98c8181f203dc7d5c81c15e94f448251650764becb5ec6d8de5e"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "key": "echoes-of-hoth/reference/cradle",
+      "id": "cradle",
+      "file": "stories/echoes-of-hoth/references/cradle.webp",
+      "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd",
+      "referenceHashes": [],
+      "exportVerification": {
+        "pixelWidth": 1536,
+        "pixelHeight": 1024,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "The establishment and tower detail both put the ladder immediately to the right of the square inspection window. The plan has three amber pedestals inside the curved grated bridge. The open snowfield is at the aft-engine side of the berth."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/refuge",
+      "id": "refuge",
+      "file": "stories/echoes-of-hoth/references/refuge.webp",
+      "sha256": "f61825faeb1b7f4dc4fee9552034ef3ace6a3223bd21b5f3024114caba0e4524",
+      "referenceHashes": [],
+      "exportVerification": {
+        "pixelWidth": 1536,
+        "pixelHeight": 1024,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "refuge",
+      "locationResult": "pass",
+      "observations": [
+        "The perspective and plan put the guarded circular duct and low yellow door on one wall, with the door to the guard's right from across the room. Opposite benches and the red locker on the left match F06."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/reference/bridge",
+      "id": "bridge",
+      "file": "stories/echoes-of-hoth/references/bridge.webp",
+      "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a",
+      "referenceHashes": [],
+      "exportVerification": {
+        "pixelWidth": 1536,
+        "pixelHeight": 1024,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "The wide and pane-detail studies show nearby scalloped ice through each outer pane, with caged amber lamps drawing the eye to one small rectangular daylight exit through the center pane. The gray shell, burgundy rail, ochre seat and flanking consoles agree across the studies."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A01",
+      "id": "A01",
+      "file": "stories/echoes-of-hoth/images/A01.webp",
+      "sha256": "2a915f1fefce9c7a38627b8b32d6cb2c8bde241918ff272aa8616ebdaaa0a14d",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "corridor",
+      "locationResult": "pass",
+      "observations": [
+        "Both ivory gloves brace the same upper conduit, with opposing thumbs and fingers hooked over the pipe. The paired tubes, yellow markers, floor strips and ceiling fixtures match the empty support-corridor board."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A02",
+      "id": "A02",
+      "file": "stories/echoes-of-hoth/images/A02.webp",
+      "sha256": "b926c2dc2240f973c0c4e76861c79decfce954b4e8d04dd1c654f5100bab7d05",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "ledger",
+      "locationResult": "pass",
+      "observations": [
+        "Sella's right hand reaches the transit screen and her left catches the edge of a suspended tag. Silver curls, scarf, collar badge and parka match her board. The low curved desk, wall screen, tag wire and grated lift place the exchange in the ledger alcove."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A05",
+      "id": "A05",
+      "file": "stories/echoes-of-hoth/images/A05.webp",
+      "sha256": "fbb04cf9d767028882d0a2f77b24552b70e4512b0cec878e3a1e62df54e50328",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "ledger",
+      "locationResult": "pass",
+      "observations": [
+        "Sella studies the screen before the story progresses to its result. Both hands bear on the otherwise clear desk. The hanging tag wires, branched display and lift to the right match the alcove board."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A09",
+      "id": "A09",
+      "file": "stories/echoes-of-hoth/images/A09.webp",
+      "sha256": "03a0871fd474d62b1f2df7fc6abe64968def7ddf2b68f0655c407a9d60e38676",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "archive",
+      "locationResult": "fail",
+      "observations": [
+        "A09 shows the same upright clipped-corner wafer, copper inset and paired prongs seated between the stepped shoulders above two amber control rows as A08. The right glove pinches the amendment card. The left glove is turned and curled over the desk. A10, inspected as an adjacent comparison, still breaks the reader continuity with a horizontal slot and luminous controls. The discrepancy is in A10's background hardware."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A12",
+      "id": "A12",
+      "file": "stories/echoes-of-hoth/images/A12.webp",
+      "sha256": "a5e93cf6f5e0e3a3e19ed0b824c640124a604953ea5be624a4bdc3f6504f30fd",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "heater",
+      "locationResult": "pass",
+      "observations": [
+        "The glove sets a plain gray tag on the heater's external rail, ahead of its glowing mesh. The empty visible strip, pipe runs and repeated route triangles match the corridor. A13 continues the heater-and-tags beat at the nearby shelf."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C09",
+      "id": "C09",
+      "file": "stories/echoes-of-hoth/images/C09.webp",
+      "sha256": "13f40f6f268be2e9b3854754395384a80585d35975c985b04a8967e188abba9e",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "The left glove grips the recessed handle and the right braces the yellow jamb. The low threshold opens onto a narrow view of one amber pedestal and the grated loading bridge. The yellow frame, inset window and hazard stripe also identify the receiving entrance shown in F10."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C18",
+      "id": "C18",
+      "file": "stories/echoes-of-hoth/images/C18.webp",
+      "sha256": "a9be61eef970b709c43ff8a989f805539ad7071a0f5e9ff106a184f76c71a8b3",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/wayfarer.webp",
+          "sha256": "77cdfe1e5b65e5026219eb112d4c549d22b6c09045fcde893779d953bd52a55f"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "The entire berth is legible in this unoccupied view. The ochre bow stripe, red dorsal blister, underhung cargo pods and aft engines match the vessel board. Three amber pedestals, the curved grated bridge and the right-hand tower ladder match the revised cradle board."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C19",
+      "id": "C19",
+      "file": "stories/echoes-of-hoth/images/C19.webp",
+      "sha256": "44e82c5add63b27a086ab423f557922219bf098e77ecda884f79ea34f6ff6ded",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "Two coherent rail grips frame the near curve. The one visible amber pedestal, gray bins and crop of the ochre-striped hull retain the revised board's loading-bridge geometry."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C20",
+      "id": "C20",
+      "file": "stories/echoes-of-hoth/images/C20.webp",
+      "sha256": "cec0a04d55a6e8a1e1cb312f2872557dd60ca16830a217e5f1e37bb4443cdf02",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "The right palm closes the cover while the left steadies its mechanical catch. Behind it, the bow stripe, curved grating and tower ladder to the right of the square cover match the cradle view."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D01",
+      "id": "D01",
+      "file": "stories/echoes-of-hoth/images/D01.webp",
+      "sha256": "2d8685bff3f4c80f0761cced400378a81d0141853c33eac16d482a6412f4a99d",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/kesh.webp",
+          "sha256": "8f389474c372397b9fbd9f91cc4b84bbf11658d009f0547e2f6cb2158781ce09"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "Kesh handles a card at the desk with the raised visor, mustard helmet and cobalt scarf of his board. The curve of the grated bridge and all three lit pedestals remain visible beneath Wayfarer's hull."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D02",
+      "id": "D02",
+      "file": "stories/echoes-of-hoth/images/D02.webp",
+      "sha256": "93f5ab345c685a279dd30878f66ac91ee6ff05ae146f6410b190247fb04bb365",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "The narrow open lift feeds onto the grating where R4 stops before the yellow stripe. Three feet, the cream cylinder, checker band, burgundy cone and square optic match the droid board. The three amber pedestals and curving rails retain the berth layout."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D03",
+      "id": "D03",
+      "file": "stories/echoes-of-hoth/images/D03.webp",
+      "sha256": "ba4dbd668b2177c01a45537dd7c694a7002fa421f06169094fdb58dbe202b025",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "Both gloves grip the near rail. Three low pedestals line up under the ship beside gray stores bins. The left-background tower again places the ladder to the right of its square inspection housing."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D05",
+      "id": "D05",
+      "file": "stories/echoes-of-hoth/images/D05.webp",
+      "sha256": "bcb57dfedbb7958c84e2799eaa67832450bfb45bac44da1ceaae0cbd03fdcde5",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "The player grips a padlocked foreground gate at a descending service access, apart from the striped stores lane. The board's tower remains in the far view with its ladder on the square housing's right. The bright opening is beyond the ship's aft end."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D09",
+      "id": "D09",
+      "file": "stories/echoes-of-hoth/images/D09.webp",
+      "sha256": "ead1534a7cdc878169e8556ac5aa05018b19914dec9280f40202270ae6b13eee",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "Exactly two silver bars are seated across the slot. The cropped hand keeps the work light on the observer's side of the glass. The adjacent ladder stands immediately to the right of the square window, in agreement with both views of the revised cradle board."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D10",
+      "id": "D10",
+      "file": "stories/echoes-of-hoth/images/D10.webp",
+      "sha256": "cc0ff0198d5b578f4edb154a661758438dfbf8aa96622604067e6b2e72476601",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "The left glove stays on the near rail while the right wraps four fingers around the ribbed comlink and places its thumb by the amber switch. The personnel crossing below is empty and the amber pedestal line runs under the same cargo hull."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D11",
+      "id": "D11",
+      "file": "stories/echoes-of-hoth/images/D11.webp",
+      "sha256": "b92edba65d02844d7eebe299f80eaa4a9c6653a485fbc53de743a21c5b478626",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "The glove rests on the curved rail beside the clear striped threshold. The window at left contains two seated silver bars and has the ladder to its right, repeating D09 from bridge level."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D12",
+      "id": "D12",
+      "file": "stories/echoes-of-hoth/images/D12.webp",
+      "sha256": "d6d6258a0622e44e35f42e5a81329a15bbfa7ec209989fa7497f597ef1540bad",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "Two ivory gloves arrange a carton with the gray stores on the near side of the stripe. The open deck beyond has the board's rails and three pedestal lamps. The distant tower ladder is right of the square housing."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D14",
+      "id": "D14",
+      "file": "stories/echoes-of-hoth/images/D14.webp",
+      "sha256": "b518f67c35455e5e9a4dbd5544ae5d0c13df54a9d72e4b9183bc6f77e68e8193",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "The gloves carry the carton into the edge of the stores area while the central grated personnel approach stays clear. The ochre stripe, cargo pods, pedestal row and rails retain the cradle landmarks."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D16",
+      "id": "D16",
+      "file": "stories/echoes-of-hoth/images/D16.webp",
+      "sha256": "932832671d68f2c5babb04c01930b29f727fa275c56384de5f365203e010b926",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "Two gloves support a folded thermal liner from below above the striped transfer edge. The receiver stays off camera. In the background, the square tower housing is left of the ladder and the pedestals remain beneath the hull."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F02",
+      "id": "F02",
+      "file": "stories/echoes-of-hoth/images/F02.webp",
+      "sha256": "a7807f6031a36a55951f5919a898fa4a6fe57debbb3624577dc4fc1ae5b823d9",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "f61825faeb1b7f4dc4fee9552034ef3ace6a3223bd21b5f3024114caba0e4524"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "refuge",
+      "locationResult": "pass",
+      "observations": [
+        "The glove pinches the open mechanical service port on the frost-rimmed outer face of the door. A single blue bench is visible through the aperture. The right-side outer hinges are compatible with the left-side inner hinges shown in F08."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F03",
+      "id": "F03",
+      "file": "stories/echoes-of-hoth/images/F03.webp",
+      "sha256": "b1cd31947bede4cd5fc71e46bec5575f6885fc2989aa469679b63f04c96db134",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplers.webp",
+          "sha256": "2e2a89d1795444b49da5d95e0463fc8b49eba734ae9ed47fd28f94a23f79c15b"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "f61825faeb1b7f4dc4fee9552034ef3ace6a3223bd21b5f3024114caba0e4524"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "refuge",
+      "locationResult": "pass",
+      "observations": [
+        "An extended glove indicates the blue supply block and its visibly lifted latch beside the secure red return. The square bodies, silver round sockets and rectangular latches match the coupler board. The exterior service view shows the nearby guard and yellow door in the same corridor as F05."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F05",
+      "id": "F05",
+      "file": "stories/echoes-of-hoth/images/F05.webp",
+      "sha256": "22157a59e7db90c048343d2fc831ec9fac61cd29f5f890f5417c399befa4742e",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplers.webp",
+          "sha256": "2e2a89d1795444b49da5d95e0463fc8b49eba734ae9ed47fd28f94a23f79c15b"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "f61825faeb1b7f4dc4fee9552034ef3ace6a3223bd21b5f3024114caba0e4524"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "refuge",
+      "locationResult": "pass",
+      "observations": [
+        "The left thumb works the blue supply latch while the red return remains seated. The other hand braces the panel lip. The guarded ventilation housing at left and the yellow door farther along the passage repeat F03's exterior layout."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F06",
+      "id": "F06",
+      "file": "stories/echoes-of-hoth/images/F06.webp",
+      "sha256": "fd4768a4c0eea86e6a1ac8f3a51169f18b0c4bf5d668cf7d14855fd3ad8ba014",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "f61825faeb1b7f4dc4fee9552034ef3ace6a3223bd21b5f3024114caba0e4524"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "refuge",
+      "locationResult": "pass",
+      "observations": [
+        "The count card is pinched by an ivory glove. The opposite blue benches frame the view and the red locker stays to the left. The yellow door is right of the large square guard on the same wall, agreeing with both views of the revised board."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F07",
+      "id": "F07",
+      "file": "stories/echoes-of-hoth/images/F07.webp",
+      "sha256": "913ce29bbb554bb825d56d660dae0383a2879efe4125fec72aa603c2310017c6",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/repeater.webp",
+          "sha256": "f6ac7ec02c80ac65b913d67e9328225ff6026e2d7a27d90672e5d0a63da06d7f"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "f61825faeb1b7f4dc4fee9552034ef3ace6a3223bd21b5f3024114caba0e4524"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "refuge",
+      "locationResult": "pass",
+      "observations": [
+        "One glove supports the amber repeater as the other presses its round ivory button. The two aerials and single green square match the board. The yellow jamb at right and the locker over the visible left bench retain the refuge landmarks within the tight crop."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F08",
+      "id": "F08",
+      "file": "stories/echoes-of-hoth/images/F08.webp",
+      "sha256": "fde44f6c8c41c9dea0f52442ac9156fa0f3e5cc367398a4d98d741c63861a25b",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "f61825faeb1b7f4dc4fee9552034ef3ace6a3223bd21b5f3024114caba0e4524"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "refuge",
+      "locationResult": "pass",
+      "observations": [
+        "The right glove wraps the exposed edge of the nearly shut door while the room stands empty. The hinges stay on its left from inside. The door is immediately right of the guard on the same wall, with the locker on the left and two opposing benches, matching F06 and the revised plan."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F10",
+      "id": "F10",
+      "file": "stories/echoes-of-hoth/images/F10.webp",
+      "sha256": "b8572adb590816c748e8eb6fbc65294258fe58deb9dd1f72130b08ef8890da62",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "cradle",
+      "locationResult": "pass",
+      "observations": [
+        "An ivory glove holds the recessed handle of the yellow-framed entrance while the threshold remains clear. The frosted inset, left hinge and hazard stripe correspond to C09, and the view into the berth retains the grated bridge, gray bins and amber pedestal row."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G20",
+      "id": "G20",
+      "file": "stories/echoes-of-hoth/images/G20.webp",
+      "sha256": "9698a67a9139d2e84461fc4ecbe6743104e84f07c09eb39e2ef9cee03310ef97",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "A cropped glove holds the crew doorway with the bridge empty. The burgundy rail and ochre seat frame all three windows. Nearby ice fills the flanks and the amber lamps lead to the rectangular exit through the middle."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H01",
+      "id": "H01",
+      "file": "stories/echoes-of-hoth/images/H01.webp",
+      "sha256": "c8a2d68d6ccf21758fbdec46067bfffeee158b6d3dbd0a3ea972cdd424f75569",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "Sella holds clipped notes beside the console with her other hand on the work surface. Her hair, scarf, jacket and badge match the board. Through the middle pane the berth lane ends at a small lit rectangle, with blue walls through the flanks."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H02",
+      "id": "H02",
+      "file": "stories/echoes-of-hoth/images/H02.webp",
+      "sha256": "d52d098c16a6a4b03cf14912978348efc3b1be0982319254d09380f5d96634eb",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "Two gloves handle the orange triangle with its three sockets and black rotary handle. Its braided connector lies free on the side shelf. The centered daylight rectangle and amber lamps are visible behind it, flanked by cut ice."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H03",
+      "id": "H03",
+      "file": "stories/echoes-of-hoth/images/H03.webp",
+      "sha256": "a4588bf6c143a5d76abaf3354551aa9e63c691199549400200e195ee7c8e7b02",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "The cropped hand hovers by the manual call switch with the upper fingers bent over the console. The tool is off frame. Beyond the empty ochre seat, the small exit remains centered beyond the row of lane lamps."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H04",
+      "id": "H04",
+      "file": "stories/echoes-of-hoth/images/H04.webp",
+      "sha256": "4271399e32e3f163f87c503f3348be94ced0719552ef43edfd288c013b08b2a9",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "Four curled fingertips and the opposing thumb hold the comlink beside the three dark timing windows. The cropped forward view shows the same cut-ice wall curving toward a diffuse light source at the right edge. The tight angle leaves the exit and pane divisions outside the frame, consistent with the broader berth views and this scene's cold forward light."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H05",
+      "id": "H05",
+      "file": "stories/echoes-of-hoth/images/H05.webp",
+      "sha256": "2922c70c12bef9de6e7449ca53a3abdc525b9cd756e0aa10787768334a0cc68d",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "Sella points toward an unfinished field with the index extended and remaining fingers curled. Her fixed scarf, curls and badge remain visible. The rectangular center exit is brighter, with the amber lane lights and darker side ice still visible."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H06",
+      "id": "H06",
+      "file": "stories/echoes-of-hoth/images/H06.webp",
+      "sha256": "f72dea54033b23da657b6ac4da0238349a5f4721c19f33b95999e3cc013c7793",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "Separate closed gray and pale sleeves conceal their contents. The left and right gloves rest on opposite sides of the shelf. The three panes above the ochre seat preserve the central exit and the blue ice to either side."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H07",
+      "id": "H07",
+      "file": "stories/echoes-of-hoth/images/H07.webp",
+      "sha256": "7e4d59fda6a2654bc8b7bc5a86e836fd2c8526744f9a4184d660dcf12acdbbee",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "Sella holds the two sleeves together while her upper hand pinches the gray sleeve's closure. The badge, scarf and silver curls match the character board. The center pane shows the same amber axis to rectangular daylight, between dark cut-ice outer views."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H08",
+      "id": "H08",
+      "file": "stories/echoes-of-hoth/images/H08.webp",
+      "sha256": "8e9e85eb33d807a0dd86c24b52f369f71b71a65fa7a4e9909a03e0ff864219f2",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "The glove points between an abstract weight plate and a two-bar mechanical witness on the unlettered screen. The seat and flanking consoles sit under the same three panes, and the amber lamps converge on the middle pane's rectangular exit."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H09",
+      "id": "H09",
+      "file": "stories/echoes-of-hoth/images/H09.webp",
+      "sha256": "2caf82ed3e66165d675c9b885903ac6f89b3e60a63d7fa16f5e4ec8cfef5f810",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "The right glove grips the board-matching comlink, with the thumb near its amber switch and a dark local indicator below the display. The panes show the berthed blue-ice lane, its amber lamps and central rectangular opening."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H10",
+      "id": "H10",
+      "file": "stories/echoes-of-hoth/images/H10.webp",
+      "sha256": "80f8cfcedb104c170fad25d40d753c26c574a5c420fdc494735c1cf633513a42",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "Sella braces one hand on the station while the other checks the housing immediately below the dispatch slot. Her crouch, cuffs and visible fingers remain coherent. Beyond her, amber lamps approach the same small central exit between blue-ice walls."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H11",
+      "id": "H11",
+      "file": "stories/echoes-of-hoth/images/H11.webp",
+      "sha256": "40f2f0b5e7c3d3d6c3e6457d117abf4327e9df0c1bc5a711c74e3c945e116183",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "One cropped glove rests at the side station below the closed switch. The dispatch slot is visible under the shelf. The rectangular exit brightens behind the empty pilot seat while outer panes remain blue ice."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H12",
+      "id": "H12",
+      "file": "stories/echoes-of-hoth/images/H12.webp",
+      "sha256": "739c38b5c7bd98c8181f203dc7d5c81c15e94f448251650764becb5ec6d8de5e",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:53:48.540700+00:00",
+      "result": "pass",
+      "locationGroup": "bridge",
+      "locationResult": "pass",
+      "observations": [
+        "The two gloves guide the halves of the jump-seat restraint together at the threshold. This beat precedes lift. The three panes still show the berthed lane, with cut ice on the sides and amber lamps aligned to the small central daylight rectangle."
+      ]
+    }
+  ],
+  "totals": {
+    "main": {
+      "pass": 42
+    },
+    "location": {
+      "pass": 41,
+      "fail": 1
+    }
+  }
+}

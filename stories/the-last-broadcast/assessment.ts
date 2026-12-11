@@ -11,7 +11,7 @@ Arthur sets the actual spanner on a high shelf, looking annoyed that the Doctor 
 You place the copied call record under Arthur's ledger so a gust cannot take it. The recorder remains in the control room with the microphone facing the open interior door. It can document a conversation without anybody pretending the machine is invisible.
 
 Arthur lifts the latch. The doorway fills with graphite armour and a broad unsmiling face. Krail has come expecting a technical obstacle. You hope he has found one larger than he anticipated.`),
-s('D02','Field-Major Krail','relay',['krail','doctor'],`Helmetless Krail stands inside the cable-room doorway facing the Doctor, who keeps open hands clear of his scarf; no other people in frame.`, `Krail steps into the corridor and stops when he sees the Doctor. Recognition crosses his face before discipline covers it. The Doctor takes his hat off politely, as if they have met at a dull reception rather than beneath a tampered broadcasting station.
+s('D02','Field-Major Krail','relay',['krail','doctor'],`Helmetless Krail stands inside the cable-room doorway facing the BAREHEADED Doctor, whose dark curls are visible; the Doctor holds his removed brown felt hat low in one hand and keeps the other hand open clear of his scarf. No hat on his head, no other people in frame.`, `Krail steps into the corridor and stops when he sees the Doctor. Recognition crosses his face before discipline covers it. The Doctor takes his hat off politely, as if they have met at a dull reception rather than beneath a tampered broadcasting station.
 
 “Good evening,” the Doctor says. “I understand you're counting the neighbours.”
 
@@ -24,7 +24,7 @@ The Doctor introduces you as the person who knows the station's everyday operati
 Krail studies your duty key, then Arthur's ledger. He has no interest in being liked, but he understands dependencies. The aerials need human controls. The controls need human operators. For the next few minutes, being useful may protect a conversation that courage alone would not.
 
 He asks, tersely, what work remains.`),
-s('D03','The Meaning of Zero','relay',['krail','doctor'],`The Doctor points to an ordinary village map on the corridor shelf while Krail watches stiffly; two sets of red pencil marks, no weapons.`, `In the corridor, you tell Krail that the survey points include occupied buildings. You do not begin with a speech about Earth. You give the three local call totals and the fact of Patel and Evans answering from the shelter.
+s('D03','The Meaning of Zero','relay',['krail','doctor'],`The Doctor points to an ordinary village map on the corridor shelf while Krail watches stiffly; two sets of red pencil marks, no weapons.`, `In the corridor, you tell Krail that the survey points include occupied buildings. You do not begin with a speech about Earth. You cite the three answered calls and the two people signalling from the locked shelter. Arthur supplies the names on the missing shift’s roster. Patel and Evans.
 
 Krail's reply is unexpectedly precise. “Population obstacle is a deployment measure. Individual presence does not establish meaningful resistance.”
 

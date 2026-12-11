@@ -125,6 +125,42 @@ setChoices('J28', [
   { text: 'Record the result and return the village to ordinary use', to: 'E15', if: partial },
   { text: 'Record the result and return the village to ordinary use', to: 'E14', if: unsupported },
 ]);
+// A second way to handle an assignment. Keep the account of it on the arrival
+// page only, including when the next operation charges the holding circuit.
+function assignment(from: string, first: string, other: string, to: string, account: string) {
+  const choices = page(from).choices!;
+  choices[0].text = first;
+  choices.push({ text: other, to, set: { delegated: true } });
+  page(to).text.unshift({ if: is('delegated'), text: account });
+  for (const choice of page(to).choices!) choice.set = { ...choice.set, delegated: false };
+}
+
+assignment('B07', 'Try a live call with Miriam', 'Ask Miriam for a second record the caller can check', 'B08',
+  'You ask for a record that a caller could check even if the exchange lost its equipment. Miriam slips a carbon sheet under the ledger page and leaves room at the top for the caller’s number.');
+assignment('C07', 'Look for a test you can make from cover', 'Ask for a blind comparison with the exchange', 'C08',
+  'You ask Miriam to note the next change at her end before you tell her what you see at yours. She agrees. “I’ll give you the figures first. Then you can tell me whether you expected them.” You keep the local pair open.');
+assignment('B15', 'Wait for the hatch to close', 'Sketch the route a rescue party could take', 'B16',
+  'Keeping below the wall, you trace a way round the back of the shelter on your damp sheet. There is room to approach single file. You leave the corner you cannot see blank. The returning hatch noise gives you a moment to fold the sketch away.');
+assignment('C15', 'Take the evidence straight to Arthur', 'Have Miriam send a separate account ahead', 'C16',
+  'Before you leave the bus shelter you ring Miriam back. She reads her own figures to Arthur while you carry the quarry sheet uphill. If the two disagree, he will have both versions in the order they were made.');
+assignment('D08', 'Wait for Miriam with the circuit drawing', 'Ask Arthur to trace a fault with the plug missing', 'D09',
+  'Arthur lays a finger across the gap on your drawing. You follow the line back to the ordinary programme and find it still complete. That gives you a question for the surveyor. If the announcement really belongs to the village, why should he care about a plug in a drawer?');
+assignment('H01', 'Take the call from the school with Miriam', 'Check the house beyond the boundary while Miriam calls the school', 'H03',
+  'You compare the report from the outlying house with the cable map. Both residents can still use their local handsets and know which lane to avoid. Miriam confirms that both workers are safe at the school and nobody is reported missing. Arthur enters the count. You close the drawer on the unused plug. Only then does he open the door.');
+assignment('H09', 'Check the index against the original yourself', 'Let Miriam index the recording while you prepare a spare reel', 'H11',
+  'Arthur shows you how much leader to leave on the spare reel. Beside you, Miriam indexes the sample, keeping each entry tied to its place on the original. You lay the index beside the source note. The two sheets are much the same size. Only one tells the next operator where to find the voices.');
+assignment('J01', 'Have Miriam read the assignments back', 'Take the school call while Miriam opens the ledger', 'J03',
+  'The school wants to know if the bakery can reopen in the morning. You promise an update and leave the all-clear to Arthur. Miriam takes the handset back and records {{clock}}. She will keep the local line and the record, Arthur the power, and the translator at the case will handle the distant voice. You have the route and timing. The source tag is unchanged.');
+assignment('J06', 'Check the cable aperture as the rain worsens', 'Stay with the carrier and leave the weather checks to Arthur', 'J08',
+  'Water beads at the cable aperture. Arthur stops the next operation. He and the Doctor go outside to secure the rain shield. You stay at the desk with Miriam, eyes on the meter. The needle hardly stirs. When they return you can give Arthur a reading for every moment he was away.');
+assignment('J24', 'Follow the call from the school', 'Keep the transcript while Miriam handles local calls', 'J26',
+  'You take over the reply sheet. The school rings about medicine left at home. After checking with Arthur, Miriam clears a single journey by the market side and asks for a call on return. You pass her the sheet with a space for the closing mark. She checks your last line against the turning recorder.');
+
+for (const [id, proceed, stop, ending] of [
+  ['H17', 'Inspect the alignment for the hearing', 'Give the local evidence to UNIT and close the circuit', 'E12'],
+  ['J22', 'Keep listening for an authenticated decision', 'End the hearing with the approval hold on record', 'E13'],
+] as const) setChoices(id, [choose(proceed, page(id).choices![0].to), choose(stop, ending)]);
+
 for (const [id, n] of [
   ['B08', 5], ['C08', 5], ['B16', 10], ['C16', 10],
   ['D04', 10], ['D10', 10], ['D16', 10],
@@ -157,7 +193,7 @@ const story: Story = {
     village: { label: 'Briar End' }, moor: { label: 'Briar Fell' },
     relay: { label: 'Briar Fell Relay' }, exchange: { label: 'The Chapel Exchange' }, quarry: { label: 'Old Clee Quarry' },
   },
-  flags: { power: { default: 180 }, running: { default: false }, mistake: { default: false }, signed: { default: true }, complete: { default: false } },
+  flags: { delegated: { default: false }, power: { default: 180 }, running: { default: false }, mistake: { default: false }, signed: { default: true }, complete: { default: false } },
   difficulties: { easy: { set: { power: 200 } }, medium: { set: { power: 180 } }, hard: { set: { power: 165 } } },
   difficultyNotes: {
     easy: '200 holding-power units and unlimited undo. Room for several careful recoveries.',

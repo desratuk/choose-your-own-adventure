@@ -1,0 +1,547 @@
+{
+  "reviewer": "critic-four",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "scope": "Full scene and reference review, with separate set-level location adjudication where assigned.",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/M08",
+      "id": "M08",
+      "file": "stories/isla-nublar-after-hours/images/M08.webp",
+      "sha256": "239e6f32478b1c5f17dfb74d38ed8350c66a7e01ed3e762ab8e1d02ec23d4c73",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/M08.png",
+      "sourceSha256": "85a20e6513f76c88e97c9e4f53dd937d42c8f4b8a8cef4696103f58dc61f0d7f",
+      "sceneSource": "stories/isla-nublar-after-hours/junction.ts",
+      "referenceHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/M01.webp",
+          "sha256": "6639d6285b1fa5b33d5ded72ce112fec163aa2e355a709b9fbc029aba3a97500"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/M02.webp",
+          "sha256": "1aab08f7d2f06b0349ce368bfc6d11b30c825929dc375b02d1b4f92e94bfa1af"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-resumed-final-corrections.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:04:31.240258+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "M07"
+      ],
+      "anchors": [
+        "M01",
+        "M02"
+      ],
+      "observations": [
+        "The water gauge is fixed to the near left culvert wall with red, yellow and green bands in the same top-to-bottom order as M02. The covered bench and caged light occupy the centre, the raised walkway is beyond the left-side water channel, and the right ridge stair has seven lower risers below its first landing. The decision slab is empty."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F02",
+      "id": "F02",
+      "file": "stories/isla-nublar-after-hours/images/F02.webp",
+      "sha256": "9a0a2d46d47eb3870982953c74aded71705b7a8eee5a32feb36d44ff90a3b048",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F02.png",
+      "sourceSha256": "f18ffd15858c1c9f9e7b31158e0748ace944051b0c1a6ef3f79828a2ce09a623",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/F04.webp",
+          "sha256": "9004fddc798e0d9bfdfceaa550155e3282994d3020174ef0326dc1c64c38032d"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-resumed-final-corrections.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:04:31.345571+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "F01"
+      ],
+      "anchors": [
+        "F04"
+      ],
+      "observations": [
+        "The cream west leaf is visibly ajar with the dark doorway exposed immediately to its left. The three hinge barrels track the right jamb, on the window side of the aperture, as in F04. The round louver is on the other side. The bank gate remains closed behind the obstructing gauge ring, and diagonal supports beneath the deck are visible. The full platform axis is the subject of a separate set-level comparison."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F04",
+      "id": "F04",
+      "file": "stories/isla-nublar-after-hours/images/F04.webp",
+      "sha256": "9004fddc798e0d9bfdfceaa550155e3282994d3020174ef0326dc1c64c38032d",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F04.png",
+      "sourceSha256": "1cd1f54930d4be038c4aec849ff0ebb91799da15867d24fb74790a03c6572cb9",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/F02.webp",
+          "sha256": "9a0a2d46d47eb3870982953c74aded71705b7a8eee5a32feb36d44ff90a3b048"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F03.webp",
+          "sha256": "d3a0700c1be3e2b669cf7cd36a69f415a2ba48430b7898433d4e54c6070ec115"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F05.webp",
+          "sha256": "90b76caa6fbc4b801674ed4c1fb8af8005f28ac20e6f7c798285c1e3e8ddca3f"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-resumed-final-corrections.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:04:31.454054+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "F03"
+      ],
+      "anchors": [
+        "F02",
+        "F03",
+        "F05"
+      ],
+      "observations": [
+        "Lin is inside both rails, holding the gauge ring where two catches meet it and where the lower rods reach the wall-side block. The station door opens from its right jamb with a continuous deck between that door and the bank gate. The X-braced gate is closed again. The trolley is unloaded, with two cream slots and the red lever on the correct upright for this view of the flatbed front. The fourth wheel is hidden by the deck and nearer wheel."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F11",
+      "id": "F11",
+      "file": "stories/isla-nublar-after-hours/images/F11.webp",
+      "sha256": "28c59201cbc4b5f31c59bcdc8aeb0097c7455e0df5c95d6551a2c8f0f44e7aef",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F11.png",
+      "sourceSha256": "6387c8dedc5ebcf136738da03afaf2d5cbb37e17024331fd6674746d071b254d",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/F05.webp",
+          "sha256": "90b76caa6fbc4b801674ed4c1fb8af8005f28ac20e6f7c798285c1e3e8ddca3f"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F10.webp",
+          "sha256": "88e2e842a104db990a28b23b04886db0be4461321a37f5461ef99a1fa5cbd12a"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-resumed-final-corrections.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:04:31.559992+00:00",
+      "result": "fail",
+      "arrivalEvidence": [
+        "F10"
+      ],
+      "anchors": [
+        "F05",
+        "F10"
+      ],
+      "observations": [
+        "Tomas remains seated beside the fixed bench. His anatomical-right calf is on the folded blanket, with the cuff wrap, two open upper eyelet rows and trailing lace ends. The left boot remains normally laced and planted on the deck. Two cream channels hold the seat feet, and the red lever now connects through an arm to the right rear wheel hub."
+      ],
+      "findings": [
+        {
+          "region": "Immediately behind the right rear wheel and new brake linkage, x930\u2013972, y605\u2013707 of the final",
+          "observation": "Lin's visible boot has a straight, flared base with no ankle or projecting toe. It aligns with the handle upright and reads as a grounded trolley support post. The previous F11 version had a recognizable rubber boot with a toe projecting toward image-right behind this assembly.",
+          "expected": "Lin stands behind the trolley in the board's black rubber boots. The trolley has four wheels and its brake linkage ends at the wheel, with no grounded post below the handle.",
+          "correction": "Restore Lin's recognizable boot and toe behind the new metal linkage, or separate the boot and linkage silhouettes slightly. Keep the linkage attached to the wheel hub."
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A04",
+      "id": "A04",
+      "file": "stories/the-last-broadcast/images/A04.webp",
+      "sha256": "d839f69c5cc12b6184fa041b320f57fb9e44b0de8f1cece9d5b41dd6a83e78ec",
+      "sourceFile": "stories/the-last-broadcast/art-src/A04.png",
+      "sourceSha256": "f5b6e02f0ee3734b8717424d0fb439fdfc796824d66c16814beaef7fb4d34862",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/D18.webp",
+          "sha256": "51086fd92fcf6d2067511df21157e524fa6ea3da62cc2dc0146b87ad6182ad0c"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/resumed-review-corrections.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:04:50.111429+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "A03"
+      ],
+      "anchors": [
+        "D18"
+      ],
+      "observations": [
+        "Arthur stands on the concrete landing in mustard waterproof and navy overalls. His right hand grips the lamp handle and his left holds the cream telephone receiver to his ear, with the cord running into the relay. The Doctor has one foot on the step. The open green door, two masts, red beacon and wire fence agree with the relay exterior board."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A08",
+      "id": "A08",
+      "file": "stories/the-last-broadcast/images/A08.webp",
+      "sha256": "2a08d15cc0bfbc4749d3e3feb8519f61d66e9d3406c7eef2759b48aff38b61af",
+      "sourceFile": "stories/the-last-broadcast/art-src/A08.png",
+      "sourceSha256": "4a3776d5a6acb5813c0a69441a3fa73d07549514056ef6f635fc494e06190191",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A07.webp",
+          "sha256": "64be9c2f8d9937e172555729c44fc25dd5aa7304f1b47dee0b17f0edb54fd013"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/A09.webp",
+          "sha256": "20ba83df4ad4bcdb4b0d5b0930b69426849387437cf9b725c7e610afa8238072"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H10.webp",
+          "sha256": "bca9914ee2237fe7ea4a2951c497d5601913899381ba0ce1600639d08f832294"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/root-doctor-production-review.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:04:50.217219+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "A07"
+      ],
+      "anchors": [
+        "A07",
+        "A09",
+        "H10"
+      ],
+      "observations": [
+        "Arthur's two hands steady the cream-and-brown recorder on the wooden stool. It has exactly two copper reels, two guides, one meter and one red front-right knob. The Doctor's hand meets the bottom of the blind with a narrow strip of glazing left below, leading into the A09 view. The stool has a round top in this setup view, while the board and H10 show a square top. The recorder remains fully supported."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J11",
+      "id": "J11",
+      "file": "stories/the-last-broadcast/images/J11.webp",
+      "sha256": "042639007ef71165683bda54648ed4dfe94dcda3cb5cb907793bd41c5ff9b102",
+      "sourceFile": "stories/the-last-broadcast/art-src/J11.png",
+      "sourceSha256": "54dce578fdce5f50cbe7d625f83e67338aea631d9a01aeb40cb4e71972ad397e",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H13.webp",
+          "sha256": "9e91db073e738224cb02608368b2c23700d07c88800f39a2d121f3771f888a1b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J21.webp",
+          "sha256": "773a389fd28db250411a5f5832e43607317deae78719aee17682c1786aac6f64"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:04:50.319089+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "J10"
+      ],
+      "anchors": [
+        "H13",
+        "J21"
+      ],
+      "observations": [
+        "Arthur holds the paper tag looped onto the guarded lead, with abstract marks and his fingers away from the controls. The lead follows the left side of the open graphite case. Three lower windows, three lid apertures, two hinges, the upper-right copper seal and purple shoulder strap match the survey case board. The seal remains untouched and the tag reveals no source choice."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F06",
+      "id": "F06",
+      "file": "stories/isla-nublar-after-hours/images/F06.webp",
+      "sha256": "cf76a0e13e969fc5ccaad5d016e6660a78ca9aa34324fb8136cce96b9ef1dc19",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F06.png",
+      "sourceSha256": "8956ad3e8dbee63d1cabb3d62c4092fab2a01271002ead337172769d400df409",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/F05.webp",
+          "sha256": "90b76caa6fbc4b801674ed4c1fb8af8005f28ac20e6f7c798285c1e3e8ddca3f"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F07.webp",
+          "sha256": "4fe41c96b7ee5c290a31f0676fec2ef4ee224429bdc2a5dbf046eb7447f1f2a1"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-resumed-final-corrections.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:05:44.131710+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "F05"
+      ],
+      "anchors": [
+        "F05",
+        "F07"
+      ],
+      "observations": [
+        "The camera is on the rear-axle side with the two nearest wheels under the U-handle. The red brake and its linkage now follow the image-left upright to that rear wheel, matching F05 and the rear view on the trolley board. The trolley is unloaded, with two cream slots. The level catwalk runs between rails from the west door to the open bank gate and gravel path. The fourth wheel is occluded."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G03",
+      "id": "G03",
+      "file": "stories/isla-nublar-after-hours/images/G03.webp",
+      "sha256": "c5369cbc7ecb392eb8178f1aecd7851523ea8b64c77299d0a9316182605fffaf",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/G03.png",
+      "sourceSha256": "af52b6e60abbb90fd51a00df5b9d8232de6d3d05c6d72c151064b81fcca6a78e",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G05.webp",
+          "sha256": "d6c71bb90c681a02c9c9e890887ac4d47c2760fc24aea49d054d5a31fb4e334b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G06.webp",
+          "sha256": "131f9f18163d7c37cf0ca03aa5b3ae60606135bfecf3495326228c7ee6bc061c"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-resumed-final-corrections.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:05:44.239026+00:00",
+      "result": "fail",
+      "arrivalEvidence": [
+        "G02"
+      ],
+      "anchors": [
+        "G05",
+        "G06"
+      ],
+      "observations": [
+        "The upper lever now matches the curved profile of G05 and G06. Five spokes connect the red wheel to the shaft, and the square counterweight stays clear above the U-shaped cradle. The pawl remains outside full engagement and no hands are in frame."
+      ],
+      "findings": [
+        {
+          "region": "Pawl lever pivot and backing plate, approximately x790\u2013925, y128\u2013310 in the final",
+          "observation": "The four-bolt plate sits behind the curved lever's upper shaft, with the main circular pivot visibly below the plate's lower edge. G05 and G06 place the pivot in the middle of this fixed four-bolt plate.",
+          "expected": "The same main pivot stays fixed within its plate while the curved lever rotates through the raised, settling and seated states.",
+          "correction": "Move the four-bolt plate down behind the new circular pivot. Keep the curved arm, raised weight and clear pawl."
+        }
+      ]
+    }
+  ],
+  "locationGroups": {
+    "Jurassic Park maintenance junction": {
+      "scenes": [
+        "M08"
+      ],
+      "anchors": [
+        "M01",
+        "M02"
+      ]
+    },
+    "Jurassic Park west station platform and bank path": {
+      "scenes": [
+        "F02",
+        "F04",
+        "F06",
+        "F11"
+      ],
+      "anchors": [
+        "F03",
+        "F05",
+        "F10"
+      ]
+    },
+    "Jurassic Park inlet gantry": {
+      "scenes": [
+        "G03"
+      ],
+      "anchors": [
+        "G05",
+        "G06"
+      ]
+    },
+    "Doctor Who relay entrance": {
+      "scenes": [
+        "A04"
+      ],
+      "anchors": [
+        "D18"
+      ]
+    },
+    "Doctor Who relay control room and evidence bench": {
+      "scenes": [
+        "A08",
+        "J11"
+      ],
+      "anchors": [
+        "A07",
+        "A09",
+        "H10",
+        "H13",
+        "J21"
+      ]
+    }
+  },
+  "outstandingIds": [],
+  "totals": {
+    "pass": 7,
+    "fail": 2,
+    "uncertain": 0,
+    "unreviewed": 0
+  }
+}

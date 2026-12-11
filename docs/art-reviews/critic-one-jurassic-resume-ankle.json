@@ -1,0 +1,1168 @@
+{
+  "reviewer": "critic-one",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "round": "critic-one-jurassic-resume-ankle",
+  "countsTowardFullSceneApproval": true,
+  "method": "Individually inspected canonical source PNGs and decoded final WebPs at native size, and the exact final boards used by each page. Compared visible anatomy, identities, rendered artifacts, setting and items, scene prose, route state and relevant neighboring illustrations. Traced the wrap through the body to anatomical right and checked the cuff, open upper right eyelets, support, and laced healthy left wherever visible. Compared each displayed WebP decode with the current export and verified the PNG-to-WebP recompression byte for byte.",
+  "sceneJobs": {
+    "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/scene-jobs.json",
+    "sha256": "365304f6de57ba238dca8cf9c9dce7da6cc357d7cb63d245b918a464978193e5"
+  },
+  "assets": [
+    {
+      "id": "tomas-reed",
+      "kind": "reference",
+      "key": "isla-nublar-after-hours/reference/tomas-reed",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+      "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/references/tomas-reed.png",
+      "sourceSha256": "8fda40de542f32583976c5ad593f6a80bd94f5b1bb88dfd264f6425d2b47c20f",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/references/tomas-reed.png"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "The direct front figure and near-side front three-quarter figure put the cream wrap on his right leg, while the rear view places it on the viewer-right leg. The profile and rear three-quarter views show the same near right leg. The frontal views have visible open top eyelets and free lace ends on the right, with the healthy left boot crossed to the top. The enlarged cuff and boot studies clarify both states. The head views preserve Tomas's long face, cropped grey hair, moustache, and the clothing views preserve the charcoal vest, teal shirt and khaki trousers. Both files have clean figures and stable costume shapes.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "E11",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/E11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E11.webp",
+      "sha256": "ad936b99d250c1cc33c4cf523ff79b2cc9099177d798cf871e2741df0742b653",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E11.png",
+      "sourceSha256": "82f2b817f2cc1d09bebe8106d358f43ad39440fde36cf46964acc229263e38d5",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E04.webp",
+          "sha256": "8260f23f516d562b71d19f4dc2a65bacecbd817efbedbf90e4e2679d2c202039"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E06.webp",
+          "sha256": "e45322b892dde9a38f201106c39b3fc2de40f2cd54c4252ec6115f83fc7861c3"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E07.webp",
+          "sha256": "168d72037d318162b9e0bf8cc318353a5dc2fa11fc0f53ce96cf01287126f696"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E11.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E04.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E07.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "The two khaki legs face down the stairs toward the camera. The wrapped, open-tongued boot on the image-left side of Tomas's pair is the anatomical right. Two lace ends hang separately below empty upper eyelets. The right sole clears the tread and the healthy left boot is laced and planted on the third of five treads. The dark boot pair and navy trousers read as Lin. The crop shows the shared lower bearer but the exposed shoring contact differs from the established installation.",
+      "issues": [
+        {
+          "region": "Lower bearer and paired block contact, approximately x85–1085, y595–755 in the final WebP",
+          "detail": "Two opposed inner ledges appear to pinch the ends of the deep bearer. E04, E06 and E07 show that same bearer seated over both side-by-side blocks in transverse U-shaped notches, with the blocks running front-to-back and presenting square end grain in front of the beam. The current art changes the visible contact from a seated load into a pair of butted end joints, despite the prose saying the support remains square in its notch.",
+          "fix": "Retain the current five treads, middle-tread crop, and exact left and right boot details. Put the deep bearer visibly over both matching front-to-back blocks, with each fitted U notch and fore-and-aft shoulder on the broad rock pad."
+        }
+      ],
+      "result": "fail",
+      "visualResult": "fail"
+    },
+    {
+      "id": "E08",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/E08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E08.webp",
+      "sha256": "81acbc230167d9e1d850cb557fe541c3175966d13fe3561546b4655d4ed0a679",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E08.png",
+      "sourceSha256": "9847a5442ea3aab8bd732150285051593589a681e4631c707f3417bc3779db0c",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E08.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "Follow the near right shoulder and hip into the near knee, then the cream cuff wrap into a wide-open tongue with empty top eyelets and two loose ends. The right heel is supported by a folded coat on a stool, while the laced left boot rests on the floor. Lin stands alongside before the rise. The correct red cross-and-buckle satchel sits on the station desk before the player picks it up. The timber station room, furniture and period phone read naturally in the rain-lit early morning.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "R09",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/R09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R09.webp",
+      "sha256": "bd9ee563535341abd85174b984dbbc45a73ed0b9024a6928be69a92f5b4cc76d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R09.png",
+      "sourceSha256": "c6a402d63bbfd6e39a454a94517bcd6af27a031538dbc7ec3c99f9c04b42bf6a",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R09.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "Tomas faces near front with his open right hand and corresponding right thigh on image left. The wrap sits outside the cuff, both upper boot sides are open, and two loose ends hang past the coat supporting his heel. His healthy left boot is laced and planted. Lin listens across the desk, with period phone, outward-swing door seen from its inside and a clear path. The hand gesture and weight of the coat and boot read cleanly.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "E09",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/E09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E09.webp",
+      "sha256": "789e0b22dd1cb09c64749c4f5ae13e13d2ba36910d865bb339f74c19954623d7",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E09.png",
+      "sourceSha256": "78b9c61e3fb9010a57c2ec66f29a7fc5eefe535d6c10c632c5d5b05f5d76bba8",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E09.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "Front view of Tomas at the threshold puts his wrapped right shin on image left beside Lin. It has the open upper tongue, empty top eyelets and dangling lace ends. The laced left boot is planted nearer his body. Lin steadies his right side at the pause before the first tread. The green station, cream outward-opening door secured on its catch, wet landing and rails fit this close crop; the installed supports are below frame.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "E14",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/E14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E14.webp",
+      "sha256": "21c1aae22d2c1332b6744af2637d3bdf843e5647ccd1a29ac8b1029239153075",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E14.png",
+      "sourceSha256": "ca10780e56a4a51043a0e98e9d6a071b7e2a7e657c1221c762ec29886bae65dc",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E14.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E14.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "Tomas's forward-facing hips put his wrapped, raised knee and supported boot on the image-left side of his pair. The right upper eyelets are visibly empty and its two ends dangle, while the planted left boot is laced. He and Lin sit on a fixed bench. Mara holds a sleeved four-line muster sheet at the simple roofed shelter above the distant gantry, with her cape, glasses and watch consistent. The scene fits the arrival from the stair branch and precedes the landing work.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "Z06",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/Z06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z06.webp",
+      "sha256": "0067ebe989f8768ceda195d58d085291aba85b33ad803a8b38b0e0ad6e7fea3d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z06.png",
+      "sourceSha256": "1e1cd0d39a5d65e491a701ddbb2446c61df96d3e476852ab0ef6a7cf5d7ea03b",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z06.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "The extended thigh traces to Tomas's right hip in this near-frontal view. The wrap covers the right cuff down to the open boot, with top eyelets empty and two free lace ends. The folded blanket meets the back of the wrapped calf on the stool. The healthy left boot is laced and planted. Mara, Lin and Tomas match their boards in the concrete upper-bank refuge. The exact cross-and-buckle satchel and the open wet-forest approach show the arrival and settling beat before the door closes.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "Z08",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/Z08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z08.webp",
+      "sha256": "59225e537b9c774201e5dffd6c7bfa0913e6d63c2b9a46abe8112bd1fe91e63c",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z08.png",
+      "sourceSha256": "935fba903258c4589505c61a18b45b2384a20c7568d5c13bf000fb16a9d58066",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z08.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "From Tomas's right profile, the nearer hip and extended leg lead to the wrapped right cuff and open upper boot on the folded blanket. Its unthreaded upper eyelets and two ends are visible. Only part of the healthy left boot shows beyond it and it has no wrap. Mara and Lin stand aft by the cream wheelhouse, with the single dark outboard submerged at the prop, the bow lamp illuminated and a wet coastal inlet opening behind them. The aft-quarter boat shape and crew positions fit departure after the shore report.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "R08",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/R08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R08.webp",
+      "sha256": "935b07564da82c83dca0f19bdb4f6a8faf85866ce4d7c56a7965f5cc755d40f2",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R08.png",
+      "sourceSha256": "c8c4889fa6254ef16f3905e98c42acfb11e0992c4b85b98f155c29654da3f16d",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R08.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "The near, extended thigh traces from Tomas's right hip to the outside-cuff wrap and supported boot on the folded coat. The upper eyelets are visibly open, the two loose ends hang together over the stool, and the planted left boot is laced. Lin stands by the desk with weather forms and the matching field phone. The clear floor and early rain through the window establish the upper station room at the first encounter.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "R12",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/R12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R12.webp",
+      "sha256": "9300fd44df54cb4f9055d44b0be63c0d5ab27bd63a3013736156de83d3a0f916",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R12.png",
+      "sourceSha256": "5f4cb2a43b5cfa05b50a13454bb5ffd3d451ad81a285bbfb5d403d5d1fc6b6e7",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R12.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "The near right thigh extends below Tomas's right hand to a cream wrap outside the cuff and a visibly open boot resting on the coat. The raised left knee leads to a laced, planted boot. The red satchel prominently keeps its single cream cross, black buckle and shoulder loop on the desk as the group discusses its uses. Faces, ordinary hands, weather-station paperwork and period phone all read clearly.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "R14",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/R14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R14.webp",
+      "sha256": "afed06381539a71519a053c01046507b03ae50efaa1835615bf57d02cc35e12a",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R14.png",
+      "sourceSha256": "8e16a2a52d8150ca997dda8f57f8b2481a428a168c30aa60c8351925a7d9e7e1",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R14.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R14.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "The right leg extends forward from the side of Tomas's raised stop hand. Its wrapped cuff and open boot rest on the coat, with empty upper eyelets and two loose ends. The closer left boot has its normal lacing. The cream doors occupy two adjacent station walls, with the west window on the side toward their shared corner. The open floor and restrained pose suit the indoor briefing before either route is prepared.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "E01",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/E01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E01.webp",
+      "sha256": "36a7aca44a617e811db3353ea4132f587103505c391b4d82f717b30938723e54",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E01.png",
+      "sourceSha256": "f9f2542867bdfd3768dd35e22b8059bb550456314f4cdb8d9fdaeec1e1dffb6a",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E01.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "The high angle exposes Tomas's right hip and foreground knee, wrap, open top eyelets and two loose ends. That boot and heel rest on the folded coat, while the healthy left boot is laced. Lin points to the five-tread inspection sketch. The period desk phone, survey sheets, cup and rain-streaked glass establish the upper station planning beat before anyone moves to the stair.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "E10",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/E10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E10.webp",
+      "sha256": "bf0ff8961b64d9418525f61c13314cd919f77b26c0d3dac0eece1675f529a26e",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E10.png",
+      "sourceSha256": "1952b7d1420d7533e0e6e08bf757a370f0a0030f36d17cb12e50cad2d9e3e769",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E09.webp",
+          "sha256": "789e0b22dd1cb09c64749c4f5ae13e13d2ba36910d865bb339f74c19954623d7"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E10.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E09.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "Tomas faces downhill. The sole of his front-facing right boot at image left is angled toward the camera, held clear of the tread with loose ends and empty upper eyelets. His laced left boot is on the upper tread. Lin braces the right arm and the tight upper-flight framing leaves the other helper and lower shoring out of view. The sage wall, wet rails, cream outward door and dark interior establish the same station exit as E09.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "E12",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/E12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E12.webp",
+      "sha256": "20b1eddfa8533e6f4c44b11426b14e9492d95a9a07e0cd9b23f4dfe9948bda44",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E12.png",
+      "sourceSha256": "aacbd76fca1571c98c84166155ae5a4336f3770864de56b6a687d9af0af3c53f",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E12.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "The right hip leads to Tomas's extended wrapped leg and a loose boot supported by the folded coat on the low bench rail. Both lace ends hang clear of the open upper eyelets. The planted left boot is laced. Lin has the water and the background shows the station's west catwalk and open cream south door above the bank path, with lower stairs partly screened by the slope. The scene lands before the next assisted walk.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "E13",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/E13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E13.webp",
+      "sha256": "2e343e42169a60986b616f7f8554be715f433a4e1f7f7dbe39075641be2c58e8",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E13.png",
+      "sourceSha256": "494aa8e5c64c1adf6e41b4a75f0b7d34dca4c4c5161082a003c661c6b2a8ad68",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/E13.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/E13.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "fail",
+      "anatomicalWrapSide": "right",
+      "observation": "The advancing boot below Tomas's right hip and shoulder is correctly wrapped outside the cuff and lifted while the left boot bears weight. Lin supports his right arm as they approach the visible roofed shelter along the wet gravel path beside its runoff ditch. The right boot is threaded through the upper shaft like the healthy boot.",
+      "issues": [
+        {
+          "region": "Wrapped right boot in the lower center of the WebP",
+          "detail": "The tongue is held flat and crossed laces run into the upper eyelets. A slack loop on the image-left side does not show the required open upper boot. The laced left boot already provides the contrast the right boot should preserve.",
+          "fix": "Open the right upper quarters, clear the top eyelets and show two free lace ends. Preserve the wrap on the anatomically right lifted foot, the laced weight-bearing left boot, the supported pose and the shelter approach."
+        }
+      ],
+      "result": "fail",
+      "visualResult": "fail"
+    },
+    {
+      "id": "F01",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/F01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F01.webp",
+      "sha256": "c20afe11e7cd02d7def68bc0a20c8cd9ededcc2cf6baebab1d64ba6192539257",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F01.png",
+      "sourceSha256": "dc88c62de257811cbb217de8ebf55d4d8099f15547209aa4318a5de8e419ef28",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F01.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "fail",
+      "anatomicalWrapSide": "right",
+      "observation": "Tomas sits by the closed west door while Lin lifts the wall-clipped inspection card. The near leg from his right hip is wrapped and supported on the folded coat. Its boot has open upper eyelets and two loose lace ends. The healthy left boot is laced and planted. There is a conspicuous break between the wrap and boot showing uncovered skin.",
+      "issues": [
+        {
+          "region": "Right ankle inside the open boot, x245–320, y577–642 in the WebP",
+          "detail": "The wide triangle between the cream wrap and the right tongue reads as bare calf with skin shading and creases. The reference has the wrap continuing to the boot collar over the cuff.",
+          "fix": "Extend the cream cloth down to the collar inside the open quarters. Keep the current coat support, left boot, open upper eyelets and two loose lace ends."
+        }
+      ],
+      "result": "fail",
+      "visualResult": "fail"
+    },
+    {
+      "id": "F09",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/F09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F09.webp",
+      "sha256": "2fdd9e66ddfe9a7be5837577052fff8cefcf1b2957d041583b9eb96cdcf1a750",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F09.png",
+      "sourceSha256": "21d1dac92a72febb6cf387b6fb48339684dd588ab5d3cec9ee2babc79726e96d",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F09.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "The frontal stance clearly shows the laced left boot planted and the wrapped right boot suspended at the west threshold. The injured boot's upper eyes are empty and two lace ends hang. Lin braces Tomas before the transfer. The station louver and guardrails identify the west side. The trolley has the fitted square grey seat, longitudinal cream slots, one U-handle, red brake lever and a visible front axle in this view.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "F10",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/F10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F10.webp",
+      "sha256": "d894a1ebcf6199514879dbfaad0cf8e63964ffbd144fe358166ab3c7da048671",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F10.png",
+      "sourceSha256": "345d5b03fab47ccc844a6d4de12b83e1a8327e552ed6d22ec139725f160cae91",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F10.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp"
+      ],
+      "ankleResult": "fail",
+      "anatomicalWrapSide": "right",
+      "observation": "The long supported leg follows Tomas's frontal right thigh across the flatbed, with the healthy laced left boot on the other side. The folded blanket bears on the right calf. The right tongue is loose and both lace ends hang. Lin walks beside the guarded platform at the open timber gate, and the trolley has one grey U-handle, a low fitted seat and matching front axle. A bare ankle band breaks the wrap-to-boot contact.",
+      "issues": [
+        {
+          "region": "Wrap/boot join on the image-left side of the trolley",
+          "detail": "The visible peach crescent between the right cream wrap and boot collar is bare skin. The board continues the wrap outside the cuff to the collar without an exposed band.",
+          "fix": "Continue the existing cream cloth over that narrow band to the boot collar, retaining the loose tongue and two lace ends. Preserve the supported calf and trolley geometry."
+        }
+      ],
+      "result": "fail",
+      "visualResult": "fail"
+    },
+    {
+      "id": "F13",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/F13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F13.webp",
+      "sha256": "fe4319e76c4ea57bfa1143dc6775999ce64d8a580b258e3de0f7de62bb9e1f12",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F13.png",
+      "sourceSha256": "67558ae869e0b2fa6ab5b5be090b4fd75da0e745585e27259e7b0287e3b9ada6",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F13.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F13.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "The figures move toward the bench at image right. The view is of Tomas's right profile, so the near arm held by Lin and the near advancing leg are right. The cream cuff wrap reaches the open boot collar with visible top eyelets and two free ends. The healthy laced boot is back and bears his weight. The shelter, separated drainage and gradual gravel approach fit the short walk after leaving the trolley.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "F14",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/F14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F14.webp",
+      "sha256": "c91d8030c16ef5528df600f0dcb0d7a9441b68e4ff26d4a5765b62e450efb520",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F14.png",
+      "sourceSha256": "c2083e3da13763cbc24160eff80728e681a01576c376cdad92567159faf9d580",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F14.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F14.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "From the front-right three-quarter angle, the near thigh under Tomas's right hand extends to the cream wrap. The folded blanket visibly supports the lower calf. The tongue and sides are slack with two distinct long free ends. The uppermost hardware is foreshortened, while the healthy planted left boot shows full crossing. Mara's four checked spaces and the three people at the roofed shelter identify this branch's completed muster. The gantry is distant and the trolley has been left at the station.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "G07",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/G07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G07.webp",
+      "sha256": "2f9fbf814009237242fedc7c91407e48c5c64a198b7b0c1d08859ed73a3204d3",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/G07.png",
+      "sourceSha256": "0fc1931de00d469bc1895da2e1522fc75208c62ee323aa9257a9b77f86378ff6",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/G07.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp"
+      ],
+      "ankleResult": "fail",
+      "anatomicalWrapSide": "right",
+      "observation": "Both shoulders and hips face front. Tomas carries the wrapped right boot clear on image left while the laced left boot is planted. Lin supports his right and Mara supports his left. The bench and distant yellow gantry over two low concrete piers orient the short move before any boarding. The supported posture is clear, but the injury boot reads as normally laced.",
+      "issues": [
+        {
+          "region": "Lifted right boot below the cream wrap",
+          "detail": "Tight diagonal crossings extend up the boot, with no distinct hanging lace ends and no open tongue at the cuff. The boot reads nearly the same as the healthy laced boot.",
+          "fix": "Spread the upper boot quarters and keep the upper eyelets clear. Add two loose lace ends below the lower crossings, with the wrap coming down to the collar. Retain the right-leg suspension and both helpers."
+        }
+      ],
+      "result": "fail",
+      "visualResult": "fail"
+    },
+    {
+      "id": "G10",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/G10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G10.webp",
+      "sha256": "ba68b3ce0a1ba0773edcbe3767044e20abe82fe3e13ab03ef11541f5eba1dc7e",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/G10.png",
+      "sourceSha256": "81e7482350c99fd39a466e0f91ebbac90c04884575bbd27330316591ef6d827b",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/G10.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "Tomas faces toward the camera and bears weight on the planted, laced left boot aboard the launch. His lifted right boot has a continuous cream cuff wrap, an open tongue and two untied ends. In the enlarged source both of Mara's soles remain on the concrete while Lin stands on the deck. The single stern outboard, green rubrail, centred cream aft wheelhouse door, bow lamp, and line to the pier cleat fit the moored transfer. The pier fixture is dark and the boat's separate bow lamp is visible.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "Z05",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/Z05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z05.webp",
+      "sha256": "5ee6ba860730f164b3c3278728900e95ea02999e6bd21106e253034267e618a9",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z05.png",
+      "sourceSha256": "113495386e374ff8807891c00ba270b115063c48cf80f223c90b30888627f5f6",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z05.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "Tomas sits front-facing in the timber station with the wrapped right leg extended onto the folded blanket. Its right upper eyelets and tongue are open with two free ends. The left boot is laced and on the floor. Lin remains at the station with him as rain fades outside, matching the decision to wait for the later shore team before Mara joins elsewhere.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "Z10",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/Z10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z10.webp",
+      "sha256": "5fcc5c50ad05e33c413b537f72befe269cb2ede10c542c35f4a7b8a9ff3add95",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z10.png",
+      "sourceSha256": "15da6e0726c7deceec1a08feb1d188d6bf776d10acd79de0aeba6d2c16588680",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z10.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp"
+      ],
+      "ankleResult": "fail",
+      "anatomicalWrapSide": "right",
+      "observation": "The facing torso, right hip and supported calf lead into the right wrap. The open upper boot and two loose lace ends are readable, and the left boot remains laced and planted. Lin checks Tomas while Mara raises four completed muster marks. The aft deck, cream wheelhouse and bright coast establish the successful departure, but there is an exposed skin band above the right boot.",
+      "issues": [
+        {
+          "region": "Right ankle between the cream cloth and boot tongue, lower middle of the WebP",
+          "detail": "A broad orange-brown band is bare calf between the wrap and the open collar. This breaks the reference cuff coverage while keeping the correct injury side.",
+          "fix": "Extend the cream wrap to meet the open boot collar and cover the visible skin. Retain both loose lace ends, the supported right calf, the laced healthy left boot and the final muster."
+        }
+      ],
+      "result": "fail",
+      "visualResult": "fail"
+    },
+    {
+      "id": "F11",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/F11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F11.webp",
+      "sha256": "d9d3a8b62930a89dd947e2591f9f0d28e53d7162e2db15c0c113f4ecba8b9fcd",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F11.png",
+      "sourceSha256": "0aa87632c60512d1269c82556b30ed1e0f245a8a5c9e460ecab6f48a1b1f7624",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/F11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/F11.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp"
+      ],
+      "ankleResult": "pass",
+      "anatomicalWrapSide": "right",
+      "observation": "Tomas's frontal right thigh leads into the foreground lower leg. The cream wrap covers the cuff and reaches the boot, with two upper pairs of eyelets plainly empty and two free ends. His calf bears on the folded blanket and the healthy left boot is fully laced. He is seated on the fitted grey trolley seat near the fixed bench. Lin's hand is poised at the red brake on the single U-handle. The longitudinal slots, grounded wheels, wet gravel and distant station roof fit the pause before transferring off the trolley.",
+      "issues": [],
+      "result": "pass",
+      "visualResult": "pass"
+    },
+    {
+      "id": "G11",
+      "kind": "scene",
+      "key": "isla-nublar-after-hours/scene/G11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G11.webp",
+      "sha256": "6ebb709f75df4e1c8304337fecd0e7eb7edee8e75f0bbadbed47159c8e66038a",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/G11.png",
+      "sourceSha256": "ccb81728ed74d67c4adcd6463239f6828ba63228d0e77d5dc86868541c926e30",
+      "sourceRecompressionMatches": true,
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G10.webp",
+          "sha256": "ba68b3ce0a1ba0773edcbe3767044e20abe82fe3e13ab03ef11541f5eba1dc7e"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z08.webp",
+          "sha256": "59225e537b9c774201e5dffd6c7bfa0913e6d63c2b9a46abe8112bd1fe91e63c"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/G11.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/G10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z08.webp"
+      ],
+      "ankleResult": "fail",
+      "anatomicalWrapSide": "right",
+      "observation": "The leg extended from the right side of the near-frontal seated figure is correctly wrapped and supported by the folded blanket. The left boot is laced and planted. Three workers sit on the moored aluminium launch, the pier foreground is empty, and the dark wheelhouse, bow lamp and shore fixture read correctly. The injured boot's top crosses, the satchel design and the hull opening break established continuity.",
+      "issues": [
+        {
+          "region": "Right boot at image left",
+          "detail": "The enlarged source shows diagonals threaded almost to the cuff even though two loose ends hang. The upper quarters are drawn close together like the healthy boot.",
+          "fix": "Open the upper tongue and remove the crossings at the top eyelets, retaining both free ends and continuous cream wrap over the supported right leg."
+        },
+        {
+          "region": "Red bag in Mara's lap",
+          "detail": "The scene shows a horizontal two-buckle case. The satchel passed aboard in the prose is the recurring square red canvas bag with a single centre buckle, cream cross and one black shoulder strap.",
+          "fix": "Restore the square satchel and its centre buckle, flap and strap using the rescue-bag board."
+        },
+        {
+          "region": "Near aft gunwale below Tomas",
+          "detail": "A deep rectangular notch drops the green rubrail toward the water and divides it from the main gunwale. The established launch board and G10 show a continuous rubrail along the side; this scene invents a large hull cutout where the boat should be the same.",
+          "fix": "Carry the continuous dark-green rubrail along the outer sheer and preserve the low aft deck. Adjust the angle so Tomas's supported leg still reads above the near edge."
+        }
+      ],
+      "result": "fail",
+      "visualResult": "fail"
+    }
+  ],
+  "counts": {
+    "pass": 19,
+    "fail": 7,
+    "stale": 0
+  },
+  "hashesVerifiedAt": "2026-11-07T17:35:56.319515+00:00"
+}

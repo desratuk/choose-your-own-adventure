@@ -1,0 +1,133 @@
+{
+  "reviewer": "critic-four",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "scope": "Full scene and reference review, with separate set-level location adjudication where assigned.",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/G03",
+      "id": "G03",
+      "file": "stories/isla-nublar-after-hours/images/G03.webp",
+      "sha256": "b380a09dbd4b8626cef7d220e735d3872a445c4f4767723346dfcc7b3678c2a0",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/G03.png",
+      "sourceSha256": "8111678e277b138b6a27e0ab05ab12711c56fc0f05a0d00bd623304f2e44d6df",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G05.webp",
+          "sha256": "d6c71bb90c681a02c9c9e890887ac4d47c2760fc24aea49d054d5a31fb4e334b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G06.webp",
+          "sha256": "131f9f18163d7c37cf0ca03aa5b3ae60606135bfecf3495326228c7ee6bc061c"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-resumed-final-corrections.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:29:27.193896+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "G02"
+      ],
+      "anchors": [
+        "G05",
+        "G06"
+      ],
+      "observations": [
+        "The west handwheel has all five red spokes. The upper rocker curves toward the square locking weight, with the round main pivot centered within its fixed four-bolt backing plate as in G05 and G06. The original lower hook remains attached, with a narrow gap to the ratchet tooth at its tip. The square weight is lifted clear above the U-shaped cradle, matching the board's raised state. The inclined screen edge and yellow beam identify the mechanism; the scene contains no hands or boat."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F11",
+      "id": "F11",
+      "file": "stories/isla-nublar-after-hours/images/F11.webp",
+      "sha256": "a7a593b1fdcbf5b1f2f2d608e22fae47e45d0b0d31c64c65ae9240d0cc7fab6f",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F11.png",
+      "sourceSha256": "46edcb9f1505c9bc859eb9a2e164a14a67280a5236bfd547057e4c3e2de33e28",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/F10.webp",
+          "sha256": "88e2e842a104db990a28b23b04886db0be4461321a37f5461ef99a1fa5cbd12a"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-resumed-final-corrections.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:32:17.859893+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "F10"
+      ],
+      "anchors": [
+        "F10"
+      ],
+      "observations": [
+        "Lin's visible black boot has the smooth pull-on rubber shaft and distinct toe of her board and F10. Its sole rests on the gravel behind the separate metal linkage. The red lever is on the pusher's left, and the linkage reaches the corresponding rear hub. Tomas's anatomical right calf rests on the folded blanket and the cream ankle wrap and loose top two rows of lacing remain visible. The normally laced left boot rests on the flatbed, and the low grey seat remains located in two cream slots. Three tires are clear and part of the fourth is visible under the deck. The fixed timber bench is beside the trolley at the transfer stop."
+      ]
+    }
+  ],
+  "locationGroups": {
+    "West inlet-gantry ratchet and counterweight": {
+      "scenes": [
+        "G03"
+      ],
+      "anchors": [
+        "G05",
+        "G06"
+      ]
+    },
+    "West station platform and bank path": {
+      "scenes": [
+        "F11"
+      ],
+      "anchors": [
+        "F10"
+      ]
+    }
+  },
+  "outstandingIds": [],
+  "totals": {
+    "pass": 2,
+    "fail": 0,
+    "uncertain": 0,
+    "unreviewed": 0
+  }
+}

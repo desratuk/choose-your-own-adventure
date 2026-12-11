@@ -1,0 +1,84 @@
+{
+  "reviewer": "critic-four",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "the-last-broadcast",
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/G14",
+      "id": "G14",
+      "file": "stories/the-last-broadcast/images/G14.webp",
+      "sha256": "859b825f09a1422d0241afa5d0691c3eb924cdf9382911c662330485f3f4e4a2",
+      "sourceFile": "stories/the-last-broadcast/art-src/G14.png",
+      "sourceSha256": "4956768b12966fa2a5b95dc1172657d3b350512f3d6e8c800b217238981acd3b",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/G05.webp",
+          "sha256": "e99a90223436e5664f996ba85016386b9849447c40c87cfa4d9bdd52b8d93db7"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G09.webp",
+          "sha256": "01cd26a1ca5a21deb0b204016b73d482aae67ea5b38adb05c5e49faecee52360"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:55:04.818023+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "G13 inventory check and protected recall branches"
+      ],
+      "anchors": [
+        "G05",
+        "G09"
+      ],
+      "resolvesFindingsFrom": [
+        "critic-four-doctor-high-repairs-two.json"
+      ],
+      "observations": [
+        "G14 shows a shallow corrugated overhang with a pair of diagonal timber braces at the stone gate piers. G09 shows the same corrugated roof edge and paired diagonal braces from underneath while Arthur waits beside the flasks. G05 explicitly places the flasks under the small overhang, and its close view frames the swung gate leaf and path beyond the overhead structure. The quarry board omits the roof, but the story and G09 establish it. No material roof or support difference is visible between the two scene views. The gate remains open while Arthur writes the notice, consistent with the hook being removed later."
+      ]
+    }
+  ],
+  "locationGroups": {
+    "Quarry office and rear gate": {
+      "scenes": [
+        "G14"
+      ],
+      "anchors": [
+        "G05",
+        "G09"
+      ]
+    }
+  },
+  "outstandingIds": [],
+  "totals": {
+    "pass": 1,
+    "fail": 0,
+    "uncertain": 0,
+    "unreviewed": 0
+  }
+}

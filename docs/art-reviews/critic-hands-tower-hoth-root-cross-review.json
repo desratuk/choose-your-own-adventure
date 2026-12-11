@@ -1,0 +1,366 @@
+{
+  "reviewer": "critic-hands-tower",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "echoes-of-hoth",
+  "scope": "Independent main and same-location review of the eight current root-produced Hoth glove corrections.",
+  "method": "Inspected 1200 × 800 game WebPs and native PNG hand details for digit count, handedness, proportion, contact and quilting. Compared the actual scene action, current reference boards and exact location anchors, then reproduced the current exports with cwebp 1.6.0.",
+  "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-gh-production.json",
+  "hashesVerifiedAt": "2026-11-09T03:00:26.091Z",
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/E01",
+      "id": "E01",
+      "file": "stories/echoes-of-hoth/images/E01.webp",
+      "sha256": "5af190d21a5240a0a0b7e2763c0289969b55b8b2e704990afe98a43ba682cd30",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E01.png",
+      "sourceSha256": "9293a1f13f9ba86318faeac2c87167122640c3225054034a8182587a98af2c20",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D20.webp",
+          "sha256": "87e0fac99d12fcb7ae7ca25ae03e8c94230ce8796bac9868110d85190311e917"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/E05.webp",
+          "sha256": "248c54718477802fb4e5241ab90a5c787b071038ecc37c59985802883d054de8"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:00:26.091Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "emergency-relay-room",
+      "observations": [
+        "One anatomical right glove reaches the console beside the hanging strip. Its four fingertips and separate inward thumb rest along the near edge and face, with contact shadow at the fingertips. The slate sleeve and rib cuff continue into a quilted back. The three amber display windows, left jack bank, right vent, crescent desk and right-side printer match the relay anchors."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F20",
+      "id": "F20",
+      "file": "stories/echoes-of-hoth/images/F20.webp",
+      "sha256": "d9eff39cfb65a8a4e38d7306b31453491ce6054035a3857a7184fe32f84e9ce2",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F20.png",
+      "sourceSha256": "0d33c225b1de96b9772bd76c04e0825ff832d679ba32ae19e0dcb4d236a86f5e",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/G01.webp",
+          "sha256": "06c18292b17b9b2566bc2a4b437bc08c7c78493cdfd50237a3a68ce9accbc49c"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G05.webp",
+          "sha256": "fb420a9d109c51b2e341ce0bb19298a37d9c8959250c2d8ac4a9de1875c2e6d1"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:00:26.091Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coupling-deck",
+      "observations": [
+        "The slate forearm runs through a ribbed cuff to a left glove with four fingers and opposed thumb. The fingers bear down on the low hatch threshold. The established three ribbed housings, triangular window, local panel, floor plate and ochre stripe remain visible in their fixed arrangement."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G06",
+      "id": "G06",
+      "file": "stories/echoes-of-hoth/images/G06.webp",
+      "sha256": "c9d3e9f233046cb412a214b71a2cc56a567f29afeea3c1aeeda655e8df2b9eff",
+      "sourceFile": "stories/echoes-of-hoth/art-src/G06.png",
+      "sourceSha256": "b81c8656ccdbb2e20e1dbd3b1753817ecdac0363dbe1f69b6e0d4b64e12df524",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/G05.webp",
+          "sha256": "fb420a9d109c51b2e341ce0bb19298a37d9c8959250c2d8ac4a9de1875c2e6d1"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G07.webp",
+          "sha256": "31aa3810a37c21f0439f45be69f8deb376ad08520f2ddd8b940f73f9c9d42757"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:00:26.091Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coupling-deck",
+      "observations": [
+        "The closer view establishes working distance at the guarded switch. A single left forearm leads to a quilted glove whose index and thumb contact the shaft from opposite sides. The other fingers curl behind the grip. R4 retains the red dome, square optic and checker band. The caged lamp, panel, ribbed housing and triangular window match the wider and closer adjacent views."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G10",
+      "id": "G10",
+      "file": "stories/echoes-of-hoth/images/G10.webp",
+      "sha256": "30f848e99ab44ad218a220a8098ec7013da77be855a134ad622e0e028ad378fd",
+      "sourceFile": "stories/echoes-of-hoth/art-src/G10.png",
+      "sourceSha256": "ce04a80b113ce8e330ed8c891ba77a03a5cb60f15e324f416c3ca422a50ff30f",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F20.webp",
+          "sha256": "d9eff39cfb65a8a4e38d7306b31453491ce6054035a3857a7184fe32f84e9ce2"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G07.webp",
+          "sha256": "31aa3810a37c21f0439f45be69f8deb376ad08520f2ddd8b940f73f9c9d42757"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:00:26.091Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coupling-deck",
+      "observations": [
+        "The left glove anchors the card with four fingers, a separate thumb and a cross-quilted back. The right glove wraps naturally around the pencil with the nib on the card. Their cuffs and sleeves agree with the player sheet. Only three abstract strokes appear on the card. The three ribbed housings, floor plate, ochre stripe and triangular window agree with the coupling deck anchors."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G17",
+      "id": "G17",
+      "file": "stories/echoes-of-hoth/images/G17.webp",
+      "sha256": "2363745cd4a04b973aba738203d4d448fbfa978ff7913fa02e2efabf3f67db8b",
+      "sourceFile": "stories/echoes-of-hoth/art-src/G17.png",
+      "sourceSha256": "cca5527668256c912567836968626fa5398959a335eefcf43605e873fc8244b6",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F18.webp",
+          "sha256": "f690794ebc66c5272a5a520f60af7413963a5db33d95d1e347428b159accfbc3"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G18.webp",
+          "sha256": "cd90f57a2acea667e14e943bde451a2eab0db25900047a369ec8a7fa4145f66e"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:00:26.091Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "occupied-deck-connector",
+      "observations": [
+        "The left glove has four closely spaced fingertips and an inward thumb, and its forearm emerges at a natural angle from the lower left. The glove bears on the low threshold. The empty connector has an uninterrupted ochre stripe, amber lamps and gray ribs. Its burgundy pipe and wall vents correspond to the reverse and next connector views."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G19",
+      "id": "G19",
+      "file": "stories/echoes-of-hoth/images/G19.webp",
+      "sha256": "33ead08b9d92494e0bda505385619577bb5d118688cf9eb8e7ac9f56625c357b",
+      "sourceFile": "stories/echoes-of-hoth/art-src/G19.png",
+      "sourceSha256": "7c467a266c691ee85b15acf1d2a804aa151282ba8954c205c211f76bd44b0a9b",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F18.webp",
+          "sha256": "f690794ebc66c5272a5a520f60af7413963a5db33d95d1e347428b159accfbc3"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G18.webp",
+          "sha256": "cd90f57a2acea667e14e943bde451a2eab0db25900047a369ec8a7fa4145f66e"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:00:26.091Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "forward-ship-junction",
+      "observations": [
+        "Both backs show ivory diamond quilting above matching ribbed cuffs. On each glove, four fingers curl over the burgundy rail and a separate inward thumb wraps underneath. The closed hatch retains its frost-rimmed observation pane and partial view of the blue ice and closing gate. The amber fixtures, gray ribs and burgundy pipe carry through from the adjoining connector."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G20",
+      "id": "G20",
+      "file": "stories/echoes-of-hoth/images/G20.webp",
+      "sha256": "63bab51ba39cf781570ff8526af0e3e446049e8fa843c024e06ad1a6168349dd",
+      "sourceFile": "stories/echoes-of-hoth/art-src/G20.png",
+      "sourceSha256": "7a6dd1b99bd986251d1a9bc557d1b5a7d6e093b8e093e101d3ccb1b81bdc318f",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/H01.webp",
+          "sha256": "c8a2d68d6ccf21758fbdec46067bfffeee158b6d3dbd0a3ea972cdd424f75569"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/H05.webp",
+          "sha256": "2922c70c12bef9de6e7449ca53a3abdc525b9cd756e0aa10787768334a0cc68d"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:00:26.091Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "wayfarer-bridge",
+      "observations": [
+        "Four upright fingers and one opposed thumb brace the left jamb with the sleeve and cuff aligned. The three inset bridge windows frame the ice passage and central opening. The ochre pilot seat, two forward amber consoles and high burgundy pipe match the bridge board and adjacent berthed scenes."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H06",
+      "id": "H06",
+      "file": "stories/echoes-of-hoth/images/H06.webp",
+      "sha256": "3c89fce1820c7ac9e6139498ed4baea6d93aa23bb1491c06a5af49fc3b7d8007",
+      "sourceFile": "stories/echoes-of-hoth/art-src/H06.png",
+      "sourceSha256": "b4d77b9f8d12e28b3f4f46b66fb708dc790c171c48e7d7772ce647aa571dffe6",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/G20.webp",
+          "sha256": "63bab51ba39cf781570ff8526af0e3e446049e8fa843c024e06ad1a6168349dd"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/H05.webp",
+          "sha256": "2922c70c12bef9de6e7449ca53a3abdc525b9cd756e0aa10787768334a0cc68d"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:00:26.091Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "wayfarer-bridge",
+      "observations": [
+        "Both quilted gloves rest on the side shelf, each with four fingers and an opposed thumb. Their ribbed cuffs meet the slate sleeves. Two plain closed record sleeves remain separate. The shelf looks into the established bridge with three inset windows, central ochre seat, amber consoles and burgundy pipe. The ice passage remains outside."
+      ]
+    }
+  ]
+}

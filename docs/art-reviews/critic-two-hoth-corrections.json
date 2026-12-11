@@ -1,0 +1,142 @@
+{
+  "reviewer": "critic-two",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "round": "Hoth corrections round 1, independent first pass",
+  "method": "Individually inspected each source PNG and deployed WebP at original resolution. Compared A14 to A12 and B08 to unchanged B05. Current hashes match correction manifest. Occluded fingers are not presumed missing.",
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/A13",
+      "kind": "scene",
+      "id": "A13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/A13.webp",
+      "sha256": "2800003b01a541f20c4ff5ae03da688abcc290665eb41adfa6d6dbe0b5d205aa",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/A13.png",
+      "sourceSha256": "4d109992e9426a06d5b1b527cde413b762f6cc60b7259bbe1ed07f0d12a54555",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Both gloves now show exactly four fingers and one thumb; removed left extra digit, coherent palm and cuffs. Tags and scene preserved."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A14",
+      "kind": "scene",
+      "id": "A14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/A14.webp",
+      "sha256": "77a24904dbd39c45f40e1b9616157b0b063e4df95ac6a55558347b0a81efc52f",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/A14.png",
+      "sourceSha256": "faf6aaada352450ef10e6a8f0649cd0733e9165cfeaf611bc758a986a773a6e0",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Heater now keeps A12 box housing, carry handle, three front bars and fine inner grille; off/cool state is clear. Tweezers have two connected arms, grip blue thread coherently; visible hand anatomy credible with occluded fingers."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/A12.png",
+          "sha256": "2c9ca8fe8b6b54631d4d38ef0103c807c9a599c003ba3a602a092b30168079b2"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/A12.webp",
+          "sha256": "9bc8780c9bd8e2becc202ebd52d5cac1c1676b4dcf63ff7aa74dac5e52a7560c"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B08",
+      "kind": "scene",
+      "id": "B08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B08.webp",
+      "sha256": "71eb780e96620b758502c2b85bdfd122bf2f97a93e1877a5867fbe2962e7934b",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B08.png",
+      "sourceSha256": "c314accac1dfc2aa23a95cebcf5b55f34d2f15ce5fbd23e8eab91b37e74260be",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Exactly seven gold-topped white insulated contacts, matching unchanged B05. One pointer hand, one bracing hand, coherent R4 and dark indicator interval."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B05.png",
+          "sha256": "3d1d6c109fdc7545b4ee133437da3fd043cca9d2bbaca6c319b5d5d7e3b04486"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B05.webp",
+          "sha256": "bcbb6c4740cbb232f65a69695642647e8d14cb9afef369669e8e40aeccc438c1"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B10",
+      "kind": "scene",
+      "id": "B10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B10.webp",
+      "sha256": "4a6a863e9508b145375384c610e32be2faab2b785151a58d9ad9941721248660",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B10.png",
+      "sourceSha256": "9ee8407da5139037d38d9e1d2f0a1fe52ef6398b0c9610b54229d98f0fc717ea",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Closed hatch and latch grip coherent; spread right glove has four fingers and one thumb, folded left fingers plausibly occluded; consistent R4 and coolant chamber."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B05.png",
+          "sha256": "3d1d6c109fdc7545b4ee133437da3fd043cca9d2bbaca6c319b5d5d7e3b04486"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B05.webp",
+          "sha256": "bcbb6c4740cbb232f65a69695642647e8d14cb9afef369669e8e40aeccc438c1"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ]
+    }
+  ]
+}

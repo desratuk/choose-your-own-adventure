@@ -1,0 +1,335 @@
+{
+  "reviewer": "critic-hands-tower",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "echoes-of-hoth",
+  "scope": "Independent main-scene and location review of eight hand correction exports produced by other agents.",
+  "method": "Inspected every exact game WebP at native size and opened each current source PNG for the relevant anatomy. Compared action and arrivals against the story, checked current scene reference files against their manifest hashes and inspected the listed location anchors. Reproduced the game exports byte for byte from source.",
+  "hashesVerifiedAt": "2026-11-09T02:13:53.139Z",
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/A02",
+      "id": "A02",
+      "file": "stories/echoes-of-hoth/images/A02.webp",
+      "sha256": "0b8e57ad0f0bf4900d26e5c5112ca083b32e4341408227ea7a121d10ae3eff69",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A02.png",
+      "sourceSha256": "d96bc90cd0150f862f87eb995d7917c79f0fe71acc4cbfcc10732b925371146f",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A03.webp",
+          "sha256": "048b5652f03d2bfbfac90935c837a554b362d2767b619dd8a346182582ae8878"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:13:53.139Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "ledger-alcove",
+      "observations": [
+        "Sella retains the silver curls, orange scarf, cream parka, right-collar badge and bare hands of her board. The anatomical left sleeve has one continuous elbow and a relaxed reach. Its thumb holds the middle-right tag with the fingertips curling around the far edge. The other hand rests against the route screen. The tag wire ends left of the lift and the approach remains open, matching the ledger board and A03."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A11",
+      "id": "A11",
+      "file": "stories/echoes-of-hoth/images/A11.webp",
+      "sha256": "970ace74271bb761bb579c12f7d86d7ffa27679c67beba1bdb8304491ef948b7",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A11.png",
+      "sourceSha256": "0d628c2347fbecc5b433779555ce2ce68d72bd26c398336866518235fc7560b9",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A17.webp",
+          "sha256": "6c9e69f3dec221ea3e8000967dd34b4e729efc83ac0fb29be8d2af1e256e4baa"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:13:53.139Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "echo-corridor",
+      "observations": [
+        "Two separate slate-sleeved arms reach from opposite sides into the curtain folds. The higher right glove shows four curled fingers and an opposed thumb. The lower left little finger overlaps the next finger where the cloth bends. Both quilted backs and knit cuffs match the board. The separate rectangular service exit opens onto dark treads, twin service pipes, caged ceiling lamps and yellow markers as in A17."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A20",
+      "id": "A20",
+      "file": "stories/echoes-of-hoth/images/A20.webp",
+      "sha256": "f55e48e189d7913870538f08e4e2ce0502bd355ba16c196eda4b157fa8944eb0",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A20.png",
+      "sourceSha256": "fd64da17347baa0d54303ec421cf29d8865e46d1e02c27b9ef626950eb657786",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A17.webp",
+          "sha256": "6c9e69f3dec221ea3e8000967dd34b4e729efc83ac0fb29be8d2af1e256e4baa"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A18.webp",
+          "sha256": "6c4dda194306d73f6e91133126f179734873cc361466d1c017ff32a960779d96"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:13:53.139Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "western-counter",
+      "observations": [
+        "One five-digit glove braces flat on the door and leaves its long handle unobstructed. The visible quilted dorsum and leftward thumb identify a right hand reaching toward the open door at screen left. The short cuff, continuous sleeve and door contact are readable. The backward view preserves the dark treads, twin service pipes, yellow markers and the distant square green signal."
+      ],
+      "anchorHashesVerifiedAt": "2026-11-09T02:41:55.491Z"
+    },
+    {
+      "key": "echoes-of-hoth/scene/B07",
+      "id": "B07",
+      "file": "stories/echoes-of-hoth/images/B07.webp",
+      "sha256": "d7baa9950bb7f763e5cdc114801dd39e18c8d8a569744e571842dde1e824d60a",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B07.png",
+      "sourceSha256": "5c4752c52166037fb2df528a1fe43ee0b484c03d57e7cb89a9e389da7dbf47aa",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/B01.webp",
+          "sha256": "cc066be79114ad38c096aa771ce3d44c99b9c3a7a73b27b0bb6d357be8a6a806"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:13:53.139Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coolant-exchange",
+      "observations": [
+        "One gloved hand holds the cylindrical comlink at the near-wall test socket with four curled tips visible and the thumb at the orange switch. The original cream speaker disc and black ribbed handle match the board. The three status windows are dark while the practical lamps remain lit. The drums, horizontal copper return, upper square window and floor grille retain the layout in B01."
+      ],
+      "anchorHashesVerifiedAt": "2026-11-09T02:41:55.496Z"
+    },
+    {
+      "key": "echoes-of-hoth/scene/D13",
+      "id": "D13",
+      "file": "stories/echoes-of-hoth/images/D13.webp",
+      "sha256": "b8bb53aab7630510dcd337f80d638cebbb7afba4af15e45480f081342af00517",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D13.png",
+      "sourceSha256": "4285ca9938b3d75e6f4820c81cc2b2444194292c5e987e2caf82037e4baff964",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:13:53.139Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-stores-worktop",
+      "observations": [
+        "The left glove lifts the lid while the right thumb braces the front face and the fingers curl around the far side. The pale projection below the original right thumb has been removed. The short cuffs, slate sleeves, gray carton and partitioned fasteners match the board and action. The tight worktop crop and warm lamp do not place any fixed cradle landmark."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E05",
+      "id": "E05",
+      "file": "stories/echoes-of-hoth/images/E05.webp",
+      "sha256": "248c54718477802fb4e5241ab90a5c787b071038ecc37c59985802883d054de8",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E05.png",
+      "sourceSha256": "10f3d351d6622c94b55369c5bda481b256f2244e92bd0b445ff7019d9bf71ae4",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D20.webp",
+          "sha256": "87e0fac99d12fcb7ae7ca25ae03e8c94230ce8796bac9868110d85190311e917"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:13:53.139Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "relay-room",
+      "observations": [
+        "The right glove rests at the desk lip with four fingers and one separate thumb in the desk perspective. The quilt, cuff and slate sleeve match the reference. The crescent desk, three square amber panes, left jack plate, right grille and printer match D20 and the room board. The right side stair remains empty and the main left approach lies beyond the tighter crop."
+      ],
+      "anchorHashesVerifiedAt": "2026-11-09T02:19:07.484Z"
+    },
+    {
+      "key": "echoes-of-hoth/scene/F08",
+      "id": "F08",
+      "file": "stories/echoes-of-hoth/images/F08.webp",
+      "sha256": "8a01a841c96daaa2158a0af19ed10643a8a2180ca9863f8d21e89f7f2bbd647f",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F08.png",
+      "sourceSha256": "06e4e9a1545e69717dcf14609797667d59da961e88fd51487bc38ee5cbd158e2",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "f61825faeb1b7f4dc4fee9552034ef3ace6a3223bd21b5f3024114caba0e4524"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F06.webp",
+          "sha256": "fd4768a4c0eea86e6a1ac8f3a51169f18b0c4bf5d668cf7d14855fd3ad8ba014"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:13:53.139Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "refuge-interior",
+      "observations": [
+        "A short reaching right arm grips the near free edge of the partly closed yellow door. The thumb rests on the near face while the curled fingers pass behind the edge. The empty refuge preserves the red locker on the left and the opposing blue benches. The door sits directly to the right of the guarded circular duct on the same east wall, matching F06 and the plan."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F17",
+      "id": "F17",
+      "file": "stories/echoes-of-hoth/images/F17.webp",
+      "sha256": "2c4ecdf13daaded13671fef9e4802d2defc7874c3e97fe157497e3a0de9fc1fd",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F17.png",
+      "sourceSha256": "ff8a5eb69e55b039b5c2288ae22a7ba744955542098ac6bbbfb3697ae8120dcf",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F18.webp",
+          "sha256": "f690794ebc66c5272a5a520f60af7413963a5db33d95d1e347428b159accfbc3"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G19.webp",
+          "sha256": "6927f4c50a5e6c9b433fe1382f08ee1fb8dc200533de5d293d1ab4272dfcf124"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:13:53.139Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "wayfarer-interior-connectors",
+      "observations": [
+        "The left glove has four separate fingers and a rightward opposed thumb and lies flush with the gate face near its free edge. The cuff joins a continuous slate sleeve. The blue slit shows the gate nearly closed. The angled gray ribs, small service gate, amber fixtures and ochre threshold fit the interior connector and its views in F18 and G19."
+      ]
+    }
+  ]
+}

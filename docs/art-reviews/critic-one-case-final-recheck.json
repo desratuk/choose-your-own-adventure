@@ -1,0 +1,34 @@
+{
+  "reviewer": "critic-one",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "assets": [
+    {
+      "key": "the-last-broadcast/reference/surveycase",
+      "kind": "reference",
+      "id": "surveycase",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp",
+      "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/references/surveycase.png",
+      "sourceSha256": "89ab9cdb2a9ee77c00590aab0638bab57e73987e5ef394d4c9fbe1058824342b",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "resolvesFindingsFrom": [
+        "critic-one-case-lateral-adjudication.json",
+        "critic-one-resumed-doctor.json",
+        "critic-one.json"
+      ],
+      "resolutionNote": "Fresh individual native-board inspection: aperture centre approximately1360,206 is83\u201384% across the projected lid at its depth, matching body seal near83% across its projected plane. Hole and seal both occupy hinge-side region behind three-window row. The old free-edge and lateral mismatches are resolved. Three square glazed apertures keep left/centre/right correspondence with the same three fixed body data windows; closed and open views retain one body-mounted control plane.",
+      "provenanceCheck": "Independent canonical PNG cwebp -q88 stdout SHA256 equals final WebP exactly."
+    }
+  ],
+  "counts": {
+    "pass": 1
+  },
+  "hashesVerifiedAt": "2026-11-07T02:26:30.666233+00:00"
+}

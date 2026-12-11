@@ -1,5 +1,5 @@
 {
-  "bodyWords": 38416,
+  "bodyWords": 39024,
   "cleanRoutes": [
     {
       "difficulty": "easy",
@@ -10,7 +10,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23043,
+      "narrativeWords": 23098,
       "ending": "Z10",
       "finalMargin": 45,
       "ids": [
@@ -124,7 +124,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23043,
+      "narrativeWords": 23098,
       "ending": "Z10",
       "finalMargin": 5,
       "ids": [
@@ -238,7 +238,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23043,
+      "narrativeWords": 23098,
       "ending": "Z10",
       "finalMargin": 0,
       "ids": [
@@ -352,7 +352,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23043,
+      "narrativeWords": 23077,
       "ending": "Z10",
       "finalMargin": 45,
       "ids": [
@@ -466,7 +466,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23043,
+      "narrativeWords": 23077,
       "ending": "Z10",
       "finalMargin": 5,
       "ids": [
@@ -580,7 +580,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23043,
+      "narrativeWords": 23077,
       "ending": "Z10",
       "finalMargin": 0,
       "ids": [
@@ -694,7 +694,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23053,
+      "narrativeWords": 23108,
       "ending": "Z10",
       "finalMargin": 45,
       "ids": [
@@ -808,7 +808,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23053,
+      "narrativeWords": 23108,
       "ending": "Z10",
       "finalMargin": 5,
       "ids": [
@@ -922,7 +922,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23053,
+      "narrativeWords": 23108,
       "ending": "Z10",
       "finalMargin": 0,
       "ids": [
@@ -1036,7 +1036,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23053,
+      "narrativeWords": 23087,
       "ending": "Z10",
       "finalMargin": 45,
       "ids": [
@@ -1150,7 +1150,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23053,
+      "narrativeWords": 23087,
       "ending": "Z10",
       "finalMargin": 5,
       "ids": [
@@ -1264,7 +1264,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23053,
+      "narrativeWords": 23087,
       "ending": "Z10",
       "finalMargin": 0,
       "ids": [
@@ -1378,7 +1378,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23022,
+      "narrativeWords": 23075,
       "ending": "Z10",
       "finalMargin": 45,
       "ids": [
@@ -1492,7 +1492,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23022,
+      "narrativeWords": 23075,
       "ending": "Z10",
       "finalMargin": 5,
       "ids": [
@@ -1606,7 +1606,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23022,
+      "narrativeWords": 23075,
       "ending": "Z10",
       "finalMargin": 0,
       "ids": [
@@ -1720,7 +1720,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23022,
+      "narrativeWords": 23054,
       "ending": "Z10",
       "finalMargin": 45,
       "ids": [
@@ -1834,7 +1834,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23022,
+      "narrativeWords": 23054,
       "ending": "Z10",
       "finalMargin": 5,
       "ids": [
@@ -1948,7 +1948,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23022,
+      "narrativeWords": 23054,
       "ending": "Z10",
       "finalMargin": 0,
       "ids": [
@@ -2062,7 +2062,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23032,
+      "narrativeWords": 23085,
       "ending": "Z10",
       "finalMargin": 45,
       "ids": [
@@ -2176,7 +2176,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23032,
+      "narrativeWords": 23085,
       "ending": "Z10",
       "finalMargin": 5,
       "ids": [
@@ -2290,7 +2290,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23032,
+      "narrativeWords": 23085,
       "ending": "Z10",
       "finalMargin": 0,
       "ids": [
@@ -2404,7 +2404,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23032,
+      "narrativeWords": 23064,
       "ending": "Z10",
       "finalMargin": 45,
       "ids": [
@@ -2518,7 +2518,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23032,
+      "narrativeWords": 23064,
       "ending": "Z10",
       "finalMargin": 5,
       "ids": [
@@ -2632,7 +2632,7 @@
       ],
       "slips": [],
       "pages": 99,
-      "narrativeWords": 23032,
+      "narrativeWords": 23064,
       "ending": "Z10",
       "finalMargin": 0,
       "ids": [
@@ -2749,7 +2749,7 @@
       "P10"
     ],
     "pages": 99,
-    "narrativeWords": 23045,
+    "narrativeWords": 23100,
     "ending": "Z10",
     "finalMargin": 0,
     "ids": [
@@ -2865,7 +2865,7 @@
       "P10"
     ],
     "pages": 99,
-    "narrativeWords": 23043,
+    "narrativeWords": 23098,
     "ending": "Z08",
     "finalMargin": 15,
     "ids": [
@@ -2982,7 +2982,7 @@
       "M04"
     ],
     "pages": 99,
-    "narrativeWords": 23045,
+    "narrativeWords": 23100,
     "ending": "Z08",
     "finalMargin": 15,
     "ids": [

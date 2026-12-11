@@ -1,0 +1,451 @@
+{
+  "reviewer": "critic-five",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "the-last-broadcast",
+  "scope": "6 frozen Doctor repairs from the final external findings, plus the unchanged E11 threshold adjudication.",
+  "method": "Inspected every target at native resolution, matched exact required references to coverage and repair records, and compared the full scenes against current boards, physical anchor views and exact story passages.",
+  "findingsSource": "docs/art-reviews/independent-claude-feedback.md",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "locationGroups": [
+    {
+      "id": "village-green",
+      "invariant": "Closed blue TARDIS at the village-green telephone shelter and drain, with its notice and lock on the front.",
+      "anchorHashes": [],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ]
+    },
+    {
+      "id": "quarry-weighbridge",
+      "invariant": "Low masonry parapet at the office blind side, with the graphite scout beyond and one hatch-side lead into the ground plate.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B14.webp",
+          "sha256": "7aeb916017acce41001f2febf713734280b96edd0f41a749987fedaf39dbdced"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C06.webp",
+          "sha256": "85edce9ac517f874820b2003c23d3ed2d5146a31e558466415e329fdf65509ed"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C08.webp",
+          "sha256": "9bf643f65d554d26e23b6c311cfb82ea5de80cfdc1f73cab99266edb69953797"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        }
+      ]
+    },
+    {
+      "id": "exchange-interior",
+      "invariant": "Arched chapel windows, rack aisles, green front door and separate wooden switchboard beside the work desk.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B05.webp",
+          "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        }
+      ]
+    },
+    {
+      "id": "relay-service-threshold",
+      "invariant": "The south doorway has three risers up to its top landing. The west access is level with its own yard. The ending frame isolates the immediate service threshold.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A01.webp",
+          "sha256": "8c2da6413527bd870f5f39d9929f1d57fd830eadd61cdb21eccae244fd12ffb6"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/A04.webp",
+          "sha256": "ae7af28090e253eac7092decd8719de2d9de67ff42e34d1071dce59e7e92179b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G16.webp",
+          "sha256": "28a77818a70c9370d9603ed5d71ca1cb4173e3fd66a51c0211ac40a1161acbfc"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ]
+    },
+    {
+      "id": "relay-control-room",
+      "invariant": "Two amber meters, six toggles, cream no-dial phone and separate TEST and pilot at the control desk. A green door leads to the red-brick north passage.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H17.webp",
+          "sha256": "c034b6195313e0361ad20feb40fe50c3e3850129174ed7bc0c6611c37f7d06df"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H19.webp",
+          "sha256": "6ac36aadb399394281ed07e32b44fce0f863697e76515dbf64d25454c0b81a90"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J04.webp",
+          "sha256": "f1220b86213f3aef4b304dc59d20ea345645cee6f9f254f20ae1673a60b1ec08"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J19.webp",
+          "sha256": "be46314441561d06825a35411e6ac72305c1c724d0a8b36b63c101e88afdb084"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J28.webp",
+          "sha256": "39e3ad814a9d1b2c7f17dc806fdea94a73e6d6f9560e5825a6ba0739c54ee4e4"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        }
+      ]
+    },
+    {
+      "id": "relay-north-corridor",
+      "invariant": "Windowless red-brick passage, grey block inside the distinct cable room and glazed control room through the other door.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H17.webp",
+          "sha256": "c034b6195313e0361ad20feb40fe50c3e3850129174ed7bc0c6611c37f7d06df"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H19.webp",
+          "sha256": "6ac36aadb399394281ed07e32b44fce0f863697e76515dbf64d25454c0b81a90"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J28.webp",
+          "sha256": "39e3ad814a9d1b2c7f17dc806fdea94a73e6d6f9560e5825a6ba0739c54ee4e4"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/A02",
+      "id": "A02",
+      "file": "stories/the-last-broadcast/images/A02.webp",
+      "sha256": "84b21d6498e75f978a06642e2d59c51494a5e9fa124aa5c70d1664cb3de6c5b4",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:17:52.198194+00:00",
+      "result": "pass",
+      "locationGroup": "village-green",
+      "locationResult": "pass",
+      "sourceFinding": "A02-1",
+      "observations": [
+        "The exposed teaspoon-side tail now reads ochre, rust, cream, moss and plum to the fringe. The lifted opposite tail, one spoon, recognizable hands, drain and blue TARDIS retain their earlier forms. The police-box notice and handle stay on the front beside the village-green shelter."
+      ],
+      "sourceFile": "stories/the-last-broadcast/art-src/A02.png",
+      "sourceSha256": "de9c775df40b40e807f4271e7d0e9bb9332d5f07b1168e19a9de1e617ec77414",
+      "producerRecord": "stories/the-last-broadcast/art-src/continuity-doctor-claude-final-repairs.json"
+    },
+    {
+      "key": "the-last-broadcast/scene/C02",
+      "id": "C02",
+      "file": "stories/the-last-broadcast/images/C02.webp",
+      "sha256": "5baaf16f318140f0763f1ce0efe833f0227b370cedd83a8d873334249f6ad38a",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:17:52.198194+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-weighbridge",
+      "locationResult": "pass",
+      "sourceFinding": "C02-1",
+      "observations": [
+        "The Doctor’s hat, head and shoulder overlap the near stone face at lower left, clearly placing him beside the viewpoint and below the coping. His visible scarf portion follows the correct sequence. The former lone hat is gone. The scout retains a closed rectangular hatch, three folded steps, equatorial seam and copper lead from the right-side socket to its ground plate."
+      ],
+      "sourceFile": "stories/the-last-broadcast/art-src/C02.png",
+      "sourceSha256": "d87675dcb6937cbe52a2015547c5870a233926030e17d33caefdf6031f96d2c5",
+      "producerRecord": "stories/the-last-broadcast/art-src/continuity-doctor-claude-final-repairs.json"
+    },
+    {
+      "key": "the-last-broadcast/scene/F08",
+      "id": "F08",
+      "file": "stories/the-last-broadcast/images/F08.webp",
+      "sha256": "dcf75d54316924708491e9ce364a3cd0a9ab6a57a2eff2a0beb8e21436cd0918",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:17:52.198194+00:00",
+      "result": "pass",
+      "locationGroup": "exchange-interior",
+      "locationResult": "pass",
+      "sourceFinding": "F08-1",
+      "observations": [
+        "The eight rows now carry neutral house numbers rather than household supplies or chores. The contact and arrival ticks, partially filled school form, pencil grip and green local lamp retain the intended moment. The arched window, rack aisle, green door and separate wooden switchboard match the exchange board."
+      ],
+      "sourceFile": "stories/the-last-broadcast/art-src/F08.png",
+      "sourceSha256": "d71bd3f2ff2167974ff8cf9e961b18b942efa797b58a82aa19dc9f21922a3078",
+      "producerRecord": "stories/the-last-broadcast/art-src/continuity-doctor-claude-final-repairs.json"
+    },
+    {
+      "key": "the-last-broadcast/scene/E11",
+      "id": "E11",
+      "file": "stories/the-last-broadcast/images/E11.webp",
+      "sha256": "7f24832cb9a44527c63a3afbbd890a762608e26832b11818991054edbdd04728",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:17:52.198194+00:00",
+      "result": "pass",
+      "locationGroup": "relay-service-threshold",
+      "locationResult": "pass",
+      "sourceFinding": "E11 location",
+      "observations": [
+        "The case has its closed lid, three windows, upper-right copper seal and purple strap. Krail’s maroon disc is on his anatomical left. The frontal red-brick doorway frames a wet apron and moor, with his boots at the threshold. The shot omits the door leaf, railing and any visible break beyond the immediate apron, so the upper south landing can account for the exposed flat plane. The ending names a service doorway without assigning a cardinal side or showing a stair crossing. A04 and G16 establish the south flight from outside, with no fixed contradiction shown here."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H11",
+      "id": "H11",
+      "file": "stories/the-last-broadcast/images/H11.webp",
+      "sha256": "572823e3cb1a577f5035b875ef6cc7ae23c51c708969314f4d86cba8b86baf45",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:17:52.198194+00:00",
+      "result": "pass",
+      "locationGroup": "relay-north-corridor",
+      "locationResult": "pass",
+      "sourceFinding": "H11-1",
+      "observations": [
+        "Through the distant doorway, the Doctor’s one visible scarf strand now has two complete ochre, rust, cream, moss and plum repeats terminating in its plum fringe. The close crop confirms the order. Arthur handles the padlock at the guarded wall isolation lever, with the grey-block cable room kept distinct from the red-brick windowless corridor and the separate control-room doorway."
+      ],
+      "sourceFile": "stories/the-last-broadcast/art-src/H11.png",
+      "sourceSha256": "728658be0afebaa481c1d9a34d39815020ad4fe5b31db070a8cce07d27623a46",
+      "producerRecord": "stories/the-last-broadcast/art-src/continuity-doctor-claude-final-repairs.json"
+    },
+    {
+      "key": "the-last-broadcast/scene/H09",
+      "id": "H09",
+      "file": "stories/the-last-broadcast/images/H09.webp",
+      "sha256": "091bf45d3c72c89162f0970a2fd03022e7e5a5cc59894d0737ee5d998b58b54b",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:17:52.198194+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control-room",
+      "locationResult": "pass",
+      "sourceFinding": "H09-1",
+      "observations": [
+        "Arthur now stands on both boots with one hand resting on the desk beside the controls and the other hanging naturally. The six black toggles, two square meters, no-dial cream telephone, empty twin TEST socket and dark pilot are intact. The brick return and rainy corner glazing still place the desk in the same control room."
+      ],
+      "sourceFile": "stories/the-last-broadcast/art-src/H09.png",
+      "sourceSha256": "3f7f8e91e7893ebfd50021f0b08f958bdd8c6de0df2f6c854d0fccb92c41d26c",
+      "producerRecord": "stories/the-last-broadcast/art-src/continuity-doctor-claude-final-repairs.json"
+    },
+    {
+      "key": "the-last-broadcast/scene/H20",
+      "id": "H20",
+      "file": "stories/the-last-broadcast/images/H20.webp",
+      "sha256": "53dbaadd529725a9bd04e5444708d2fca9f1246dcda5aa677b0ea34b59d92b6b",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:17:52.198194+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control-room",
+      "locationResult": "pass",
+      "sourceFinding": "H20-1",
+      "observations": [
+        "Both scarf tails extend below the coat pockets and each has two complete ochre, rust, cream, moss and plum repeats with a distinct plum fringe. Miriam’s two hands rest on separate edges of the closing folder. The Doctor remains beside the green door to the straight red-brick service corridor, with the rain-streaked glazing and desk lamp in place."
+      ],
+      "sourceFile": "stories/the-last-broadcast/art-src/H20.png",
+      "sourceSha256": "6309655bfba316d364f06dbfd16619a21e4ae22e7fdf74adf430626ada2556e6",
+      "producerRecord": "stories/the-last-broadcast/art-src/continuity-doctor-claude-final-repairs.json"
+    }
+  ],
+  "totals": {
+    "main": {
+      "pass": 7
+    },
+    "location": {
+      "pass": 7
+    }
+  }
+}

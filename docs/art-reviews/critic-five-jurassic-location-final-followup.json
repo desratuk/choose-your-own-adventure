@@ -1,0 +1,358 @@
+{
+  "reviewer": "critic-five",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "isla-nublar-after-hours",
+  "scope": "Six follow-up exports for the station and launch repairs plus the unchanged R05 export revalidated against the now-mandatory trolley board.",
+  "method": "Inspected all final WebPs at native resolution, with close crops for tread count and boarding contacts. Verified exact scene and source hashes against the producer manifest, and matched actual current mandatory board hashes to coverage. Compared story beats and physical anchor views separately. F02, R04 and R05 were rechecked at native resolution against the current maintenance-trolley board. Their current mandatory references were resolved from the story cast and manifest with the repository reference resolver.",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "locationGroups": [
+    {
+      "id": "station-exterior",
+      "invariant": "The south landing guards end before the two stringers and five treads. North has the distinct four-rung ladder. The west catwalk runs straight from the door to the bank, with both rails meeting the jambs.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/D17.webp",
+          "sha256": "d8bfa4711775e9b0f37f7de1de6cc3a2b27c90be8ebc7c353126149fe3c8c57f"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R04.webp",
+          "sha256": "0124568a58aff53b7be669664ddac7a3c795542993d9959e6215dd5cfa8ba117"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R10.webp",
+          "sha256": "006c119a56eeaf90cebe9afdf034a58b6ea044e2896f33508cf7f7f4c23dcfcd"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/E05.webp",
+          "sha256": "91af7d3e087b2d59522a1dccc9146124e3c94f5f544f76d0305d1c3bbc72e030"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R05.webp",
+          "sha256": "095cafdb6f4d1261a736a4dc0fbbaa7c6a3ddfa7c39964fdde95113d4d59c195"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ]
+    },
+    {
+      "id": "west-catwalk",
+      "invariant": "The one-metre west deck spans from the cream door to the bank with a single-axis X-braced gate. The early trolley stands empty, with the gauge obstructing its wheel. The red brake is on the pusher’s left rear hub.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/R05.webp",
+          "sha256": "095cafdb6f4d1261a736a4dc0fbbaa7c6a3ddfa7c39964fdde95113d4d59c195"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R11.webp",
+          "sha256": "900a701547f3bc79165e5b3aef185db9baa9ff53b33d0508a3087ac939c651da"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F03.webp",
+          "sha256": "ecd19ffb7900bed8be287335e04a8c8a7236fd9f7a0d39cc986d1efa3df48d30"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F04.webp",
+          "sha256": "c84ab0f1fd7e45e2396821dc42ccb9e7c8caab2c483ff812f7f9a3fe229a6bec"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-launch",
+      "invariant": "The working launch has continuous green rubrail along both sides, a single cream aft wheelhouse door, side glazing and an amber bow beacon. At boarding the injured right boot stays non-weight-bearing.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G11.webp",
+          "sha256": "6a4244d80d8dcd25063defd58513dec32c71eb5e7d24970f82ead5c1d2e6655e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z08.webp",
+          "sha256": "59225e537b9c774201e5dffd6c7bfa0913e6d63c2b9a46abe8112bd1fe91e63c"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z10.webp",
+          "sha256": "7d876c18a4537dc21da2988a6730c35a6702caaa6428e582b80e37c2ffabd894"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/C18",
+      "id": "C18",
+      "file": "stories/isla-nublar-after-hours/images/C18.webp",
+      "sha256": "96e72a3126565339d7e4bb3ae3b742ee1c3e8996d4672b041343a6cc20e38336",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/C18.png",
+      "sourceSha256": "f956e832641e7ed7b1c9be4eb3d097df19537591cd68454997092ca61bff1f86",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:25:13.462339+00:00",
+      "result": "pass",
+      "locationGroup": "station-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "The south landing guards terminate before the diagonal stringers. Only the upper treads are fully exposed because foreground ferns overlap the flight's lower end. The west rails remain aligned to the west door, and the closed X-gate reaches the gravel bank. The player is seen from behind in the correct olive hood."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D18",
+      "id": "D18",
+      "file": "stories/isla-nublar-after-hours/images/D18.webp",
+      "sha256": "7878bfc683e8402440b92235734dbc431a596c1a29e764d9f3810df604942f18",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/D18.png",
+      "sourceSha256": "390defe28e65a83f1666e42a4e95d4d61471e013b8d7e4bd6cac83d97144b39f",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:25:13.462339+00:00",
+      "result": "pass",
+      "locationGroup": "station-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "The south guards terminate at the independent landing. The visible upper tread rhythm continues down two diagonal stringers, whose lower ends are now masked by foreground ferns, so this angle does not expose an incompatible complete count. R04 and the station board establish the full five treads. The west gate still reaches the higher bank, the closed relay cabinet remains on its two feet, and the hooded player is seen from behind."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E12",
+      "id": "E12",
+      "file": "stories/isla-nublar-after-hours/images/E12.webp",
+      "sha256": "6da32406197a2d055d0b3cbae125635105042440edbdd8ad966ec36eebcb7a5f",
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E12.png",
+      "sourceSha256": "2106c87ac338b3955d4c4a0d718a46799ab4aaadb8a04beda2dcc2d65b3239b2",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:25:13.462339+00:00",
+      "result": "pass",
+      "locationGroup": "station-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "Both distant south landing guards end before the diagonal stringers. Foreground vegetation covers the base of the flight. The open south leaf is separate from the closed west gate, with the west deck meeting the higher bank. Tomas's wrapped right foot stays on the folded coat while Lin sits beside him."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F02",
+      "id": "F02",
+      "file": "stories/isla-nublar-after-hours/images/F02.webp",
+      "sha256": "4417e066e92216754cecfea4f4307f541e6de89ff378640b7ba05fea6f5da5f2",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F02.png",
+      "sourceSha256": "a5d850e33ecb655b73dd597864134c4324e85347e83a3e11935a807734e2bdf1",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:28:15.888173+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "The low trolley is now visible behind the same fallen gauge. Its U-handle, cream slots, dark-green deck and front-view brake orientation match the trolley board and R11. The straight guards meet opposite west jambs, the diagonal supports remain visible and both gate hinges share the bank post.",
+        "The bare green trolley deck shows both cream locating slots, grey rear U-handle, red lever on the pusher’s left and three broad wheels from this front quarter. The guard and chassis partly occlude the remaining wheel. The gauge approaches the nearest front wheel while the closed gate and braces stay aligned."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G10",
+      "id": "G10",
+      "file": "stories/isla-nublar-after-hours/images/G10.webp",
+      "sha256": "00a7ceb3ef0f3f78113f72c7c59db9a3ef669f3b8b337dc99d938577b9db3f64",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/G10.png",
+      "sourceSha256": "f918631609f687a643792a737f8c446c64311c734cdb1027353b92993158b836",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:25:13.462339+00:00",
+      "result": "pass",
+      "locationGroup": "maintenance-launch",
+      "locationResult": "pass",
+      "observations": [
+        "The full-height metal side and continuous green rubrail now carry through to G11 and the board, with the single aft door and bow beacon retained. Mara is on the pier and Lin braces on deck. Tomas’s wrapped right boot is suspended in front of the near rail, with his left lower leg naturally occluded behind it. The narrow water gap and mooring line remain distinct."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R04",
+      "id": "R04",
+      "file": "stories/isla-nublar-after-hours/images/R04.webp",
+      "sha256": "0124568a58aff53b7be669664ddac7a3c795542993d9959e6215dd5cfa8ba117",
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/R04.png",
+      "sourceSha256": "a00dace49c8fb76abedc60d99335ec57c9a4a06f4d7766cc0a35661da3f01d5a",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:28:15.888173+00:00",
+      "result": "pass",
+      "locationGroup": "station-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "The empty dark-green trolley and grey U-handle now appear behind the fallen gauge on the west deck. Both long rails still run from the west door to the bank, where the closed gate’s two hinges share one post. The separate south landing and all five treads remain visible over the lower washout, with the shoring blocks stacked beneath the station.",
+        "At this distance the grey U-handle, red lever and exposed tire faces distinguish the empty trolley from the fallen gauge. The front-quarter lever orientation agrees with F02. The guard partly masks the flatbed and linkage."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R05",
+      "id": "R05",
+      "file": "stories/isla-nublar-after-hours/images/R05.webp",
+      "sha256": "095cafdb6f4d1261a736a4dc0fbbaa7c6a3ddfa7c39964fdde95113d4d59c195",
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T20:28:15.888173+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "The northwest view separates the four-rung ladder below the cream north hatch from the west deck, whose rails return to the west doorway and end at the shut bank gate. Behind the fallen gauge, the unseated green trolley shows both cream slots, a grey rear U-handle and the red lever on the pusher’s left in front-quarter view. The chassis and gauge partly occlude the wheel set."
+      ]
+    }
+  ],
+  "totals": {
+    "main": {
+      "pass": 7
+    },
+    "location": {
+      "pass": 7
+    }
+  }
+}

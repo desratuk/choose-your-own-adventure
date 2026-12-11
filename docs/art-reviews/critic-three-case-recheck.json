@@ -1,0 +1,34 @@
+{
+  "reviewer": "critic-three",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "at": "2026-11-07T02:09:07.057410+00:00",
+  "assets": [
+    {
+      "key": "the-last-broadcast/reference/surveycase",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp",
+      "sha256": "756f070097ccbed1975b7c937c97a14997e15c6b564b417578391e614ee4b563",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/references/surveycase.png",
+      "sourceSha256": "5c7b92fd16503c6a1e4073b58b4516966fe327f4a5e2f90226fb7dc8f9bd0adf",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Open case upper-right view: round lid aperture centred approximately (1388,202), fixed body seal centred (1345,272), on 1536x1024 board",
+          "detail": "Moving the round aperture toward the hinge corrects its depth, but it remains too far toward the right side. The aperture centre is roughly 93% across the lid\u2019s hinge-parallel width; the fixed seal is roughly 82% across the body. Folding about the hinge preserves that lateral fraction, so the round hole still misses the seal centre by about one aperture diameter. The three square apertures are broadly central and do not duplicate the body controls.",
+          "fix": "Shift the round aperture left about 35\u201345 pixels in the open-lid view, then align its hinge-relative depth with the seal. Verify the closed lid exposes the one existing body seal, with no duplicated controls.",
+          "evidence": "The right rim lies around x1412 near the aperture, leaving ~24px from hole centre to rim. At the body seal the right edge lies around x1405, leaving ~60px; the body is not narrower enough to explain this difference."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Only the final native-resolution WebP was visually inspected. Source and final SHA256 reread; final matches requested 756f0700\u20264b563.",
+    "The earlier free-edge depth error is corrected. This remaining failure is lateral hinge alignment, not a repeated claim that the hole is still at the free edge.",
+    "Prior independent reports preserved."
+  ]
+}

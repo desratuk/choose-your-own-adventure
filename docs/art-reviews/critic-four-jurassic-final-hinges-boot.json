@@ -1,0 +1,129 @@
+{
+  "reviewer": "critic-four",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "scope": "Full scene and reference review, with separate set-level location adjudication where assigned.",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/F02",
+      "id": "F02",
+      "file": "stories/isla-nublar-after-hours/images/F02.webp",
+      "sha256": "61226a7245ec51c6725c91feb19934fceb98863437abb0b9da62a972c2d658b4",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F02.png",
+      "sourceSha256": "681e6efa68f52db5f75aae0fcdb8d52de8f0ac95c95587e4e3a643622994b3fe",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/F04.webp",
+          "sha256": "9004fddc798e0d9bfdfceaa550155e3282994d3020174ef0326dc1c64c38032d"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-resumed-final-corrections.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:19:44.129617+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "F01"
+      ],
+      "anchors": [
+        "F04"
+      ],
+      "observations": [
+        "The closed X-braced bank gate has two metal hinges aligned on one jamb, with the opposite jamb clear of hinges. The cream west door is visibly ajar, with its separate hinge line on the right edge of the exposed doorway as in F04. The round louver, rectangular west window, obstructing gauge ring and diagonal support braces remain visible. The complete platform axis is covered by the separate location comparison."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F11",
+      "id": "F11",
+      "file": "stories/isla-nublar-after-hours/images/F11.webp",
+      "sha256": "239eb01a5ec1c4e15f5b05e2f9fe814ccbf519a7aff0b5021ae20b4750c9d770",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F11.png",
+      "sourceSha256": "905a0adcc2f095a51c3f32b45feca588099c36de43b525368dcb73b8be755c69",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/F10.webp",
+          "sha256": "88e2e842a104db990a28b23b04886db0be4461321a37f5461ef99a1fa5cbd12a"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/root-resumed-final-corrections.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:19:44.236249+00:00",
+      "result": "fail",
+      "arrivalEvidence": [
+        "F10"
+      ],
+      "anchors": [
+        "F10"
+      ],
+      "observations": [
+        "Lin's grounded foot now reads clearly behind the brake assembly. The new brake link reaches its wheel hub and remains visually separate from her boot. Tomas's forward leg is anatomical right, with cream wrap, two unthreaded eyelet rows and loose lace ends. The folded blanket supports his calf while his normally laced left boot rests on the deck. The low seat, paired cream slots and fixed bank bench remain clear."
+      ],
+      "findings": [
+        {
+          "region": "Lin's visible black boot immediately behind the wheel and brake link, x931\u20131027, y595\u2013707 in the final",
+          "observation": "The new boot has several rows of silver eyelets with plainly visible criss-cross laces, as well as a lace-up tongue and toe seams.",
+          "expected": "Lin wears smooth, pull-on black rubber boots with no lacing, as shown in each relevant view of her board and in F10 immediately before the stop.",
+          "correction": "Replace the lace-up front, eyelets and tongue with the smooth rubber shaft and instep from Lin's board. Keep the boot toe grounded on gravel behind the distinct brake arm."
+        }
+      ]
+    }
+  ],
+  "locationGroups": {
+    "West weather-station platform and bank path": {
+      "scenes": [
+        "F02",
+        "F11"
+      ],
+      "anchors": [
+        "F04",
+        "F10"
+      ]
+    }
+  },
+  "outstandingIds": [],
+  "totals": {
+    "pass": 1,
+    "fail": 1,
+    "uncertain": 0,
+    "unreviewed": 0
+  }
+}

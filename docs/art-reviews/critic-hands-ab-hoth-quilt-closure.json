@@ -1,0 +1,107 @@
+{
+  "reviewer": "critic-hands-ab",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "echoes-of-hoth",
+  "scope": "Independent closure of the remaining glove stitching findings at D05 and D13.",
+  "method": "Compared each replacement at native export resolution and at full source scale against the prior reviewed export, player board and previously inspected same-place anchors. Reproduced both WebPs byte for byte.",
+  "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-gh-production.json",
+  "supersedesFindingsFrom": "docs/art-reviews/critic-hands-ab-hoth-cross-review.json",
+  "hashesVerifiedAt": "2026-11-09T03:28:19.696260+00:00",
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/D05",
+      "id": "D05",
+      "file": "stories/echoes-of-hoth/images/D05.webp",
+      "sha256": "14080fa06e72eb587b67a5df0477c6737996148d0ad8e518fa1664950406d43c",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D05.png",
+      "sourceSha256": "a7ae7287d1c8c5d433b7f79d71f249c78878b7329f76d1c649a02725426641d3",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D06.webp",
+          "sha256": "47d32394cd40bca25b7417e77d219dab1bf248fed3b1a8eb16cfd01233fa6ab6"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D07.webp",
+          "sha256": "066710d6e15d74330ba23ebbacf06c6684ea2076169310af2e0f2fc05cd7b98a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D08.webp",
+          "sha256": "537bf69c5b657b752ad569d9dea6397039525041bc6c3b05d4f3dc8ce430985a"
+        }
+      ],
+      "priorSha256": "fa235b5d0dea16441114f865dabeab04abbad0ab29396f36cd582b9cb36bf302",
+      "priorFile": "stories/echoes-of-hoth/art-src/corrections/before-hands-D05-left-quilt-after-anatomy/D05.webp",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:28:19.696260+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-inspection-tower",
+      "observations": [
+        "Two intersecting stitch directions now follow the full exposed left dorsal panel, matching the right glove under the same amber light. Four left fingertips and one thumb still brace the plate. The opposite grip and locked gate, safety ladder and loading-bridge placement match the previous scene and tower anchors."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D13",
+      "id": "D13",
+      "file": "stories/echoes-of-hoth/images/D13.webp",
+      "sha256": "401887271fbab8e0028322abf9485b10fd7eac36f80b87e797ec73e9ed61858e",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D13.png",
+      "sourceSha256": "f1d36a8207615192c84315cc9b043b0910e7466ebba661d817cbee1d55a91482",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D12.webp",
+          "sha256": "6c415ba460674a433f78ef8ffe8b85499f938a09d8c798cf4fe3ddfc047616e6"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D14.webp",
+          "sha256": "b518f67c35455e5e9a4dbd5544ae5d0c13df54a9d72e4b9183bc6f77e68e8193"
+        }
+      ],
+      "priorSha256": "b8bb53aab7630510dcd337f80d638cebbb7afba4af15e45480f081342af00517",
+      "priorFile": "stories/echoes-of-hoth/art-src/corrections/before-hands-D13-left-quilt-after-anatomy/D13.webp",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:28:19.696260+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-loading-platform",
+      "observations": [
+        "Intersecting diagonal stitch lines now follow the broad dorsal panel of the lid-holding left glove and stop at the separate thumb-side seam. The original lid pinch and right glove with a single opposing thumb still hold the same gray carton. Its divided fasteners, worktop and amber lamp retain their positions."
+      ]
+    }
+  ]
+}

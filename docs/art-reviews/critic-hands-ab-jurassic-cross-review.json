@@ -1,0 +1,330 @@
+{
+  "reviewer": "critic-hands-ab",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "isla-nublar-after-hours",
+  "scope": "Independent main-scene and location review of seven user-requested anatomy and depth repairs.",
+  "method": "Compared exact game WebPs with source PNG crops, approved boards and the listed neighboring scenes. Reproduced all current game WebPs byte for byte from the current sources.",
+  "producerRecord": "stories/isla-nublar-after-hours/art-src/jurassic-anatomy-followup-production.json",
+  "hashesVerifiedAt": "2026-11-09T02:53:08.136117+00:00",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/C11",
+      "id": "C11",
+      "file": "stories/isla-nublar-after-hours/images/C11.webp",
+      "sha256": "b06c9788c712235d5c24f14487bb36439c7541df6ecd0b3e17868fe336067a51",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/C11.png",
+      "sourceSha256": "f92b52282e2468e4992921c3d2cd940afffa5a0129c5090a0ace32eb6945b8cc",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/C10.webp",
+          "sha256": "e430d1fb05cfd305dfaa028e20acdf5e9960185aa9b8c38f0ea0682467fb4112"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C12.webp",
+          "sha256": "2993cb6ae206c5aba0b27fe993c0b27822a201ca0d811195539c6493ed530878"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:53:08.136117+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "inspection-yard",
+      "observations": [
+        "The foreground square grid remains continuous over the twin crests, eyes, open jaws, radial frill, legs and tail. The gate's center brace occludes the animal's torso without a depth reversal. Left hinges and a right sliding bolt match the neighboring closed gate."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E01",
+      "id": "E01",
+      "file": "stories/isla-nublar-after-hours/images/E01.webp",
+      "sha256": "eba0465b841b68f7b97d9e82dacb2ef70b8bba88fb2e65023c317bc2f57aac02",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E01.png",
+      "sourceSha256": "0a93d9288652813b41059bff8443b4bbb4b2648051adc00f765c831fe7050ae9",
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/R08.webp",
+          "sha256": "443062b21168057db6517b6a23340f732a0a15316ed0c2c5acabd7379392c93c"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R12.webp",
+          "sha256": "45dbb2261354c5bdfc6db00049e248cd7d1c64cb1eb07c8521a468c64a99f2fd"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:53:08.136117+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "station-upper-room",
+      "observations": [
+        "Tomas's near right thigh leads into a bent knee, continuous tapered shin and wrapped ankle at the open right boot. The heel is on the coat at the stool, the loose lace ends hang apart, and the laced left boot rests on the floor. Lin indicates the stair sketch beside the station desk and rainy six-pane window."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E12",
+      "id": "E12",
+      "file": "stories/isla-nublar-after-hours/images/E12.webp",
+      "sha256": "14de9072019d42c3423cc260b9ba1b904d33845562de521dd3cc257c4715993b",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E12.png",
+      "sourceSha256": "67e54894b675d354edb9a715f08ab81f19dc62c6b06f61db0266c888203c4b98",
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/E11.webp",
+          "sha256": "adce2a82fdd8fc738246288d055b2a914bd7d5536349b35689cce0048b8e9e82"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:53:08.136117+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "bank-and-sheltered-benches",
+      "observations": [
+        "Tomas's wrapped right ankle leads from a continuous shin into the loosened boot with empty top eyelets and loose laces. Its sole presses the folded blue coat on the timber rail, and the laced left boot is planted. Lin's right fingers wrap around the bottle neck with the wrist aligned to her sleeve. The west catwalk and the separate south stair remain visible behind the bench."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F01",
+      "id": "F01",
+      "file": "stories/isla-nublar-after-hours/images/F01.webp",
+      "sha256": "d62f20d3d03b3f8c8886475ece2967b6ffa00898b1c07b302ae51a43fa277d0f",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F01.png",
+      "sourceSha256": "4bef6d1de81ae9e9e48ecdbf8a84591b08e50d7b184a936ca5ecf558614759c6",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/R14.webp",
+          "sha256": "afed06381539a71519a053c01046507b03ae50efaa1835615bf57d02cc35e12a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R12.webp",
+          "sha256": "45dbb2261354c5bdfc6db00049e248cd7d1c64cb1eb07c8521a468c64a99f2fd"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:53:08.136117+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "station-upper-room",
+      "observations": [
+        "The wrapped right leg runs from the seated hip through the near knee and full shin into the open boot, whose heel sits on the folded coat. The left leg stays floor-loaded. Lin reaches to the wall card beside the closed cream door; the four-pane window and timber frame identify the upper room."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G09",
+      "id": "G09",
+      "file": "stories/isla-nublar-after-hours/images/G09.webp",
+      "sha256": "b289a6b4afa5d582283e3ad6ff50db6590fb0175c31d6be65a35e51496acc3ce",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/G09.png",
+      "sourceSha256": "5ea397a0e2b788bfd104c6c50e4f23fbd3f03365d06a7716b3bbcbc62915134e",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G08.webp",
+          "sha256": "7ab37496728841435a769098ab89292d316361a7606694323d652609c46ecdac"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:53:08.136117+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "inlet-pier-and-launch",
+      "observations": [
+        "The thumb meets the side push-to-talk control and its skin contour continues through the palm and wrist into the cream cuff. The orange casing occludes the wrapped fingers. Antenna, knob, front slots and lower loop match the radio board. Wet shelter timbers and the inlet remain readable from the changed view."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R08",
+      "id": "R08",
+      "file": "stories/isla-nublar-after-hours/images/R08.webp",
+      "sha256": "443062b21168057db6517b6a23340f732a0a15316ed0c2c5acabd7379392c93c",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/R08.png",
+      "sourceSha256": "c06f5ab5910f1bd2a0226e2af2aa5fa9a32d948aa95164c3dab72db5d17fe7fc",
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/R12.webp",
+          "sha256": "45dbb2261354c5bdfc6db00049e248cd7d1c64cb1eb07c8521a468c64a99f2fd"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R14.webp",
+          "sha256": "afed06381539a71519a053c01046507b03ae50efaa1835615bf57d02cc35e12a"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:53:08.136117+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "station-upper-room",
+      "observations": [
+        "The near thigh, knee and right shin are distinct and lead into the cream ankle wrap. Two unfastened lace ends hang away from the boot, whose heel visibly bears on the folded coat. The laced left boot bears on the floor. Lin, the six-pane window and phone desk match the neighboring station views."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R12",
+      "id": "R12",
+      "file": "stories/isla-nublar-after-hours/images/R12.webp",
+      "sha256": "45dbb2261354c5bdfc6db00049e248cd7d1c64cb1eb07c8521a468c64a99f2fd",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/R12.png",
+      "sourceSha256": "c5066dd39865bf60637aac2465044eb8295601b2b5c8a0a7902edae944443bd5",
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/R08.webp",
+          "sha256": "443062b21168057db6517b6a23340f732a0a15316ed0c2c5acabd7379392c93c"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R14.webp",
+          "sha256": "afed06381539a71519a053c01046507b03ae50efaa1835615bf57d02cc35e12a"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:53:08.136117+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "station-upper-room",
+      "observations": [
+        "The supported right foot follows a neutral line from the long right shin, with the ankle wrap and open upper eyelets visible. Two lace ends descend below the footstool and the heel compresses the coat. The planted left boot, brick-red medical bag with cream cross and shoulder strap, and six-pane room view match the established boards and related scenes."
+      ]
+    }
+  ]
+}

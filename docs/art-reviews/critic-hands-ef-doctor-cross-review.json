@@ -1,0 +1,548 @@
+{
+  "reviewer": "critic-hands-ef",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "the-last-broadcast",
+  "scope": "Independent main and location review of the twelve frozen Doctor Who user anatomy repairs.",
+  "method": "Inspected exact game WebPs at native 1200×800. Compared anatomy, prop state and setting with story cues, current reference boards and listed location anchors. Derived each reference list through the runtime art reference planner, verified current reference hashes against the plan and frozen producer records, and reproduced each reviewed export from its exact source PNG.",
+  "hashesVerifiedAt": "2026-11-09T02:58:14.836Z",
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/A03",
+      "id": "A03",
+      "file": "stories/the-last-broadcast/images/A03.webp",
+      "sha256": "7764d6254ffc1ab50a107ed4f312a111fbdd6de63dd3e1e9ec5d1533e819f932",
+      "sourceFile": "stories/the-last-broadcast/art-src/A03.png",
+      "sourceSha256": "2f29005a2b5de15344a518b167cc436a4113b153196f7d688f2dbbbfdba6701a",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A02.webp",
+          "sha256": "84b21d6498e75f978a06642e2d59c51494a5e9fa124aa5c70d1664cb3de6c5b4"
+        }
+      ],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "village-green",
+      "observations": [
+        "The lower right hand has an upper thumb and four fingers on the sill. A separate left wrist leads to four raised fingers and one thumb on the window trim. The Doctor's hat, chestnut coat and scarf match the board, and striped awning, rain-lit village green and distant shop radio preserve the listening beat."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B06",
+      "id": "B06",
+      "file": "stories/the-last-broadcast/images/B06.webp",
+      "sha256": "146bc641099a6efbd9e9c81a818c3dd769ea9ce5bafcd13e345d26d3bd2057fa",
+      "sourceFile": "stories/the-last-broadcast/art-src/B06.png",
+      "sourceSha256": "a5d8189d305f8e1abd2fc4db70460b1909ac5db4897855aee789b534c4a15984",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B01.webp",
+          "sha256": "42c9b8c4d8a51df2595309b039e35f7c37df7c2d3998c478170b23989684e510"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B05.webp",
+          "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d"
+        }
+      ],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "telephone-exchange",
+      "observations": [
+        "Miriam's near right hand holds the bottom of the folded directory while her separate left arm extends to the lamps, with a clear pointing index. Brass glasses, teal cardigan, green rear door, rack aisle and timber switchboard agree with the references."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B07",
+      "id": "B07",
+      "file": "stories/the-last-broadcast/images/B07.webp",
+      "sha256": "9b580660fe446e27b94c9759595acb424e82996d299d6fe93fdb4fe378a4f847",
+      "sourceFile": "stories/the-last-broadcast/art-src/B07.png",
+      "sourceSha256": "ee733991115f08116545e7e5d065cf06db9e30cec2581974f1a15586fba2ef84",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveyprinter.webp",
+          "sha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B01.webp",
+          "sha256": "42c9b8c4d8a51df2595309b039e35f7c37df7c2d3998c478170b23989684e510"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B11.webp",
+          "sha256": "cc158bc526476350eddd513bcb248a303ea1900da52c507961e2a1e9e0b34cb3"
+        }
+      ],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "telephone-exchange",
+      "observations": [
+        "The Doctor's left wrist reaches the green upright beside the printer with four raised finger profiles and one opposed thumb. His right hand is pocketed. The separate clear bolted guard stays intact over the small rack-mounted printer, with two lit indicators and the right authorisation lamp dark."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B08",
+      "id": "B08",
+      "file": "stories/the-last-broadcast/images/B08.webp",
+      "sha256": "b73a41e00362a91173bb6debb05b86b6fed449e38057fafed614a6ddecba5e56",
+      "sourceFile": "stories/the-last-broadcast/art-src/B08.png",
+      "sourceSha256": "91979b582e13dbf95ed8b7180d1d038766f9c39b17fd3648c2f2969f6bb60bc3",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B01.webp",
+          "sha256": "42c9b8c4d8a51df2595309b039e35f7c37df7c2d3998c478170b23989684e510"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B05.webp",
+          "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d"
+        }
+      ],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "telephone-exchange",
+      "observations": [
+        "Miriam's near elbow and teal cuff trace to the single hand wrapped around the black microphone stem. The Doctor holds the checklist with two independent wrists. Wood switchboard, hanging lamp, arched windows and isolated green line lamp retain the exchange setting."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B09",
+      "id": "B09",
+      "file": "stories/the-last-broadcast/images/B09.webp",
+      "sha256": "aa052ef0af4cc3ace9d45fc5d6412cac4687a34d69c9d5b77a0c6b14faa2ebc2",
+      "sourceFile": "stories/the-last-broadcast/art-src/B09.png",
+      "sourceSha256": "7558eb5043a13a08f77cab29f7ff7b88c5ab160145d8c6a29cc7e236393c5d0f",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B01.webp",
+          "sha256": "42c9b8c4d8a51df2595309b039e35f7c37df7c2d3998c478170b23989684e510"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B05.webp",
+          "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d"
+        }
+      ],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "telephone-exchange",
+      "observations": [
+        "Thumb and index on the single visible right hand pinch the webbing loop with a continuous wrist and curled spare fingers. The black plug hangs above its separate drawer compartment, with two parallel pins and yellow collar. Racks, windows and switchboard still identify the chapel exchange."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B12",
+      "id": "B12",
+      "file": "stories/the-last-broadcast/images/B12.webp",
+      "sha256": "d4cb7aa4a03f24c6b93d6461de25a411854d74170fae6c027b9c505b3e617382",
+      "sourceFile": "stories/the-last-broadcast/art-src/B12.png",
+      "sourceSha256": "79d73893acb4901007310dd810a58a56a53520f8fb76712396c6fc209e830121",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B01.webp",
+          "sha256": "42c9b8c4d8a51df2595309b039e35f7c37df7c2d3998c478170b23989684e510"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B11.webp",
+          "sha256": "cc158bc526476350eddd513bcb248a303ea1900da52c507961e2a1e9e0b34cb3"
+        }
+      ],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "telephone-exchange",
+      "observations": [
+        "Miriam's two sleeves end in separate hands with four fingers and opposed thumbs resting on the desk. The Doctor's near index points toward the rack without entering it, with his opposite hand pocketed. Clear glass retains the red breaker and uninterrupted copper bridge inside the green cabinet."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C08",
+      "id": "C08",
+      "file": "stories/the-last-broadcast/images/C08.webp",
+      "sha256": "2816c3826645ca2027494eebe92f29227456163fbb1d10892d47ee5e4617bdda",
+      "sourceFile": "stories/the-last-broadcast/art-src/C08.png",
+      "sourceSha256": "09dd1ebb6a0def60574d0eb9f859333540d6bb0f354871ad48bf621deb491e84",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C10.webp",
+          "sha256": "0012be49961a37d3ec65537eccd033cf49a56a59e0fdd5900a475f30fbf3d691"
+        }
+      ],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "quarry-weighbridge-parapet",
+      "observations": [
+        "The crouching Doctor turns his torso and head toward the scout. The raised hand grips the clipboard loop with curled fingers and opposed thumb, beyond the white beam which meets only the board. The low masonry parapet, cut face, sphere and copper lead descending from the hatch-side socket to the ground plate retain their placement."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C13",
+      "id": "C13",
+      "file": "stories/the-last-broadcast/images/C13.webp",
+      "sha256": "48a43df027d896b33d6951b4dc9db851dc3f19abb55c53a973010840d855bfac",
+      "sourceFile": "stories/the-last-broadcast/art-src/C13.png",
+      "sourceSha256": "3605aff7a88fdd022aabaeb932ce3002950373f4b721e671024ba3eb42fed7bf",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C04.webp",
+          "sha256": "e941706251fd07da692815b2d30a388e931c1f37ac2f5b67e30ce3d1ecf1d187"
+        }
+      ],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "quarry-office-rear-door",
+      "observations": [
+        "One continuous left shoulder, bent sleeve and cuff lead to the five-digit hand resting on the broad wooden door. The right hand holds the folded sheet. The plain green door, knob, red-brick rear wall and wet quarry agree with the rear office geometry."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F08",
+      "id": "F08",
+      "file": "stories/the-last-broadcast/images/F08.webp",
+      "sha256": "89bf3c46a4c9fe486c6d2e46dbaa3d7da458541600ce15cf54ced6f9af0bc43c",
+      "sourceFile": "stories/the-last-broadcast/art-src/F08.png",
+      "sourceSha256": "0128a52127f76833cbe43881acd028f6b68277dd5da1cb02b3580f1f808e1b8c",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B01.webp",
+          "sha256": "42c9b8c4d8a51df2595309b039e35f7c37df7c2d3998c478170b23989684e510"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B05.webp",
+          "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d"
+        }
+      ],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "telephone-exchange",
+      "observations": [
+        "Miriam holds the pencil between thumb and index over the arrival column, supported by the middle finger. Eight contact ticks and two arrivals are visible, with the school confirmation arrival field still blank. Amber desk lamp, green line lamp and the exchange's arched windows and green door remain."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F14",
+      "id": "F14",
+      "file": "stories/the-last-broadcast/images/F14.webp",
+      "sha256": "05b676c6b62ce4c072a2ba08baeae3cdd07726df42f6622448234037b80a9c56",
+      "sourceFile": "stories/the-last-broadcast/art-src/F14.png",
+      "sourceSha256": "deb57fcd4a2bbee8551b8867d99a59976bcccc3b4a7d148ef4042164d2cada6f",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/F13.webp",
+          "sha256": "5969282356f034654e6030b115ae01e88b98ffc97e9c7b15182bc9f8a154cb2b"
+        }
+      ],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "school-porch",
+      "observations": [
+        "Miriam stands separately from the wall and jamb with a continuous right sleeve extending to a real thumb-and-finger grip on the instruction sheet. Recipient remains outside the frame. Lit door and window, brick school wall, hanging lamp and wooden porch match F13."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G01",
+      "id": "G01",
+      "file": "stories/the-last-broadcast/images/G01.webp",
+      "sha256": "acb0ba94cba5f72850f7f3a256f21e61ae6c3804be636752a59465350a11d098",
+      "sourceFile": "stories/the-last-broadcast/art-src/G01.png",
+      "sourceSha256": "b209d49c024d9af5e0d40d63796b0134812520092eae7d24490490c64844ca7d",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/G02.webp",
+          "sha256": "befd97cdbd554dea71521499d542a8abd99bff2a7794f80ef8ce896682d565b2"
+        }
+      ],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "quarry-approach",
+      "observations": [
+        "The Doctor's leading knee and boot follow the downhill stride and the trailing heel lifts naturally. Arthur walks ahead with two flasks, one in each hand. Ash trees, rain, violet cut and pool establish the approach to the quarry from the lane."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H09",
+      "id": "H09",
+      "file": "stories/the-last-broadcast/images/H09.webp",
+      "sha256": "0f4ac0fcc65944ccc058525109e176fbe1427ba7bb1cf26099495a22b5d6bd0c",
+      "sourceFile": "stories/the-last-broadcast/art-src/H09.png",
+      "sourceSha256": "6ae21ee907c4ce30dbd5ee3385299cf8c416a28dea577f88c1389dc3d9868eab",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [],
+      "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:58:14.836Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "relay-control-room",
+      "observations": [
+        "Arthur's shoulders, elbows and cuffs lead to a right hand supported on the desk corner and a relaxed left hand at the thigh. The two meters, six toggles, left cream phone, empty twin-pin TEST socket and dark round pilot are clear. Opaque sill and east glazing match the control-room board."
+      ]
+    }
+  ]
+}

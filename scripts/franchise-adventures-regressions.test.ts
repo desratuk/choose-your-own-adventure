@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { choose, getPage, startState, visibleChoices } from '../src/engine/engine';
 import { stories } from '../stories';
 import type { Story } from '../src/engine/types';
 
@@ -30,4 +31,53 @@ for (const story of extended) {
 
 test('the three franchises use distinct art directions', () => {
   assert.equal(new Set(extended.map((story) => story.art.stylePrefix)).size, 3);
+});
+
+function play(story: Story, decisions: Record<string, number>) {
+  let page = getPage(story, story.start);
+  let state = startState(story, 'hard');
+  const visited = [page.id];
+  while (!page.ending) {
+    const choice = visibleChoices(page, state)[decisions[page.id] ?? 0];
+    assert.ok(choice, `Expected a choice on ${page.id}`);
+    state = choose(story, state, choice);
+    page = getPage(story, choice.to);
+    visited.push(page.id);
+  }
+  return { visited, ending: page.id, state };
+}
+
+test('Hoth preserves the full rescue and distinguishes taking the scheduled lift early', () => {
+  const evidence = { H03: 2, H08: 1 };
+  const full = play(extended[0], evidence);
+  assert.equal(full.ending, 'H20');
+  assert.equal(full.visited.length, 110);
+  assert.equal(full.state.reserve, 10);
+  const lift = play(extended[0], { ...evidence, F02: 1, F18: 1 });
+  assert.ok(lift.visited.includes('F12') && !lift.visited.includes('F03'));
+  assert.equal(lift.ending, 'H18');
+  assert.equal(lift.state.crew, false);
+});
+
+test('Isla allows one rehearsal at either location and honours its later stop signal', () => {
+  for (const route of [0, 1]) {
+    const choices = { R14: route, G04: 1, G05: 1, G09: 1 };
+    assert.equal(play(extended[1], choices).ending, 'Z09');
+    const early = play(extended[1], { ...choices, R12: 1 });
+    const late = play(extended[1], { ...choices, [route ? 'F12' : 'E12']: 1 });
+    assert.equal(late.ending, 'Z08');
+    assert.equal(late.state.margin, 15);
+    assert.equal(late.state.margin, early.state.margin);
+    assert.equal(late.ending, early.ending);
+  }
+});
+
+test('Broadcast shared duties preserve the hearing costs and let the operator stop on a hold', () => {
+  const duties = { H01: 1, H09: 1, J01: 1, J06: 1, J24: 1 };
+  const hearing = play(extended[2], duties);
+  assert.equal(hearing.ending, 'E16');
+  assert.equal(hearing.state.power, 20);
+  assert.equal(hearing.visited.length, 108);
+  assert.equal(play(extended[2], { ...duties, J22: 1 }).ending, 'E13');
+  assert.equal(play(extended[2], { ...duties, H17: 1 }).ending, 'E12');
 });

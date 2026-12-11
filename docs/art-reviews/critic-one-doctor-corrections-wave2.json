@@ -1,0 +1,1005 @@
+{
+  "reviewer": "critic-one",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "round": "Doctor corrections wave 2",
+  "method": "Individual final WebP inspection at native size, compared with current reference boards, the production-page prose and relevant current route source, and earlier findings. The report binds final, source, and reference hashes.",
+  "producerSnapshot": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/correction-burst-round2.json",
+  "hashesVerifiedAt": "2026-11-07T02:44:12.559681+00:00",
+  "counts": {
+    "pass": 11,
+    "fail": 11
+  },
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/A02",
+      "id": "A02",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A02.webp",
+      "sha256": "2747de662977bed5c993e7480a8863ffba7745698570c59aa2646895bfab361f",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/A02.png",
+      "sourceSha256": "a8d5e5f9144c06d923cb3ff498fbbbae9f35206dfd21821680624702407bd319",
+      "snapshotSha256": "2747de662977bed5c993e7480a8863ffba7745698570c59aa2646895bfab361f",
+      "snapshotSourceSha256": "a8d5e5f9144c06d923cb3ff498fbbbae9f35206dfd21821680624702407bd319",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d",
+          "snapshotSha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/tardis.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The Doctor holds the ordinary teaspoon, and the closed TARDIS shows two six-pane window and panel columns on both visible faces."
+    },
+    {
+      "key": "the-last-broadcast/scene/A04",
+      "id": "A04",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A04.webp",
+      "sha256": "649420952c3af0f7b808cc9d58f4832f843bd2606de87e804ea94f6f5eb29faa",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/A04.png",
+      "sourceSha256": "ee71cd176d57ef721383cd4c1cf17aa735890626485a2035ee4728e570bbbe6f",
+      "snapshotSha256": "649420952c3af0f7b808cc9d58f4832f843bd2606de87e804ea94f6f5eb29faa",
+      "snapshotSourceSha256": "ee71cd176d57ef721383cd4c1cf17aa735890626485a2035ee4728e570bbbe6f",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9",
+          "snapshotSha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A04.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Arthur’s free hand at x970–1018 y296–350",
+          "detail": "Arthur holds the door handle. The page’s opening beat has the lamp in one hand and the cream emergency receiver in the other.",
+          "fix": "Keep the lantern and open green door, and place the connected cream receiver in Arthur’s other hand."
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A06",
+      "id": "A06",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A06.webp",
+      "sha256": "5363961c786c2fcc0c73d15adec81d5dadbc7fbab3e6cf373848a1e551ae8c97",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/A06.png",
+      "sourceSha256": "1904a11f78e8104a76fe8d04acc5eb68480374c5aea076432ce9b247d23e88f2",
+      "snapshotSha256": "5363961c786c2fcc0c73d15adec81d5dadbc7fbab3e6cf373848a1e551ae8c97",
+      "snapshotSourceSha256": "1904a11f78e8104a76fe8d04acc5eb68480374c5aea076432ce9b247d23e88f2",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9",
+          "snapshotSha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5",
+          "snapshotSha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0",
+          "snapshotSha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Arthur matches his workwear board. The console has six toggles, two square single-pointer meters, one cream telephone, empty twin-pin socket and pilot lamp. Glazing opens onto the moor."
+    },
+    {
+      "key": "the-last-broadcast/scene/A07",
+      "id": "A07",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A07.webp",
+      "sha256": "64be9c2f8d9937e172555729c44fc25dd5aa7304f1b47dee0b17f0edb54fd013",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/A07.png",
+      "sourceSha256": "6ffebcffa25e2cca3a46ff125c1a77dc656b20e0e4ed7ce4ff184c627c811bbc",
+      "snapshotSha256": "64be9c2f8d9937e172555729c44fc25dd5aa7304f1b47dee0b17f0edb54fd013",
+      "snapshotSourceSha256": "6ffebcffa25e2cca3a46ff125c1a77dc656b20e0e4ed7ce4ff184c627c811bbc",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5",
+          "snapshotSha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0",
+          "snapshotSha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "One handset is held above an empty cradle. Six toggles and both single meter pointers are visible. The crop uses the glass control room and the scarf repeat is coherent."
+    },
+    {
+      "key": "the-last-broadcast/scene/A08",
+      "id": "A08",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A08.webp",
+      "sha256": "cd07971cd9d361ed4494fb1c0c03cd3b6fdbb79eea3ca5830ab211dd0257c53f",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/A08.png",
+      "sourceSha256": "92274853ed640731c447cf4d6d4674fb7e3e2f64cadcd8dec4c15a6c56c502e7",
+      "snapshotSha256": "cd07971cd9d361ed4494fb1c0c03cd3b6fdbb79eea3ca5830ab211dd0257c53f",
+      "snapshotSourceSha256": "92274853ed640731c447cf4d6d4674fb7e3e2f64cadcd8dec4c15a6c56c502e7",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9",
+          "snapshotSha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4",
+          "snapshotSha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0",
+          "snapshotSha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/recorder.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Blind and pull rail, x798–1200 y292–493",
+          "detail": "The Doctor grips a horizontal rail with a pull ring at y330 while the same blind fabric continues to y475. The grip is not at the movable edge. The cloth roller construction also conflicts with the slatted blind on the relay-interior board and in A11.",
+          "fix": "Render the established slatted blind with its bottom rail under the Doctor’s hands, leaving the narrow sight gap immediately below it."
+        }
+      ],
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A09.webp",
+          "sha256": "98b9e6163b3cdcb6bd08eac37d24e5b7e89a7b70fcd8014ba8198e1ff2f0ea9f"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A11.webp",
+          "sha256": "fc63ca79889400c9f992b60f2497c3c276b5c849ccaa642876d47d01ef2790e2"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A09",
+      "id": "A09",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A09.webp",
+      "sha256": "98b9e6163b3cdcb6bd08eac37d24e5b7e89a7b70fcd8014ba8198e1ff2f0ea9f",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/A09.png",
+      "sourceSha256": "7595735ce3d8d7c09beab40a4bdeda11df8a4cebc369a6bffdb6f79eaf048143",
+      "snapshotSha256": "98b9e6163b3cdcb6bd08eac37d24e5b7e89a7b70fcd8014ba8198e1ff2f0ea9f",
+      "snapshotSourceSha256": "7595735ce3d8d7c09beab40a4bdeda11df8a4cebc369a6bffdb6f79eaf048143",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9",
+          "snapshotSha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Krail’s full figure x295–604 y215–658 and door x883–1047 y193–620",
+          "detail": "The third arm is gone, but Krail’s crown is close to the top of the door at a similar ground depth. A08 puts his head barely at this same west cable-room door’s handle, which is around y400 here.",
+          "fix": "Reduce Krail’s standing height relative to the doorway while keeping the short, stocky proportions and exactly two arms."
+        },
+        {
+          "region": "Camera-side pauldron x444–489 y297–339",
+          "detail": "The figure is walking screen-right, exposing his anatomical right side to the viewer. The maroon disc is on that near right pauldron rather than his left shoulder.",
+          "fix": "Place the disc on the far anatomical left shoulder, allowing it to be hidden, or adjust the viewpoint to show the actual left side."
+        }
+      ],
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A08.webp",
+          "sha256": "cd07971cd9d361ed4494fb1c0c03cd3b6fdbb79eea3ca5830ab211dd0257c53f"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C10.webp",
+          "sha256": "82d005bf54e9cb02fc581264fed8d2bf36a3af2d2cec39a5d9e0e07ea7d2aca5"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A10",
+      "id": "A10",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A10.webp",
+      "sha256": "7d297463ed89eb67f42910dac395e0e5cf858953b0b01d2b30ad920103f0f930",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/A10.png",
+      "sourceSha256": "696108350536c04c49ec63c2b3e2c56d8c599a61b0c21f417ce3d15627fb86f3",
+      "snapshotSha256": "7d297463ed89eb67f42910dac395e0e5cf858953b0b01d2b30ad920103f0f930",
+      "snapshotSourceSha256": "696108350536c04c49ec63c2b3e2c56d8c599a61b0c21f417ce3d15627fb86f3",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5",
+          "snapshotSha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0",
+          "snapshotSha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Control-room blind x476–1183 y0–321",
+          "detail": "The cloth roller blind has replaced the slatted blind on the current relay-interior board. A11 shows the blind still lowered with its Venetian slats and pull cords, so this successive view gives the same window a different fitting.",
+          "fix": "Match the canonical slatted blind and leave the narrow gap beneath it. Preserve the corrected console controls and single meter needles."
+        }
+      ],
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A11.webp",
+          "sha256": "fc63ca79889400c9f992b60f2497c3c276b5c849ccaa642876d47d01ef2790e2"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A11",
+      "id": "A11",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A11.webp",
+      "sha256": "fc63ca79889400c9f992b60f2497c3c276b5c849ccaa642876d47d01ef2790e2",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/A11.png",
+      "sourceSha256": "4726e3f9df1ed2b88e4f70fd0b590c98e667cabce91c58d739b1cfd4a25cfaa3",
+      "snapshotSha256": "fc63ca79889400c9f992b60f2497c3c276b5c849ccaa642876d47d01ef2790e2",
+      "snapshotSourceSha256": "4726e3f9df1ed2b88e4f70fd0b590c98e667cabce91c58d739b1cfd4a25cfaa3",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9",
+          "snapshotSha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5",
+          "snapshotSha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0",
+          "snapshotSha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Arthur holds the single handset over an empty cradle while the Doctor points to the valley map. The lowered Venetian blind matches the current interior board; A08 and A10 carry the conflicting roller construction.",
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A08.webp",
+          "sha256": "cd07971cd9d361ed4494fb1c0c03cd3b6fdbb79eea3ca5830ab211dd0257c53f"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A10.webp",
+          "sha256": "7d297463ed89eb67f42910dac395e0e5cf858953b0b01d2b30ad920103f0f930"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B03",
+      "id": "B03",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B03.webp",
+      "sha256": "270638d481722ad26b9a50402bf40122bb9a423383e1cdcfb7d47dec9e2b4143",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/B03.png",
+      "sourceSha256": "b874e839ddb6463b0577f98b8d360b4f490c06b501afc84f65c9e4135d5eb443",
+      "snapshotSha256": "270638d481722ad26b9a50402bf40122bb9a423383e1cdcfb7d47dec9e2b4143",
+      "snapshotSourceSha256": "b874e839ddb6463b0577f98b8d360b4f490c06b501afc84f65c9e4135d5eb443",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb",
+          "snapshotSha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33",
+          "snapshotSha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B03.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/miriam.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/exchange.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The three matching long call entries increase in duration. The transformer remains behind a fixed mesh guard on the rack. Hands, costumes, and phone geometry read coherently."
+    },
+    {
+      "key": "the-last-broadcast/scene/B11",
+      "id": "B11",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B11.webp",
+      "sha256": "b719a443eeef578577d2ed56c4e8acb412692d376bb5d5cacc02f0c6077f0372",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/B11.png",
+      "sourceSha256": "d76ac816bc22f9636842c09fb821982957dc4a6e81bd25d7fbaec8d5e75edba1",
+      "snapshotSha256": "b719a443eeef578577d2ed56c4e8acb412692d376bb5d5cacc02f0c6077f0372",
+      "snapshotSourceSha256": "d76ac816bc22f9636842c09fb821982957dc4a6e81bd25d7fbaec8d5e75edba1",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb",
+          "snapshotSha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33",
+          "snapshotSha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveyprinter.webp",
+          "sha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636",
+          "snapshotSha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/miriam.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/exchange.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveyprinter.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The compact rack printer has the correct guard, three indicators and small copper mark on its attached paper strip. Miriam holds the carbon copy separately."
+    },
+    {
+      "key": "the-last-broadcast/scene/B16",
+      "id": "B16",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B16.webp",
+      "sha256": "5ffd6ba678cf1d34b15f71bd85bcd5698f6653b617fc605258c5329758798245",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/B16.png",
+      "sourceSha256": "3878c3eb55ce5120418bfa317b41595b3977338ed4ad1fd3efc329e72ec79586",
+      "snapshotSha256": "5ffd6ba678cf1d34b15f71bd85bcd5698f6653b617fc605258c5329758798245",
+      "snapshotSourceSha256": "3878c3eb55ce5120418bfa317b41595b3977338ed4ad1fd3efc329e72ec79586",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B16.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Doctor’s stride at x542–690 y343–776, relay at x800–1134 y38–266",
+          "detail": "The single visible path recedes uphill toward the relay behind the Doctor, while his feet and torso face and step downhill toward the foreground. The page and prompt place him returning uphill with the relay aerials ahead.",
+          "fix": "Turn his stride uphill toward the relay, using a rear three-quarter view if helpful. Preserve the corrected scarf and the one-storey relay with two lattice masts."
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C01",
+      "id": "C01",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C01.webp",
+      "sha256": "554a009074cdfa46344f2fd11bb170ef5d03d05af41569768e15979ddaa967f4",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/C01.png",
+      "sourceSha256": "0a965eb756f804d79b4f0e4eed4acc1c31fe91670afeef09b6a9c52a15467c21",
+      "snapshotSha256": "554a009074cdfa46344f2fd11bb170ef5d03d05af41569768e15979ddaa967f4",
+      "snapshotSourceSha256": "0a965eb756f804d79b4f0e4eed4acc1c31fe91670afeef09b6a9c52a15467c21",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The visible windblown tail completes ochre, rust, cream, moss and plum fringe. The quarry path and cast state match the page."
+    },
+    {
+      "key": "the-last-broadcast/scene/C02",
+      "id": "C02",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C02.webp",
+      "sha256": "8827dd0677048bce3a96d66e78e1e5188318fd8a992407ff2a0e7805d9082b02",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/C02.png",
+      "sourceSha256": "57b978b4b7892c8f1f8a4041b8ebb8738589a285f8a6273d526bce6ecc51f0b2",
+      "snapshotSha256": "8827dd0677048bce3a96d66e78e1e5188318fd8a992407ff2a0e7805d9082b02",
+      "snapshotSourceSha256": "57b978b4b7892c8f1f8a4041b8ebb8738589a285f8a6273d526bce6ecc51f0b2",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356",
+          "snapshotSha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1",
+          "snapshotSha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/scout.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Doctor x0–441 y244–553 and wall cap x0–817 y498–643",
+          "detail": "The iron rails have become the correct masonry wall. The Doctor’s entire head and hat still rise well clear above the parapet, visibly exposed in profile despite the scene’s concealment requirement.",
+          "fix": "Lower his profile behind the cap, revealing only the minimum needed for a furtive look at the closed hatch."
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C04",
+      "id": "C04",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C04.webp",
+      "sha256": "02741bedf362c9e4ec1be5d2b3065b604d0051fd04492df0bf83083cfb53d972",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/C04.png",
+      "sourceSha256": "43b42c0d7484396599412c13e4a8a1ff9ba4e8469cc0df8b795ede2673e4ff81",
+      "snapshotSha256": "02741bedf362c9e4ec1be5d2b3065b604d0051fd04492df0bf83083cfb53d972",
+      "snapshotSourceSha256": "43b42c0d7484396599412c13e4a8a1ff9ba4e8469cc0df8b795ede2673e4ff81",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1",
+          "snapshotSha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C04.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The rear entry is solid green planks in red brick, with no adjacent rear window. The black service phone has two distinct buttons."
+    },
+    {
+      "key": "the-last-broadcast/scene/C09",
+      "id": "C09",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C09.webp",
+      "sha256": "c7eaf7732e69fbb3e79f5a6757063bc7688d794774a72a3a1f57ec1e81376a7e",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/C09.png",
+      "sourceSha256": "2a778aecdd70a05f6db06e1f985bb339c0d3b238e7423db7f5ccdb7b81e079fc",
+      "snapshotSha256": "c7eaf7732e69fbb3e79f5a6757063bc7688d794774a72a3a1f57ec1e81376a7e",
+      "snapshotSourceSha256": "2a778aecdd70a05f6db06e1f985bb339c0d3b238e7423db7f5ccdb7b81e079fc",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1",
+          "snapshotSha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "No survey case, plug or shoulder disc appears. The Doctor compares the separate schematic branches and empty two-hole fitting."
+    },
+    {
+      "key": "the-last-broadcast/scene/C10",
+      "id": "C10",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C10.webp",
+      "sha256": "82d005bf54e9cb02fc581264fed8d2bf36a3af2d2cec39a5d9e0e07ea7d2aca5",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/C10.png",
+      "sourceSha256": "fd697edbfbb202d684e173529ac60b68ce0e6cd327c0a59292b3844da0ad5b2d",
+      "snapshotSha256": "82d005bf54e9cb02fc581264fed8d2bf36a3af2d2cec39a5d9e0e07ea7d2aca5",
+      "snapshotSourceSha256": "fd697edbfbb202d684e173529ac60b68ce0e6cd327c0a59292b3844da0ad5b2d",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9",
+          "snapshotSha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356",
+          "snapshotSha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1",
+          "snapshotSha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/scout.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Scout hatch x355–670 y139–521",
+          "detail": "Krail is now about 24% of the sphere’s diameter. The open hatch itself has expanded to roughly half that diameter vertically and extends far above the equatorial seam. The fixed hatch is roughly a quarter to a third of the hull height in C02, C11 and the scout board.",
+          "fix": "Restore the same small aperture across the equatorial seam when open. Retain the corrected short Krail and three fold-down steps."
+        }
+      ],
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C02.webp",
+          "sha256": "8827dd0677048bce3a96d66e78e1e5188318fd8a992407ff2a0e7805d9082b02"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C11.webp",
+          "sha256": "a55a399d76bc8f0c867f50d19e6fa0db25167f54e4818222446cbc940279ec75"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C11",
+      "id": "C11",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C11.webp",
+      "sha256": "a55a399d76bc8f0c867f50d19e6fa0db25167f54e4818222446cbc940279ec75",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/C11.png",
+      "sourceSha256": "92d2527e3a5df95b31d5207f559c207dbcb53540b6f85f8dcb2ff7b5b4ab04ae",
+      "snapshotSha256": "a55a399d76bc8f0c867f50d19e6fa0db25167f54e4818222446cbc940279ec75",
+      "snapshotSourceSha256": "92d2527e3a5df95b31d5207f559c207dbcb53540b6f85f8dcb2ff7b5b4ab04ae",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9",
+          "snapshotSha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7",
+          "snapshotSha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1",
+          "snapshotSha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Lid apertures x330–684 y425–545 and fixed displays x333–678 y572–666",
+          "detail": "The three displays and copper seal are correctly fixed in the body, and Krail’s grip has three digits. Normalizing each projected face to its own quadrilateral puts the lid pane row at roughly 45–47% depth from the hinge after closure, versus roughly 61–64% for the body displays. The right pane is about 75% across versus 83% for its display. The round aperture is also around 89% across versus 85% for the seal.",
+          "fix": "Register the three lid openings and round aperture directly over their matching fixed controls in the closed position, using the corrected surveycase board as the geometry anchor."
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C13",
+      "id": "C13",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C13.webp",
+      "sha256": "8c2094ff3d06ccbb821ca16e4b04a6418f0d415e9857cb671a7077c524934703",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/C13.png",
+      "sourceSha256": "80e841832caaf66c5250eb905e5da817fe4aec2deaf9469cf9735f2b228f5a46",
+      "snapshotSha256": "8c2094ff3d06ccbb821ca16e4b04a6418f0d415e9857cb671a7077c524934703",
+      "snapshotSourceSha256": "80e841832caaf66c5250eb905e5da817fe4aec2deaf9469cf9735f2b228f5a46",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1",
+          "snapshotSha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C13.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The blind rear elevation is red brick with the solid green door. The Doctor carries only the folded page."
+    },
+    {
+      "key": "the-last-broadcast/scene/D02",
+      "id": "D02",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/D02.webp",
+      "sha256": "33e36fcbf03f7449c9bcda7c0db8dd734b8d0a498d033a67a9410b60710a7e3d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/D02.png",
+      "sourceSha256": "95a1e555384d614e6f67a08046178b05f202b8ee75562adc162f16fe2f1e610b",
+      "snapshotSha256": "33e36fcbf03f7449c9bcda7c0db8dd734b8d0a498d033a67a9410b60710a7e3d",
+      "snapshotSourceSha256": "95a1e555384d614e6f67a08046178b05f202b8ee75562adc162f16fe2f1e610b",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9",
+          "snapshotSha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0",
+          "snapshotSha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/D02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Krail x655–1048 y142–775 and surrounding door opening",
+          "detail": "The removed hat is correctly in the Doctor’s hand. Krail still fills approximately 85% of the cable-room doorway height, which conflicts with the short proportions established by the prose and corrected six-metre sphere comparison in C10.",
+          "fix": "Reduce Krail’s scale within the doorway while preserving his stocky proportions, two arms, three digits per hand and the Doctor’s hat state."
+        }
+      ],
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A09.webp",
+          "sha256": "98b9e6163b3cdcb6bd08eac37d24e5b7e89a7b70fcd8014ba8198e1ff2f0ea9f"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/C10.webp",
+          "sha256": "82d005bf54e9cb02fc581264fed8d2bf36a3af2d2cec39a5d9e0e07ea7d2aca5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/D03.webp",
+          "sha256": "8c6b4d3bc7af62c13cea77eac55e838d63959f27f5a5edcc9a13c99da66dcd36"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D03",
+      "id": "D03",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/D03.webp",
+      "sha256": "8c6b4d3bc7af62c13cea77eac55e838d63959f27f5a5edcc9a13c99da66dcd36",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/D03.png",
+      "sourceSha256": "a5ac36185e46d62d6031ad54b7e354640f3cf7929dc85d1dba3547a108ff1d55",
+      "snapshotSha256": "8c6b4d3bc7af62c13cea77eac55e838d63959f27f5a5edcc9a13c99da66dcd36",
+      "snapshotSourceSha256": "a5ac36185e46d62d6031ad54b7e354640f3cf7929dc85d1dba3547a108ff1d55",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b",
+          "snapshotSha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9",
+          "snapshotSha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0",
+          "snapshotSha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/D03.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Krail’s shoulder x142–246 y239–326",
+          "detail": "The maroon disc appears on the camera-near anatomical right shoulder as Krail faces screen-right toward the map.",
+          "fix": "Place the disc on his anatomical left shoulder, hidden if that side faces away."
+        },
+        {
+          "region": "Doctor’s image-right scarf tail x721–814 y405–497",
+          "detail": "The first moss stripe touches the next ochre stripe. The intervening plum stripe is missing from the visible repeat.",
+          "fix": "Insert plum between that moss stripe and the next ochre stripe while keeping the scarf’s other stripe sequence."
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D04",
+      "id": "D04",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/D04.webp",
+      "sha256": "f48544abdaeb2ddd87c26821ca9631b29818c8886ca4bb5a4074c507fa226a9d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/D04.png",
+      "sourceSha256": "9e43b6dad4a45fe37898262d778406badc2483a974bb6b1b5e4b7161a2284ad7",
+      "snapshotSha256": "f48544abdaeb2ddd87c26821ca9631b29818c8886ca4bb5a4074c507fa226a9d",
+      "snapshotSourceSha256": "9e43b6dad4a45fe37898262d778406badc2483a974bb6b1b5e4b7161a2284ad7",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9",
+          "snapshotSha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9",
+          "snapshotSha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5",
+          "snapshotSha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0",
+          "snapshotSha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/D04.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Control desk and rear walls x244–1200 y0–350",
+          "detail": "The green console’s rear now faces two opaque brick walls in a corner. The current relay-interior board, A06 and D07 lock the console front view to east/south glazing behind the desk. Arthur’s scarf removal and the console hardware counts are correct.",
+          "fix": "Place the console against the established glazing with the correct red-brick walls beyond the frame edges. Keep Arthur without the scarf and Krail behind the safety strip."
+        }
+      ],
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/A06.webp",
+          "sha256": "5363961c786c2fcc0c73d15adec81d5dadbc7fbab3e6cf373848a1e551ae8c97"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/D07.webp",
+          "sha256": "d125937b68537f3faa09a5b8339867caeba2cc009f95f72ba8b99c48fd438481"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D07",
+      "id": "D07",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/D07.webp",
+      "sha256": "d125937b68537f3faa09a5b8339867caeba2cc009f95f72ba8b99c48fd438481",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/D07.png",
+      "sourceSha256": "a85518df2fd5298e42c9b247a4c4734aaa0958a4113b8e09ead3c641cecaf9d4",
+      "snapshotSha256": "d125937b68537f3faa09a5b8339867caeba2cc009f95f72ba8b99c48fd438481",
+      "snapshotSourceSha256": "a85518df2fd5298e42c9b247a4c4734aaa0958a4113b8e09ead3c641cecaf9d4",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9",
+          "snapshotSha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e",
+          "snapshotSha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5",
+          "snapshotSha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0",
+          "snapshotSha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/D07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/arthur.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/console.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/relay-interior.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Arthur has his own workwear with no scarf, and holds one handset above the empty cradle. The six-toggle console and single needles are intact. Moor and village lights appear outside with no duplicate relay."
+    }
+  ]
+}

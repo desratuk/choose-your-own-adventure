@@ -1,0 +1,515 @@
+{
+  "reviewer": "critic-one",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "round": "resumed-round1",
+  "method": "Individual original-resolution inspection of all 20 final WebPs, checked against current scene-job prose/arrivals and separately viewed current supporting reference sheets. A14 also compared with A12. No producer approval relied on.",
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/A13",
+      "kind": "scene",
+      "id": "A13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/A13.webp",
+      "sha256": "2800003b01a541f20c4ff5ae03da688abcc290665eb41adfa6d6dbe0b5d205aa",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/A13.png",
+      "sourceSha256": "4d109992e9426a06d5b1b527cde413b762f6cc60b7259bbe1ed07f0d12a54555",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/A13.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/A14",
+      "kind": "scene",
+      "id": "A14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/A14.webp",
+      "sha256": "77a24904dbd39c45f40e1b9616157b0b063e4df95ac6a55558347b0a81efc52f",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/A14.png",
+      "sourceSha256": "faf6aaada352450ef10e6a8f0649cd0733e9165cfeaf611bc758a986a773a6e0",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/A14.webp"
+      ],
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/A12.webp",
+          "sha256": "9bc8780c9bd8e2becc202ebd52d5cac1c1676b4dcf63ff7aa74dac5e52a7560c"
+        }
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/B08",
+      "kind": "scene",
+      "id": "B08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B08.webp",
+      "sha256": "71eb780e96620b758502c2b85bdfd122bf2f97a93e1877a5867fbe2962e7934b",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B08.png",
+      "sourceSha256": "c314accac1dfc2aa23a95cebcf5b55f34d2f15ce5fbd23e8eab91b37e74260be",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B08.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/B10",
+      "kind": "scene",
+      "id": "B10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B10.webp",
+      "sha256": "4a6a863e9508b145375384c610e32be2faab2b785151a58d9ad9941721248660",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B10.png",
+      "sourceSha256": "9ee8407da5139037d38d9e1d2f0a1fe52ef6398b0c9610b54229d98f0fc717ea",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B10.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/B16",
+      "kind": "scene",
+      "id": "B16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B16.webp",
+      "sha256": "99b0dddd61ad01bfb02d0cfd685b51a873832bb04d36b273dde915e5fcd033ae",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B16.png",
+      "sourceSha256": "29b659a594036d452a7ad8b677e6e620aedcf5577615b89497c756bce7f7e060",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B16.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/B17",
+      "kind": "scene",
+      "id": "B17",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B17.webp",
+      "sha256": "09a5a49c3c199f106772c7bd1e7e5fdf71846c1257859019b0e9f55569cf6e91",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B17.png",
+      "sourceSha256": "50808be327566755845f7b89dfa65f7bfc81308e3e80ee81d2e0ccb14c60fa3c",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B17.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/B18",
+      "kind": "scene",
+      "id": "B18",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B18.webp",
+      "sha256": "802ade04488cf2c402614f12d2455ed1f7539eefa605a469e6587c6597729a2c",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B18.png",
+      "sourceSha256": "41db85a6844052ffdcd17fa69de539edbf4b178a909f4bfaec2a43c928481c14",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B18.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/B19",
+      "kind": "scene",
+      "id": "B19",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B19.webp",
+      "sha256": "a166f792096625f9dea36b51ee3678693d9f084bf2c7e0764bfe07f9bf6cef28",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B19.png",
+      "sourceSha256": "0bf3b93327fda0b6e1caeb4e6d1cf62afae9ad7a52826404f4f8ed11e1e1c375",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B19.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/B20",
+      "kind": "scene",
+      "id": "B20",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B20.webp",
+      "sha256": "47d665f05f7cd55aae9a35a966659f74a00f720c07505f843d34a249762dda25",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B20.png",
+      "sourceSha256": "89bd0d2c763c1571dc71db71f79e45feee7293a0e274513714c9799cd9c4a4ce",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B20.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/C01",
+      "kind": "scene",
+      "id": "C01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C01.webp",
+      "sha256": "95382dde085ca4689d0c66bf03c9c5bfddf2fce2646b51ababf3fd84b8ea9558",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C01.png",
+      "sourceSha256": "8ddcea4111de81fa29c18a0010503a85481098a2f331988bc21e81f8afe6a641",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C01.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/C02",
+      "kind": "scene",
+      "id": "C02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C02.webp",
+      "sha256": "765dc3a696f1ceb367cbfce2d2ce30fa92224b0d7aa17a2d51f48238e0e21a94",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C02.png",
+      "sourceSha256": "2b820ddb89cf755cb4d3ed0e3cb6ee935ab968066ef853777fd1b84be1fcbc53",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C02.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/C03",
+      "kind": "scene",
+      "id": "C03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C03.webp",
+      "sha256": "fe577d81950ff4c4221cf0bbbaf992061abdbda7f36efd1c79751304bdaf5025",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C03.png",
+      "sourceSha256": "5e71d30f06fa6edb11610b1ffe1da65cb89b184c94ee04fe5f8b6cefa289bd7a",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C03.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/C04",
+      "kind": "scene",
+      "id": "C04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C04.webp",
+      "sha256": "53314fd3d10514267345290c20d06c51618959bd50b8a8db953f626f0608076f",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C04.png",
+      "sourceSha256": "18159739d031a4b3daff5a466e0639c9aedde434eccc65e61029ef344531f8e2",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C04.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/C05",
+      "kind": "scene",
+      "id": "C05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C05.webp",
+      "sha256": "9888ef9a25e36c5df00ec2cdb89dad3cc3acbdc6b942666868dd60da2d6bd14d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C05.png",
+      "sourceSha256": "9747baa190a0ff9d396a51ae9555d1dd3157356933ab1ca408a208e16d0a9cae",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C05.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "echoes-of-hoth/scene/C06",
+      "kind": "scene",
+      "id": "C06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C06.webp",
+      "sha256": "7310af067693667fc4a6ec0b6b873598ea8ec58dafc2370ffa88f3f6b2fdb332",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C06.png",
+      "sourceSha256": "bb06b7d1a343879d5c8e17e767b8622971b87c83181169e4eee350d98ec2840c",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C06.webp"
+      ],
+      "frozenHashMatch": true
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P01",
+      "kind": "scene",
+      "id": "P01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P01.webp",
+      "sha256": "bcd580830ecde5e819910e1e36db497409b0e6ed87c42edee47316674a8c64b0",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P01.png",
+      "sourceSha256": "791856560709206e62067df34eb85a77ea21cd48f136bd1422b40f51238ad37f",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P01.webp"
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P02",
+      "kind": "scene",
+      "id": "P02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P02.webp",
+      "sha256": "be8fe989417df8428469ba61a6bef3580cb2a1192182974be13a863fd61905cd",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P02.png",
+      "sourceSha256": "f136c91e7b0243ce65fa65813d060cb065d7c0dd056460d6ebc8273f4ec645c3",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P02.webp"
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/player-workwear",
+      "kind": "reference",
+      "id": "player-workwear",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+      "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465",
+      "referenceHashes": [],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp"
+      ],
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/references/player-workwear.png",
+      "sourceSha256": "6d446d2931e49d8f3414fb51bfb3a2d49a16e77cb6306ac0245edf64b69143ab"
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/stair-shoring",
+      "kind": "reference",
+      "id": "stair-shoring",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+      "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432",
+      "referenceHashes": [],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp"
+      ],
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/references/stair-shoring.png",
+      "sourceSha256": "3d7819a06639af591584e2f73c5464b7f10c6a2dfaaea299711b19018993fd97"
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/gallimimus-1993",
+      "kind": "reference",
+      "id": "gallimimus-1993",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/gallimimus-1993.webp",
+      "sha256": "189d123ed393f4a385457fbbb63bf7d3d38dcb4b6f9519636fadd4e97dcf66d7",
+      "referenceHashes": [],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/gallimimus-1993.webp"
+      ],
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/references/gallimimus-1993.png",
+      "sourceSha256": "9a35c29d2c801e1a4a45984ff565cb2b27bf19bf111c2a0dd7ad74b26cc82fc3"
+    },
+    {
+      "key": "echoes-of-hoth/scene/B05",
+      "kind": "scene",
+      "id": "B05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B05.webp",
+      "sha256": "bcbb6c4740cbb232f65a69695642647e8d14cb9afef369669e8e40aeccc438c1",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B05.png",
+      "sourceSha256": "3d1d6c109fdc7545b4ee133437da3fd043cca9d2bbaca6c319b5d5d7e3b04486",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "result": "pass",
+      "issues": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B08.webp"
+      ],
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B08.webp",
+          "sha256": "71eb780e96620b758502c2b85bdfd122bf2f97a93e1877a5867fbe2962e7934b"
+        }
+      ],
+      "resolvesFindingsFrom": [
+        "critic-one.json"
+      ],
+      "resolutionNote": "Individually rechecked current B05 and corrected B08: both show exactly seven gold contacts in the same open inspection well. Historical B05 failure was solely relational to the former five-contact B08 and is now resolved without changing B05."
+    }
+  ],
+  "counts": {
+    "pass": 21
+  },
+  "hashesVerifiedAt": "2026-11-07T01:00:23.476313+00:00"
+}

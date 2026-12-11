@@ -1,0 +1,2138 @@
+{
+  "reviewer": "critic-six",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "story": "the-last-broadcast",
+  "countsTowardFullSceneApproval": false,
+  "scope": "Independent side-by-side location audit of the 65 scenes omitted from the relay report, plus seven linked views. The two batches cover all 160 scenes.",
+  "method": "Compared labeled sheets from exact native WebP decodes and opened the location boards, key state changes and ambiguous geometry at native resolution. Checked views against the route and prose. Passes apply to visible geometry, with cropped elements identified where relevant.",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "hashesVerifiedAt": "2026-11-08T00:46:43.680147+00:00",
+  "linkedViews": [
+    "A12",
+    "B16",
+    "C12",
+    "C14",
+    "E04",
+    "E16",
+    "F16"
+  ],
+  "locationGroups": [
+    {
+      "id": "exchange-exterior",
+      "invariant": "Red-brick chapel with a square empty bellcote, narrow central pointed-arch green front door and three arched windows on each long side.",
+      "scenes": [
+        "A12",
+        "B01",
+        "E06",
+        "E14",
+        "F01"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/E06.webp",
+          "sha256": "1598432f41a7c5a0b1ef859d4522692c5f35d464e0cf38bcd1bbc75937731cfe"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/E14.webp",
+          "sha256": "10ce0dde91f1bf9e999367e07b70b2725656329415a8dedb4a0ff74dbb1e324d"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ]
+    },
+    {
+      "id": "exchange-interior",
+      "invariant": "Pointed nave arches and timber trusses, green rack banks and a wooden switchboard below the cream wall clock. The front leaf is pointed and the separate rear service leaf is rectangular.",
+      "scenes": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09",
+        "B10",
+        "B11",
+        "B12",
+        "F02",
+        "F06",
+        "F07",
+        "F08",
+        "F10",
+        "F11"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B02.webp",
+          "sha256": "c0cf7b8ca506d37272fc34dda8391f24731310f5ce2702cbe4b4e8c27c7125c5"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B06.webp",
+          "sha256": "7a06f5764e5e03cd99038145da2c771be2bd97208ee03feee0c74f5c73745e64"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/F06.webp",
+          "sha256": "4fec41451730c85548789b1dc9e0410fffc8bfdd6f88269b1d109d187aaba84c"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        }
+      ]
+    },
+    {
+      "id": "exchange-service-yard",
+      "invariant": "The blind rear gable opens through one plain green rectangular door to the walled service path alongside the shallow cable channel.",
+      "scenes": [
+        "B13",
+        "F06",
+        "F11"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B13.webp",
+          "sha256": "d71b8145c99c4f416628f92adc13417981b943d3c0773497fe0fe78e1a49c890"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/F11.webp",
+          "sha256": "e17071dffddef37cd31475fe3e386f9c893093b5b5cbed8700456db1231c86a1"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ]
+    },
+    {
+      "id": "exchange-printer",
+      "invariant": "Small graphite printer in a green rack behind a clear compact four-screw guard. Observation, assessment and authorisation stay in order. The authorisation lens is dark in B07 and B11.",
+      "scenes": [
+        "B07",
+        "B11",
+        "B12",
+        "F06"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B11.webp",
+          "sha256": "cc158bc526476350eddd513bcb248a303ea1900da52c507961e2a1e9e0b34cb3"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveyprinter.webp",
+          "sha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
+        }
+      ]
+    },
+    {
+      "id": "quarry-cutting",
+      "invariant": "Wet slate benches and a flooded cutting surround the six-metre scout. Its right-hand circular socket leads to a flush ground plate. The relay remains on a separate distant hill.",
+      "scenes": [
+        "B14",
+        "B15",
+        "C02",
+        "C03",
+        "C06",
+        "C08",
+        "C10",
+        "C11",
+        "C12",
+        "E03",
+        "G02",
+        "G10",
+        "G11"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C06.webp",
+          "sha256": "85edce9ac517f874820b2003c23d3ed2d5146a31e558466415e329fdf65509ed"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C10.webp",
+          "sha256": "0012be49961a37d3ec65537eccd033cf49a56a59e0fdd5900a475f30fbf3d691"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C12.webp",
+          "sha256": "8aa2b7469fdc208e840eda13d33766c139051b8e15c753eae9e8ff9d529f6e0b"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ]
+    },
+    {
+      "id": "quarry-weighbridge",
+      "invariant": "The approach is concealed behind low masonry beside the red-brick office. The low stone parapet overlooks the cutting.",
+      "scenes": [
+        "B14",
+        "C02",
+        "C08",
+        "G04"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C02.webp",
+          "sha256": "eda2353d95aad10b8c8357afe62b0a4917120dee584cca5fef1019817f24c7d0"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C08.webp",
+          "sha256": "9bf643f65d554d26e23b6c311cfb82ea5de80cfdc1f73cab99266edb69953797"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G04.webp",
+          "sha256": "715d96a244d06a1906d2fb2afcca09a1ee231ffc4e18e5dc33fc60d3a0a95378"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ]
+    },
+    {
+      "id": "quarry-shelter",
+      "invariant": "The corrugated hut has one high opaque front window to the left of its door. The door and storm bar face the scout. The bar pivots into its bracket when released and the small copper contact stays beneath the catch.",
+      "scenes": [
+        "C03",
+        "C06",
+        "G03",
+        "G07",
+        "G08",
+        "G12"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C03.webp",
+          "sha256": "2570ae4c214cb2e1f0b8369b41c2f52be6c31c990ff97ac937655df0b1f771ea"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C06.webp",
+          "sha256": "85edce9ac517f874820b2003c23d3ed2d5146a31e558466415e329fdf65509ed"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G03.webp",
+          "sha256": "f996ff00581bd07647d1b10362b025a409cd4098762fe82a72bd08215db62642"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G07.webp",
+          "sha256": "3caaabb4b979c74526bb91dfebe19caa3f57ea254393387bed1683ce0e471af9"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G12.webp",
+          "sha256": "ea7222ab2cdb7a3ae6e7eac52476b08a6fc34d8b79c8350b4ffc0f7e9f94493e"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ]
+    },
+    {
+      "id": "quarry-office-exterior",
+      "invariant": "The red-brick exterior has one cutting-facing window and one solid plain green rear door on its blind side. The rear door leads to the screened walled path.",
+      "scenes": [
+        "B14",
+        "C02",
+        "C04",
+        "C13",
+        "G04"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C13.webp",
+          "sha256": "8c2094ff3d06ccbb821ca16e4b04a6418f0d415e9857cb671a7077c524934703"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G04.webp",
+          "sha256": "715d96a244d06a1906d2fb2afcca09a1ee231ffc4e18e5dc33fc60d3a0a95378"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ]
+    },
+    {
+      "id": "quarry-office-interior",
+      "invariant": "The cutting-facing window and cable-plan wall are vertically boarded as in the board, C09 and G13. Exposed brick at the separately shown rear opening and returns is compatible. The black desk telephone retains its two independent line buttons.",
+      "scenes": [
+        "C04",
+        "C05",
+        "C07",
+        "C09",
+        "G06",
+        "G08",
+        "G13",
+        "G14"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/G06.webp",
+          "sha256": "fc3f832457f2a4eaaf5552e23cee3b3afde9115368a4c5dde2891ff6589f456b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G13.webp",
+          "sha256": "94995b6b7ea3ae988cf0435d0f43b6305265bdb1d125a2170fad2a304760fdae"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ]
+    },
+    {
+      "id": "quarry-rear-gate-and-inspection-path",
+      "invariant": "The ordinary green gate between stone piers is hooked open under its small overhang during the rescue. The walled inspection path climbs toward the ash lane and relay hill.",
+      "scenes": [
+        "B16",
+        "C01",
+        "C04",
+        "C13",
+        "C14",
+        "G01",
+        "G04",
+        "G05",
+        "G06",
+        "G09",
+        "G14"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/G04.webp",
+          "sha256": "715d96a244d06a1906d2fb2afcca09a1ee231ffc4e18e5dc33fc60d3a0a95378"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G05.webp",
+          "sha256": "e99a90223436e5664f996ba85016386b9849447c40c87cfa4d9bdd52b8d93db7"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G14.webp",
+          "sha256": "859b825f09a1422d0241afa5d0691c3eb924cdf9382911c662330485f3f4e4a2"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ]
+    },
+    {
+      "id": "scout-interior",
+      "invariant": "The single rectangular hatch opens onto a curved wall with recessed square panels. The three broad steps lower from the opening and the uplink remains at the separate round side socket.",
+      "scenes": [
+        "B15",
+        "C10",
+        "E03",
+        "G02",
+        "G10"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C10.webp",
+          "sha256": "0012be49961a37d3ec65537eccd033cf49a56a59e0fdd5900a475f30fbf3d691"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G02.webp",
+          "sha256": "befd97cdbd554dea71521499d542a8abd99bff2a7794f80ef8ce896682d565b2"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ]
+    },
+    {
+      "id": "village-green",
+      "invariant": "The closed cobalt police box retains two six-pane windows per face, its stepped roof and white top lamp. The notice, handle and lock are front-only.",
+      "scenes": [
+        "A02",
+        "A03",
+        "E01",
+        "E04",
+        "E12",
+        "E16"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A02.webp",
+          "sha256": "2747de662977bed5c993e7480a8863ffba7745698570c59aa2646895bfab361f"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/E04.webp",
+          "sha256": "02dc3c62f7fbef2b937a92cbca0a65a536a3a2620c8457119ebc43cc5747db8c"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/E12.webp",
+          "sha256": "b5ae582a47998b65e62ce9259184b5e08c85e36efe6f5a6a3d00c0466251163f"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ]
+    },
+    {
+      "id": "school-porch",
+      "invariant": "Glazed side door, brick wall, timber canopy and post, warm rectangular windows and an open side facing the moor. The bench and wall phone occupy different parts of the porch.",
+      "scenes": [
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "G15"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/F12.webp",
+          "sha256": "3942ec8c4124d055b70d178119e9a8034db309bda7a725e4c5a6acf712661d42"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/F14.webp",
+          "sha256": "ce5efab4360e287b99137cf097b3d04b3bf4e568eefc89a58ebb32a8e5c725bf"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/F15.webp",
+          "sha256": "c835b06f8586caf50bf36ef34b5cee3638a83cd71602b4241ad1f12153104db5"
+        }
+      ],
+      "boardHashes": []
+    },
+    {
+      "id": "allotment-path",
+      "invariant": "The allotment slope joins the chapel below and relay hill above, with sheds and garden plots along the two walking directions.",
+      "scenes": [
+        "F01",
+        "F16"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/F01.webp",
+          "sha256": "2932787a7d5a8753e464478b68a5dfca9308d0a2183a482db0721b1ce0b7f03e"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/F16.webp",
+          "sha256": "a3cb9ab505d72512a61377e750178721f081e47066cb1d936d5193417b22f749"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ]
+    },
+    {
+      "id": "market-lane-and-surgery",
+      "invariant": "The surgery occupies the former post office, with a recessed post box in front and a paved turning area behind. The lane gate and small bridge are separate onward choices.",
+      "scenes": [
+        "F03",
+        "F04",
+        "F05",
+        "F09"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/F03.webp",
+          "sha256": "0f764a6e603ba7f9aade0836cb0bca6021fc26f9f40ce505d91d576ce6c38f2d"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/F05.webp",
+          "sha256": "87504b81dd0d4af952dfc6d15dc1a9f02d2308e7a0f88b6d091877e8ed917358"
+        }
+      ],
+      "boardHashes": []
+    },
+    {
+      "id": "moor-bus-shelter",
+      "invariant": "An empty moor-side shelter provides rain cover while the village remains below.",
+      "scenes": [
+        "C15"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C15.webp",
+          "sha256": "fa67e1014f4fa0ea783972f0281af7f5e12e61e2e9562924eb1813ccd5624452"
+        }
+      ],
+      "boardHashes": []
+    },
+    {
+      "id": "inspection-phone-point",
+      "invariant": "A sheltered field telephone point on the moor overlooks the distant school and the onward walking route.",
+      "scenes": [
+        "G15"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/G15.webp",
+          "sha256": "e49466c16efdd7936b9c1f5300cefc7f992be11e2ac60a47f0f488f152472a21"
+        }
+      ],
+      "boardHashes": []
+    }
+  ],
+  "supersededSnapshots": [
+    {
+      "file": "stories/the-last-broadcast/images/B07.webp",
+      "priorSha256": "6cbaa80220dc54aea04eec80082786ae9dd4fed45fe9b1b0cfab1bea3a3e2b43",
+      "currentSha256": "22c996ebe0d573775cfa6cf8ab786ee33ddeee91d83ece3d9b124265b99abf8f"
+    },
+    {
+      "file": "stories/the-last-broadcast/images/C04.webp",
+      "priorSha256": "02741bedf362c9e4ec1be5d2b3065b604d0051fd04492df0bf83083cfb53d972",
+      "currentSha256": "e941706251fd07da692815b2d30a388e931c1f37ac2f5b67e30ce3d1ecf1d187"
+    },
+    {
+      "file": "stories/the-last-broadcast/images/G08.webp",
+      "priorSha256": "d58d24bcda1df5c2ab6c46c533c8e5a6cd4934371b892b6ddab48e1d9179a0e6",
+      "currentSha256": "d8f694a271319f51c0dfe501f71a1f426a9b9d6942b77d68a303a1ce2dd6bb71"
+    }
+  ],
+  "totals": {
+    "pass": 72,
+    "fail": 0,
+    "uncertain": 0,
+    "unreviewed": 0
+  },
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/A02",
+      "id": "A02",
+      "file": "stories/the-last-broadcast/images/A02.webp",
+      "sha256": "2747de662977bed5c993e7480a8863ffba7745698570c59aa2646895bfab361f",
+      "locationGroups": [
+        "village-green"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ],
+      "observations": [
+        "The square cobalt box is shut beside the telephone shelter and drain. The six-pane front windows, notice on the left, lock at the meeting stile, plain side panels, roof steps and top lamp agree with the TARDIS board."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A03",
+      "id": "A03",
+      "file": "stories/the-last-broadcast/images/A03.webp",
+      "sha256": "5947c351eb61bc97ee3103e805f3e5db20c213e921c70010450d1760073ba94a",
+      "locationGroups": [
+        "village-green"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ],
+      "observations": [
+        "The grocer's striped awning and dark green shopfront face the wet green. A glimpse of the open ground and chain bollards ties the view to the village green without repeating the telephone shelter angle."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A12",
+      "id": "A12",
+      "file": "stories/the-last-broadcast/images/A12.webp",
+      "sha256": "ea5697d835065cd600466b8d7ca53e1fae3910c18b4db6d66cacecb098d78781",
+      "locationGroups": [
+        "exchange-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The exchange is distant below the left allotment route, with its red gable, narrow arched entrance and square bellcote visible. The route to the quarry diverges on the other side."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B01",
+      "id": "B01",
+      "file": "stories/the-last-broadcast/images/B01.webp",
+      "sha256": "42c9b8c4d8a51df2595309b039e35f7c37df7c2d3998c478170b23989684e510",
+      "locationGroups": [
+        "exchange-exterior",
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The inward green front leaf fits the tall pointed stone arch. Green racks and pendant lamps sit beneath the chapel trusses, with wet village paving outside."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B02",
+      "id": "B02",
+      "file": "stories/the-last-broadcast/images/B02.webp",
+      "sha256": "c0cf7b8ca506d37272fc34dda8391f24731310f5ce2702cbe4b4e8c27c7125c5",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The wooden switchboard and cream clock frame the operator's station. The chapel trusses, green racks and the tall green pointed-arch front door establish the nave."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B03",
+      "id": "B03",
+      "file": "stories/the-last-broadcast/images/B03.webp",
+      "sha256": "270638d481722ad26b9a50402bf40122bb9a423383e1cdcfb7d47dec9e2b4143",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The working table is under a green shade with a black telephone nearby. Green telephone racks and the tall rain windows stay in their usual places around the nave."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B04",
+      "id": "B04",
+      "file": "stories/the-last-broadcast/images/B04.webp",
+      "sha256": "b7aa8957abe11e4ebe3106a8915e81bfb34109513ee4b1b683e57c2695403abf",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The public trunk and monitor bays sit separately within a green cabinet. The close view leaves the connections untouched and retains the arched door, racks and wall clock."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B05",
+      "id": "B05",
+      "file": "stories/the-last-broadcast/images/B05.webp",
+      "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "One earpiece feeds from the wooden switchboard. The green cabinets, pendant lamps and pointed side glazing identify the same operating bay."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B06",
+      "id": "B06",
+      "file": "stories/the-last-broadcast/images/B06.webp",
+      "sha256": "7a06f5764e5e03cd99038145da2c771be2bd97208ee03feee0c74f5c73745e64",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The switchboard and clock line the right of the aisle. The green leaf at its far end fits a pointed stone arch and matches the front rather than the rectangular service exit."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B07",
+      "id": "B07",
+      "file": "stories/the-last-broadcast/images/B07.webp",
+      "sha256": "22c996ebe0d573775cfa6cf8ab786ee33ddeee91d83ece3d9b124265b99abf8f",
+      "locationGroups": [
+        "exchange-interior",
+        "exchange-printer"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveyprinter.webp",
+          "sha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
+        }
+      ],
+      "observations": [
+        "The current small graphite printer is immediately behind a compact four-screw clear rack guard. This agrees with the surveyprinter board and B11. The cables above belong to the larger rack, and the right authorisation lens remains dark."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B08",
+      "id": "B08",
+      "file": "stories/the-last-broadcast/images/B08.webp",
+      "sha256": "df6f590a8e30e45cb01146e28008b3417a532d750e0f46e1fa4ed09b5ac64063",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The black local test microphone and separate green switchboard indicator sit beside the familiar clock, arched side glass and wooden board."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B09",
+      "id": "B09",
+      "file": "stories/the-last-broadcast/images/B09.webp",
+      "sha256": "c713eb2bfae78c1c7cff5daff40af6a8aa3e3cb2eb3edd02ae2e7c31d26618f1",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        }
+      ],
+      "observations": [
+        "The one loose black loopback plug rests in a partitioned wooden drawer off the switchboard. Its yellow collar and two equal pins distinguish it from the normal leads."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B10",
+      "id": "B10",
+      "file": "stories/the-last-broadcast/images/B10.webp",
+      "sha256": "717877361a36f0d13a24960a5b2ff3d88b249d058a10e4bbe3cb8faeb66328bb",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The interval strip is laid out under the cream clock next to the wooden switchboard. Green racks and the chapel glazing stay behind the comparison."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B11",
+      "id": "B11",
+      "file": "stories/the-last-broadcast/images/B11.webp",
+      "sha256": "cc158bc526476350eddd513bcb248a303ea1900da52c507961e2a1e9e0b34cb3",
+      "locationGroups": [
+        "exchange-interior",
+        "exchange-printer"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveyprinter.webp",
+          "sha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
+        }
+      ],
+      "observations": [
+        "The compact four-screw clear guard encloses the graphite printer in the green rack. The output bears a small round printed mark and the right green lens remains dark beside the lit observation and assessment positions."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B12",
+      "id": "B12",
+      "file": "stories/the-last-broadcast/images/B12.webp",
+      "sha256": "b5a0a7dfb26e0d37b1ce7f67abcf049e94b6231ede13ed775ee5dca0facfa632",
+      "locationGroups": [
+        "exchange-interior",
+        "exchange-printer"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveyprinter.webp",
+          "sha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
+        }
+      ],
+      "observations": [
+        "The guarded rack still encloses the copper bridge and red-handled emergency control. Both figures remain on the nave side of the glass."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B13",
+      "id": "B13",
+      "file": "stories/the-last-broadcast/images/B13.webp",
+      "sha256": "d71b8145c99c4f416628f92adc13417981b943d3c0773497fe0fe78e1a49c890",
+      "locationGroups": [
+        "exchange-service-yard"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The blind rear gable has one plain rectangular green leaf and the long side has three arched windows. The adjacent wall and shallow removable cable-channel slabs define a walkable service path, distinct from the conduit channel."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B14",
+      "id": "B14",
+      "file": "stories/the-last-broadcast/images/B14.webp",
+      "sha256": "7aeb916017acce41001f2febf713734280b96edd0f41a749987fedaf39dbdced",
+      "locationGroups": [
+        "quarry-cutting",
+        "quarry-weighbridge",
+        "quarry-office-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "A low masonry wall provides cover beside the red-brick office window. The scout's closed hatch and copper lead lie beyond it in the wet cutting."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B15",
+      "id": "B15",
+      "file": "stories/the-last-broadcast/images/B15.webp",
+      "sha256": "8609859439e6fbe33d419d590feec6fe504adf34bb4d10a0355b19a1dc655dd1",
+      "locationGroups": [
+        "quarry-cutting",
+        "scout-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The square-pane curved interior is visible through the one hatch above three treads. The copper lead now drops from the round socket to the flush plate, partly hidden at the bottom by Krail and the stair."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B16",
+      "id": "B16",
+      "file": "stories/the-last-broadcast/images/B16.webp",
+      "sha256": "c887c62314b8f8fd1e5aa4861420d5dade4442d8aae678125cf77cdb223aafda",
+      "locationGroups": [
+        "quarry-rear-gate-and-inspection-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The walled inspection path climbs under the ash trees toward the distinct relay hill. The visible paired masts and west-to-east relay silhouette tie this higher stretch to the route plan."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C01",
+      "id": "C01",
+      "file": "stories/the-last-broadcast/images/C01.webp",
+      "sha256": "554a009074cdfa46344f2fd11bb170ef5d03d05af41569768e15979ddaa967f4",
+      "locationGroups": [
+        "quarry-rear-gate-and-inspection-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Leaning ash trees shade the rough footpath before the cutting opens out. The quarry ledges and low wall relate it to the higher walled return stretch in B16."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C02",
+      "id": "C02",
+      "file": "stories/the-last-broadcast/images/C02.webp",
+      "sha256": "eda2353d95aad10b8c8357afe62b0a4917120dee584cca5fef1019817f24c7d0",
+      "locationGroups": [
+        "quarry-cutting",
+        "quarry-weighbridge",
+        "quarry-office-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "The viewpoint remains low behind the stone parapet. The closed single hatch and round socket face across the wet cutting, with the lead dropping beside the hull."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C03",
+      "id": "C03",
+      "file": "stories/the-last-broadcast/images/C03.webp",
+      "sha256": "2570ae4c214cb2e1f0b8369b41c2f52be6c31c990ff97ac937655df0b1f771ea",
+      "locationGroups": [
+        "quarry-cutting",
+        "quarry-shelter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "The shelter has one high opaque left window, one right-hand corrugated door, a steel storm bar across it and a copper contact below the lower catch. The close view excludes the scout, avoiding a contradictory placement behind the scout-facing front."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C04",
+      "id": "C04",
+      "file": "stories/the-last-broadcast/images/C04.webp",
+      "sha256": "e941706251fd07da692815b2d30a388e931c1f37ac2f5b67e30ce3d1ecf1d187",
+      "locationGroups": [
+        "quarry-office-exterior",
+        "quarry-office-interior",
+        "quarry-rear-gate-and-inspection-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The left-hinged solid green leaf now looks out onto the confined stone-walled path beneath ash trees, consistent with G06 and the blind rear approach on the board. The brick surround and black two-button telephone remain in place."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C05",
+      "id": "C05",
+      "file": "stories/the-last-broadcast/images/C05.webp",
+      "sha256": "5f6e8db475978f8fa9bbfbda8ad514a94efc63cf1c18fcd61fee25ffe43e6cf6",
+      "locationGroups": [
+        "quarry-office-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "observations": [
+        "The timber window wall frames the cutting-facing glazing. The black service telephone rests off-hook on the adjacent wooden desk, carrying forward the call from C04."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C06",
+      "id": "C06",
+      "file": "stories/the-last-broadcast/images/C06.webp",
+      "sha256": "85edce9ac517f874820b2003c23d3ed2d5146a31e558466415e329fdf65509ed",
+      "locationGroups": [
+        "quarry-cutting",
+        "quarry-shelter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "The graphite hull's upper-left recess sends the thin beam toward the high window on the shelter's scout-facing front. The right-hand copper lead and the closed hatch stay in their fixed positions."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C07",
+      "id": "C07",
+      "file": "stories/the-last-broadcast/images/C07.webp",
+      "sha256": "d6e11aa2be1a4867fd71336f89169a42380d9625655e4b8940f94061aae7a1ba",
+      "locationGroups": [
+        "quarry-office-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "observations": [
+        "The ordinary office monitor stands beside the timber lining and wet quarry window. It is separate from the exchange printer. The two timing marks show on the paper and the right authorisation lamp remains dark."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C08",
+      "id": "C08",
+      "file": "stories/the-last-broadcast/images/C08.webp",
+      "sha256": "9bf643f65d554d26e23b6c311cfb82ea5de80cfdc1f73cab99266edb69953797",
+      "locationGroups": [
+        "quarry-cutting",
+        "quarry-weighbridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "The clipboard projects above the low masonry parapet into the white beam. The closed hatch and copper lead retain their positions, with the beam recess on the opposite side above the seam."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C09",
+      "id": "C09",
+      "file": "stories/the-last-broadcast/images/C09.webp",
+      "sha256": "56642b8b0f17ba87541c02bee5da259fc5f3dd29c1f1ae577dfb562f9e585851",
+      "locationGroups": [
+        "quarry-office-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "observations": [
+        "Vertical timber now lines the cable-plan wall beside the quarry-facing window. The two programme/TEST branches are separate and the two-pin socket is empty."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C10",
+      "id": "C10",
+      "file": "stories/the-last-broadcast/images/C10.webp",
+      "sha256": "0012be49961a37d3ec65537eccd033cf49a56a59e0fdd5900a475f30fbf3d691",
+      "locationGroups": [
+        "quarry-cutting",
+        "scout-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "A single seam, rectangular opening, three deployed steps and a curved wall with recessed panels match the scout board. The circular right-hand socket feeds the lead into a flush plate; Krail occupies less than one-quarter of the hull's image diameter at the hatch."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C11",
+      "id": "C11",
+      "file": "stories/the-last-broadcast/images/C11.webp",
+      "sha256": "132bece51b41458fdedaefc62d86f5e48a1c498aa0d90e4df0ef7cf5e73dfe9b",
+      "locationGroups": [
+        "quarry-cutting"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The closed-door sequence has not started. Beyond the open case, the scout hatch is lit and open, three steps are down and the copper lead runs from the right socket to the ground plate."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C12",
+      "id": "C12",
+      "file": "stories/the-last-broadcast/images/C12.webp",
+      "sha256": "8aa2b7469fdc208e840eda13d33766c139051b8e15c753eae9e8ff9d529f6e0b",
+      "locationGroups": [
+        "quarry-cutting"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "The single hatch is shut and the three steps are folded below it. The right socket still feeds the copper lead into the flush plate, while the relay aerials remain on the distant ridge."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C13",
+      "id": "C13",
+      "file": "stories/the-last-broadcast/images/C13.webp",
+      "sha256": "8c2094ff3d06ccbb821ca16e4b04a6418f0d415e9857cb671a7077c524934703",
+      "locationGroups": [
+        "quarry-office-exterior",
+        "quarry-rear-gate-and-inspection-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The rear opening has a solid green leaf in a windowless red-brick wall. The outside oblique composition shows wet cutting to one side; the narrow approach is outside the tight doorway crop."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C14",
+      "id": "C14",
+      "file": "stories/the-last-broadcast/images/C14.webp",
+      "sha256": "4893f870e3e3f3ecf466b4d15bf8465481acf4eda15eaaf5ee8142b3bb45395d",
+      "locationGroups": [
+        "quarry-rear-gate-and-inspection-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The three compressions lead along the wet grass by the quarry wall toward the distant relay lamp. The low perspective keeps the west fence and companion mast off frame."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C15",
+      "id": "C15",
+      "file": "stories/the-last-broadcast/images/C15.webp",
+      "sha256": "fa67e1014f4fa0ea783972f0281af7f5e12e61e2e9562924eb1813ccd5624452",
+      "locationGroups": [
+        "moor-bus-shelter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The folded sheet is sheltered under a shallow roof on the wet uphill approach. The village remains below and the shelter is visually distinct from the green's telephone kiosk."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E01",
+      "id": "E01",
+      "file": "stories/the-last-broadcast/images/E01.webp",
+      "sha256": "17e6d9ee2180cdb3e2e85b8213b2f54d0c938822196b2ed426fc4d3908980376",
+      "locationGroups": [
+        "village-green"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ],
+      "observations": [
+        "The daylight view retains the square blue box's six-pane windows, stepped roof, left front notice and plain panelled side. The door stays shut before departure."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E03",
+      "id": "E03",
+      "file": "stories/the-last-broadcast/images/E03.webp",
+      "sha256": "84460a39920dfb24a15865a1d10b64e45383aa3225ebf7f28261e821580f052b",
+      "locationGroups": [
+        "quarry-cutting",
+        "scout-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "Krail is inside the one hatch as the three treads lift above the wet ground. The curved panel wall and the copper lead from the hatch-side socket to the plate remain visible during the closing beat."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E04",
+      "id": "E04",
+      "file": "stories/the-last-broadcast/images/E04.webp",
+      "sha256": "02dc3c62f7fbef2b937a92cbca0a65a536a3a2620c8457119ebc43cc5747db8c",
+      "locationGroups": [
+        "village-green"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ],
+      "observations": [
+        "The closed box retains its front notice, six-pane windows and stepped roof beside the chain bollards. The relay remains on a separate distant hill behind the village."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E06",
+      "id": "E06",
+      "file": "stories/the-last-broadcast/images/E06.webp",
+      "sha256": "1598432f41a7c5a0b1ef859d4522692c5f35d464e0cf38bcd1bbc75937731cfe",
+      "locationGroups": [
+        "exchange-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The front retains the pointed green door and window pair. Three long-side arched windows and the empty square bellcote match the chapel board. The notice is pinned inside the glass."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E12",
+      "id": "E12",
+      "file": "stories/the-last-broadcast/images/E12.webp",
+      "sha256": "b5ae582a47998b65e62ce9259184b5e08c85e36efe6f5a6a3d00c0466251163f",
+      "locationGroups": [
+        "village-green"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ],
+      "observations": [
+        "The closed TARDIS, top lamp and chain bollards agree with the other green views. Two distant lights appear beyond the wet foreground while the six-pane front windows and left notice stay fixed."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E14",
+      "id": "E14",
+      "file": "stories/the-last-broadcast/images/E14.webp",
+      "sha256": "10ce0dde91f1bf9e999367e07b70b2725656329415a8dedb4a0ff74dbb1e324d",
+      "locationGroups": [
+        "exchange-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The daylight approach retains the narrow arched door, three tall long-side windows, square empty bellcote and red-brick walls. The light has changed with dawn."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E16",
+      "id": "E16",
+      "file": "stories/the-last-broadcast/images/E16.webp",
+      "sha256": "7c2e5a9124a859f6d883877a2c22b5a15b63963b248a2ed3003a6312370cc32f",
+      "locationGroups": [
+        "village-green"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ],
+      "observations": [
+        "The wide gravel view keeps the TARDIS shut with the left notice and plain side panels. The familiar paired relay masts are tiny on a separate ridge and no new object occupies the green."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F01",
+      "id": "F01",
+      "file": "stories/the-last-broadcast/images/F01.webp",
+      "sha256": "2932787a7d5a8753e464478b68a5dfca9308d0a2183a482db0721b1ce0b7f03e",
+      "locationGroups": [
+        "exchange-exterior",
+        "allotment-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "From the downhill allotment path, the red-brick chapel's bellcote, front arch and three side windows are visible below. The garden plots and sheds correspond to the reciprocal climb in F16."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F02",
+      "id": "F02",
+      "file": "stories/the-last-broadcast/images/F02.webp",
+      "sha256": "0de526a0a838cafefee31fbe8f4b1cd0b54df11d894d4332cc715196b2399c8f",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "Miriam works at the familiar wooden switchboard beneath the green shade. The pointed front arch and green cabinets remain behind the desk."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F03",
+      "id": "F03",
+      "file": "stories/the-last-broadcast/images/F03.webp",
+      "sha256": "0f764a6e603ba7f9aade0836cb0bca6021fc26f9f40ce505d91d576ce6c38f2d",
+      "locationGroups": [
+        "market-lane-and-surgery"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The former post-office frontage is red brick with a separate inset red postal recess beside the surgery door. It establishes the street side of the surgery."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F04",
+      "id": "F04",
+      "file": "stories/the-last-broadcast/images/F04.webp",
+      "sha256": "6607df63b55c264d824eea31cd5a492beafc712ef09d221acd1f822eed120d0e",
+      "locationGroups": [
+        "market-lane-and-surgery"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "A narrow gated yard lies left and the small stone bridge right under a cable. These are the separate vehicle alternatives discussed at the lane fork."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F05",
+      "id": "F05",
+      "file": "stories/the-last-broadcast/images/F05.webp",
+      "sha256": "87504b81dd0d4af952dfc6d15dc1a9f02d2308e7a0f88b6d091877e8ed917358",
+      "locationGroups": [
+        "market-lane-and-surgery"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The cleared paved space behind the surgery has a separate rear doorway, stacked crates under cover and no vehicle. Its red brick fits the building without repeating the front postal recess."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F06",
+      "id": "F06",
+      "file": "stories/the-last-broadcast/images/F06.webp",
+      "sha256": "4fec41451730c85548789b1dc9e0410fffc8bfdd6f88269b1d109d187aaba84c",
+      "locationGroups": [
+        "exchange-interior",
+        "exchange-service-yard",
+        "exchange-printer"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveyprinter.webp",
+          "sha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
+        }
+      ],
+      "observations": [
+        "The green cabinets, cream clock and wooden switchboard retain the nave layout. The distant rectangular green leaf reads as the rear exit from the reverse angle. The single local patch is being connected at the board, with foreign hardware outside the close view."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F07",
+      "id": "F07",
+      "file": "stories/the-last-broadcast/images/F07.webp",
+      "sha256": "988e78711df9e4838da3b584d3f3adf779d2c1d7642e1f4299e7a018bc06b2d4",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The unconnected spare microphone lies on the wooden work surface beside the switchboard. The rain-streaked chapel glazing and task lamp remain in the same bay."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F08",
+      "id": "F08",
+      "file": "stories/the-last-broadcast/images/F08.webp",
+      "sha256": "62245003708aab34633d094db168cbbdf5012d4bce86f579d484551b8cc80dc4",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The ledger and school sheet sit beside one local lamp. The far pointed-arch green door and green racks match B02 and B06."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F09",
+      "id": "F09",
+      "file": "stories/the-last-broadcast/images/F09.webp",
+      "sha256": "516a8f78d746b282a982e799eba5e1348b2da02ef58e37bda754ccd809fbf3eb",
+      "locationGroups": [
+        "market-lane-and-surgery"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The individual cottage has a low walled approach, shut timber door and lit upper window on the market-side lane. Its smaller stone frontage is distinct from the surgery."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F10",
+      "id": "F10",
+      "file": "stories/the-last-broadcast/images/F10.webp",
+      "sha256": "2a43e9965491959f7788703bc10ab786a82b87c91287ecb138752c9eb9c26ce8",
+      "locationGroups": [
+        "exchange-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "Miriam uses the black local telephone beside the wooden exchange board and green rack. The relay desk is present only as a diagram on paper."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F11",
+      "id": "F11",
+      "file": "stories/the-last-broadcast/images/F11.webp",
+      "sha256": "e17071dffddef37cd31475fe3e386f9c893093b5b5cbed8700456db1231c86a1",
+      "locationGroups": [
+        "exchange-interior",
+        "exchange-service-yard"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "observations": [
+        "The green rear leaf is rectangular, opening inward beside the switchboard. The walled service yard is visible outside, agreeing with the exterior rear access in B13."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F12",
+      "id": "F12",
+      "file": "stories/the-last-broadcast/images/F12.webp",
+      "sha256": "3942ec8c4124d055b70d178119e9a8034db309bda7a725e4c5a6acf712661d42",
+      "locationGroups": [
+        "school-porch"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The school side entrance has a glazed timber leaf against brick, a lamp overhead and a timber porch post opening onto the rain."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F13",
+      "id": "F13",
+      "file": "stories/the-last-broadcast/images/F13.webp",
+      "sha256": "5969282356f034654e6030b115ae01e88b98ffc97e9c7b15182bc9f8a154cb2b",
+      "locationGroups": [
+        "school-porch"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The fixed bench is under the same roof beside the glazed door. The timber post, lamp and wall windows identify the continuing porch view."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F14",
+      "id": "F14",
+      "file": "stories/the-last-broadcast/images/F14.webp",
+      "sha256": "ce5efab4360e287b99137cf097b3d04b3bf4e568eefc89a58ebb32a8e5c725bf",
+      "locationGroups": [
+        "school-porch"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The same glazed door opens for the note handover. Its timber canopy and post, wall lamps and rectangular school windows agree with F12."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F15",
+      "id": "F15",
+      "file": "stories/the-last-broadcast/images/F15.webp",
+      "sha256": "c835b06f8586caf50bf36ef34b5cee3638a83cd71602b4241ad1f12153104db5",
+      "locationGroups": [
+        "school-porch"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The wall telephone sits under the timber canopy beside a lit window and brick wall. The open side faces the moor, with the rest of the porch and side entrance cropped."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F16",
+      "id": "F16",
+      "file": "stories/the-last-broadcast/images/F16.webp",
+      "sha256": "a3cb9ab505d72512a61377e750178721f081e47066cb1d936d5193417b22f749",
+      "locationGroups": [
+        "allotment-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The characters climb the wet allotment steps between sheds and planted plots from the reverse direction of F01. This view terminates at the relay hill above the allotments."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G01",
+      "id": "G01",
+      "file": "stories/the-last-broadcast/images/G01.webp",
+      "sha256": "378ff4bc0a81c52611e75aa49abd9d851b63a011a28468654cb89f7eccb0733b",
+      "locationGroups": [
+        "quarry-rear-gate-and-inspection-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The ash-tree approach descends toward the wet slate ledges from above. The two carried flasks precede their placement at the rear gate."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G02",
+      "id": "G02",
+      "file": "stories/the-last-broadcast/images/G02.webp",
+      "sha256": "befd97cdbd554dea71521499d542a8abd99bff2a7794f80ef8ce896682d565b2",
+      "locationGroups": [
+        "quarry-cutting",
+        "scout-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "The same one hatch opens onto three steps and a curved inner panel wall. The copper lead descends from the round hatch-side socket into the flush plate on the wet floor."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G03",
+      "id": "G03",
+      "file": "stories/the-last-broadcast/images/G03.webp",
+      "sha256": "f996ff00581bd07647d1b10362b025a409cd4098762fe82a72bd08215db62642",
+      "locationGroups": [
+        "quarry-shelter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "One high opaque window remains left of the corrugated door. The horizontal steel bar is still across the opening and the small copper contact sits below its catch."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G04",
+      "id": "G04",
+      "file": "stories/the-last-broadcast/images/G04.webp",
+      "sha256": "715d96a244d06a1906d2fb2afcca09a1ee231ffc4e18e5dc33fc60d3a0a95378",
+      "locationGroups": [
+        "quarry-weighbridge",
+        "quarry-office-exterior",
+        "quarry-rear-gate-and-inspection-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The red-brick office's one quarry-facing window, the low masonry parapet, the broad direct slope and the separate overhung rear gate are visible. The closed gate belongs to the inspection before it is hooked open."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G05",
+      "id": "G05",
+      "file": "stories/the-last-broadcast/images/G05.webp",
+      "sha256": "e99a90223436e5664f996ba85016386b9849447c40c87cfa4d9bdd52b8d93db7",
+      "locationGroups": [
+        "quarry-rear-gate-and-inspection-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The hinged plank leaf sits on the left side of the walled inspection path while Arthur brings the ordinary hook to the ring. The way ahead is clear and the upper overhang is beyond the close crop."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G06",
+      "id": "G06",
+      "file": "stories/the-last-broadcast/images/G06.webp",
+      "sha256": "fc3f832457f2a4eaaf5552e23cee3b3afde9115368a4c5dde2891ff6589f456b",
+      "locationGroups": [
+        "quarry-office-interior",
+        "quarry-rear-gate-and-inspection-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The red brick appears around the rear opening and its return, away from the timber-lined window/plan wall used in G13. The solid green leaf swings inward on the interior left jamb, opening directly onto the narrow walled path. The black two-button phone remains on the desk."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G07",
+      "id": "G07",
+      "file": "stories/the-last-broadcast/images/G07.webp",
+      "sha256": "3caaabb4b979c74526bb91dfebe19caa3f57ea254393387bed1683ce0e471af9",
+      "locationGroups": [
+        "quarry-shelter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "The same steel bar pivots up from the right-hand fixing, leaving the lower catch and small copper contact undisturbed. The door itself is still in place during the operation."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G08",
+      "id": "G08",
+      "file": "stories/the-last-broadcast/images/G08.webp",
+      "sha256": "d8f694a271319f51c0dfe501f71a1f426a9b9d6942b77d68a303a1ce2dd6bb71",
+      "locationGroups": [
+        "quarry-shelter",
+        "quarry-office-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "The timber-lined office window now looks onto the blank office-side corrugated face and roof of the shelter. This preserves the door and high window on the opposite scout-facing front. The two-button phone and unfinished release report remain on the desk."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G09",
+      "id": "G09",
+      "file": "stories/the-last-broadcast/images/G09.webp",
+      "sha256": "01cd26a1ca5a21deb0b204016b73d482aae67ea5b38adb05c5e49faecee52360",
+      "locationGroups": [
+        "quarry-rear-gate-and-inspection-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Arthur waits beside the flasks under the overhang. The leaf lies behind him along the screen-left side and the clear path continues past on the right. Parallel roof braces and that open route support the side view of G05/G14's open leaf. Its hook and the threshold behind Arthur are obscured."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G10",
+      "id": "G10",
+      "file": "stories/the-last-broadcast/images/G10.webp",
+      "sha256": "8f8f4c40bf28341bd2c13e804e027f02507152b259969af00c8a356985bdd27f",
+      "locationGroups": [
+        "quarry-cutting",
+        "scout-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "The nearer figures stand clear of the three deployed steps. The lead leaves the round socket on the hatch's right and descends beyond the lower-right crop; the curved panel wall stays visible inside."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G11",
+      "id": "G11",
+      "file": "stories/the-last-broadcast/images/G11.webp",
+      "sha256": "93805e863448b72888510df674248ed8a08e9c2f801d93b8fcb90b8366d1f420",
+      "locationGroups": [
+        "quarry-cutting"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "The low blocked drain and temporary wooden support carry the insulated run above water on the route between scout and office. The characters inspect it without handling the lead."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G12",
+      "id": "G12",
+      "file": "stories/the-last-broadcast/images/G12.webp",
+      "sha256": "ea7222ab2cdb7a3ae6e7eac52476b08a6fc34d8b79c8350b4ffc0f7e9f94493e",
+      "locationGroups": [
+        "quarry-shelter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        }
+      ],
+      "observations": [
+        "The same high opaque window and framed single doorway remain in the corrugated wall, with hinges visible at the right and the bar parked in its side bracket. The ordinary extension is handled at the guarded junction while the shelter stands open and empty."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G13",
+      "id": "G13",
+      "file": "stories/the-last-broadcast/images/G13.webp",
+      "sha256": "94995b6b7ea3ae988cf0435d0f43b6305265bdb1d125a2170fad2a304760fdae",
+      "locationGroups": [
+        "quarry-office-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "observations": [
+        "The office's timber lining, wall circuit plan, two-button phone, thermos and forms establish the equipment/window-side working surface."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G14",
+      "id": "G14",
+      "file": "stories/the-last-broadcast/images/G14.webp",
+      "sha256": "859b825f09a1422d0241afa5d0691c3eb924cdf9382911c662330485f3f4e4a2",
+      "locationGroups": [
+        "quarry-office-interior",
+        "quarry-rear-gate-and-inspection-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The rear opening retains the exposed brick surround and left-hinged inward green leaf. The notice is being posted before departure, so the gate is still open under its overhang beyond the office. The later release of its hook occurs after this beat."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G15",
+      "id": "G15",
+      "file": "stories/the-last-broadcast/images/G15.webp",
+      "sha256": "e49466c16efdd7936b9c1f5300cefc7f992be11e2ac60a47f0f488f152472a21",
+      "locationGroups": [
+        "school-porch",
+        "inspection-phone-point"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The sheltered field telephone and unobstructed moor path are distinct from the school porch. The lit school is distant along the path and no doorstep detail is visible at that scale."
+      ]
+    }
+  ]
+}

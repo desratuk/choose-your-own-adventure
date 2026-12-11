@@ -1,0 +1,961 @@
+{
+  "reviewer": "critic-two",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "scope": "Independent full-scene station and launch review. Cast, mechanics, all arrival states, and adjacent continuity checked against individually viewed native WebPs, source PNGs, and required reference WebPs.",
+  "pending": [
+    {
+      "id": "R09",
+      "reason": "Replacement artwork awaits confirmed frozen source and final hashes."
+    }
+  ],
+  "assets": [
+    {
+      "id": "R01",
+      "key": "isla-nublar-after-hours/scene/R01",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R01.webp",
+      "sha256": "e021a72d48e7a8c2082a752f8bb254f7d471f5af2cd5ed3b6ee755704bf87c78",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R01.png",
+      "sourceSha256": "ea32fbfdf5eea7fc7eeef6cd044703cb8b8d67506dc7106e46dab11cec3e8e9e",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R01.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "cast": [
+        "station"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The closed gray relay door has a manual key lock, two left hinges, corrugated hood, and two anchored legs. The distant station retains its hipped roof, west louver and gated platform, and separate south stair. Both arrivals are solitary at rainy dawn."
+      ]
+    },
+    {
+      "id": "R02",
+      "key": "isla-nublar-after-hours/scene/R02",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R02.webp",
+      "sha256": "d7a736bd48e455d9598c9d844c4f68cc6d46a1be14340b300f79c223ac8d9368",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R02.png",
+      "sourceSha256": "dbf0ace6dc13323cf707e132c5e015425eda4798b02536ccc4f087fa4b416b5e",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R02.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "cast": [],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The same cabinet opens left on two hinges. Its upper section has one hooked handset, one call button, and a closed battery box with analog meter. A full clear cover with two upper hinges and one lower latch covers the lower radio. The lower speaker grille has nine open slots."
+      ]
+    },
+    {
+      "id": "R03",
+      "key": "isla-nublar-after-hours/scene/R03",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R03.webp",
+      "sha256": "d47e4233262b7ef9f9a09c07b0932edc8ba3bbf06c151dace302f791755e9aaf",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R03.png",
+      "sourceSha256": "01039662815bf66ba988b4446eb2a1c74685f7011047ecba46970fc83641491e",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R03.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R03.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "cast": [],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Source x230–506/y338–594. WebP x180–395/y265–465.",
+          "detail": "The lower radio speaker grille has ten open horizontal slots in R03. The same component in R02 has nine slots, at source x594–724/y604–707. The control panel is a continuous prop between these pages.",
+          "fix": "Use nine equally spaced open slots matching R02 and retain the cover, hinges, three knobs and single microphone."
+        }
+      ],
+      "observations": [
+        "The lower radio retains three knobs, one corded microphone, and a closed full-width clear splash cover, matching the end of this beat after the call. Its grille detail changes from the preceding view."
+      ],
+      "siblingHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R02.webp",
+          "sha256": "d7a736bd48e455d9598c9d844c4f68cc6d46a1be14340b300f79c223ac8d9368"
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "key": "isla-nublar-after-hours/scene/R04",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R04.webp",
+      "sha256": "a202e2a1c1102e373189d9e088610817616806d7fb57cb472aaf98856881ba7b",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R04.png",
+      "sourceSha256": "ea11e75776ea2814cec35c34198410a890aab98e494c81d429be5c70912f6759",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R04.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R04.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "cast": [
+        "station"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Five treads sit below a distinct landing with paired side rails. Runoff undercuts the viewer-right/east end. Both cream doors and the west louver/window align with the board. The stored shoring and closed west gate with a fallen gauge frame are visible. The trolley is indistinct through the oblique rails and established in R05."
+      ]
+    },
+    {
+      "id": "R05",
+      "key": "isla-nublar-after-hours/scene/R05",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R05.webp",
+      "sha256": "095cafdb6f4d1261a736a4dc0fbbaa7c6a3ddfa7c39964fdde95113d4d59c195",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R05.png",
+      "sourceSha256": "074471b9555190c07a3e494b5343ec531d568374678bf12e02046fe488332f8b",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R05.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "cast": [
+        "station"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Four fixed ladder rungs lead from broad rock to the north hatch, with correct ring-pull and hinge sides. The west platform has two guarded edges, a closed end gate, an unloaded four-wheel cart with visible red brake and two seat slots, and the fallen circular gauge frame. The fourth wheel is hidden by the bed and angle."
+      ]
+    },
+    {
+      "id": "R06",
+      "key": "isla-nublar-after-hours/scene/R06",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R06.webp",
+      "sha256": "afd58f9180f356c877d7ebd3a0fbb56f56e4cd93beaadad11544f313f9305509",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R06.png",
+      "sourceSha256": "147f0447a40136b080f838d2925ce420c80ae997b4681ba3a38c55286ee40984",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R06.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "cast": [],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Four ladder rungs reach two bolted feet on rock. A vine covers the top fastener on the viewer-right upper plate while the lower fastener remains partly visible. The cream north hatch remains closed, with left pull and right hinges matching R05."
+      ]
+    },
+    {
+      "id": "R07",
+      "key": "isla-nublar-after-hours/scene/R07",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R07.webp",
+      "sha256": "f33f601d3491d6b39d39414b289b1362ae4fdbce8c4d315971b6ab4deb64e79f",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R07.png",
+      "sourceSha256": "47550304cbe628e98a8bdd1e91043b12c682221337bc9ff3c12f4c44e66c9b94",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R07.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          80,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "cast": [],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The right rail joins a flush square mounting plate with both bolt heads now exposed. The cleared vine lies to the right. R07 takes place after Lin clears the vine in either arrival branch, and before the shown angle changes to the upper room."
+      ]
+    },
+    {
+      "id": "R08",
+      "key": "isla-nublar-after-hours/scene/R08",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R08.webp",
+      "sha256": "935b07564da82c83dca0f19bdb4f6a8faf85866ce4d7c56a7965f5cc755d40f2",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R08.png",
+      "sourceSha256": "c8c4889fa6254ef16f3905e98c42acfb11e0992c4b85b98f155c29654da3f16d",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R08.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          80,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "cast": [
+        "lin",
+        "tomas"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Lin stands by the six-button telephone and Tomas sits in reference garments. His near anatomical-right leg has the cream cuff wrap, open boot with loose ends, and a heel on the coat-covered stool. The six-pane window and empty walking line read consistently. Neither arrival adds a visible companion."
+      ]
+    },
+    {
+      "id": "R10",
+      "key": "isla-nublar-after-hours/scene/R10",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R10.webp",
+      "sha256": "556de3d3a218f9f64a2b51d6d8154b3df0f67539aabfdc74b52b7f4fa4511e9a",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R10.png",
+      "sourceSha256": "24317cb0b72a8bc8c849141752d119e686f723c64e71d202f5c1e4d92765878f",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R10.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          80,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "cast": [
+        "lin",
+        "station"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Source x398–650/y350–638. WebP x310–508/y270–500.",
+          "detail": "The left edge of the elevated landing has an isolated wall-side post and open drop. The two rail members and front post shown on that side in R04 and on the station board are absent. The right landing rail is still intact.",
+          "fix": "Restore the matching left side railing with its front post and horizontal members, leaving the door and five-tread opening clear."
+        },
+        {
+          "region": "Source x1107–1212/y843–937. WebP x865–947/y659–732.",
+          "detail": "The lower east/right stringer and lowest tread disappear flush into the wet ground. The image does not show the distinct void at the washed-out east bearing that Lin is inspecting and that R04 and E03 establish.",
+          "fix": "Cut back the soil below the east/right stringer so its suspended end and lost bearing are clearly visible. Keep the other support seated and preserve all five treads."
+        }
+      ],
+      "observations": [
+        "Lin stands inside the south doorway and the cream leaf swings out with the expected hinge and latch positions. Five separate treads remain. The side rail and critical footing condition differ from the overview."
+      ],
+      "siblingHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R04.webp",
+          "sha256": "a202e2a1c1102e373189d9e088610817616806d7fb57cb472aaf98856881ba7b"
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "key": "isla-nublar-after-hours/scene/R11",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R11.webp",
+      "sha256": "617d254c8a0d703b2ebd0272df081289070d82642329c5254af51b5c9c818908",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R11.png",
+      "sourceSha256": "79bbce051ef014af519d4ae6fc1f0d3dbb39bc6bf572fc657727dd25b8939ad9",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R11.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-trolley.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          80,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "cast": [
+        "lin",
+        "station",
+        "trolley"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Source x1255–1535/y287–1019. WebP x980–1199/y223–799.",
+          "detail": "The gate leaf is folded out to the viewer-right of the hinge post, leaving the deck's near end open. R05 establishes a transverse closed leaf and a gauge frame obstructing its turn. The R11 inspection does not move either object.",
+          "fix": "Show the same wooden gate shut across the bank end and retain the fallen gauge frame against its swing path. Raise the camera enough to keep the trolley visible behind the leaf."
+        },
+        {
+          "region": "Source x446–1028/y412–987. WebP x345–809/y322–772.",
+          "detail": "R11 places the trolley lengthwise with its handle across the deck on the station side. R05 puts the same blocked trolley crosswise, with the handle along the outside rail and a bed corner against the gauge frame. No trolley repositioning takes place between the views.",
+          "fix": "Set the unloaded trolley at the R05 orientation and position with its blocked wheel against the frame. Preserve the four wheels, two bed slots and single red hand brake."
+        }
+      ],
+      "observations": [
+        "Lin's blue jacket and stance, open cream west door, round north-side louver and separate window match the board. The unloaded trolley has two locating slots and one red brake lever. The gate and trolley change state from their R05 setup before the route work begins."
+      ],
+      "siblingHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R05.webp",
+          "sha256": "095cafdb6f4d1261a736a4dc0fbbaa7c6a3ddfa7c39964fdde95113d4d59c195"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "key": "isla-nublar-after-hours/scene/R12",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R12.webp",
+      "sha256": "9300fd44df54cb4f9055d44b0be63c0d5ab27bd63a3013736156de83d3a0f916",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R12.png",
+      "sourceSha256": "5f4cb2a43b5cfa05b50a13454bb5ffd3d451ad81a285bbfb5d403d5d1fc6b6e7",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R12.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          80,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "cast": [
+        "lin",
+        "tomas",
+        "rescueBag"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The six-button black phone, six-pane window and desk records match R08. One closed red bag has one buckle and one continuous shoulder strap on the desk. Tomas has the right ankle wrapped and the open right boot supported on the coat. Lin and Tomas match their reference garments and no remote caller appears."
+      ],
+      "siblingHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R08.webp",
+          "sha256": "935b07564da82c83dca0f19bdb4f6a8faf85866ce4d7c56a7965f5cc755d40f2"
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "key": "isla-nublar-after-hours/scene/R13",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R13.webp",
+      "sha256": "37f6143e2e77fe3d5a38586d06291d5786db78760972df89fcdc35a8a1c1a7bd",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R13.png",
+      "sourceSha256": "c6bc7b82538b7e8743f477c7b19eaf0be2fc1ff38012f58ef589ad51bdfa7a79",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R13.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R13.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35,
+          30
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false,
+          true
+        ]
+      },
+      "cast": [],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The six-pane station window matches the established interior view. Both concrete piers and yellow beam show beyond the wet foliage, which hides the screen track and recess. The hooked coast hides the boat, and the view fits either rehearsal state."
+      ]
+    },
+    {
+      "id": "R14",
+      "key": "isla-nublar-after-hours/scene/R14",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R14.webp",
+      "sha256": "afed06381539a71519a053c01046507b03ae50efaa1835615bf57d02cc35e12a",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R14.png",
+      "sourceSha256": "8e16a2a52d8150ca997dda8f57f8b2481a428a168c30aa60c8351925a7d9e7e1",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/R14.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R14.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          110,
+          105,
+          100,
+          95,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35,
+          30
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false,
+          true
+        ]
+      },
+      "cast": [
+        "lin",
+        "tomas"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Both cream exits are closed and the west four-pane window is viewer-left of the west door from inside. Tomas's raised hand has four fingers and one thumb. His extended anatomical-right heel is on the coat-covered stool, with an open boot and loose lace ends. Lin's stance and clothing match her board and the image fits either rehearsal state."
+      ]
+    },
+    {
+      "id": "Z08",
+      "key": "isla-nublar-after-hours/scene/Z08",
+      "kind": "scene",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z08.webp",
+      "sha256": "59225e537b9c774201e5dffd6c7bfa0913e6d63c2b9a46abe8112bd1fe91e63c",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z08.png",
+      "sourceSha256": "935fba903258c4589505c61a18b45b2384a20c7568d5c13bf000fb16a9d58066",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z08.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          65,
+          60,
+          55,
+          50,
+          45,
+          40,
+          35,
+          30,
+          25,
+          20,
+          15,
+          10,
+          5
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false,
+          true
+        ],
+        "rehearsed": [
+          false,
+          true
+        ]
+      },
+      "cast": [
+        "mara",
+        "lin",
+        "tomas",
+        "launch"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Three visible people match Mara, Lin and Tomas. His near right calf rests on a folded blanket with the right boot open and loose. The far left boot throat is occluded. The boat has the aft wheelhouse door with left handle and right hinges, dark windows, green rubrail, deck-height bow lamp and partly submerged outboard. No above-water propeller or captain appears. No visible equipment asserts a particular shore-work or rehearsal result."
+      ]
+    }
+  ],
+  "checkedAt": "2026-11-07T10:50:25.252105+00:00"
+}

@@ -1,0 +1,292 @@
+{
+  "reviewer": "critic-four",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "isla-nublar-after-hours",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/E07",
+      "id": "E07",
+      "file": "stories/isla-nublar-after-hours/images/E07.webp",
+      "sha256": "c0de029c02d6bb202a522afa23f5765f8533c7be626f73f321eb476a65647c13",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E07.png",
+      "sourceSha256": "b7f1611a39ff9552c1ae347856b1cbb9b89e70cfca9a14438f72c910509b65d7",
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/stair-production-review.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:28:08.335068+00:00",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/E06.webp",
+          "sha256": "e45322b892dde9a38f201106c39b3fc2de40f2cd54c4252ec6115f83fc7861c3"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/E11.webp",
+          "sha256": "adce2a82fdd8fc738246288d055b2a914bd7d5536349b35689cce0048b8e9e82"
+        }
+      ],
+      "result": "pass",
+      "arrivalEvidence": [
+        "E06 gradual loading and sharp press choices, both ending with a gradual test"
+      ],
+      "anchors": [
+        "E06",
+        "E11"
+      ],
+      "observations": [
+        "The two matching tan blocks sit flat on the same rock, inboard of the two stringer feet. Both visible notch shoulders meet the same horizontal bearer, matching E06 and E11. Lin stands clear and watches the support. Five lower tread surfaces can be read, with the uppermost partial edge and the door and landing relationship obscured by the top-right crop."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F06",
+      "id": "F06",
+      "file": "stories/isla-nublar-after-hours/images/F06.webp",
+      "sha256": "7311c544ca3c859c34c7f1e5f83f0e349ba4a0dbb078621a7a47efcbb48601f0",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F06.png",
+      "sourceSha256": "b34e6c7357b6565c9aae81cdbc389b515852fc4659dcbfc42bb616c5f001f86c",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/platform-production-review.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:28:08.443832+00:00",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/F05.webp",
+          "sha256": "90b76caa6fbc4b801674ed4c1fb8af8005f28ac20e6f7c798285c1e3e8ddca3f"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F07.webp",
+          "sha256": "4fe41c96b7ee5c290a31f0676fec2ef4ee224429bdc2a5dbf046eb7447f1f2a1"
+        }
+      ],
+      "result": "fail",
+      "arrivalEvidence": [
+        "F05"
+      ],
+      "anchors": [
+        "F05",
+        "F07"
+      ],
+      "observations": [
+        "The catwalk now meets the cream west door directly, with one long rail on each side and the open X-braced gate at the gravel bank end. The trolley is still seatless and has two cream slots."
+      ],
+      "findings": [
+        {
+          "region": "Centre trolley, near side of the U-handle and rear axle, x690\u2013765, y350\u2013615 in the final",
+          "observation": "The two near wheels are joined by the axle directly beneath the handle end, establishing this as a rear view. The red lever and its link to the axle are on the image-right upright. From the same handle end in F05 and the upper-right trolley board drawing, they sit on the image-left upright.",
+          "expected": "The red brake stays on the same trolley side. It is on the viewer's left from the handle end and the viewer's right from the flatbed front.",
+          "correction": "Move the lever and linkage to the image-left upright and corresponding rear wheel, or rotate the trolley to face the bank and keep the board's front-view lever side. Preserve the corrected door and catwalk geometry."
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G01",
+      "id": "G01",
+      "file": "stories/isla-nublar-after-hours/images/G01.webp",
+      "sha256": "0bf0240f8e03a69ffa9e8b2894e1b11eae6bd046e236f26ee1994c1979443743",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/G01.png",
+      "sourceSha256": "d1f610ec752dc3c8e545260a454a1081f1c30261c5cf9b8dd83635669b39200e",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/gantry-production-review.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:28:08.553057+00:00",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G04.webp",
+          "sha256": "12ff2eb7f855842a776ef38783cbf47422ce7e0b5785fdf20cb9de206d9f3a6c"
+        }
+      ],
+      "result": "pass",
+      "arrivalEvidence": [
+        "E14",
+        "F14"
+      ],
+      "anchors": [
+        "G04"
+      ],
+      "observations": [
+        "The two piers carry one yellow beam. The west pier has the red five-spoke wheel, and the approach retains the green pedestrian gate. The single inclined mesh screen is above flowing water. Both guide ends now have the squared fixed plates seen in G04, with no circular lower hub or roller."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G03",
+      "id": "G03",
+      "file": "stories/isla-nublar-after-hours/images/G03.webp",
+      "sha256": "2c173bb06ba7412d25e12affbe1550f06e8ff45154047ade5f273bea8ab9a07e",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/G03.png",
+      "sourceSha256": "ca7622ab2b29e7089fa5a2ce7bae36f5e3a0ad9180c64c8ea5f10aa268c2ee60",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/gantry-production-review.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:28:08.661548+00:00",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G05.webp",
+          "sha256": "d6c71bb90c681a02c9c9e890887ac4d47c2760fc24aea49d054d5a31fb4e334b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G06.webp",
+          "sha256": "131f9f18163d7c37cf0ca03aa5b3ae60606135bfecf3495326228c7ee6bc061c"
+        }
+      ],
+      "result": "fail",
+      "arrivalEvidence": [
+        "G02"
+      ],
+      "anchors": [
+        "G05",
+        "G06"
+      ],
+      "observations": [
+        "The complete wheel has five red spokes, its shaft enters the ratchet, and the square locking weight is lifted clear of the U-shaped cradle. The pawl tip is beside the teeth and no hands enter the mechanism."
+      ],
+      "findings": [
+        {
+          "region": "Upper-right short rigid lever between the square mount and the counterweight stem, x835\u20131050, y130\u2013205 in the final",
+          "observation": "The weighted arm extends in a nearly straight narrow bar from its pivot to the weight stem. G05 and G06 show the same arm with a deep curved shoulder rising from the pivot and flattening near the stem. The raised and lowered positions account for rotation, but the profile of the rigid part changes.",
+          "expected": "The same rigid pawl and counterweight arm pivots from the raised G03 state through the settling G05 state into the seated G06 state without changing its shape.",
+          "correction": "Retain the raised weight and clear pawl state while matching the curved upper arm silhouette of G05 and G06."
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G05",
+      "id": "G05",
+      "file": "stories/isla-nublar-after-hours/images/G05.webp",
+      "sha256": "d6c71bb90c681a02c9c9e890887ac4d47c2760fc24aea49d054d5a31fb4e334b",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/G05.png",
+      "sourceSha256": "bb3686076762bfc71782487c7d48710c02282cb5c33c3b5e678882004a7751f1",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/isla-nublar-after-hours/art-src/gantry-production-review.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:28:08.768055+00:00",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G06.webp",
+          "sha256": "131f9f18163d7c37cf0ca03aa5b3ae60606135bfecf3495326228c7ee6bc061c"
+        }
+      ],
+      "result": "pass",
+      "arrivalEvidence": [
+        "G04 inward and outward wash choices"
+      ],
+      "anchors": [
+        "G06"
+      ],
+      "observations": [
+        "The squared counterweight descends between the U-shaped cradle cheeks with a narrow visible gap beneath it. The curved lever and adjacent ratchet match G06, where the gap closes and the pawl seats. Here the pawl tip remains clear of full engagement and the screen lower edge is outside the crop, so the art works for either debris outcome."
+      ]
+    }
+  ],
+  "locationGroups": {
+    "South station stair and timber shoring": {
+      "scenes": [
+        "E07"
+      ],
+      "anchors": [
+        "E06",
+        "E11"
+      ]
+    },
+    "West station platform and bank turn": {
+      "scenes": [
+        "F06"
+      ],
+      "anchors": [
+        "F05",
+        "F07"
+      ]
+    },
+    "Inlet gantry and landward screen": {
+      "scenes": [
+        "G01",
+        "G03",
+        "G05"
+      ],
+      "anchors": [
+        "G04",
+        "G06"
+      ]
+    }
+  },
+  "outstandingIds": [],
+  "totals": {
+    "pass": 3,
+    "fail": 2,
+    "uncertain": 0,
+    "unreviewed": 0
+  }
+}

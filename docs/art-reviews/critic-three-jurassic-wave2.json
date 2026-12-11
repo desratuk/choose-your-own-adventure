@@ -1,0 +1,967 @@
+{
+  "reviewer": "critic-three",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "at": "2026-11-07T02:48:09.796490+00:00",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/A08",
+      "id": "A08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A08.webp",
+      "sha256": "442b7c9d4a853c6f7fc58aedb2d5b06137b088c7eb2fedf5a7591cccd2222422",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A08.png",
+      "sourceSha256": "94cb6554ce1c169eacc0662ab9193e85645e305f83f40a4e6c2cf1aa643c47be",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A08.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          125,
+          120,
+          115,
+          110
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Flat concrete annex corridor, cream door high pane/low shutter and barred trailer view agree; no cast or powered fixtures."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A09",
+      "id": "A09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A09.webp",
+      "sha256": "2ad823bfdfa5eb1ae43e4793c3fdfc13e1ef6558612d611626f85ffbdcdc8432",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A09.png",
+      "sourceSha256": "801ef6d38e4477bf3e214faa5d7eb77261b52ecdf667b75f1534ba8c9cbc3ced",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          125,
+          120,
+          115,
+          110
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Single small 1993 Dilophosaurus under feed trailer, folded frill, coherent anatomy and stated window/trailer barrier."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A10",
+      "id": "A10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A10.webp",
+      "sha256": "ea28769e30a32f49d3c620a01a4762faa99f1f7117bb1849d5323589f9e72e98",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A10.png",
+      "sourceSha256": "05d9d8c74c69b01f3db051395caf0c7d37c50eef98990038a177d00423cd0ce1",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A10.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          125,
+          120,
+          115,
+          110
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Cream door high pane and closed low shutter agree; barred trailer window retained, no animal or person."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A11",
+      "id": "A11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A11.webp",
+      "sha256": "a69bdb45c4cad2eb7949c680b2a1cb5a2843fd87a54f5350b7b056fd69649187",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A11.png",
+      "sourceSha256": "05d39a3b1e69033367928146eda37e6f307bd8e250a11fab5103ef07971f5347",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A11.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          150,
+          125,
+          120,
+          115,
+          110,
+          105
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Open low shutter provides coherent bin/trailer-wheel sightline; no visible player or dinosaur."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A12",
+      "id": "A12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A12.webp",
+      "sha256": "0770db6b5369c20cf4b98fe68117e0732f6cfc751249de77970f58c1024a3645",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A12.png",
+      "sourceSha256": "e5596dba9e02b848c3bc51dacebd96e3f963db2c37212ae1ad265b1fd22c5081",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          150,
+          125,
+          120,
+          115,
+          110,
+          105
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Cropped rear olive hooded garment in concrete side alcove; no face, hair, skin, hands or gender cue; bins and gate agree."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A13",
+      "id": "A13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A13.webp",
+      "sha256": "45b8cc372077afb387390d11687fcde334043827932fe604f46337213df80c69",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A13.png",
+      "sourceSha256": "d47cf2e167ee113e709d72688c4a427e939f3e0ed01acf7596a08a3de3cdd437",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A13.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          150,
+          125,
+          120,
+          115,
+          110,
+          105
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Inspection roof, four steel posts, retaining wall and valley fence agree; no animal or person."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A14",
+      "id": "A14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A14.webp",
+      "sha256": "62b31da583ba54db1b1288dff67975a2c94f0a334d4212f9ffc5d7854f753d0d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A14.png",
+      "sourceSha256": "86eb2d1d9311599b838eb90a40459f2e587cf384a053f000983d65bf41ef943c",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A14.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          150,
+          125,
+          120,
+          115,
+          110,
+          105
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Loose white triangular sign, drainage and footprint context agree; no visible person or invented equipment."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A15",
+      "id": "A15",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A15.webp",
+      "sha256": "2b01e38a7493b50932de6be7e79f349ca974e084fade7acd24e4990b0c91d827",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A15.png",
+      "sourceSha256": "407b6f4217f6c4ce1a40d20b2ec943ea07a503a986cb68aa2ea4779ba8c51cb7",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A15.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          150,
+          125,
+          120,
+          115,
+          110,
+          105
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Distant 1993 Brachiosaurus beyond fence has four coherent limbs, high shoulders, upright neck and tapering tail; storm-night scale agrees."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A16",
+      "id": "A16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A16.webp",
+      "sha256": "d83bdb8a68abd7564324a955f45e161399887b42f3101c022c1f90bf3b017b40",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A16.png",
+      "sourceSha256": "f2cef1649e58cb579879df2f30059779c7fb70aa074dee5d7c5f6ca8c8a77f5e",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A16.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          150,
+          125,
+          120,
+          115,
+          110,
+          105
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Concrete rest niche, bottle and crackers agree; torch-lit, no cast or powered fixture."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A17",
+      "id": "A17",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A17.webp",
+      "sha256": "c7301211a17213500e7a68d896b977adf90816768cd07c6cff80665e9bfffa05",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A17.png",
+      "sourceSha256": "0647c054b04d6ee1e716d48ff1307e9514459424b5d5ee6b9d026d593e0ccf8b",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A17.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          150,
+          125,
+          120,
+          115,
+          110,
+          105
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Old concrete stairs, pipe and water junction agree; no cast."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A18",
+      "id": "A18",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A18.webp",
+      "sha256": "5072edda98b25791fac0141f1f50b3f5e9a2beac7802686c14fbc3d6cee18d8d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A18.png",
+      "sourceSha256": "f6e3efc644b3372784095ef2cd9f98b303b47ae572086c81cd4e038dae67f02a",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A18.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          150,
+          125,
+          120,
+          115,
+          110,
+          105
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Backless concrete bench, central ceiling-mounted dark work lamp and conduit agree with roofed shelter prose; branch moved to ground."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A19",
+      "id": "A19",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A19.webp",
+      "sha256": "39783a4d8681d7783e82f8e73a304245bf8e3d19cab6b7972975b053133e10af",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A19.png",
+      "sourceSha256": "b785bc2f4fa834338c147da2bf9cf3aec847b8a616d1d04e6b5ec46e1ea2ac75",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A19.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A18.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          150,
+          125,
+          120,
+          115,
+          110,
+          105
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Native 1200×800: concrete bench back, x335–1199,y395–620",
+          "detail": "A19 adds a tall continuous concrete backrest to the same junction-shelter bench established as a backless slab in A18 (x350–715,y515–655). A18→A19 is a direct conversation at this bench; no relocation is described.",
+          "fix": "Remove raised backrest behind radio and retain A18’s backless slab construction, radio and torch lighting."
+        }
+      ],
+      "explanation": "Radio matches current board with one top knob, antenna, side transmit control and bottom lanyard; bench continuity issue below.",
+      "freshlyReinspectedAfterFrozenChange": true,
+      "frozenSha256": "39783a4d8681d7783e82f8e73a304245bf8e3d19cab6b7972975b053133e10af",
+      "frozenSourceSha256": "09a20ab7deabeecb3085d85aef4d2fe48c09bea1acdfe0a9e1e613d347835c50",
+      "contextHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A18.webp",
+          "sha256": "5072edda98b25791fac0141f1f50b3f5e9a2beac7802686c14fbc3d6cee18d8d"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A20",
+      "id": "A20",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A20.webp",
+      "sha256": "c35802ac9459cf83443054b7e36b393cbe6af5f6c093ec3922a4cc133e11a681",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A20.png",
+      "sourceSha256": "881d2d3d23650e93277bde169392a3110b017e2c058130b0a6cfacd7cb58a9b0",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A20.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A18.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          150,
+          125,
+          120,
+          115,
+          110,
+          105
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Native 1200×800: fixed lamp and bracket on left post, x40–215,y100–310",
+          "detail": "The same junction shelter’s fixed work lamp changes from A18’s central ceiling-hung fixture (x550–655,y155–275) to a post-mounted gooseneck lamp. These consecutive pages use the same shelter; A18 explicitly locates the dark lamp above the seated worker.",
+          "fix": "Match A18’s ceiling-mounted fixture and conduit, removing the newly introduced post-mounted fixture. Keep mains lamps off, rear hood cropped and torch pool unchanged."
+        }
+      ],
+      "explanation": "Rear olive hood conceals all player identity/skin cues; torch-lit exit and storm agree; lamp-mount continuity issue below.",
+      "contextHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A18.webp",
+          "sha256": "5072edda98b25791fac0141f1f50b3f5e9a2beac7802686c14fbc3d6cee18d8d"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B01",
+      "id": "B01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B01.webp",
+      "sha256": "ce7cb6011de6fb29ecde5a2bac4463644c16f5732c633d06a6cb7f9b386329af",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B01.png",
+      "sourceSha256": "a6d821f8d6abd3eefc769abe1e7d53c05c1a9d291752ec8806250787f4c5f913",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          125,
+          120,
+          115
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Cropped rear olive hooded worker on staff approach; no exposed skin or player identity cues, animal or companion."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B02",
+      "id": "B02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B02.webp",
+      "sha256": "a0ad025b95c8c5c3abac12e1e278d0672d12752456c0057c1068a9044a2be8f7",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B02.png",
+      "sourceSha256": "534d8932df211a908c447ff2c0f238ad5a32594dd059d4fb8efd3a1ea58a864c",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B02.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          125,
+          120,
+          115
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Empty timber observation hut, barred valley window, bracket and bench agree; mains ceiling lamp dark, torch provides interior light."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B03",
+      "id": "B03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B03.webp",
+      "sha256": "71cbdccb6c5c119eeb076069041bf368e9d8c7d48468cbbeedfad91d9611ecd4",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B03.png",
+      "sourceSha256": "415c39dc7ab6bf9b3034da652d1c10c706d21d2486b0284486b1c0b2723f5900",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/gallimimus-1993.webp",
+          "sha256": "189d123ed393f4a385457fbbb63bf7d3d38dcb4b6f9519636fadd4e97dcf66d7"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B03.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/gallimimus-1993.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          125,
+          120,
+          115
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Torch-lit notebook contains coherent 1993 Brachiosaurus and Gallimimus studies; no legible labels, both creature boards checked."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B04",
+      "id": "B04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B04.webp",
+      "sha256": "246fbf43108153bf4ae007f9f42205fb0f02893f88c3da20def84962aea14d79",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B04.png",
+      "sourceSha256": "b859271aa69b13aa2bd9a2959a6bb8990c6addd48e2adc105e17121e2f454d09",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B04.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          125,
+          120,
+          115
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Single distant Brachiosaurus beyond safe fence, viewed from hut; coherent anatomy and no extra cast."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B05",
+      "id": "B05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B05.webp",
+      "sha256": "1d791734fb131750a10d74e2c9054120bb0034b7e791b5530fbb2924a9ec6b54",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B05.png",
+      "sourceSha256": "28254300edade091b0f8a72d83ed803066d44b7807d9d647d58037c1468b87df",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B05.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          125,
+          120,
+          115
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Side-window fern path, white triangle and closed lower slot agree; bracket retained, no powered lamp."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B06",
+      "id": "B06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B06.webp",
+      "sha256": "5b627df3a6b85afd1260dcc25d57c5c3cec634679c16523bd2bef2d0d448ddf3",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B06.png",
+      "sourceSha256": "44f64aacf285e4806a4a95f6e77aed4aff930e52b631cc0d039f29869d098fb2",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B06.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          125,
+          120,
+          115,
+          110
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Fresh current-file inspection: open low slot, torch on bench aimed at interior wall, wet gravel/water view outside; no people or dinosaur.",
+      "freshlyReinspectedAfterFrozenChange": true,
+      "frozenSha256": "5b627df3a6b85afd1260dcc25d57c5c3cec634679c16523bd2bef2d0d448ddf3",
+      "frozenSourceSha256": "33743f7c4bfe3bc492171d94c35c8867bf9f528528896bd537b035e60a9f9ab8"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B07",
+      "id": "B07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B07.webp",
+      "sha256": "c77222a372031ac0a5c40916a1da6b278cc596216f4c4f92167c134a301336ba",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B07.png",
+      "sourceSha256": "d5e09a0e4871c82f5f089ca97c0c2e00ec4795fae01fee7a41b9f8364e39ef9d",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B07.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          125,
+          120,
+          115,
+          110
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Dark stone with fixed white vein, drain water and raised concrete boundary agree; no cast or body parts."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B08",
+      "id": "B08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B08.webp",
+      "sha256": "54464191bdcbd02fa347d484050489cf3cbb5ba83dcdab05f77e1c0bdb02a330",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B08.png",
+      "sourceSha256": "dfb0c486d4fc72149b398878f1e13769666c5386b48999cf563e87862ec99bb2",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B08.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          125,
+          120,
+          115,
+          110
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Same veined stone and three pale leaves, one caught by twig, coherent water movement and boundary."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B09",
+      "id": "B09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B09.webp",
+      "sha256": "a59f65edafb62673d14f6631847ce59ff22078b4bbe7753027ba5397468cf6ec",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B09.png",
+      "sourceSha256": "a298adf8141a6a05ce8e74373df190c4f9aa016683c7b18d989ee931d0675bc4",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          165,
+          160,
+          155,
+          125,
+          120,
+          115,
+          110
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Torch-lit bench with boxed spare bent-thumb pawl and small inlet model: sloped mesh, two piers, yellow crossbeam, red five-spoke wheel and weight/cradle coherent. Historical valley photos intentional; no present cast or mains light."
+    }
+  ],
+  "counts": {
+    "inspected": 22,
+    "pass": 20,
+    "fail": 2,
+    "stale": 0
+  },
+  "changedSinceFrozenAndFreshlyReinspected": [
+    "A19",
+    "B06"
+  ],
+  "notes": [
+    "Each final WebP individually inspected at native 1200×800 and required actual reference boards at native resolution; contact sheets did not replace individual inspection.",
+    "Current story prose, image descriptions, cast, time and arrival states match scene-jobs on all22 pages; engine check returned zero errors.",
+    "A19 and B06 changed after original frozen batch. Both current WebPs were freshly inspected again before this report; their actual final/source hashes are recorded above. Other20 match frozen final/source hashes.",
+    "No concrete anatomy, player-identity, 1993 creature-design or powered-night-fixture defect found. Human fingers naturally hidden are not presumed missing.",
+    "A20 roof is too cropped for a separate material/shape finding; the concrete correction is lamp mounting."
+  ]
+}

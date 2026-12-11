@@ -1,0 +1,361 @@
+{
+  "reviewer": "critic-six",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "echoes-of-hoth",
+  "scope": "Independent main and same-place revalidation for six final Hoth location replacements.",
+  "method": "Viewed each exact WebP at native resolution beside related scenes and all mandatory boards. Compared anatomy, contact, beat, fixed geography and mechanical state independently. Verified producer PNG and WebP hashes and the required references against the current manifest and scene cast.",
+  "producerRecord": "stories/echoes-of-hoth/art-src/continuity-hoth-final-group-repairs.json",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "hashesVerifiedAt": "2026-11-08T01:41:58.959666+00:00",
+  "locationGroups": [
+    {
+      "id": "ledger-and-yoke",
+      "invariant": "The fixed curved desk, square route display and right-side mesh lift identify the ledger alcove. The orange yoke retains its triangular three-socket shape when installed later.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A02.webp",
+          "sha256": "b926c2dc2240f973c0c4e76861c79decfce954b4e8d04dd1c654f5100bab7d05"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A04.webp",
+          "sha256": "8fb96473bdc66504b6428c588f61aaefb77dbabf55e937cef121ad9dde4f913d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A05.webp",
+          "sha256": "fbb04cf9d767028882d0a2f77b24552b70e4512b0cec878e3a1e62df54e50328"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A19.webp",
+          "sha256": "dc5cbc451a8c1fd544c8a2e19fb1377159fa6de5fbc771aa1be41deaf02ae23c"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ]
+    },
+    {
+      "id": "heater-passage",
+      "invariant": "One warm portable heater with a square wire mesh face and three outer horizontal protective rails.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A12.webp",
+          "sha256": "a5e93cf6f5e0e3a3e19ed0b824c640124a604953ea5be624a4bdc3f6504f30fd"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A13.webp",
+          "sha256": "4fc8e9740f93f68983ed107d0eba32406021e1b19521e3d93b536384f523d240"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ]
+    },
+    {
+      "id": "western-access-vestibule",
+      "invariant": "Four-spoke round outer seal with cold seam and fixed observation glazing. The freight tunnel branches to the right in the wider view.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C01.webp",
+          "sha256": "b2763023e6dda2795e34589276ecf6a8659688f7626b6a90aaaecb0c5476dda2"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C02.webp",
+          "sha256": "765dc3a696f1ceb367cbfce2d2ce30fa92224b0d7aa17a2d51f48238e0e21a94"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C03.webp",
+          "sha256": "fe577d81950ff4c4221cf0bbbaf992061abdbda7f36efd1c79751304bdaf5025"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C04.webp",
+          "sha256": "69e3b0559c40f83b97d45d674a3acf703686668214127707f5bb92dc1482a495"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ]
+    },
+    {
+      "id": "west-survey-cut",
+      "invariant": "Separate upper wire to ridge and middle line to left conduit on ribbed refuge hatch. The rigid walking rail leaves the right side toward the distinct yellow receiving door.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C04.webp",
+          "sha256": "69e3b0559c40f83b97d45d674a3acf703686668214127707f5bb92dc1482a495"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C05.webp",
+          "sha256": "9888ef9a25e36c5df00ec2cdb89dad3cc3acbdc6b942666868dd60da2d6bd14d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C06.webp",
+          "sha256": "82b1ff4bdbe3074fd13458d7b1fa9c630864bd711892c0795d389c5f6ab85c5a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C07.webp",
+          "sha256": "df1c4c2f49d34c0e1ba261b33ecf0b951f8f88646e016a60c1fc4cecdc55b86b"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C09.webp",
+          "sha256": "13f40f6f268be2e9b3854754395384a80585d35975c985b04a8967e188abba9e"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C10.webp",
+          "sha256": "2a9014a97923b5f5e5f055b4fa40592bf916280ff4fd22b609b8fe89b4976b2d"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ]
+    },
+    {
+      "id": "cradle-inspection-tower",
+      "invariant": "From below the deck the ladder is immediately right of the inspection window, with Wayfarer and curved bridge to the right. The empty slot and later seated silver bars are action states.",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D05.webp",
+          "sha256": "9d464254b2577fc3a239422f91c5f4910ef0ce82ca028000c839f8e92b0db42c"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D06.webp",
+          "sha256": "3c8c07823862e9d4369b558b81e796037be06ecd49c9a669118847272c6bf007"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D07.webp",
+          "sha256": "066710d6e15d74330ba23ebbacf06c6684ea2076169310af2e0f2fc05cd7b98a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D08.webp",
+          "sha256": "deb29eda89bee11b484527496b430c43fd4b647b6cc14a66c6552c02c0f5440f"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D09.webp",
+          "sha256": "ead1534a7cdc878169e8556ac5aa05018b19914dec9280f40202270ae6b13eee"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/A04",
+      "file": "stories/echoes-of-hoth/images/A04.webp",
+      "sha256": "8fb96473bdc66504b6428c588f61aaefb77dbabf55e937cef121ad9dde4f913d",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "id": "A04",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "ledger-and-yoke",
+      "observations": "The player turns the orange triangular yoke with two coherent grips. Three recessed three-pin sockets, diagonal handle and short braided lead match the board and A19. The ribbed comlink lies to the left and no wafer appears. The single curved desk under the lit route screen and tag rails leaves the grated lift and its right-side floor approach clear, as in A02 and A05.",
+      "checkedAt": "2026-11-08T01:41:58.959666+00:00",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "sourceHash": {
+        "file": "stories/echoes-of-hoth/art-src/A04.png",
+        "sha256": "d7246780a83323fff779c1ad772e2e183bf375089cdc57ce3840f0f3ca89434f"
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/A13",
+      "file": "stories/echoes-of-hoth/images/A13.webp",
+      "sha256": "4fc8e9740f93f68983ed107d0eba32406021e1b19521e3d93b536384f523d240",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "id": "A13",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "heater-passage",
+      "observations": "Both ivory gloves have four fingers and a thumb, with the palms plausibly arranging separate gray tags on the narrow shelf. The heater has three widely spaced horizontal round guards in front of continuous square wire mesh, as in A12. Its right-side cable, warm glow, controller and ice wall read as the same passage.",
+      "checkedAt": "2026-11-08T01:41:58.959666+00:00",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "sourceHash": {
+        "file": "stories/echoes-of-hoth/art-src/A13.png",
+        "sha256": "6dedcf7b571f9f734eb789d96c582649bbf9b359ebcca8385b85877ed8b71b8d"
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/C01",
+      "file": "stories/echoes-of-hoth/images/C01.webp",
+      "sha256": "b2763023e6dda2795e34589276ecf6a8659688f7626b6a90aaaecb0c5476dda2",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "id": "C01",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "western-access-vestibule",
+      "observations": "The closed circular outer seal has the cold luminous seam and a four-spoke wheel held by two coherent gloved grips. The small frosted sight slit is fixed outside the moving leaf. Close blue ice closes the left floor edge with no second passage, so the freight mouth seen to the right of the seal in C03 can remain beyond the crop. The close view enlarges the projecting wheel.",
+      "checkedAt": "2026-11-08T01:41:58.959666+00:00",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "sourceHash": {
+        "file": "stories/echoes-of-hoth/art-src/C01.png",
+        "sha256": "6d77ed7da0ac02a00dce8629b2068b384ced983ec613ae694aa3254ee9052811"
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/C04",
+      "file": "stories/echoes-of-hoth/images/C04.webp",
+      "sha256": "69e3b0559c40f83b97d45d674a3acf703686668214127707f5bb92dc1482a495",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "id": "C04",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "west-survey-cut",
+      "observations": "An anatomically coherent right glove grips the snow-covered fixed rail from the arched opening. The top cable goes toward the serrated ridge, the middle pennant line joins the rigid conduit at the ribbed hatch’s left, and the capped head is on the lowest of three bars. The right rail leaves that hatch toward the bend. The amber-lit ribbed hatch here is distinct from the yellow-framed receiving door in C09 and C10.",
+      "checkedAt": "2026-11-08T01:41:58.959666+00:00",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "sourceHash": {
+        "file": "stories/echoes-of-hoth/art-src/C04.png",
+        "sha256": "0fd21d204cc27e44a36e5d941f0189beb608ac694340a8ff3ff5af3e83735f84"
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/C07",
+      "file": "stories/echoes-of-hoth/images/C07.webp",
+      "sha256": "df1c4c2f49d34c0e1ba261b33ecf0b951f8f88646e016a60c1fc4cecdc55b86b",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "id": "C07",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "west-survey-cut",
+      "observations": "From lower in the cut, the player’s left glove points up beside the middle line. The index and thumb are distinct and the remaining fingers curl naturally. The upper wire stays separate toward the exposed ridge. The middle line runs from the pennant eye continuously into the bent left conduit; the closed ribbed hatch and right-side rail match C04 through C06.",
+      "checkedAt": "2026-11-08T01:41:58.959666+00:00",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "sourceHash": {
+        "file": "stories/echoes-of-hoth/art-src/C07.png",
+        "sha256": "e62c51ad86dbb78a3179a40e78f221f574dc797e20f3d9748e5489e2c9a73e0c"
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/D06",
+      "file": "stories/echoes-of-hoth/images/D06.webp",
+      "sha256": "3c8c07823862e9d4369b558b81e796037be06ecd49c9a669118847272c6bf007",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "id": "D06",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-inspection-tower",
+      "observations": "Below the platform, the left glove grips the caged work light and the five-digit right hand braces on fixed steel outside the glass. R4 has its burgundy head, square optic and checker band beside the upper control. The ladder is immediately right of the window, with hull and curved bridge farther right, as in D08 and D09. Behind glass the gray parking stop lies below the unbarred slot seen closer in D07. D09 changes to two seated bars in the same housing.",
+      "checkedAt": "2026-11-08T01:41:58.959666+00:00",
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "sourceHash": {
+        "file": "stories/echoes-of-hoth/art-src/D06.png",
+        "sha256": "874d9d1472fb049dafe812e3dacd508768d04abed55283586f5d72d4e78fa7c3"
+      }
+    }
+  ]
+}

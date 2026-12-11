@@ -1,0 +1,288 @@
+{
+  "reviewer": "critic-two",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/P08",
+      "kind": "scene",
+      "id": "P08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P08.webp",
+      "sha256": "7e8b970ef9718e1eed1a52517efa6adadbf05214038d21dbc038bc5549b58acf",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P08.png",
+      "sourceSha256": "0b9d2a99f066162075d15a5ce957108ad277b5a316a935b72555fda59d3e30a3",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P08.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "All visible yard and office fixtures are unlit. Anonymous player’s hood shows no face, skin or hands. Dusk, blank fence discs and wide separation are coherent."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P09",
+      "kind": "scene",
+      "id": "P09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P09.webp",
+      "sha256": "f7696386fb6ac9ea5699274332acdede9367f1801219af330b5611a820e73394",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P09.png",
+      "sourceSha256": "bb69f7669dafd8ca5e2bd702c33edec90981ed55f56154078c8991e4090b18c5",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P09.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Single front-facing orange radio has long aerial, one top knob, grille and wrist loop. Mara’s face, spectacles and rain cape match. One battery lamp lights the dark office."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P10",
+      "kind": "scene",
+      "id": "P10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P10.webp",
+      "sha256": "6bafb706f4dff958f196331764e597544a407efae0302cb8bc4774dc54bec356",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P10.png",
+      "sourceSha256": "9baf7016c618ad732fa25842c3d3aa8b16c0fc7bc61ea5fde8be0605c12979f9",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P10.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Exactly Mara and the rear hooded player. Mara’s glasses and cape remain distinct; no player face, hands or skin. Desk lantern supplies the office spill while both overhead fixtures are dark."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P11",
+      "kind": "scene",
+      "id": "P11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P11.webp",
+      "sha256": "bc5444f8f1d3e5192642e85c0bf8282fbed0a0407763bfb9762462fe16ff9204",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P11.png",
+      "sourceSha256": "02cfc8e9486e768b0fcfa74e789f22d3a71e57dde98ee0d41a59198afd05bf4a",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P11.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Only Mara at the muddy edge, both hands coherent at source resolution, left watch matches. Battery lantern lights office, awning fixture and office fluorescent stay off."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P12",
+      "kind": "scene",
+      "id": "P12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P12.webp",
+      "sha256": "e4591b4a206ae6695efdaa901370fd55d3fe08a4735de1d30cf2b362104315f5",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P12.png",
+      "sourceSha256": "03420771af3c2bb2c545730f0e5683010aa9c3e41215306fde8cc1b8b5675501",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P12.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Player’s rear hood assembly, final WebP x440–748/y546–687",
+          "detail": "A complete lowered hood shape sits beneath the already raised hood, with its own continuous rim and hanging central fold. The reference’s straight-rear study and adjacent P08/P10/A01 show one raised hood meeting the plain upper back.",
+          "fix": "Remove the duplicate lowered hood silhouette and carry the raised hood seam into the reference shell’s plain rear. Keep face, skin and hands out of view."
+        }
+      ],
+      "observations": []
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A01",
+      "kind": "scene",
+      "id": "A01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A01.webp",
+      "sha256": "a3f172c6267760a75d2df368eec779faed31f3e194d008b0bd6cb83370ee3975",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A01.png",
+      "sourceSha256": "9f077625631fa41be0b1bf0c4e3054f640f9508d36c3ac808ee518bc80a7fde2",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A01.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Annex door leaf and hinge jamb, final WebP x770–934/y55–780",
+          "detail": "The exterior scene shows hinges on the right jamb and a knob on the left part of the leaf. The preceding P12 exterior view establishes the same cream staff door with visible left hinges and right knob.",
+          "fix": "Match the door swing to P12’s left-hand exterior hinges and right-side knob while keeping the lit beam low and the player’s hands hidden."
+        }
+      ],
+      "observations": []
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A02",
+      "kind": "scene",
+      "id": "A02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A02.webp",
+      "sha256": "b325738d297a4fedca4b8be62323d03ca020c82a2f37ab3e73099f7f3af4eabd",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A02.png",
+      "sourceSha256": "cbdbdf5d8e3480fc7aa93aaeb45c80278bb655fa1fbac98b2aa7d62e364c4cce",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A02.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "One tied delivery trolley, suspended weighing plate on blocks, yellow hazard outline under water and dry right-hand shelf with continuous handrail. No visible player or power."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A03",
+      "kind": "scene",
+      "id": "A03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A03.webp",
+      "sha256": "5f02ab292e7b47d83abc4bc1ca7462c92757c164ff5321e0dba1ee2974fc5d1a",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A03.png",
+      "sourceSha256": "39f2b188ba0f20b3e78b7299358f4a1efee8592dd460b45361f21e6f12df760e",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A03.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Unoccupied office with high louvers, file cabinets and printed brochures only. Torch lights the folder and separate transparent trace; no visible person or powered fixture."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A04",
+      "kind": "scene",
+      "id": "A04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A04.webp",
+      "sha256": "ac6e72f7c2b115769173dbec2de69f75f69abd7bee8f36212dd58a68cb4debce",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A04.png",
+      "sourceSha256": "a3ca71659226dae1f8f09d101c23ce4121f890037f8cfc676f25dc946fc083cb",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A04.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Damp paper sketch gives two square piers, inclined mesh, west five-spoke wheel, rack, lever and small block in its cradle. Torch provides light, paper has no legible labels or hands."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A05",
+      "kind": "scene",
+      "id": "A05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A05.webp",
+      "sha256": "f5ad199891e4a2cc1f00b1e10e8d730a5217c7cb5e70bbefd484758993f7ed41",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A05.png",
+      "sourceSha256": "0d67fb4af9234bb78ef7b322a4cf741694c2995492c39d630ecfe71b5debc7c9",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A05.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Records-office glazing over desk, final WebP x0–361/y3–318",
+          "detail": "The windows above the same three-drawer desk are tall flat panes with only a broad horizontal divider. The office has three high louvered bays in A03/A06, and the A05 text explicitly describes their louvers clapping.",
+          "fix": "Restore the three high louvered bays with narrow slats over the desk. Preserve the ceiling leak, standing patch, chair and folded mat."
+        }
+      ],
+      "observations": []
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A06",
+      "kind": "scene",
+      "id": "A06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A06.webp",
+      "sha256": "98db8d7622591ef88d77bf8679750f916b2c81e4ed88e0b16df6eb268211a4d9",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A06.png",
+      "sourceSha256": "c1dae558ce245d0d9b4a889abaffb57a0fd1f1dfb83f069fa5977d8fa0b40e5b",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A06.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Single opened chart drawer above laid-flat mat. Leak stays alongside standing position. Dry charts, torch and window light only, no chair or player."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A07",
+      "kind": "scene",
+      "id": "A07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A07.webp",
+      "sha256": "0804f8cf09e94f17d3ec1c7f84f7c01b336a0be7772bb226ad0f74e249948af9",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A07.png",
+      "sourceSha256": "5317c966cf044831834a27e25773ab65a69a49da3d4b33fa0344dfbb52d32668",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A07.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Exactly two mounted historical prints from the same viewpoint show one fixed two-pier gantry, different mesh heights and leaf positions. Print lamps are historical; current desk uses the torch. One clear trace below."
+      ]
+    }
+  ]
+}

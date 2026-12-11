@@ -1,0 +1,1101 @@
+{
+  "reviewer": "critic-four",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "the-last-broadcast",
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/C03",
+      "id": "C03",
+      "file": "stories/the-last-broadcast/images/C03.webp",
+      "sha256": "a1e875a0c9f573e4eaf067985e88c8f54c03b36e945efbffd04bcf1521bfa0b7",
+      "sourceFile": "stories/the-last-broadcast/art-src/C03.png",
+      "sourceSha256": "856bc4fa83de298fe90a363108d045e14a4e415953fcbe63dc94237d345d33ea",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/G07.webp",
+          "sha256": "3caaabb4b979c74526bb91dfebe19caa3f57ea254393387bed1683ce0e471af9"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C02.webp",
+          "sha256": "eda2353d95aad10b8c8357afe62b0a4917120dee584cca5fef1019817f24c7d0"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:09:20.115142+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "C02"
+      ],
+      "anchors": [
+        "G07",
+        "C02"
+      ],
+      "observations": [
+        "The shelter has the high opaque window on the left, a closed corrugated leaf with right-hand hinges, and the ordinary bar held level across it. A single wired copper observation contact is below the left catch on the fixed wall, aligned with the side of G07's contact. The scout in the distance has its hatch shut and its three steps folded."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C10",
+      "id": "C10",
+      "file": "stories/the-last-broadcast/images/C10.webp",
+      "sha256": "0012be49961a37d3ec65537eccd033cf49a56a59e0fdd5900a475f30fbf3d691",
+      "sourceFile": "stories/the-last-broadcast/art-src/C10.png",
+      "sourceSha256": "3f4ca20e2e0e7cc06ba6169110a6c27c8d0b00b91edf39ad2eea8d13c98542a1",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C02.webp",
+          "sha256": "eda2353d95aad10b8c8357afe62b0a4917120dee584cca5fef1019817f24c7d0"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C06.webp",
+          "sha256": "1c1851543a542e7c622ddaeb8ae0cff4bcdd01736eabe8a44fb97c8ae84f2c66"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C12.webp",
+          "sha256": "48c5f6eede9b9628595133dba2ab914ebd53b4c57c5eeeebec5e0b57b7383f80"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:09:20.227160+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "C09"
+      ],
+      "anchors": [
+        "C02",
+        "C06",
+        "C12"
+      ],
+      "observations": [
+        "Krail is helmetless on the hatch threshold, with the red disc on anatomical left, and stands about 150 pixels tall beside a same-depth sphere about 670 pixels high. Three deployed steps lead to the threshold. The equatorial seam, purple recessed interior and copper lead on the right are continuous with the scout board and neighboring views. No weapon is visible."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B14",
+      "id": "B14",
+      "file": "stories/the-last-broadcast/images/B14.webp",
+      "sha256": "7aeb916017acce41001f2febf713734280b96edd0f41a749987fedaf39dbdced",
+      "sourceFile": "stories/the-last-broadcast/art-src/B14.png",
+      "sourceSha256": "9e02cf10bfb36dac4b44e65407aff36e1f6544e249fcd50914e53700bf294fd1",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C02.webp",
+          "sha256": "eda2353d95aad10b8c8357afe62b0a4917120dee584cca5fef1019817f24c7d0"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C12.webp",
+          "sha256": "48c5f6eede9b9628595133dba2ab914ebd53b4c57c5eeeebec5e0b57b7383f80"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:09:20.338496+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "B13"
+      ],
+      "anchors": [
+        "C02",
+        "C12"
+      ],
+      "observations": [
+        "The Doctor's brown hat, rust coat and striped scarf sit behind the low masonry parapet at the red-brick office, with both hands making contact at the wall cap. The distant scout has its graphite shell, single equatorial seam, closed hatch, three folded treads and copper lead to the grounded duct plate. The shelter is outside the composition."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G06",
+      "id": "G06",
+      "file": "stories/the-last-broadcast/images/G06.webp",
+      "sha256": "fc3f832457f2a4eaaf5552e23cee3b3afde9115368a4c5dde2891ff6589f456b",
+      "sourceFile": "stories/the-last-broadcast/art-src/G06.png",
+      "sourceSha256": "b0d604684490549433bf28da1cdb79b10ace8778619815bfad5272928234f2a0",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/G14.webp",
+          "sha256": "859b825f09a1422d0241afa5d0691c3eb924cdf9382911c662330485f3f4e4a2"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:09:20.447950+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "G05"
+      ],
+      "anchors": [
+        "G14"
+      ],
+      "observations": [
+        "Arthur grips the isolated handheld meter in his mustard work coat. The black service telephone is back on its cradle and has two labeled buttons, matching the quarry board and the G14 phone. The Doctor is clear of the equipment at the open solid-green rear door and looks out toward the quarry approach. His nearer hand hangs from his sleeve and the other is hidden by the body angle."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C06",
+      "id": "C06",
+      "file": "stories/the-last-broadcast/images/C06.webp",
+      "sha256": "1c1851543a542e7c622ddaeb8ae0cff4bcdd01736eabe8a44fb97c8ae84f2c66",
+      "sourceFile": "stories/the-last-broadcast/art-src/C06.png",
+      "sourceSha256": "fa1e58255e4581c2b317399cdce4144bb19af270b887e8442822b072b17cb28e",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C02.webp",
+          "sha256": "eda2353d95aad10b8c8357afe62b0a4917120dee584cca5fef1019817f24c7d0"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C03.webp",
+          "sha256": "a1e875a0c9f573e4eaf067985e88c8f54c03b36e945efbffd04bcf1521bfa0b7"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B14.webp",
+          "sha256": "7aeb916017acce41001f2febf713734280b96edd0f41a749987fedaf39dbdced"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C12.webp",
+          "sha256": "48c5f6eede9b9628595133dba2ab914ebd53b4c57c5eeeebec5e0b57b7383f80"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:10:57.640806+00:00",
+      "result": "fail",
+      "arrivalEvidence": [
+        "C05"
+      ],
+      "anchors": [
+        "C02",
+        "C03",
+        "B14",
+        "C12"
+      ],
+      "observations": [
+        "The white beam starts at one recessed emitter and lands on the high shelter window. Lit village buildings remain beyond the cutting. The shelter stays barred and the copper lead reaches a ground plate beside the scout."
+      ],
+      "findings": [
+        {
+          "region": "Left half, directly below the closed scout hatch, approximately x350\u2013544, y420\u2013570",
+          "observation": "The three folded treads have become a tall bank of broad-faced plates nearly as tall as the closed hatch. In C02 and B14 the same closed hatch has a compact bank of three shallow bars beneath it, about two-fifths the hatch height. The face of the hatch is seen close to square in all three views.",
+          "expected": "The scout retains the same folded stair hardware from the approach at C02 and the parallel arrival B14. C03's distant scout also shows a compact group of steps. The survey beat calls for the beam to change without deploying the stair.",
+          "correction": "Make the three folded treads a compact shallow stack proportioned and attached as in C02 or B14, while retaining the shut hatch and visible scan beam."
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C12",
+      "id": "C12",
+      "file": "stories/the-last-broadcast/images/C12.webp",
+      "sha256": "48c5f6eede9b9628595133dba2ab914ebd53b4c57c5eeeebec5e0b57b7383f80",
+      "sourceFile": "stories/the-last-broadcast/art-src/C12.png",
+      "sourceSha256": "b21977f2bda1fd5ec7ce5016b014f83057ffb0f497cb08ece2d7747b148fec8d",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C02.webp",
+          "sha256": "eda2353d95aad10b8c8357afe62b0a4917120dee584cca5fef1019817f24c7d0"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C03.webp",
+          "sha256": "a1e875a0c9f573e4eaf067985e88c8f54c03b36e945efbffd04bcf1521bfa0b7"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B14.webp",
+          "sha256": "7aeb916017acce41001f2febf713734280b96edd0f41a749987fedaf39dbdced"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C06.webp",
+          "sha256": "1c1851543a542e7c622ddaeb8ae0cff4bcdd01736eabe8a44fb97c8ae84f2c66"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:10:57.752166+00:00",
+      "result": "fail",
+      "arrivalEvidence": [
+        "C11"
+      ],
+      "anchors": [
+        "C02",
+        "C03",
+        "B14",
+        "C06"
+      ],
+      "observations": [
+        "The copper lead leaves the closed scout on the right and disappears beneath a grounded rectangular duct cover. Two lattice aerials appear above the quarry wall, with one red beacon, matching the relay silhouette. The cutting remains empty."
+      ],
+      "findings": [
+        {
+          "region": "Closed stair pack beneath the hatch, approximately x340\u2013470, y462\u2013605",
+          "observation": "The three flush tread faces span about the full height of the hatch. In C02 and B14 the corresponding closed stair pack sits in a shallow band around two-fifths as high as the hatch. The depicted angle still leaves the two assemblies directly comparable.",
+          "expected": "Krail is back inside and the hatch and three steps have returned to the closed, compact configuration seen in C02, B14 and the distant C03 view.",
+          "correction": "Match the proportions and mount of the three folded treads to C02/B14. Keep the copper uplink, ground duct and twin relay aerials in view."
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B01",
+      "id": "B01",
+      "file": "stories/the-last-broadcast/images/B01.webp",
+      "sha256": "42c9b8c4d8a51df2595309b039e35f7c37df7c2d3998c478170b23989684e510",
+      "sourceFile": "stories/the-last-broadcast/art-src/B01.png",
+      "sourceSha256": "f97c86a2e8d40613ae528dc3b3c7319961b4fde526ecd7c663455e7897dd6107",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B02.webp",
+          "sha256": "c0cf7b8ca506d37272fc34dda8391f24731310f5ce2702cbe4b4e8c27c7125c5"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B05.webp",
+          "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:10:57.863718+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "A12 village-exchange choice"
+      ],
+      "anchors": [
+        "B02",
+        "B05"
+      ],
+      "observations": [
+        "Miriam's right hand holds the released chain at the bottle-green arched entrance while the Doctor pauses at the threshold. Her brass spectacles, teal cardigan and cream blouse match the board. The arched glazing, rain, nave roof and paired green racks are recognizable, and a saucer is set on the sill."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B04",
+      "id": "B04",
+      "file": "stories/the-last-broadcast/images/B04.webp",
+      "sha256": "b7aa8957abe11e4ebe3106a8915e81bfb34109513ee4b1b683e57c2695403abf",
+      "sourceFile": "stories/the-last-broadcast/art-src/B04.png",
+      "sourceSha256": "9515a8d94de304eb311aa188f3d9937c21c308b29149ea18dffb6fe34fa4d6a0",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B02.webp",
+          "sha256": "c0cf7b8ca506d37272fc34dda8391f24731310f5ce2702cbe4b4e8c27c7125c5"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B05.webp",
+          "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:10:57.972895+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "B03"
+      ],
+      "anchors": [
+        "B02",
+        "B05"
+      ],
+      "observations": [
+        "The two open patch bays are separate and labelled MONITOR and PUBLIC TRUNK. Their sockets remain empty, the work lamp above is dark, and Miriam's near hand stays outside the exposed bay. Three fingertips and the thumb are visible while the far finger is overlapped in the oblique hand pose. The background retains the chapel arches and green rack aisles."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B06",
+      "id": "B06",
+      "file": "stories/the-last-broadcast/images/B06.webp",
+      "sha256": "7a06f5764e5e03cd99038145da2c771be2bd97208ee03feee0c74f5c73745e64",
+      "sourceFile": "stories/the-last-broadcast/art-src/B06.png",
+      "sourceSha256": "0a332ffe9f8b9a5d59bcd7ad53a444cdbd65d73d8d9e703cdb17108e489aab9a",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B02.webp",
+          "sha256": "c0cf7b8ca506d37272fc34dda8391f24731310f5ce2702cbe4b4e8c27c7125c5"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B05.webp",
+          "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:10:58.078320+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "B05 monitor and public-trunk branches, both returning to the ordinary local circuits"
+      ],
+      "anchors": [
+        "B02",
+        "B05"
+      ],
+      "observations": [
+        "Miriam holds a folded village directory with one hand and points at the switchboard lamps with the other. The wooden console, two rack rows, arched entrance, nave lamps and cream wall clock remain continuous with B02 and the exchange board. The existing patch leads are seated and the image is framed away from the suspect rack."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B16",
+      "id": "B16",
+      "file": "stories/the-last-broadcast/images/B16.webp",
+      "sha256": "c887c62314b8f8fd1e5aa4861420d5dade4442d8aae678125cf77cdb223aafda",
+      "sourceFile": "stories/the-last-broadcast/art-src/B16.png",
+      "sourceSha256": "e7dd82682106b09b15ebe760f50a4686a5965c717767897ce306fb9a68bfb3ac",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/D18.webp",
+          "sha256": "51086fd92fcf6d2067511df21157e524fa6ea3da62cc2dc0146b87ad6182ad0c"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:10:58.187975+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "B15"
+      ],
+      "anchors": [
+        "D18"
+      ],
+      "observations": [
+        "Seen from the rear, the Doctor holds a folded plan while moving uphill on the wet walled route. The hat, coat back and two scarf tails match the board. One boot is bearing at the splash and the other is lifted. Beyond the path are the relay's two lattice masts, one red beacon, the stepped south entrance and glazed control-room extension."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D18",
+      "id": "D18",
+      "file": "stories/the-last-broadcast/images/D18.webp",
+      "sha256": "51086fd92fcf6d2067511df21157e524fa6ea3da62cc2dc0146b87ad6182ad0c",
+      "sourceFile": "stories/the-last-broadcast/art-src/D18.png",
+      "sourceSha256": "f40177cfc92e786889e7f2ccbdc16ecd9a909259622b61cf09489e920aabff1f",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B16.webp",
+          "sha256": "c887c62314b8f8fd1e5aa4861420d5dade4442d8aae678125cf77cdb223aafda"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:10:58.295886+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "D17 leave the original store intact"
+      ],
+      "anchors": [
+        "B16"
+      ],
+      "observations": [
+        "Krail and the Doctor face one another beside the stepped green relay entrance, with the paired masts and corner glazing in the board's south-elevation arrangement. Krail is shorter, helmetless, and has the single disc on his anatomical left. The strap loops over his forearm and supports the closed graphite case with three front windows and an intact upper-right copper seal."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A10",
+      "id": "A10",
+      "file": "stories/the-last-broadcast/images/A10.webp",
+      "sha256": "4ea6a502fa355b1556aa0fbcc585b2217810e050d35c938424008ff6e7255301",
+      "sourceFile": "stories/the-last-broadcast/art-src/A10.png",
+      "sourceSha256": "1b12a515e97bc42e4c6e082eb4ec5c20ddb80b79435620baae3451df839fa985",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H09.webp",
+          "sha256": "7c3d057f878cc50de230b5f62bd27ffc448313e4ae8c521d1a2609553cb4eae2"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J09.webp",
+          "sha256": "dfa964fb07187493f00b61e327851e362074a7ea2e0fff1461e99d53d359e117"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:10:58.391677+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "A09"
+      ],
+      "anchors": [
+        "H09",
+        "J09"
+      ],
+      "observations": [
+        "Six black toggles sit between the cream telephone and an empty labelled twin-pin TEST socket. Two amber meters remain above them and the round pilot sits beyond the socket. The paper instruction is placed on the console ledge without a hand selecting either route. The rainy control-room glazing and blind match the board."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J09",
+      "id": "J09",
+      "file": "stories/the-last-broadcast/images/J09.webp",
+      "sha256": "dfa964fb07187493f00b61e327851e362074a7ea2e0fff1461e99d53d359e117",
+      "sourceFile": "stories/the-last-broadcast/art-src/J09.png",
+      "sourceSha256": "f596d2ce2e6cf9e2b317e26b0cbec0e17426412bb061c3c83e1bf432bf870d6e",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A10.webp",
+          "sha256": "4ea6a502fa355b1556aa0fbcc585b2217810e050d35c938424008ff6e7255301"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H09.webp",
+          "sha256": "7c3d057f878cc50de230b5f62bd27ffc448313e4ae8c521d1a2609553cb4eae2"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J10.webp",
+          "sha256": "c675b93ceff7ca3380c45dac1bf5620a5725aeaa41743e6426ab75eef0eff50d"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:10:58.493536+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "J08"
+      ],
+      "anchors": [
+        "A10",
+        "H09",
+        "J10"
+      ],
+      "observations": [
+        "The dry loopback plug has two parallel round pins, a yellow collar and one black fabric loop. It is physically separate from the empty twin-pin TEST socket and there is no choosing hand. Exactly six black toggles and two amber meters remain in the console layout. The right pilot is dark before insertion."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J28",
+      "id": "J28",
+      "file": "stories/the-last-broadcast/images/J28.webp",
+      "sha256": "39e3ad814a9d1b2c7f17dc806fdea94a73e6d6f9560e5825a6ba0739c54ee4e4",
+      "sourceFile": "stories/the-last-broadcast/art-src/J28.png",
+      "sourceSha256": "0838e7f6079215cd13f2e768ed63770af0f5c5fb6e5b458bfffd544b80cf7347",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A10.webp",
+          "sha256": "4ea6a502fa355b1556aa0fbcc585b2217810e050d35c938424008ff6e7255301"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J09.webp",
+          "sha256": "dfa964fb07187493f00b61e327851e362074a7ea2e0fff1461e99d53d359e117"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J27.webp",
+          "sha256": "2c4be2480d3cf271d76eedc21e19d32c127e190cd5e41940addf1fcad0e87d36"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:10:58.605108+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "J27"
+      ],
+      "anchors": [
+        "A10",
+        "J09",
+        "J27"
+      ],
+      "observations": [
+        "The twin-pin plug lies on the desk below the empty TEST socket, with both needles at their resting ends and the pilot dark after isolation. Arthur has his hands on the desk rim, the Doctor's hands are away from the controls, and Miriam has closed the ledger. This is the moment between the plug's removal and putting it in the dry drawer. The six toggles remain visible."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H08",
+      "id": "H08",
+      "file": "stories/the-last-broadcast/images/H08.webp",
+      "sha256": "f6ed86bb8a9c598af6002baff3a7455e204820f0760c7a092bcdf6cfa41ddc71",
+      "sourceFile": "stories/the-last-broadcast/art-src/H08.png",
+      "sourceSha256": "a6615fd09f3bcb2d2d3afe4c1e5e30181155ec1376cae4dcb3c966e08f25d05c",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H11.webp",
+          "sha256": "a2bef7b4ab200387ad6698910e7d327f9898a27ace9e01dbe6e1113563a1e467"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H09.webp",
+          "sha256": "7c3d057f878cc50de230b5f62bd27ffc448313e4ae8c521d1a2609553cb4eae2"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:11:46.985280+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "H07"
+      ],
+      "anchors": [
+        "H11",
+        "H09"
+      ],
+      "observations": [
+        "The wall telephone's handset is off the hook and its cord runs back to the wall box. Krail holds it with two fingers and one thumb, and his free hand also has exactly two fingers and one thumb. His single red disc is on anatomical left. The corridor is windowless and flat-ceilinged. The Doctor and rainlit glazing are both beyond the green control-room doorway, as in the corridor-to-room layout."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H11",
+      "id": "H11",
+      "file": "stories/the-last-broadcast/images/H11.webp",
+      "sha256": "a2bef7b4ab200387ad6698910e7d327f9898a27ace9e01dbe6e1113563a1e467",
+      "sourceFile": "stories/the-last-broadcast/art-src/H11.png",
+      "sourceSha256": "917826a1dc6e5231b3c823f6829ae3e2dc30a14d690194a6c5a65574ec2ecb01",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H08.webp",
+          "sha256": "f6ed86bb8a9c598af6002baff3a7455e204820f0760c7a092bcdf6cfa41ddc71"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H09.webp",
+          "sha256": "7c3d057f878cc50de230b5f62bd27ffc448313e4ae8c521d1a2609553cb4eae2"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:11:47.089970+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "H10"
+      ],
+      "anchors": [
+        "H08",
+        "H09"
+      ],
+      "observations": [
+        "The mustard-coated Arthur secures a padlock at the guarded west isolator. The red handle, mesh cover and bundled conduit agree with the interior board. From the separate open green doorway farther along the windowless corridor, the Doctor reads the amber meter on the green-grey console. The hands are on the lock and latch, clear of the guarded wiring."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H12",
+      "id": "H12",
+      "file": "stories/the-last-broadcast/images/H12.webp",
+      "sha256": "8af1735881128bbe1502eeb0405e97581f2cbe30419b4c0e5841e43d0fac8ae7",
+      "sourceFile": "stories/the-last-broadcast/art-src/H12.png",
+      "sourceSha256": "1a9fef34c236fd7d13aba0d34666de6d0fdc597440181cd7aebdaef435ddb421",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H13.webp",
+          "sha256": "9e91db073e738224cb02608368b2c23700d07c88800f39a2d121f3771f888a1b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D18.webp",
+          "sha256": "51086fd92fcf6d2067511df21157e524fa6ea3da62cc2dc0146b87ad6182ad0c"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J21.webp",
+          "sha256": "773a389fd28db250411a5f5832e43607317deae78719aee17682c1786aac6f64"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:11:47.194234+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "H11"
+      ],
+      "anchors": [
+        "H13",
+        "D18",
+        "J21"
+      ],
+      "observations": [
+        "Arthur holds the isolated adapter clear of the exposed lateral output before connecting it. The closed graphite case has two top hinges, three square front windows, the upper-right copper seal and the purple strap. Its small port is the same lateral connection used in J21. Krail's disc is on his anatomical left and two fingers of that hand curve over the top edge with the thumb hidden behind the case."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J21",
+      "id": "J21",
+      "file": "stories/the-last-broadcast/images/J21.webp",
+      "sha256": "773a389fd28db250411a5f5832e43607317deae78719aee17682c1786aac6f64",
+      "sourceFile": "stories/the-last-broadcast/art-src/J21.png",
+      "sourceSha256": "3ce20eb3510209a1eee80bd46394a6a9b8162f3decbf84dac0cfece67c1c8fa4",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H10.webp",
+          "sha256": "bca9914ee2237fe7ea4a2951c497d5601913899381ba0ce1600639d08f832294"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H12.webp",
+          "sha256": "8af1735881128bbe1502eeb0405e97581f2cbe30419b4c0e5841e43d0fac8ae7"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H13.webp",
+          "sha256": "9e91db073e738224cb02608368b2c23700d07c88800f39a2d121f3771f888a1b"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T22:11:47.296626+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "J20 full constraints and concise summary choices"
+      ],
+      "anchors": [
+        "H10",
+        "H12",
+        "H13"
+      ],
+      "observations": [
+        "The recorder and open survey case stand on separate dry supports. The reel machine has two copper reels with turning strokes, the tape path across the head, a single meter and one red right-front knob. A protected cable enters the case on the H12 side. Its two hinges, three lower active windows, three corresponding lid apertures, copper seal and purple strap match the open-case board. No chosen narrative outcome is depicted."
+      ]
+    }
+  ],
+  "locationGroups": {
+    "Quarry cutting, scout, shelter and office": {
+      "scenes": [
+        "C03",
+        "C06",
+        "B14",
+        "C12",
+        "C10",
+        "G06"
+      ],
+      "anchors": [
+        "C02",
+        "G07",
+        "G14"
+      ]
+    },
+    "Village chapel exchange": {
+      "scenes": [
+        "B01",
+        "B04",
+        "B06"
+      ],
+      "anchors": [
+        "B02",
+        "B05"
+      ]
+    },
+    "Relay approach and service entrance": {
+      "scenes": [
+        "B16",
+        "D18"
+      ],
+      "anchors": [
+        "B16",
+        "D18"
+      ]
+    },
+    "Relay corridor and control room": {
+      "scenes": [
+        "H08",
+        "J09",
+        "J21",
+        "J28",
+        "A10",
+        "H11",
+        "H12"
+      ],
+      "anchors": [
+        "H09",
+        "H10",
+        "H13",
+        "J10",
+        "J27"
+      ]
+    }
+  },
+  "outstandingIds": [],
+  "totals": {
+    "pass": 16,
+    "fail": 2,
+    "uncertain": 0,
+    "unreviewed": 0
+  }
+}

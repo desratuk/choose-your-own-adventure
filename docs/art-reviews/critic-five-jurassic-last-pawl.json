@@ -1,0 +1,61 @@
+{
+  "reviewer": "critic-five",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "isla-nublar-after-hours",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/G03",
+      "id": "G03",
+      "file": "stories/isla-nublar-after-hours/images/G03.webp",
+      "sha256": "b380a09dbd4b8626cef7d220e735d3872a445c4f4767723346dfcc7b3678c2a0",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G05.webp",
+          "sha256": "d6c71bb90c681a02c9c9e890887ac4d47c2760fc24aea49d054d5a31fb4e334b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G06.webp",
+          "sha256": "131f9f18163d7c37cf0ca03aa5b3ae60606135bfecf3495326228c7ee6bc061c"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:28:05.364Z",
+      "result": "pass",
+      "resolvesFindingsFrom": [
+        "critic-five-main-late-exports.json"
+      ],
+      "arrivalEvidence": [
+        "G02"
+      ],
+      "anchors": [
+        "G05",
+        "G06"
+      ],
+      "observations": [
+        "The raised curved rocker rotates about an axle inside the four-bolt plate, as in G05 and G06. The rocker follows the post to the hooked pawl, where a dark gap separates the tip from the ratchet tooth. The square weight hangs clear over the open U-cradle.",
+        "The complete red handwheel has five spokes and shares the ratchet shaft. The yellow beam, sloped green screen guide and mossy west support are visible in morning rain. The close view contains no hands or people."
+      ]
+    }
+  ],
+  "totals": {
+    "pass": 1,
+    "fail": 0,
+    "uncertain": 0,
+    "unreviewed": 0
+  },
+  "outstandingIds": []
+}

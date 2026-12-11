@@ -1,0 +1,1414 @@
+{
+  "reviewer": "critic-hands-ab",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": false,
+  "story": "echoes-of-hoth",
+  "scope": "Glove wardrobe and hand anatomy for every A01–B20 scene.",
+  "method": "Compared chapter contact sheets and native 1200 × 800 export crops, traced gloves or bare hands to the corresponding cuff, and checked visible digit structure and dorsal or palmar construction against the approved player, Sella and Kesh boards. Compared the B18 replacement independently. The four replacements produced by this reviewer are listed by their final hashes with baseline observations and await independent review.",
+  "hashesVerifiedAt": "2026-11-09T00:54:37.442159+00:00",
+  "counts": {
+    "pass": 22,
+    "fail": 12,
+    "uncertain": 2,
+    "unreviewed": 4
+  },
+  "assets": [
+    {
+      "id": "A01",
+      "key": "echoes-of-hoth/scene/A01",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A01.webp",
+      "sha256": "2a915f1fefce9c7a38627b8b32d6cb2c8bde241918ff272aa8616ebdaaa0a14d",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A01.png",
+      "sourceSha256": "d08456694140e121f6a8a95a087e64be604965c47fe546a26b1217439d7683f3",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A01.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Both hands brace the conduit with opposite thumbs and four curled fingers apiece. Both exposed backs carry diamond quilting, with ivory fabric and cream rib knit over slate sleeves."
+      ]
+    },
+    {
+      "id": "A02",
+      "key": "echoes-of-hoth/scene/A02",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A02.webp",
+      "sha256": "0b8e57ad0f0bf4900d26e5c5112ca083b32e4341408227ea7a121d10ae3eff69",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A02.png",
+      "sourceSha256": "d96bc90cd0150f862f87eb995d7917c79f0fe71acc4cbfcc10732b925371146f",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A02.webp",
+        "stories/echoes-of-hoth/references/sella.webp",
+        "stories/echoes-of-hoth/references/ledgerRoom.webp"
+      ],
+      "cast": [
+        "sella",
+        "ledgerRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "unreviewed",
+      "issues": [],
+      "observations": [
+        "In the prior export, Sella's tag-side sleeve doubled around the elbow and wrist. Bare hands belong to Sella and match her character sheet. This audit's author produced the replacement, which requires a separate review."
+      ],
+      "priorSha256": "b926c2dc2240f973c0c4e76861c79decfce954b4e8d04dd1c654f5100bab7d05"
+    },
+    {
+      "id": "A03",
+      "key": "echoes-of-hoth/scene/A03",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A03.webp",
+      "sha256": "048b5652f03d2bfbfac90935c837a554b362d2767b619dd8a346182582ae8878",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A03.png",
+      "sourceSha256": "2675d9f1edde739b88a74c549f64ac7f5debe0f2e8dcb71d844442beef67e853",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/kesh.webp",
+          "sha256": "8f389474c372397b9fbd9f91cc4b84bbf11658d009f0547e2f6cb2158781ce09"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A03.webp",
+        "stories/echoes-of-hoth/references/kesh.webp",
+        "stories/echoes-of-hoth/references/ledgerRoom.webp"
+      ],
+      "cast": [
+        "kesh",
+        "ledgerRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Kesh's bare hands trace to his ivory parka cuffs. His forward fingers pinch the tag at its eyelet and the other hand holds the stack, consistent with his own board."
+      ]
+    },
+    {
+      "id": "A04",
+      "key": "echoes-of-hoth/scene/A04",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A04.webp",
+      "sha256": "8fb96473bdc66504b6428c588f61aaefb77dbabf55e937cef121ad9dde4f913d",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A04.png",
+      "sourceSha256": "d7246780a83323fff779c1ad772e2e183bf375089cdc57ce3840f0f3ca89434f",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A04.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/yoke.webp",
+        "stories/echoes-of-hoth/references/comlink.webp",
+        "stories/echoes-of-hoth/references/ledgerRoom.webp"
+      ],
+      "cast": [
+        "player",
+        "yoke",
+        "comlink",
+        "ledgerRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The two opposite grips seat around the yoke edges. Thumbs are inboard, while fingers are partly covered by the metal. The ivory quilting, rib knit and slate sleeves match."
+      ]
+    },
+    {
+      "id": "A05",
+      "key": "echoes-of-hoth/scene/A05",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A05.webp",
+      "sha256": "fbb04cf9d767028882d0a2f77b24552b70e4512b0cec878e3a1e62df54e50328",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A05.png",
+      "sourceSha256": "7821d567c0fceb0d2179504eee9c6d62c8ca3bb4a836d0b0b8d926ba180df9fe",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A05.webp",
+        "stories/echoes-of-hoth/references/sella.webp",
+        "stories/echoes-of-hoth/references/ledgerRoom.webp"
+      ],
+      "cast": [
+        "sella",
+        "ledgerRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Sella's two bare hands rest on the desk and trace back to her own ivory cuffs. Finger overlap follows the three-quarter profile and contact with the desk."
+      ]
+    },
+    {
+      "id": "A06",
+      "key": "echoes-of-hoth/scene/A06",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A06.webp",
+      "sha256": "548fb5c7344466dc04c6a553907595a6d6f119dc3d1872b4715af343a07b7ae9",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A06.png",
+      "sourceSha256": "c860035b725f2acc6383c8745347d64241517840617fb8894f902db0eda7dae1",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A06.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "One left glove pinches the tag sleeve between an opposed thumb and index. The other three fingers curl below the sleeve. Ivory padded fabric and cuff layers match."
+      ]
+    },
+    {
+      "id": "A07",
+      "key": "echoes-of-hoth/scene/A07",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A07.webp",
+      "sha256": "55bd024d7ffe7f5ed9fab1a0a12bca7f3d40b395b83042e4d61ad7472f53653f",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A07.png",
+      "sourceSha256": "90eebd237c27a0d363b9a0b87ec5199ec5b9f16a9127a380870134222e048bb4",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A07.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/wafer.webp"
+      ],
+      "cast": [
+        "player",
+        "wafer"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "fail",
+      "issues": [
+        "Add the left dorsal diamond stitchwork, following the curvature of the hand and keeping the thumb, drawer contact and right grip."
+      ],
+      "observations": [
+        "The drawer-side left hand presents a broad back with a curved seam and plain panel while the right gripping hand has its diamond quilting. Both grips and cuff layers read coherently."
+      ]
+    },
+    {
+      "id": "A08",
+      "key": "echoes-of-hoth/scene/A08",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A08.webp",
+      "sha256": "48b099c2a5913e0e0dfb1478064cc69734cba04446d8bf6530ca9c88b777ca6f",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A08.png",
+      "sourceSha256": "602e07a9d71d206c5e1c347476eabebfcd393d7f4cc584c6f2399d0c29096cf1",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A08.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/wafer.webp"
+      ],
+      "cast": [
+        "player",
+        "wafer"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "fail",
+      "issues": [
+        "Put the same diamond stitchwork on the reader-bracing left back while preserving its pose and contact."
+      ],
+      "observations": [
+        "The left hand's plain back panel is exposed while it braces the reader. The pointing right hand has the expected quilted back and points to the active row. Both thumbs sit inboard."
+      ]
+    },
+    {
+      "id": "A09",
+      "key": "echoes-of-hoth/scene/A09",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A09.webp",
+      "sha256": "03a0871fd474d62b1f2df7fc6abe64968def7ddf2b68f0655c407a9d60e38676",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A09.png",
+      "sourceSha256": "597f4c038b43a687dc24b1980f40106d314e24cd298e75312faead9eb72d4904",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A09.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/wafer.webp"
+      ],
+      "cast": [
+        "player",
+        "wafer"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The card rests in a coherent right-hand pinch. On the left, neighboring curled fingers partly overlap and faint crossing stitches remain visible on the back. Both ribbed cream wrist layers match."
+      ]
+    },
+    {
+      "id": "A10",
+      "key": "echoes-of-hoth/scene/A10",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A10.webp",
+      "sha256": "d634d510469bf3fb056a18b58002a8714895dc0b8fbe602a220f513c36b34b25",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A10.png",
+      "sourceSha256": "f2c122d3d18d2ac3ae79b6d0419d26403889e23fd293233ac4bb1bc2fdd7b8fe",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A10.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/wafer.webp",
+        "stories/echoes-of-hoth/references/comlink.webp"
+      ],
+      "cast": [
+        "player",
+        "wafer",
+        "comlink"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The player holds the wafer and sleeve in complementary grips with the thumbs opposing the fingers. The wafer and sleeve cover the farther fingertips. Both visible panels and cuffs follow the board."
+      ]
+    },
+    {
+      "id": "A11",
+      "key": "echoes-of-hoth/scene/A11",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A11.webp",
+      "sha256": "970ace74271bb761bb579c12f7d86d7ffa27679c67beba1bdb8304491ef948b7",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A11.png",
+      "sourceSha256": "0d628c2347fbecc5b433779555ce2ce68d72bd26c398336866518235fc7560b9",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A11.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "unreviewed",
+      "issues": [],
+      "observations": [
+        "The prior curtain grip left the upper hand's thumb and its opposition ambiguous and gave the lower exposed back a plain panel. This audit's author produced the replacement, which requires a separate review."
+      ],
+      "priorSha256": "bb9a5df77d266fc2df5fad24d8d93da9db86f4093845a2ba4b84d2a74d51bd3d"
+    },
+    {
+      "id": "A12",
+      "key": "echoes-of-hoth/scene/A12",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A12.webp",
+      "sha256": "a5e93cf6f5e0e3a3e19ed0b824c640124a604953ea5be624a4bdc3f6504f30fd",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A12.png",
+      "sourceSha256": "33656c55e52f1564ef6bf5d0ccf854ba0e3f46cf63b5f02ef4cc92469db461c1",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A12.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "One glove pinches at the heater rail, with the thumb visibly opposed to the index and remaining fingers curled below. The exposed back angles away under amber spill, with padded fabric and ribbed wrist as on the board."
+      ]
+    },
+    {
+      "id": "A13",
+      "key": "echoes-of-hoth/scene/A13",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A13.webp",
+      "sha256": "4fc8e9740f93f68983ed107d0eba32406021e1b19521e3d93b536384f523d240",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A13.png",
+      "sourceSha256": "6dedcf7b571f9f734eb789d96c582649bbf9b359ebcca8385b85877ed8b71b8d",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A13.webp",
+        "stories/echoes-of-hoth/references/player.webp"
+      ],
+      "cast": [
+        "player"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "fail",
+      "issues": [
+        "Apply diamond quilting to the exposed left back. Keep the hand flat on the tags and preserve the five digit silhouettes."
+      ],
+      "observations": [
+        "The left palm is pressed onto the tags, yet the surface facing the reader shows the reference's smooth curved palm pad. The right glove shows the correct diamond back. Four fingers and one thumb are visible on the left."
+      ]
+    },
+    {
+      "id": "A14",
+      "key": "echoes-of-hoth/scene/A14",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A14.webp",
+      "sha256": "77a24904dbd39c45f40e1b9616157b0b063e4df95ac6a55558347b0a81efc52f",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A14.png",
+      "sourceSha256": "faf6aaada352450ef10e6a8f0649cd0733e9165cfeaf611bc758a986a773a6e0",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A14.webp",
+        "stories/echoes-of-hoth/references/player.webp"
+      ],
+      "cast": [
+        "player"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "fail",
+      "issues": [
+        "Add the matching quilted back to the left heater-bracing glove and preserve the grips, tweezers, thread and heater."
+      ],
+      "observations": [
+        "The glove on the heater shows a broad plain back with only curved border seams. The tweezers hand has diamond quilting. Fingers partly overlap on the bracing hand in the oblique view."
+      ]
+    },
+    {
+      "id": "A15",
+      "key": "echoes-of-hoth/scene/A15",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A15.webp",
+      "sha256": "5a5352778cdc1e554bf952ea2da393b98cf9fec67ce91c21a89b8c22f982165b",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A15.png",
+      "sourceSha256": "b244259e803a1d316f2b35b30f27eba8c389450176afd3cb27b9900c392155d9",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A15.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/comlink.webp"
+      ],
+      "cast": [
+        "player",
+        "comlink"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The open left hand has four fingers and a lower opposed thumb, with the index flexing toward the recess. The other hand's four curled tips and separate thumb hold the comlink. Warm ivory and ribbed wrists agree across the pair."
+      ]
+    },
+    {
+      "id": "A16",
+      "key": "echoes-of-hoth/scene/A16",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A16.webp",
+      "sha256": "f3ab46b15036525b92672d0ddb1a65920d25b72891e4acba8e7c135f02d025ee",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A16.png",
+      "sourceSha256": "e37a9eef9f4bbded152e99d806ceb98f7df24b89d9e708740dca296c9f70e19f",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A16.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Right fingers and thumb grip the mug handle, while the left glove reaches to steady it with natural finger overlap. Matching ivory textile, faint back seams and short rib knit over slate."
+      ]
+    },
+    {
+      "id": "A17",
+      "key": "echoes-of-hoth/scene/A17",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A17.webp",
+      "sha256": "6c9e69f3dec221ea3e8000967dd34b4e729efc83ac0fb29be8d2af1e256e4baa",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A17.png",
+      "sourceSha256": "925371e86b3973a19a06022dff3f6ca9da98b7404de5dbc5e987945cdd5fdcc6",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A17.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The raised left glove shows four fingers, a distinct thumb, and clear quilting. The right glove pinches its rib-knit cuff with the thumb and index, with the remaining fingers curled behind."
+      ]
+    },
+    {
+      "id": "A18",
+      "key": "echoes-of-hoth/scene/A18",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A18.webp",
+      "sha256": "19397291217312a19ff314177ba743a6c711d715e92fe88707898536a13fa907",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A18.png",
+      "sourceSha256": "139a3ad4d56d97768e1c65ad9688ba224d821dd4e75596718535176cf89cd4e5",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A18.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "fail",
+      "issues": [
+        "Continue the quilt pattern over the visible left back. Keep the flat hand and counter geometry."
+      ],
+      "observations": [
+        "Both hands are palm-down on the counter. The left presents a plain back with edge seams while the right presents the expected diamonds. The thumbs and finger contact read coherently."
+      ]
+    },
+    {
+      "id": "A19",
+      "key": "echoes-of-hoth/scene/A19",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A19.webp",
+      "sha256": "dc5cbc451a8c1fd544c8a2e19fb1377159fa6de5fbc771aa1be41deaf02ae23c",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A19.png",
+      "sourceSha256": "39de03df9081faf914b57a2275513bc06164d30158f15a0ec4f46df021b5404f",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A19.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/yoke.webp"
+      ],
+      "cast": [
+        "player",
+        "yoke"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The visible inward thumbs and curled index fingers belong to separate hands. The yoke covers parts of the grips and the wrist and glove materials match."
+      ]
+    },
+    {
+      "id": "A20",
+      "key": "echoes-of-hoth/scene/A20",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/A20.webp",
+      "sha256": "f55e48e189d7913870538f08e4e2ce0502bd355ba16c196eda4b157fa8944eb0",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A20.png",
+      "sourceSha256": "fd64da17347baa0d54303ec421cf29d8865e46d1e02c27b9ef626950eb657786",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/A20.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "result": "unreviewed",
+      "issues": [],
+      "observations": [
+        "The prior door hand showed three exposed fingers and a thumb, with room for a visibly missing fourth finger. This audit's author produced the replacement, which requires a separate review."
+      ],
+      "priorSha256": "fbaee0b3ede4555addbceb758c61db47762e032a663dfd320e90bc3f3b6dcc42"
+    },
+    {
+      "id": "B01",
+      "key": "echoes-of-hoth/scene/B01",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B01.webp",
+      "sha256": "e26ba2a839b3a6f4379020cc792bb89538361cea110665386485042d68b3bb93",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B01.png",
+      "sourceSha256": "70487fccee6bc7ba2be89f8ce3b6eb0f94b5080835c4d7bff3e17297b8685609",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B01.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/coolantRoom.webp"
+      ],
+      "cast": [
+        "player",
+        "coolantRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "fail",
+      "issues": [
+        "Add the matching diamond-quilted left back, keeping the rail grip and existing geometry."
+      ],
+      "observations": [
+        "Both hands grasp the stair rails and the rail hides the curled tips. The left dorsal panel is plain inside a pronounced border and the right panel carries diamonds."
+      ]
+    },
+    {
+      "id": "B02",
+      "key": "echoes-of-hoth/scene/B02",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B02.webp",
+      "sha256": "22f6860bceb9de0a2eb04e9e3b21461136b80471bd87b255665a5ca22b26f7ce",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B02.png",
+      "sourceSha256": "4e0ef096ab5ad6b02c4d42a09d82d48b71d3a4209c1a0f937d719d25b1f32ad0",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B02.webp",
+        "stories/echoes-of-hoth/references/r4.webp",
+        "stories/echoes-of-hoth/references/coolantRoom.webp"
+      ],
+      "cast": [
+        "r4",
+        "coolantRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Only R4-V9 is present. The extended tool is droid hardware, with no human hand or glove in frame."
+      ]
+    },
+    {
+      "id": "B03",
+      "key": "echoes-of-hoth/scene/B03",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B03.webp",
+      "sha256": "8b9a9a6af24d752346bd5ed8e03cf0abdb1fc66668173e19291981be9e13890e",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B03.png",
+      "sourceSha256": "beb32c70aa43911cfbfc226ab54c9938e3fbb396c964e5bcc9767af1794b8394",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B03.webp",
+        "stories/echoes-of-hoth/references/r4.webp",
+        "stories/echoes-of-hoth/references/coolantRoom.webp"
+      ],
+      "cast": [
+        "r4",
+        "coolantRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "R4-V9 is the only character. No human hand or glove is visible."
+      ]
+    },
+    {
+      "id": "B04",
+      "key": "echoes-of-hoth/scene/B04",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B04.webp",
+      "sha256": "f2eae0951c68518a706b5a8383ee9cb945c2dc49b2b6348ed418fd9e7bff32a2",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B04.png",
+      "sourceSha256": "1ee38aa9d10d57b3c58255e7c53716ad8f4c42687759f92af819a08352144b27",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B04.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/coolantRoom.webp"
+      ],
+      "cast": [
+        "player",
+        "coolantRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "fail",
+      "issues": [
+        "Add the matching diamonds to the exposed left back and preserve the inspection cover."
+      ],
+      "observations": [
+        "Both gloves rest palm-down on the cover, exposing their backs. The left panel lacks the diamond seams that are clearly visible on the right. Both gloves retain inward thumbs and separate cuffs."
+      ]
+    },
+    {
+      "id": "B05",
+      "key": "echoes-of-hoth/scene/B05",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B05.webp",
+      "sha256": "bcbb6c4740cbb232f65a69695642647e8d14cb9afef369669e8e40aeccc438c1",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B05.png",
+      "sourceSha256": "3d1d6c109fdc7545b4ee133437da3fd043cca9d2bbaca6c319b5d5d7e3b04486",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B05.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/r4.webp",
+        "stories/echoes-of-hoth/references/coolantRoom.webp"
+      ],
+      "cast": [
+        "player",
+        "r4",
+        "coolantRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Both gloved hands lift the cover with an opposed thumb and fingers curled around the metal edge. The covered fingertips are consistent with that grip, and both cuffs and quilted backs match."
+      ]
+    },
+    {
+      "id": "B06",
+      "key": "echoes-of-hoth/scene/B06",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B06.webp",
+      "sha256": "bb2018e9228447a2141bad880db2a461d8e92ee28a30183615d95224ed0c4e2e",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B06.png",
+      "sourceSha256": "403873dbd19bf19424448a0005f09767eee09fa53d55449c53a9f4492ac7f390",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B06.webp",
+        "stories/echoes-of-hoth/references/r4.webp",
+        "stories/echoes-of-hoth/references/coolantRoom.webp"
+      ],
+      "cast": [
+        "r4",
+        "coolantRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "R4-V9 and the indicator are visible. No human hands or glove continuity to assess."
+      ]
+    },
+    {
+      "id": "B07",
+      "key": "echoes-of-hoth/scene/B07",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B07.webp",
+      "sha256": "d7baa9950bb7f763e5cdc114801dd39e18c8d8a569744e571842dde1e824d60a",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B07.png",
+      "sourceSha256": "5c4752c52166037fb2df528a1fe43ee0b484c03d57e7cb89a9e389da7dbf47aa",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B07.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/comlink.webp",
+        "stories/echoes-of-hoth/references/coolantRoom.webp"
+      ],
+      "cast": [
+        "player",
+        "comlink",
+        "coolantRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "unreviewed",
+      "issues": [],
+      "observations": [
+        "The prior floor hand and comlink grip both read as left hands, though the scene calls for a single operating hand. This audit's author produced the replacement, which requires a separate review."
+      ],
+      "priorSha256": "bb6fe7f8b2c73a435c7b3c5ad423680ee5974b0765ad2880d6ad86a786bc41c7"
+    },
+    {
+      "id": "B08",
+      "key": "echoes-of-hoth/scene/B08",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B08.webp",
+      "sha256": "71eb780e96620b758502c2b85bdfd122bf2f97a93e1877a5867fbe2962e7934b",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B08.png",
+      "sourceSha256": "c314accac1dfc2aa23a95cebcf5b55f34d2f15ce5fbd23e8eab91b37e74260be",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B08.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/r4.webp",
+        "stories/echoes-of-hoth/references/coolantRoom.webp"
+      ],
+      "cast": [
+        "player",
+        "r4",
+        "coolantRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "fail",
+      "issues": [
+        "Add the left dorsal stitchwork and retain the support hand, right hover and recess state."
+      ],
+      "observations": [
+        "The left palm bears on the inspection well rim and exposes an unquilted back panel. The right thumb and index hover over the contacts, with its glove turned partly sideways."
+      ]
+    },
+    {
+      "id": "B09",
+      "key": "echoes-of-hoth/scene/B09",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B09.webp",
+      "sha256": "4d9d67a2426d86c91d2c1bbd10c0913ca41bd1a763c1db67d1448b79d279e3ec",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B09.png",
+      "sourceSha256": "25bf987ed39544a5f842465b552279942fe09a4e2fe75f0940df09c999b91b02",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B09.webp",
+        "stories/echoes-of-hoth/references/r4.webp",
+        "stories/echoes-of-hoth/references/coolantRoom.webp"
+      ],
+      "cast": [
+        "r4",
+        "coolantRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The mechanical return switch is operated by R4's tool. There is no human glove in the scene."
+      ]
+    },
+    {
+      "id": "B10",
+      "key": "echoes-of-hoth/scene/B10",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B10.webp",
+      "sha256": "4a6a863e9508b145375384c610e32be2faab2b785151a58d9ad9941721248660",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B10.png",
+      "sourceSha256": "9ee8407da5139037d38d9e1d2f0a1fe52ef6398b0c9610b54229d98f0fc717ea",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B10.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/r4.webp",
+        "stories/echoes-of-hoth/references/coolantRoom.webp"
+      ],
+      "cast": [
+        "player",
+        "r4",
+        "coolantRoom"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The left glove pinches the latch while the right glove rests on the cover. Four raised fingers and one thumb on the right, with matching cream rib-knit and slate layers."
+      ]
+    },
+    {
+      "id": "B11",
+      "key": "echoes-of-hoth/scene/B11",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B11.webp",
+      "sha256": "b466145dc1fc92af129e1b01130ce7bd638d9e072f97c4ffe6f3dab8e9627aa8",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B11.png",
+      "sourceSha256": "69115184e4bccae7219cef16b99b061f97d3a57bb35a70565e1d4b8bbe9696e9",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B11.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "fail",
+      "issues": [
+        "Add diamond quilting to the left back while keeping the left thumb and finger contact on the wheel."
+      ],
+      "observations": [
+        "The right back is visibly diamond-quilted. The bracing left glove's broad back has a plain smooth panel and curved rim seam. The hands connect to their own sleeves and curl around the rim."
+      ]
+    },
+    {
+      "id": "B12",
+      "key": "echoes-of-hoth/scene/B12",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B12.webp",
+      "sha256": "32e83be704b56a90264d9e2b0921810949100faeedff7e95904ed5ff2129f659",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B12.png",
+      "sourceSha256": "2b79012e7c7d07c39c03c01569aff8c63ac9e25537bc05625fa08816c5a267a4",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B12.webp",
+        "stories/echoes-of-hoth/references/player.webp"
+      ],
+      "cast": [
+        "player"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "fail",
+      "issues": [
+        "Add the reference diamond quilting to the left back, preserving the outline and contact with the bin."
+      ],
+      "observations": [
+        "Two open hands face the bin with palms away from the reader. The right back shows the standard diamonds, but the left back is plain. All five tips are legible on each glove."
+      ]
+    },
+    {
+      "id": "B13",
+      "key": "echoes-of-hoth/scene/B13",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B13.webp",
+      "sha256": "73fa6bd72f949f8f5ee7a7705997293464dd5638189c0c91e29510a5e878de22",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B13.png",
+      "sourceSha256": "f64dbada2bda3079962b6c4b8bf6aaff686b627bbb009f627b62c0f06e8755db",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B13.webp",
+        "stories/echoes-of-hoth/references/player.webp"
+      ],
+      "cast": [
+        "player"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "fail",
+      "issues": [
+        "Match the diamond stitchwork on the left back. Keep the wrapping, fastening action and quilted bin."
+      ],
+      "observations": [
+        "The left palm presses the filter wrap and all five left digits read clearly. That glove's back shows only curved border seams while the right glove shows diamond quilting."
+      ]
+    },
+    {
+      "id": "B14",
+      "key": "echoes-of-hoth/scene/B14",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B14.webp",
+      "sha256": "c13460d624e99bb80cf0670794c0c8f7d66f773d0c53de5d5ba9e59d45b55507",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B14.png",
+      "sourceSha256": "042bdeed8363fb78d6e24c95103f24c1cf6d60f5250a6c4c48d658832a360cdd",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B14.webp",
+        "stories/echoes-of-hoth/references/player.webp"
+      ],
+      "cast": [
+        "player"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Each hand pinches one gray label with an opposed thumb, and the labels hide parts of the fingers. The gloves show the same ivory textile, crossing stitch lines and rib knit over slate."
+      ]
+    },
+    {
+      "id": "B15",
+      "key": "echoes-of-hoth/scene/B15",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B15.webp",
+      "sha256": "68f513f75e8dce9e5aa313c3a1bb62c1bf124e99fe6c6377e1d81bcb84be605d",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B15.png",
+      "sourceSha256": "9ace57fc409a334a43bf16f3d6d574a3b44b74c45a35368d1eccb56e566d80ae",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B15.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/comlink.webp"
+      ],
+      "cast": [
+        "player",
+        "comlink"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "uncertain",
+      "issues": [],
+      "observations": [
+        "One grip has a clear thumb and four curled fingertips. Its broad side panel has only seam contours, but the hand is turned around the comlink and little of the central back is square to camera."
+      ]
+    },
+    {
+      "id": "B16",
+      "key": "echoes-of-hoth/scene/B16",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B16.webp",
+      "sha256": "99b0dddd61ad01bfb02d0cfd685b51a873832bb04d36b273dde915e5fcd033ae",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B16.png",
+      "sourceSha256": "29b659a594036d452a7ad8b677e6e620aedcf5577615b89497c756bce7f7e060",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B16.webp",
+        "stories/echoes-of-hoth/references/player.webp"
+      ],
+      "cast": [
+        "player"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "fail",
+      "issues": [
+        "Add the matching diamonds across the exposed left dorsal panel without changing the wedge or grips."
+      ],
+      "observations": [
+        "The two opposed grips bear on the chock at separate heights. The right dorsal panel is diamond-quilted; a substantial exposed area of the left back shows only a curved boundary seam and no quilt pattern."
+      ]
+    },
+    {
+      "id": "B17",
+      "key": "echoes-of-hoth/scene/B17",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B17.webp",
+      "sha256": "09a5a49c3c199f106772c7bd1e7e5fdf71846c1257859019b0e9f55569cf6e91",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B17.png",
+      "sourceSha256": "50808be327566755845f7b89dfa65f7bfc81308e3e80ee81d2e0ccb14c60fa3c",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B17.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "One coherent left glove hooks over the stair rail, with rounded fingers and an opposed thumb. The visible back, short rib knit and slate sleeve match the board."
+      ]
+    },
+    {
+      "id": "B18",
+      "key": "echoes-of-hoth/scene/B18",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B18.webp",
+      "sha256": "655ad219324c252d7e555f3adc9884c98ad6d9fbcfc455d14bff1ccef016809f",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B18.png",
+      "sourceSha256": "725ff7c6bebea36a51bdfb3abce72265dbe5dddce96c8c925c91ad095468c384",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B18.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "The replacement has quilted dorsal panels on both sides. Opposed inward thumbs and four curled finger shapes on each side connect to separate cream-and-slate cuffs. The original left glove had a plain panel."
+      ],
+      "priorSha256": "802ade04488cf2c402614f12d2455ed1f7539eefa605a469e6587c6597729a2c"
+    },
+    {
+      "id": "B19",
+      "key": "echoes-of-hoth/scene/B19",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B19.webp",
+      "sha256": "a166f792096625f9dea36b51ee3678693d9f084bf2c7e0764bfe07f9bf6cef28",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B19.png",
+      "sourceSha256": "0bf3b93327fda0b6e1caeb4e6d1cf62afae9ad7a52826404f4f8ed11e1e1c375",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B19.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "uncertain",
+      "issues": [],
+      "observations": [
+        "Both card grips are plausible, with curled fingers occluded by the paper. The left glove's side-facing panel has mostly boundary stitching and the angle makes the amount of exposed dorsal quilting ambiguous."
+      ]
+    },
+    {
+      "id": "B20",
+      "key": "echoes-of-hoth/scene/B20",
+      "kind": "scene",
+      "file": "stories/echoes-of-hoth/images/B20.webp",
+      "sha256": "4e37f9d9bd4f79c089cb9022a13e305131ec172bd5901cb6018a8eb42b18862f",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B20.png",
+      "sourceSha256": "2663f60aaf838308e1636265dd21fccca448e3fef670a82062c1283b3642933b",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "stories/echoes-of-hoth/images/B20.webp",
+        "stories/echoes-of-hoth/references/player.webp",
+        "stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "cast": [
+        "player",
+        "corridor"
+      ],
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "One right hand grips the wheel, with four curved fingers across the rim and a separate lower thumb. Its visible quilting and ribbed wrist match the board."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1218 @@
+{
+  "reviewer": "critic-one",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "round": "critic-one-hoth-wave5",
+  "method": "Individually inspected native 1200×800 final WebPs against exact current native reference boards, page prose, scene arrivals and relevant sibling images. Recompressed current canonical PNGs and checked current source, final and reference hashes against the producer records.",
+  "producerSnapshots": [
+    {
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "sha256": "95ba9fe4405d15780dc5626001855f8fc55082f473ecc877c609364a493f223d"
+    },
+    {
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/wave4-correction-queue.json",
+      "sha256": "1c01107f54b86cb2ff9df74dfa41c687a3d6829b00c0151ca80af589c28ce2ae"
+    }
+  ],
+  "sceneJobs": {
+    "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/scene-jobs.json",
+    "sha256": "82f1fcc845bc1bd4a964fd27eba661036e591028a965643828bb3a04ddf1e1ab"
+  },
+  "counts": {
+    "pass": 19,
+    "fail": 7,
+    "stale": 0
+  },
+  "hashesVerifiedAt": "2026-11-07T12:25:23.716500+00:00",
+  "sourceProvenance": {
+    "matched": 26,
+    "mismatched": []
+  },
+  "assets": [
+    {
+      "id": "F10",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/F10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F10.webp",
+      "sha256": "b8572adb590816c748e8eb6fbc65294258fe58deb9dd1f72130b08ef8890da62",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F10.png",
+      "sourceSha256": "cdfd346388a49567e35f0b9ffbb5c759a926bf34cb15767e6bf92f9bb79f76b7",
+      "snapshotSha256": "b8572adb590816c748e8eb6fbc65294258fe58deb9dd1f72130b08ef8890da62",
+      "snapshotSourceSha256": "cdfd346388a49567e35f0b9ffbb5c759a926bf34cb15767e6bf92f9bb79f76b7",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/wave4-correction-queue.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "snapshotSha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C09.webp",
+          "sha256": "13f40f6f268be2e9b3854754395384a80585d35975c985b04a8967e188abba9e"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C09.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Revised door is visibly hinged at the left jamb and carries the same recessed handle and narrow glazed panel as C09. Yellow surround, level clear crossing, guardrails, three illuminated support pads and freighter identity are consistent. The rescued group stays out of shot.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "F15",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/F15",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F15.webp",
+      "sha256": "b1f67eb6918648f78819028faf4788ba50ad1faf24003704247ef476668d517c",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F15.png",
+      "sourceSha256": "e9078f6e431f02e5d0446e6119bbeef3a866bb00e92546eccb570c7a22e677e7",
+      "snapshotSha256": "b1f67eb6918648f78819028faf4788ba50ad1faf24003704247ef476668d517c",
+      "snapshotSourceSha256": "e9078f6e431f02e5d0446e6119bbeef3a866bb00e92546eccb570c7a22e677e7",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/wave4-correction-queue.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597",
+          "snapshotSha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F12.webp",
+          "sha256": "d08ffbc19bd28dc1f46baaecfc8a63170c5271efb0005b4696e2c840e45624ef"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F14.webp",
+          "sha256": "286f025a4d9e6e27c7b7ff6fb004714a57e165790c428d353107f682faac60ff"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F15.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F14.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The plate now reads as a detachable cover latched across the old two-button position, while the original lamp remains visible and no new hinge blocks it. Fixed right-facing triangle remains. The separate illuminated left arrow identifies withdrawal, and both cropped gloves make coherent contact.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "F19",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/F19",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F19.webp",
+      "sha256": "56c3e5b61c5074bd4b596d5725c1f71435151710ca6df372d20c0f5b4920d811",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F19.png",
+      "sourceSha256": "22f5a4e041280a96b7145ed296c8b20088caf8fa9a60f68dc21d38a5eedaa314",
+      "snapshotSha256": "56c3e5b61c5074bd4b596d5725c1f71435151710ca6df372d20c0f5b4920d811",
+      "snapshotSourceSha256": "22f5a4e041280a96b7145ed296c8b20088caf8fa9a60f68dc21d38a5eedaa314",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5",
+          "snapshotSha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        }
+      ],
+      "comparisonHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F19.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/yoke.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Gloves grip the orange yoke and its free braided lead correctly. Three three-contact sockets and central handle match the board, and the pouch is open for the brief check before being closed again. Amber service corridor and no socket attachment fit the beat.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "F20",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/F20",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F20.webp",
+      "sha256": "fdab49ff18857d1a9b766117e4fae5ff4c6f733ffc435e3fc70edbec7b8fef96",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F20.png",
+      "sourceSha256": "fd596073149d499f585dae6507d82e867c02a85e74ab67cdd8b1efd10d15c6fd",
+      "snapshotSha256": "fdab49ff18857d1a9b766117e4fae5ff4c6f733ffc435e3fc70edbec7b8fef96",
+      "snapshotSourceSha256": "fd596073149d499f585dae6507d82e867c02a85e74ab67cdd8b1efd10d15c6fd",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp",
+          "sha256": "fb420a9d109c51b2e341ce0bb19298a37d9c8959250c2d8ac4a9de1875c2e6d1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F20.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Rear wall x811–930, y255–396",
+          "detail": "The bolted local panel is absent from the exposed wall directly beneath the rear caged lamp and just left of the triangular witness. G05–G13 establish the panel at this fixed position and the prose contains no installation or reveal.",
+          "fix": "Carry the G05 standby control plate and its fixed controls into the visible wall area. Keep the diagnostic socket empty at this pre-test stage and preserve the surrounding housings and witness."
+        }
+      ],
+      "observation": "The glove and low frame are coherent, with three ribbed housings, correct floor stripe, circular deck hatch, dark triangular witness and white index. The empty rear wall disagrees with the fixed panel revealed in later views.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G01",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G01.webp",
+      "sha256": "37fa6e387a1467e525a99a5e19fe42be52a478e29bdf317a01fd5a46a71a7f22",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G01.png",
+      "sourceSha256": "0c53be85d2f5db111b7e2e829ffd8561f06d8e7f0bed81aa129d8d1bf733bd34",
+      "snapshotSha256": "37fa6e387a1467e525a99a5e19fe42be52a478e29bdf317a01fd5a46a71a7f22",
+      "snapshotSourceSha256": "0c53be85d2f5db111b7e2e829ffd8561f06d8e7f0bed81aa129d8d1bf733bd34",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a",
+          "snapshotSha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp",
+          "sha256": "fb420a9d109c51b2e341ce0bb19298a37d9c8959250c2d8ac4a9de1875c2e6d1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Rear wall below lamp, x695–780, y239–350",
+          "detail": "The bolted local panel is absent from the exposed wall directly beneath the rear caged lamp and just left of the triangular witness. G05–G13 establish the panel at this fixed position and the prose contains no installation or reveal. R4 could obscure the right end of the plate, but the exposed left edge should still be visible.",
+          "fix": "Carry the G05 standby control plate and its fixed controls into the visible wall area. Keep the diagnostic socket empty at this pre-test stage and preserve the surrounding housings and witness."
+        }
+      ],
+      "observation": "R4's square optic, burgundy dome, checker band and three feet match the board. Three housings and dark witness remain, but the exposed left portion of the local panel position is bare.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G02",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G02.webp",
+      "sha256": "99562797c19c90ecc88f2eee5f26a40f415779c6bac04475816dbbea0c7d8370",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G02.png",
+      "sourceSha256": "1fb103ee9fa72f8a565bb968319e85de881d6a8c7a5688d92bbd304911531d2e",
+      "snapshotSha256": "99562797c19c90ecc88f2eee5f26a40f415779c6bac04475816dbbea0c7d8370",
+      "snapshotSourceSha256": "1fb103ee9fa72f8a565bb968319e85de881d6a8c7a5688d92bbd304911531d2e",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G07.webp",
+          "sha256": "31aa3810a37c21f0439f45be69f8deb376ad08520f2ddd8b940f73f9c9d42757"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G02.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G07.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Rear wall below caged fixture x339–480, y181–400",
+          "detail": "The bolted local panel is absent from the exposed wall directly beneath the rear caged lamp and just left of the triangular witness. G05–G13 establish the panel at this fixed position and the prose contains no installation or reveal. The foreground work lamp could mask part of the plate but not the entire left and upper perimeter.",
+          "fix": "Carry the G05 standby control plate and its fixed controls into the visible wall area. Keep the diagnostic socket empty at this pre-test stage and preserve the surrounding housings and witness."
+        }
+      ],
+      "observation": "The portable caged work lamp sits outside the glass, with coherent glove grip, matching white witness mark and no equipment contact. Native PNG confirms bare plate mounting area beside the portable lamp.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G03",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G03.webp",
+      "sha256": "5423b985a27de03f913ead23dd08cb8e75fb41b32c0c95c254a85f42a4e5c70c",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G03.png",
+      "sourceSha256": "27f0af7dddf21c97f375e993f7a0f95fbdb13d10055db6eb6d6c17bd88fffc14",
+      "snapshotSha256": "5423b985a27de03f913ead23dd08cb8e75fb41b32c0c95c254a85f42a4e5c70c",
+      "snapshotSourceSha256": "27f0af7dddf21c97f375e993f7a0f95fbdb13d10055db6eb6d6c17bd88fffc14",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133",
+          "snapshotSha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp",
+          "sha256": "fb420a9d109c51b2e341ce0bb19298a37d9c8959250c2d8ac4a9de1875c2e6d1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G03.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/comlink.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Rear wall x737–851, y266–338",
+          "detail": "The bolted local panel is absent from the exposed wall directly beneath the rear caged lamp and just left of the triangular witness. G05–G13 establish the panel at this fixed position and the prose contains no installation or reveal. The comlink occludes some lower wall, but not the upper plate and fasteners.",
+          "fix": "Carry the G05 standby control plate and its fixed controls into the visible wall area. Keep the diagnostic socket empty at this pre-test stage and preserve the surrounding housings and witness."
+        }
+      ],
+      "observation": "The comlink has the correct circular perforated grille, orange side key and black ribbed grip. Flight housings remain closed and the witness intact; the upper mounting area of the fixed local panel remains visible and empty.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G04",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G04.webp",
+      "sha256": "76dd7a513a8eaeb406fc9dc9550b486b32a77525c64514177618da43fc9141d4",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G04.png",
+      "sourceSha256": "6ba8987413555d4ed680161f2f0c9ffb2e0ae7d4372daede28cc3d3451af08da",
+      "snapshotSha256": "76dd7a513a8eaeb406fc9dc9550b486b32a77525c64514177618da43fc9141d4",
+      "snapshotSourceSha256": "6ba8987413555d4ed680161f2f0c9ffb2e0ae7d4372daede28cc3d3451af08da",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5",
+          "snapshotSha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp",
+          "sha256": "fb420a9d109c51b2e341ce0bb19298a37d9c8959250c2d8ac4a9de1875c2e6d1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G04.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/yoke.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Rear wall x832–938, y262–408",
+          "detail": "The bolted local panel is absent from the exposed wall directly beneath the rear caged lamp and just left of the triangular witness. G05–G13 establish the panel at this fixed position and the prose contains no installation or reveal. The prose explicitly places the yoke comparison beside this panel.",
+          "fix": "Carry the G05 standby control plate and its fixed controls into the visible wall area. Keep the diagnostic socket empty at this pre-test stage and preserve the surrounding housings and witness."
+        }
+      ],
+      "observation": "Yoke has three correct sockets and the lead is visibly free beside the closed housings. The far witness shows the ready bar. The actual local panel used for the comparison is absent.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G05",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp",
+      "sha256": "fb420a9d109c51b2e341ce0bb19298a37d9c8959250c2d8ac4a9de1875c2e6d1",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G05.png",
+      "sourceSha256": "3431dd94cce0da408453210f7bd7605cb6f63af88de826c2e4fb7964461f5b76",
+      "snapshotSha256": "fb420a9d109c51b2e341ce0bb19298a37d9c8959250c2d8ac4a9de1875c2e6d1",
+      "snapshotSourceSha256": "3431dd94cce0da408453210f7bd7605cb6f63af88de826c2e4fb7964461f5b76",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a",
+          "snapshotSha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G06.webp",
+          "sha256": "6e95e7a46cb147c3b360db40dc153590a64ecf670b322ec6296366cf07ed19a5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G06.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Establishes the bolted standby local panel immediately below the rear caged lamp, empty lower-right comparison socket, controlled witness and three shut housings. R4's three supports and body details match; its optic can turn back to the player.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G06",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G06.webp",
+      "sha256": "6e95e7a46cb147c3b360db40dc153590a64ecf670b322ec6296366cf07ed19a5",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G06.png",
+      "sourceSha256": "dde2f32ca3af16ade0a9040fad231ef758657d121cff4de89a12878e7ecdcfa0",
+      "snapshotSha256": "6e95e7a46cb147c3b360db40dc153590a64ecf670b322ec6296366cf07ed19a5",
+      "snapshotSourceSha256": "dde2f32ca3af16ade0a9040fad231ef758657d121cff4de89a12878e7ecdcfa0",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a",
+          "snapshotSha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp",
+          "sha256": "fb420a9d109c51b2e341ce0bb19298a37d9c8959250c2d8ac4a9de1875c2e6d1"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G07.webp",
+          "sha256": "31aa3810a37c21f0439f45be69f8deb376ad08520f2ddd8b940f73f9c9d42757"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G07.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The correct three housing positions and controlled witness remain. The glove is on the guarded local control, and a short lead is present at the isolated panel. R4 stays alongside with the flight housing untouched and the floor route clear.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G07",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G07.webp",
+      "sha256": "31aa3810a37c21f0439f45be69f8deb376ad08520f2ddd8b940f73f9c9d42757",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G07.png",
+      "sourceSha256": "b1daf0d4f79fa4f8124b6e1fb6d9e005ee9854e19161512717da8d34ab6d993a",
+      "snapshotSha256": "31aa3810a37c21f0439f45be69f8deb376ad08520f2ddd8b940f73f9c9d42757",
+      "snapshotSourceSha256": "b1daf0d4f79fa4f8124b6e1fb6d9e005ee9854e19161512717da8d34ab6d993a",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G06.webp",
+          "sha256": "6e95e7a46cb147c3b360db40dc153590a64ecf670b322ec6296366cf07ed19a5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G08.webp",
+          "sha256": "fd593ba396c7f17a337964c979d2cde6e76f5a2ae078917ae630f488903360e6"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G08.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The same caged work lamp illuminates the intact witness with a reflection rather than a new internal light. The local diagnostic plate and lead stay in place, and the service bar and white mark remain still. Cropped gloves have a coherent handle grip.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G08",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G08.webp",
+      "sha256": "fd593ba396c7f17a337964c979d2cde6e76f5a2ae078917ae630f488903360e6",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G08.png",
+      "sourceSha256": "6766896fb659bfcf2fc76303f6bc6815a6d8ebae580816e51b26be62b7cc3d99",
+      "snapshotSha256": "fd593ba396c7f17a337964c979d2cde6e76f5a2ae078917ae630f488903360e6",
+      "snapshotSourceSha256": "6766896fb659bfcf2fc76303f6bc6815a6d8ebae580816e51b26be62b7cc3d99",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a",
+          "snapshotSha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G07.webp",
+          "sha256": "31aa3810a37c21f0439f45be69f8deb376ad08520f2ddd8b940f73f9c9d42757"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G12.webp",
+          "sha256": "ff894afeb4c3b343345c5737544e84460696800cb3fe1c2568431a124416c271"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G12.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Hand poised at the local panel and R4 observing match the standby decision. Three bus housings are closed, the switch retains its projecting guard and the triangular witness remains clear. The room and indicator layout continue G06/G07.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G09",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G09.webp",
+      "sha256": "450494e79d0c3b1775d52ee71a930334b2fbf65ca16e182ef06ce02f1f37bae8",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G09.png",
+      "sourceSha256": "730498e9ac1cbf3c9a0bb1135d15d39f74f1642cfef221aaf2e62f4653678dfb",
+      "snapshotSha256": "450494e79d0c3b1775d52ee71a930334b2fbf65ca16e182ef06ce02f1f37bae8",
+      "snapshotSourceSha256": "730498e9ac1cbf3c9a0bb1135d15d39f74f1642cfef221aaf2e62f4653678dfb",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G08.webp",
+          "sha256": "fd593ba396c7f17a337964c979d2cde6e76f5a2ae078917ae630f488903360e6"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G12.webp",
+          "sha256": "ff894afeb4c3b343345c5737544e84460696800cb3fe1c2568431a124416c271"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G09.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G12.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Upper-left selector x515–583, y255–351",
+          "detail": "The bolted projection shielding the upper-left toggle in G06/G07/G08/G12 is gone. A bare long stalk sticks out from a low U-shaped rail even though the illustration depicts pressing the distinct square contact below. Native source confirms no visible cover or opening hinge.",
+          "fix": "Restore the matching projecting hood over the upper-left toggle and retain the current square contact, green lamp, dark pulse windows and comparison lead."
+        }
+      ],
+      "observation": "The index finger operates the square manual contact, the green fresh-return lamp glows, and the two amber pulse windows are dark. The physical witness stays controlled across both arrivals. The protective hood above the separate selector is missing.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G10",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G10.webp",
+      "sha256": "15d266cb56e8595ee5657e52415d899c816b203c35e425a5e4a5ba052bc693cf",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G10.png",
+      "sourceSha256": "8cf1a47821352d608d15eaa3e59170706ba99b04a3dc311a6b4a3c001a51eaac",
+      "snapshotSha256": "15d266cb56e8595ee5657e52415d899c816b203c35e425a5e4a5ba052bc693cf",
+      "snapshotSourceSha256": "8cf1a47821352d608d15eaa3e59170706ba99b04a3dc311a6b4a3c001a51eaac",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G09.webp",
+          "sha256": "450494e79d0c3b1775d52ee71a930334b2fbf65ca16e182ef06ce02f1f37bae8"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G11.webp",
+          "sha256": "f4e9c329fe6efe879575deaaaf7f8b2ad9cf41af5db2865a78afa63ea8b8a31a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G11.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Two gloves hold and write on a small service card with nonreadable marks. The three shut housings, local panel, floor lid and controlled triangular witness remain behind. At distance the test panel is dark, fitting the final documentation beat without suggesting a release.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G11",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G11.webp",
+      "sha256": "f4e9c329fe6efe879575deaaaf7f8b2ad9cf41af5db2865a78afa63ea8b8a31a",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G11.png",
+      "sourceSha256": "ef073cce3684549c54f1af67a664d2b26c04cfbe0826bdff8edbd8709dd65964",
+      "snapshotSha256": "f4e9c329fe6efe879575deaaaf7f8b2ad9cf41af5db2865a78afa63ea8b8a31a",
+      "snapshotSourceSha256": "ef073cce3684549c54f1af67a664d2b26c04cfbe0826bdff8edbd8709dd65964",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a",
+          "snapshotSha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G10.webp",
+          "sha256": "15d266cb56e8595ee5657e52415d899c816b203c35e425a5e4a5ba052bc693cf"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G10.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The lower-right comparison socket is visibly empty. R4 has the correct burgundy/cream form and exposed feet, and the short tool is out in mid-retraction without touching the housings. The witness stays controlled and the route stays clear.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G12",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G12.webp",
+      "sha256": "ff894afeb4c3b343345c5737544e84460696800cb3fe1c2568431a124416c271",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G12.png",
+      "sourceSha256": "10a3e84ce5c22e5ad4071a1d4eb7ade45a2455d42209fc5d6dd2011b852a44af",
+      "snapshotSha256": "ff894afeb4c3b343345c5737544e84460696800cb3fe1c2568431a124416c271",
+      "snapshotSourceSha256": "10a3e84ce5c22e5ad4071a1d4eb7ade45a2455d42209fc5d6dd2011b852a44af",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a",
+          "snapshotSha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp",
+          "sha256": "fb420a9d109c51b2e341ce0bb19298a37d9c8959250c2d8ac4a9de1875c2e6d1"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G13.webp",
+          "sha256": "c405e344fdd0453e670d282d8ce96abc66d0bbeceec49b26c5aa17cdc00127a7"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G13.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "R4 and player check the fixed guarded control with the temporary diagnostic socket empty. Standby amber lamps, triangular witness, circular deck lid and three closed ribbed housings carry through. Both exposed gloves and droid shapes are physically coherent.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G13",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G13.webp",
+      "sha256": "c405e344fdd0453e670d282d8ce96abc66d0bbeceec49b26c5aa17cdc00127a7",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G13.png",
+      "sourceSha256": "52ebc2d556edcc2792ca9485e03d9b904419bc28eaa4b93318628ab9fc37d59f",
+      "snapshotSha256": "c405e344fdd0453e670d282d8ce96abc66d0bbeceec49b26c5aa17cdc00127a7",
+      "snapshotSourceSha256": "52ebc2d556edcc2792ca9485e03d9b904419bc28eaa4b93318628ab9fc37d59f",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133",
+          "snapshotSha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G12.webp",
+          "sha256": "ff894afeb4c3b343345c5737544e84460696800cb3fe1c2568431a124416c271"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G13.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/comlink.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G13.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G12.webp"
+      ],
+      "result": "fail",
+      "visualResult": "fail",
+      "issues": [
+        {
+          "region": "Fixed panel upper row x615–832, y197–309",
+          "detail": "G12's projecting hood and recessed metal stalk become an exposed caged rocker; the same upper-right horizontal selector changes from a shallow rectangular indexed control into a large circular boss. The intervening radio confirmation does not alter the hardware.",
+          "fix": "Use the identical G12 metal hood, stalk and horizontal indexed selector, preserving the close comlink framing and untouched switch state."
+        }
+      ],
+      "observation": "Correct comlink and human grip, empty diagnostic socket, controlled bar and no visible droid fit the standard sequence. Two components on the same close panel change physical shape from the neighboring G12.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G14",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G14.webp",
+      "sha256": "933394ee2ab99ef2c5ebb4a35b8fb3e19a75abc622ac6684ef8fd5bf1d292f59",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G14.png",
+      "sourceSha256": "158b8fc23ba8e03f2268fbd5ec255c104f25e77b8dc3a892f5bfab51ecb58482",
+      "snapshotSha256": "933394ee2ab99ef2c5ebb4a35b8fb3e19a75abc622ac6684ef8fd5bf1d292f59",
+      "snapshotSourceSha256": "158b8fc23ba8e03f2268fbd5ec255c104f25e77b8dc3a892f5bfab51ecb58482",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5",
+          "snapshotSha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F19.webp",
+          "sha256": "56c3e5b61c5074bd4b596d5725c1f71435151710ca6df372d20c0f5b4920d811"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G14.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/yoke.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F19.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Three three-pin sockets, central disconnected handle, short free braided lead and closed grey pouch match the yoke board and standard-route check. Both glove contacts are coherent.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G15",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G15",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G15.webp",
+      "sha256": "defb1f4f686ac688a14196fabed6aefaf93427edd829b3d4610f996bb621239c",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G15.png",
+      "sourceSha256": "d5a332041820a1a2e55dc58f7af63865db2818800f56e19503c96113f241bed8",
+      "snapshotSha256": "defb1f4f686ac688a14196fabed6aefaf93427edd829b3d4610f996bb621239c",
+      "snapshotSourceSha256": "d5a332041820a1a2e55dc58f7af63865db2818800f56e19503c96113f241bed8",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G02.webp",
+          "sha256": "99562797c19c90ecc88f2eee5f26a40f415779c6bac04475816dbbea0c7d8370"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G07.webp",
+          "sha256": "31aa3810a37c21f0439f45be69f8deb376ad08520f2ddd8b940f73f9c9d42757"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G15.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G07.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The player shines the established caged work lamp from outside the glass. The reflected glow and clear white index on the unchanged bar fit inspection only, with no glowing wires or release. Four fingers and thumb wrap the handle.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G16",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G16.webp",
+      "sha256": "0cf4acdde059eb262827d867ae5a265772c6cd96aebaeeb7f6b585e2a63e1387",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G16.png",
+      "sourceSha256": "b9f2c5e1b766b6802ba9cd3bdaa4e9b2e8f16ae2c9f8cfcc3c8ed1bf66313034",
+      "snapshotSha256": "0cf4acdde059eb262827d867ae5a265772c6cd96aebaeeb7f6b585e2a63e1387",
+      "snapshotSourceSha256": "b9f2c5e1b766b6802ba9cd3bdaa4e9b2e8f16ae2c9f8cfcc3c8ed1bf66313034",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e",
+          "snapshotSha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G12.webp",
+          "sha256": "ff894afeb4c3b343345c5737544e84460696800cb3fe1c2568431a124416c271"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G16.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplingDeck.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G12.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "A fixed metal clip holds the small note, with both gloved hands making believable contact. The rear panel, three housings, ochre stripe and triangular witness continue the aft deck. No readable lettering or departing droid appears.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G17",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G17",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G17.webp",
+      "sha256": "7c252dce615b81e70c7faeef685d560a2ee43abdb27ac6208b1ad48c60accd7a",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G17.png",
+      "sourceSha256": "e081b0797a7ee294c858d63195667d29a3c18531c5fb7d7a19cbd50fc915b238",
+      "snapshotSha256": "7c252dce615b81e70c7faeef685d560a2ee43abdb27ac6208b1ad48c60accd7a",
+      "snapshotSourceSha256": "e081b0797a7ee294c858d63195667d29a3c18531c5fb7d7a19cbd50fc915b238",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F19.webp",
+          "sha256": "56c3e5b61c5074bd4b596d5725c1f71435151710ca6df372d20c0f5b4920d811"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F20.webp",
+          "sha256": "fdab49ff18857d1a9b766117e4fae5ff4c6f733ffc435e3fc70edbec7b8fef96"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G17.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F19.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F20.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The low hatch frame, inverse view into empty service connector, burgundy overhead line and ochre stripe preserve the route from F19/F20. Cropped glove makes a natural edge grip. R4 remains behind.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G18",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G18",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G18.webp",
+      "sha256": "cd90f57a2acea667e14e943bde451a2eab0db25900047a369ec8a7fa4145f66e",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G18.png",
+      "sourceSha256": "c65239570a41eafa37d52c46335e893d693cd82c29300850e62f914bf12ef798",
+      "snapshotSha256": "cd90f57a2acea667e14e943bde451a2eab0db25900047a369ec8a7fa4145f66e",
+      "snapshotSourceSha256": "c65239570a41eafa37d52c46335e893d693cd82c29300850e62f914bf12ef798",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G17.webp",
+          "sha256": "7c252dce615b81e70c7faeef685d560a2ee43abdb27ac6208b1ad48c60accd7a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G18.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G17.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Flush locker latch sits at the correct reach on a continuous grey connector with burgundy overhead rail, ochre stripe and amber fixtures. Cropped glove presses the hardware and the aisle remains clear.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G19",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G19",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G19.webp",
+      "sha256": "6927f4c50a5e6c9b433fe1382f08ee1fb8dc200533de5d293d1ab4272dfcf124",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G19.png",
+      "sourceSha256": "20541e09a3d42f0019b4c397cf1a4e52adc36b95509b68ce0eead4664b264d28",
+      "snapshotSha256": "6927f4c50a5e6c9b433fe1382f08ee1fb8dc200533de5d293d1ab4272dfcf124",
+      "snapshotSourceSha256": "20541e09a3d42f0019b4c397cf1a4e52adc36b95509b68ce0eead4664b264d28",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G18.webp",
+          "sha256": "cd90f57a2acea667e14e943bde451a2eab0db25900047a369ec8a7fa4145f66e"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G19.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G18.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The player grips the interior rail in front of a frost-rimmed window. A blue ice wall and shutting outer gate are visible through the pane, with no people or battle. Hatch hinge and continuous corridor structure read plausibly.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "G20",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/G20",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G20.webp",
+      "sha256": "8ecc74a355ef8c2cf2b5dd501764952617b5c1843efc2c07ce8663d4ae36a93f",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/G20.png",
+      "sourceSha256": "9718f411d73a428fb921733ab6872c25ef936e48961f189f7fcde08f2596a66f",
+      "snapshotSha256": "8ecc74a355ef8c2cf2b5dd501764952617b5c1843efc2c07ce8663d4ae36a93f",
+      "snapshotSourceSha256": "9718f411d73a428fb921733ab6872c25ef936e48961f189f7fcde08f2596a66f",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "snapshotSha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/H01.webp",
+          "sha256": "d946748a59fb1e17ed6dd10cceb8f45b54748db7e7069048aeb7ee2b8d7acfc1"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/H02.webp",
+          "sha256": "6ddcaef70a19a9e5d82f708d424e2a6e24912313134e5fe7ca01c0139d646c93"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G20.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/bridge.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/H01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/H02.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Three trapezoidal forward windows, two compact amber controls, port side console, ochre pilot seat and burgundy rail agree with the bridge board. The glove is cropped at the entrance and Sella stays outside frame.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "H01",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/H01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/H01.webp",
+      "sha256": "d946748a59fb1e17ed6dd10cceb8f45b54748db7e7069048aeb7ee2b8d7acfc1",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/H01.png",
+      "sourceSha256": "383501e826f4d202b210d0fa07b38daa9348fe4131874b2912ac5906fceaa415",
+      "snapshotSha256": "d946748a59fb1e17ed6dd10cceb8f45b54748db7e7069048aeb7ee2b8d7acfc1",
+      "snapshotSourceSha256": "383501e826f4d202b210d0fa07b38daa9348fe4131874b2912ac5906fceaa415",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d",
+          "snapshotSha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "snapshotSha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G20.webp",
+          "sha256": "8ecc74a355ef8c2cf2b5dd501764952617b5c1843efc2c07ce8663d4ae36a93f"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/H01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/sella.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/bridge.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G20.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Sella’s short grey curls, burnt-orange scarf, ivory parka, badge and belt match the board. One hand holds the secured list and the other rests naturally on the side console. Bridge geometry agrees with G20 and no other people appear.",
+      "sourceRecompressionMatches": true
+    },
+    {
+      "id": "H02",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/H02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/H02.webp",
+      "sha256": "6ddcaef70a19a9e5d82f708d424e2a6e24912313134e5fe7ca01c0139d646c93",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/H02.png",
+      "sourceSha256": "3ceae61b5d1e73123c017e92fea91e7004f6f2372f7ca7cc933698a4921e6a35",
+      "snapshotSha256": "6ddcaef70a19a9e5d82f708d424e2a6e24912313134e5fe7ca01c0139d646c93",
+      "snapshotSourceSha256": "3ceae61b5d1e73123c017e92fea91e7004f6f2372f7ca7cc933698a4921e6a35",
+      "frozenRecord": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/frozen-scenes-119-142.json",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5",
+          "snapshotSha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "snapshotSha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4"
+        }
+      ],
+      "comparisonHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G20.webp",
+          "sha256": "8ecc74a355ef8c2cf2b5dd501764952617b5c1843efc2c07ce8663d4ae36a93f"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F19.webp",
+          "sha256": "56c3e5b61c5074bd4b596d5725c1f71435151710ca6df372d20c0f5b4920d811"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/H02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/yoke.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/bridge.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/G20.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F19.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The two gloves hold the matching orange yoke over the side shelf. One finger rests on its black selector, the braided lead has a visible free end, and the three forward windows, ochre seat and amber consoles preserve the bridge.",
+      "sourceRecompressionMatches": true
+    }
+  ]
+}

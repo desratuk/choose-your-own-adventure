@@ -1,0 +1,34 @@
+{
+  "reviewer": "critic-one",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "assets": [
+    {
+      "key": "the-last-broadcast/reference/surveycase",
+      "kind": "reference",
+      "id": "surveycase",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp",
+      "sha256": "756f070097ccbed1975b7c937c97a14997e15c6b564b417578391e614ee4b563",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/references/surveycase.png",
+      "sourceSha256": "5c7b92fd16503c6a1e4073b58b4516966fe327f4a5e2f90226fb7dc8f9bd0adf",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "open-view round lid aperture centred approximately(1388,202) in1536x1024 board",
+          "detail": "Hinge depth was corrected, but lateral alignment remains wrong. At aperture depth lid projected edges are approximately x1085–1415, placing hole at92% width. At seal depth body edges are approximately x1045–1405, placing seal1345 at83% width. Perspective-adjusted widths therefore leave a9 percentage point mismatch, not explained by raw-x perspective offset.",
+          "fix": "Move only round lid aperture left by about30–40px to centre approximately(1350–1358,202), retaining hinge-side depth. Recheck closure alignment and three square windows on final board."
+        }
+      ],
+      "adjudicatesReport": "critic-one-case-recheck.json",
+      "adjudicationNote": "Earlier pass correctly identified fixed display plane and hinge-side depth but missed the lateral mismatch. This independent second geometry check supersedes that pass for the same756f…b563 bytes; the earlier report is preserved."
+    }
+  ],
+  "counts": {
+    "fail": 1
+  }
+}

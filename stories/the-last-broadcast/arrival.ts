@@ -71,12 +71,12 @@ You write the date and station name on the leader. The Doctor insists on recordi
 
 Arthur connects the recorder to the isolated monitoring output. The battery ledger begins its new account. Holding power now reads {{clock}}. The main programme remains on the air; the emergency pair remains connected; nobody has touched the unfamiliar ribbon. Those are three facts you can safely carry away.
 
-A low metallic scrape comes from the corridor. The Doctor lowers the window blind, leaving a finger's width at its bottom. Through it, you see a squat shadow pass between the aerial supports outside. Arthur takes a breath, then continues recording. If he stops the machine now, the most useful part of the tape will be missing.
+A low metallic scrape comes from the corridor. The Doctor lowers the window blind, leaving a finger's width at its bottom. Through it, you see a squat shadow cross the puddled south yard. Arthur takes a breath, then continues recording. If he stops the machine now, the most useful part of the tape will be missing.
 
-You stand beside the blind and watch the shadow move toward the western cable room. Its head barely reaches the door handle, but the handle turns with a strength that makes the whole door flex.`),
-s('A09','The Short Visitor','relay',['krail'],`Through a narrow gap beneath the relay window blind: helmetless Krail crosses the wet yard toward the west cable-room door, no other characters visible.`, `Through the gap in the blind, you get your first clear look at the visitor. He is shorter than Arthur, immensely broad through the shoulders, with a grey-brown head that seems to have been pressed into its armour. A silver collar curves under his heavy jaw. On his left shoulder is one dark red disc.
+You stand beside the blind and watch the shadow head for the west corner. It slows before reaching the turn, still close enough for you to make out the shape of its head.`),
+s('A09','The Short Visitor','relay',['krail'],`Through a narrow gap beneath the relay window blind: helmetless Krail crosses the wet south yard toward the west corner, with the cable-room door out of view. No other characters visible.`, `Through the gap in the blind, you get your first clear look at the visitor. He is shorter than Arthur, immensely broad through the shoulders, with a grey-brown head that seems to have been pressed into its armour. A silver collar curves under his heavy jaw. On his left shoulder is one dark red disc.
 
-The visitor stops at the cable-room door and looks back toward the control window. You let the blind fall. A moment later he speaks, and the voice is the one that interrupted your kitchen radio, stripped of its attempt at an ordinary human rhythm.
+Before rounding the west corner toward the cable-room door, the visitor looks back at the control window. You let the blind fall. A moment later he speaks, and the voice is the one that interrupted your kitchen radio, stripped of its attempt at an ordinary human rhythm.
 
 “Local communications staff will remain at their posts. Temporary survey conditions are in force.”
 

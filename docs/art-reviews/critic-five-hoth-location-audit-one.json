@@ -1,0 +1,2038 @@
+{
+  "reviewer": "critic-five",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": false,
+  "story": "echoes-of-hoth",
+  "scope": "First twelve physical-location groups only. This is a separate spatial continuity pass on the reviewed WebPs.",
+  "method": "Compared labeled location sheets against the reference boards and nearby anchors. Inspected native exports for findings where scale or perspective mattered. Checked story action, arrival states and stage changes before classifying differences.",
+  "hashesVerifiedAt": "2026-11-07T23:31:36.969015+00:00",
+  "locationGroups": [
+    {
+      "id": "echo-corridor",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A17.webp",
+          "sha256": "6c9e69f3dec221ea3e8000967dd34b4e729efc83ac0fb29be8d2af1e256e4baa"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "scenes": [
+        "A01",
+        "A06",
+        "A11",
+        "A12",
+        "A16",
+        "A17",
+        "A20",
+        "B11",
+        "B17",
+        "B18",
+        "D17",
+        "D18",
+        "D19",
+        "E11",
+        "E17",
+        "E18",
+        "H15"
+      ]
+    },
+    {
+      "id": "ledger-alcove",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A03.webp",
+          "sha256": "048b5652f03d2bfbfac90935c837a554b362d2767b619dd8a346182582ae8878"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A04.webp",
+          "sha256": "3c4af68a46085febb0bff26fe83d1a3fa548dc864d3f9295dd3cb00485092c6e"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "scenes": [
+        "A02",
+        "A03",
+        "A04",
+        "A05"
+      ]
+    },
+    {
+      "id": "transit-archive",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A08.webp",
+          "sha256": "48b099c2a5913e0e0dfb1478064cc69734cba04446d8bf6530ca9c88b777ca6f"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ],
+      "scenes": [
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11"
+      ]
+    },
+    {
+      "id": "heater-passage",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A12.webp",
+          "sha256": "9bc8780c9bd8e2becc202ebd52d5cac1c1676b4dcf63ff7aa74dac5e52a7560c"
+        }
+      ],
+      "boardHashes": [],
+      "scenes": [
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A16"
+      ]
+    },
+    {
+      "id": "western-counter",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A18.webp",
+          "sha256": "19397291217312a19ff314177ba743a6c711d715e92fe88707898536a13fa907"
+        }
+      ],
+      "boardHashes": [],
+      "scenes": [
+        "A18",
+        "A19",
+        "A20"
+      ]
+    },
+    {
+      "id": "coolant-exchange",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/B01.webp",
+          "sha256": "e26ba2a839b3a6f4379020cc792bb89538361cea110665386485042d68b3bb93"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "scenes": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09",
+        "B10",
+        "B11"
+      ]
+    },
+    {
+      "id": "west-freight-passage",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/B12.webp",
+          "sha256": "32e83be704b56a90264d9e2b0921810949100faeedff7e95904ed5ff2129f659"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/B15.webp",
+          "sha256": "68f513f75e8dce9e5aa313c3a1bb62c1bf124e99fe6c6377e1d81bcb84be605d"
+        }
+      ],
+      "boardHashes": [],
+      "scenes": [
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "B16"
+      ]
+    },
+    {
+      "id": "pressure-vestibule",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/B19.webp",
+          "sha256": "a166f792096625f9dea36b51ee3678693d9f084bf2c7e0764bfe07f9bf6cef28"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C03.webp",
+          "sha256": "fe577d81950ff4c4221cf0bbbaf992061abdbda7f36efd1c79751304bdaf5025"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "scenes": [
+        "B19",
+        "B20",
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "id": "west-survey-cut",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C05.webp",
+          "sha256": "9888ef9a25e36c5df00ec2cdb89dad3cc3acbdc6b942666868dd60da2d6bd14d"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "scenes": [
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "F09",
+        "H17"
+      ]
+    },
+    {
+      "id": "low-receiving-door",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C09.webp",
+          "sha256": "13f40f6f268be2e9b3854754395384a80585d35975c985b04a8967e188abba9e"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C10.webp",
+          "sha256": "2a9014a97923b5f5e5f055b4fa40592bf916280ff4fd22b609b8fe89b4976b2d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/F10.webp",
+          "sha256": "b8572adb590816c748e8eb6fbc65294258fe58deb9dd1f72130b08ef8890da62"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "scenes": [
+        "C09",
+        "C10",
+        "C11",
+        "F10",
+        "H17"
+      ]
+    },
+    {
+      "id": "freight-tunnel",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C12.webp",
+          "sha256": "38c0dc90a96bfee47bbfc9332340ef66fe57d4018e628ba6980c14fe498c7b8b"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C15.webp",
+          "sha256": "46139b26cd37b73af1d5d37f02584f86aec5eb9e501c7335b89248d9ecaa40dc"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "scenes": [
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17"
+      ]
+    },
+    {
+      "id": "lower-stair-landing",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/E20.webp",
+          "sha256": "b98997f1a26bc67e2ff9e2b59eff633297429d2a8ab71d61d5f89245065d04d2"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/F01.webp",
+          "sha256": "4d8d2b8a69d93aa82a84529402aa2aef64d19409ff92a6641e554658021e0411"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "scenes": [
+        "E19",
+        "E20",
+        "F01",
+        "F04"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/A01",
+      "id": "A01",
+      "file": "stories/echoes-of-hoth/images/A01.webp",
+      "sha256": "936b634094e60980a941055b64709817ae15b1c8d3c9d3c4219d6bfbb0f0323e",
+      "locationGroups": [
+        "echo-corridor"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The conduit, vented box and overhead lamps match A17. The foreground arm on image left reaches from the same player, but its thumb points outward while the fingers hook away over the top pipe. The exposed face reads as a palm where the grip requires the back of a left glove."
+      ],
+      "correction": "Redraw the left grip with the back visible and the thumb on the inside of the pair. Keep the other hand and corridor hardware."
+    },
+    {
+      "key": "echoes-of-hoth/scene/A02",
+      "id": "A02",
+      "file": "stories/echoes-of-hoth/images/A02.webp",
+      "sha256": "4fef3da85abbd7b86ccf5fb141ffcc2b45e00f20ea18dc826c118d3184d4d1b8",
+      "locationGroups": [
+        "ledger-alcove"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "observations": [
+        "The right-hand tag wire crosses the working face of the grated lift at mid-height. A03, A04, A05 and the ledger room board end the wire at the wall left of the lift."
+      ],
+      "correction": "Terminate the tag wire on the ice left of the gate and remove the hanging tags in front of the lift opening."
+    },
+    {
+      "key": "echoes-of-hoth/scene/A03",
+      "id": "A03",
+      "file": "stories/echoes-of-hoth/images/A03.webp",
+      "sha256": "048b5652f03d2bfbfac90935c837a554b362d2767b619dd8a346182582ae8878",
+      "locationGroups": [
+        "ledger-alcove"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/kesh.webp",
+          "sha256": "8f389474c372397b9fbd9f91cc4b84bbf11658d009f0547e2f6cb2158781ce09"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "observations": [
+        "The transit display and wire-mounted tags sit above the counter. The mesh lift with two X panels, floor grate and paired overhead pulleys remains clear. Kesh retains the raised mustard visor and blue scarf."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A04",
+      "id": "A04",
+      "file": "stories/echoes-of-hoth/images/A04.webp",
+      "sha256": "3c4af68a46085febb0bff26fe83d1a3fa548dc864d3f9295dd3cb00485092c6e",
+      "locationGroups": [
+        "ledger-alcove"
+      ],
+      "locationResult": "uncertain",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "observations": [
+        "The back desk and lift match the board, including the clear space in front of the gate. A broad foreground worktop reads as a separate counter. The edges that could connect it to the horseshoe desk are outside the image."
+      ],
+      "resolutionCheck": "Compare the foreground top with the horseshoe plan. If it represents a second counter, frame the same work area over one return of the existing desk."
+    },
+    {
+      "key": "echoes-of-hoth/scene/A05",
+      "id": "A05",
+      "file": "stories/echoes-of-hoth/images/A05.webp",
+      "sha256": "b4a8cbb879ee0277bdfb635a39226ac201f5c4488b4c3d5a487d3d759ef0bdb9",
+      "locationGroups": [
+        "ledger-alcove"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/ledgerRoom.webp",
+          "sha256": "c7e040a782ea0f7ebadff61868c5ca8ce697c992f81b165839ba1e78317c0791"
+        }
+      ],
+      "observations": [
+        "The wall fixtures and grate agree with A03 and A04. Sella faces image left with the copper square on her visible anatomical left lapel, while A02 and her board put it on her right lapel."
+      ],
+      "correction": "Remove the square from the near left lapel. Place it on the far right flap only if visible from this profile."
+    },
+    {
+      "key": "echoes-of-hoth/scene/A06",
+      "id": "A06",
+      "file": "stories/echoes-of-hoth/images/A06.webp",
+      "sha256": "548fb5c7344466dc04c6a553907595a6d6f119dc3d1872b4715af343a07b7ae9",
+      "locationGroups": [
+        "echo-corridor",
+        "transit-archive"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The unlit archive drawers are visible through the narrow left door and the occupied passage lies through the amber-lit right opening. Twin conduits, vented boxes and tread plates continue through the junction."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A07",
+      "id": "A07",
+      "file": "stories/echoes-of-hoth/images/A07.webp",
+      "sha256": "55bd024d7ffe7f5ed9fab1a0a12bca7f3d40b395b83042e4d61ad7472f53653f",
+      "locationGroups": [
+        "transit-archive"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ],
+      "observations": [
+        "The dark steel drawers have the same simple pulls as the archive visible in A06. The portable amber light and the copper-inset, two-prong slate wafer match the action of finding it."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A08",
+      "id": "A08",
+      "file": "stories/echoes-of-hoth/images/A08.webp",
+      "sha256": "48b099c2a5913e0e0dfb1478064cc69734cba04446d8bf6530ca9c88b777ca6f",
+      "locationGroups": [
+        "transit-archive"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ],
+      "observations": [
+        "The old reader holds the wafer upright in a framed slot, with two separate rows of small amber square lamps. This view supplies the hardware anchor for the archive sequence."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A09",
+      "id": "A09",
+      "file": "stories/echoes-of-hoth/images/A09.webp",
+      "sha256": "5a743f2fa5a06c8136347e89403d582c3e9e0ce1b19f0df9df27591130a885b7",
+      "locationGroups": [
+        "transit-archive"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ],
+      "observations": [
+        "The reader at the right side of the same worktop has changed from A08’s upright wafer frame and two lamp rows to a horizontal wafer tray with a single wide amber bar."
+      ],
+      "correction": "Keep the amendment and glove pose. Reuse the A08 upright reader with the wafer still in its slot and both rows of lamps."
+    },
+    {
+      "key": "echoes-of-hoth/scene/A10",
+      "id": "A10",
+      "file": "stories/echoes-of-hoth/images/A10.webp",
+      "sha256": "d3db8078b794f355c8c9ea91d218869df850b97847a6ca266c1229c48b8f01ad",
+      "locationGroups": [
+        "transit-archive"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "observations": [
+        "The reader behind the sleeved wafer has become a deep horizontal front-slot machine with three top bars. Its lights are visibly on after the prose says the reader lamp has gone dark."
+      ],
+      "correction": "Return the A08 upright reader to the worktop with the wafer slot empty and lamps dark. Keep the separate comlink and sleeve."
+    },
+    {
+      "key": "echoes-of-hoth/scene/A11",
+      "id": "A11",
+      "file": "stories/echoes-of-hoth/images/A11.webp",
+      "sha256": "bb9a5df77d266fc2df5fad24d8d93da9db86f4093845a2ba4b84d2a74d51bd3d",
+      "locationGroups": [
+        "echo-corridor",
+        "transit-archive"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The archive service exit has its own rectangular frame and fabric curtain. Beyond it, dark treads, caged ceiling lamps and twin conduits resume. The service exit is distinct from the earlier entry at A06."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A12",
+      "id": "A12",
+      "file": "stories/echoes-of-hoth/images/A12.webp",
+      "sha256": "9bc8780c9bd8e2becc202ebd52d5cac1c1676b4dcf63ff7aa74dac5e52a7560c",
+      "locationGroups": [
+        "echo-corridor",
+        "heater-passage"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The corridor and portable heater establish the passage. The right glove lies directly on the orange-lit grille at image right, contradicting the page instruction to keep hands clear of it."
+      ],
+      "correction": "Move that glove to the side casing, top handle or outside frame. Preserve the left glove holding the tag at the guard rail."
+    },
+    {
+      "key": "echoes-of-hoth/scene/A13",
+      "id": "A13",
+      "file": "stories/echoes-of-hoth/images/A13.webp",
+      "sha256": "2800003b01a541f20c4ff5ae03da688abcc290665eb41adfa6d6dbe0b5d205aa",
+      "locationGroups": [
+        "heater-passage"
+      ],
+      "locationResult": "uncertain",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The tags and gray shelf agree with the action, but the lit heater cropped at image left has a different guard construction from A12 and A14. The crop hides its handle and lower housing."
+      ],
+      "resolutionCheck": "Confirm whether the amber object is the same portable heater. If it is, carry over the three horizontal guard bars and casing from A12 and A14."
+    },
+    {
+      "key": "echoes-of-hoth/scene/A14",
+      "id": "A14",
+      "file": "stories/echoes-of-hoth/images/A14.webp",
+      "sha256": "77a24904dbd39c45f40e1b9616157b0b063e4df95ac6a55558347b0a81efc52f",
+      "locationGroups": [
+        "heater-passage"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The portable heater repeats A12’s handle, feet, side vents and three front guard bars. Its dark grille fits the brief cool-down. The tweezers pull the blue strand while the other glove steadies the casing."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A15",
+      "id": "A15",
+      "file": "stories/echoes-of-hoth/images/A15.webp",
+      "sha256": "5a5352778cdc1e554bf952ea2da393b98cf9fec67ce91c21a89b8c22f982165b",
+      "locationGroups": [
+        "heater-passage"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "observations": [
+        "The round amber wall fixture and recess fit a side niche of the occupied passage. The gray cylindrical comlink has the cream perforated face, ribbed grip and orange side control."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A16",
+      "id": "A16",
+      "file": "stories/echoes-of-hoth/images/A16.webp",
+      "sha256": "f3ab46b15036525b92672d0ddb1a65920d25b72891e4acba8e7c135f02d025ee",
+      "locationGroups": [
+        "echo-corridor",
+        "heater-passage"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The small shelf at the recess opens onto the same dark walkway and twin conduits established at A12. Both gloves reach for the mug. The tight crop can leave the switched-off heater beyond the right edge."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A17",
+      "id": "A17",
+      "file": "stories/echoes-of-hoth/images/A17.webp",
+      "sha256": "6c9e69f3dec221ea3e8000967dd34b4e729efc83ac0fb29be8d2af1e256e4baa",
+      "locationGroups": [
+        "echo-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The paired pipes with vented boxes, amber cage lights and dark studded deck establish the shared support-corridor fittings. The visible yellow triangles point along the forward route."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A18",
+      "id": "A18",
+      "file": "stories/echoes-of-hoth/images/A18.webp",
+      "sha256": "19397291217312a19ff314177ba743a6c711d715e92fe88707898536a13fa907",
+      "locationGroups": [
+        "western-counter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The empty west station establishes a gray steel counter with a plated front, a square green lamp on a post and a recessed freight rail beyond it."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A19",
+      "id": "A19",
+      "file": "stories/echoes-of-hoth/images/A19.webp",
+      "sha256": "1e5ca281cad56020fc703f8f4723d1c5f9602c9e1660453e19bd949cf6f06e83",
+      "locationGroups": [
+        "western-counter"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        }
+      ],
+      "observations": [
+        "The action is under A18’s counter, but the socket here is mounted in rough blue ice beneath a thick slab, with an amber lantern sitting on top. A18 has a steel face and a separate green lamp post."
+      ],
+      "correction": "Place the yoke and socket on A18’s plated steel counter face. Crop the new lamp or show the existing green lamp from the new angle."
+    },
+    {
+      "key": "echoes-of-hoth/scene/A20",
+      "id": "A20",
+      "file": "stories/echoes-of-hoth/images/A20.webp",
+      "sha256": "fbaee0b3ede4555addbceb758c61db47762e032a663dfd320e90bc3f3b6dcc42",
+      "locationGroups": [
+        "echo-corridor",
+        "western-counter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The open pump-gallery door and distant green square fit a reverse look along the station approach. The rail can sit outside this corridor’s sightline, so the distant lamp alone does not establish a changed counter."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B01",
+      "id": "B01",
+      "file": "stories/echoes-of-hoth/images/B01.webp",
+      "sha256": "e26ba2a839b3a6f4379020cc792bb89538361cea110665386485042d68b3bb93",
+      "locationGroups": [
+        "coolant-exchange"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "observations": [
+        "The high view establishes the octagonal exchange, the paired pump drums, the copper return pipe, the three-window bank and the center floor drain."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B02",
+      "id": "B02",
+      "file": "stories/echoes-of-hoth/images/B02.webp",
+      "sha256": "22f6860bceb9de0a2eb04e9e3b21461136b80471bd87b255665a5ca22b26f7ce",
+      "locationGroups": [
+        "coolant-exchange"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "observations": [
+        "R4’s extended tool reaches toward the same three-window panel above the copper return. Its cream chassis, burgundy head, square optic and checker band match the board."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B03",
+      "id": "B03",
+      "file": "stories/echoes-of-hoth/images/B03.webp",
+      "sha256": "8b9a9a6af24d752346bd5ed8e03cf0abdb1fc66668173e19291981be9e13890e",
+      "locationGroups": [
+        "coolant-exchange"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "observations": [
+        "The cut-corner low hatch and center grille are separate floor fixtures. The shut octagonal freight opening is on the right of the paired drums."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B04",
+      "id": "B04",
+      "file": "stories/echoes-of-hoth/images/B04.webp",
+      "sha256": "f02a0553dd8b51544ba232131e5b6bed28a06da0367f2b8831114e32be000180",
+      "locationGroups": [
+        "coolant-exchange"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "observations": [
+        "A large round raised cover with perimeter bolts replaces the low cut-corner inspection plate in the foreground. Its position before the central drain identifies it as the same hatch shown in B03, B05, B08 and B10."
+      ],
+      "correction": "Use B10’s flush clipped-corner outline and keeper under the gloves. Keep the separate floor drain and the open right-hand freight door."
+    },
+    {
+      "key": "echoes-of-hoth/scene/B05",
+      "id": "B05",
+      "file": "stories/echoes-of-hoth/images/B05.webp",
+      "sha256": "bcbb6c4740cbb232f65a69695642647e8d14cb9afef369669e8e40aeccc438c1",
+      "locationGroups": [
+        "coolant-exchange"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "observations": [
+        "The lifted clipped-corner cover exposes the shallow contact well in front of the separate drain. The rear wall and R4 remain consistent while the cover is being moved."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B06",
+      "id": "B06",
+      "file": "stories/echoes-of-hoth/images/B06.webp",
+      "sha256": "bb2018e9228447a2141bad880db2a461d8e92ee28a30183615d95224ed0c4e2e",
+      "locationGroups": [
+        "coolant-exchange"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "observations": [
+        "The first of the three indicator windows is bright while the other two are dark. The three-window housing, pipe, drain and window above it remain in place."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B07",
+      "id": "B07",
+      "file": "stories/echoes-of-hoth/images/B07.webp",
+      "sha256": "bb6fe7f8b2c73a435c7b3c5ad423680ee5974b0765ad2880d6ad86a786bc41c7",
+      "locationGroups": [
+        "coolant-exchange"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "observations": [
+        "The handheld comlink approaches a near-wall socket. The same three lamps are dark between pulses, while the copper return, drums and center grille stay fixed."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B08",
+      "id": "B08",
+      "file": "stories/echoes-of-hoth/images/B08.webp",
+      "sha256": "71eb780e96620b758502c2b85bdfd122bf2f97a93e1877a5867fbe2962e7934b",
+      "locationGroups": [
+        "coolant-exchange"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "observations": [
+        "The uncovered test well has the same cut corners and row of contacts as B05. R4 is clear across the floor and the dark pulse interval matches the scene."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B09",
+      "id": "B09",
+      "file": "stories/echoes-of-hoth/images/B09.webp",
+      "sha256": "4d9d67a2426d86c91d2c1bbd10c0913ca41bd1a763c1db67d1448b79d279e3ec",
+      "locationGroups": [
+        "coolant-exchange"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "observations": [
+        "The green return indicator is a separate small wall fitting at R4’s tool, while the original three-window bank stays dark in the background."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B10",
+      "id": "B10",
+      "file": "stories/echoes-of-hoth/images/B10.webp",
+      "sha256": "4a6a863e9508b145375384c610e32be2faab2b785151a58d9ad9941721248660",
+      "locationGroups": [
+        "coolant-exchange"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "observations": [
+        "The now-shut flush plate restores the clipped-corner profile around the inspection well. The rear indicators can light again in the continuing pump cycle."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B11",
+      "id": "B11",
+      "file": "stories/echoes-of-hoth/images/B11.webp",
+      "sha256": "b466145dc1fc92af129e1b01130ce7bd638d9e072f97c4ffe6f3dab8e9627aa8",
+      "locationGroups": [
+        "echo-corridor",
+        "coolant-exchange"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The opened wheel-operated western exit looks onto a grated threshold and the standard conduit-lined passage. Its grate, door wheel and different lighting belong to the exit rather than the fixed pump wall."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B12",
+      "id": "B12",
+      "file": "stories/echoes-of-hoth/images/B12.webp",
+      "sha256": "32e83be704b56a90264d9e2b0921810949100faeedff7e95904ed5ff2129f659",
+      "locationGroups": [
+        "west-freight-passage"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The displaced bins establish rounded padded shells, quilted faces and exterior webbing. The tilted stack holds the thermal curtain open beside the grated route."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B13",
+      "id": "B13",
+      "file": "stories/echoes-of-hoth/images/B13.webp",
+      "sha256": "3a149b17e9a616eb4bfd3895f36fa2edef430ea141bac1085eca49a1a4867a20",
+      "locationGroups": [
+        "west-freight-passage"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The bin opened immediately after B12 has bare rigid walls, external toggle latches and a hinged ribbed metal lid. The padded quilted shell and outer webbing established on all three fallen bins are absent."
+      ],
+      "correction": "Keep the open lid and wrapped filter. Carry B12’s external quilted cover and loosened webbing onto the visible sides of the bin."
+    },
+    {
+      "key": "echoes-of-hoth/scene/B14",
+      "id": "B14",
+      "file": "stories/echoes-of-hoth/images/B14.webp",
+      "sha256": "c13460d624e99bb80cf0670794c0c8f7d66f773d0c53de5d5ba9e59d45b55507",
+      "locationGroups": [
+        "west-freight-passage"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The track diverges into a lit active route and a darker branch beyond the curtain. The close tags and clear rail split fit the new position at the freight junction."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B15",
+      "id": "B15",
+      "file": "stories/echoes-of-hoth/images/B15.webp",
+      "sha256": "68f513f75e8dce9e5aa313c3a1bb62c1bf124e99fe6c6377e1d81bcb84be605d",
+      "locationGroups": [
+        "west-freight-passage"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "observations": [
+        "The cleared freight rail leads to the center seam of the same framed thermal curtain. The closed curtain reflects the cleared stack state."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B16",
+      "id": "B16",
+      "file": "stories/echoes-of-hoth/images/B16.webp",
+      "sha256": "99b0dddd61ad01bfb02d0cfd685b51a873832bb04d36b273dde915e5fcd033ae",
+      "locationGroups": [
+        "west-freight-passage"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The closed thermal curtain and amber fixtures persist from B15. The gloved player retrieves the track chock from a closer, lower position beside the rail."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B17",
+      "id": "B17",
+      "file": "stories/echoes-of-hoth/images/B17.webp",
+      "sha256": "09a5a49c3c199f106772c7bd1e7e5fdf71846c1257859019b0e9f55569cf6e91",
+      "locationGroups": [
+        "echo-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The grated stair rises toward the upper connector. The steel handrail, tread plates, conduit and caged light continue the base’s standard stair treatment."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B18",
+      "id": "B18",
+      "file": "stories/echoes-of-hoth/images/B18.webp",
+      "sha256": "802ade04488cf2c402614f12d2455ed1f7539eefa605a469e6587c6597729a2c",
+      "locationGroups": [
+        "echo-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The forward connector retains twin pipes, rectangular amber lamps and dark plates after the climb. The falling ice and foreground bracing position are local conditions."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B19",
+      "id": "B19",
+      "file": "stories/echoes-of-hoth/images/B19.webp",
+      "sha256": "a166f792096625f9dea36b51ee3678693d9f084bf2c7e0764bfe07f9bf6cef28",
+      "locationGroups": [
+        "pressure-vestibule"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The round inner pressure door establishes a multi-spoke wheel on a radially divided metal face and a vertical hinge assembly on its right. The two hinged seals remain distinct fixtures."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B20",
+      "id": "B20",
+      "file": "stories/echoes-of-hoth/images/B20.webp",
+      "sha256": "47d665f05f7cd55aae9a35a966659f74a00f720c07505f843d34a249762dda25",
+      "locationGroups": [
+        "pressure-vestibule"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The opened foreground leaf swings toward the player on the right-hand hinge established in B19, revealing the same face. It has a four-spoke wheel and new broad panel ribs, unlike the closed door in B19. The far round outer seal remains consistent with C03."
+      ],
+      "correction": "Restore the inner leaf’s B19 wheel and panel divisions on the visible face. Preserve the hinge side, open angle and far outer seal."
+    },
+    {
+      "key": "echoes-of-hoth/scene/C01",
+      "id": "C01",
+      "file": "stories/echoes-of-hoth/images/C01.webp",
+      "sha256": "95382dde085ca4689d0c66bf03c9c5bfddf2fce2646b51ababf3fd84b8ea9558",
+      "locationGroups": [
+        "pressure-vestibule"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The gloves turn a large five-spoke wheel on a rectangular, slit-windowed leaf. Both pressure seals established by B19/B20 and C03 are round, and C02 places the daylight slit in the fixed wall."
+      ],
+      "correction": "Show the four-spoke wheel on the round outer seal and give the observation slit its own adjacent fixed opening."
+    },
+    {
+      "key": "echoes-of-hoth/scene/C02",
+      "id": "C02",
+      "file": "stories/echoes-of-hoth/images/C02.webp",
+      "sha256": "765dc3a696f1ceb367cbfce2d2ce30fa92224b0d7aa17a2d51f48238e0e21a94",
+      "locationGroups": [
+        "pressure-vestibule"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "observations": [
+        "The frost-rimmed daylight slit is cut into the ice above the gray route-board cover. The hand-held radio and independent wall lantern fit this close side-wall view."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C03",
+      "id": "C03",
+      "file": "stories/echoes-of-hoth/images/C03.webp",
+      "sha256": "fe577d81950ff4c4221cf0bbbaf992061abdbda7f36efd1c79751304bdaf5025",
+      "locationGroups": [
+        "pressure-vestibule"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The round outer seal shows the cold rim light and cross wheel seen at distance in B20. The amber freight tunnel opens separately to its right."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C04",
+      "id": "C04",
+      "file": "stories/echoes-of-hoth/images/C04.webp",
+      "sha256": "53314fd3d10514267345290c20d06c51618959bd50b8a8db953f626f0608076f",
+      "locationGroups": [
+        "pressure-vestibule",
+        "west-survey-cut"
+      ],
+      "locationResult": "uncertain",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "observations": [
+        "The rounded exit framing, upper mast cable and rail match the pressure seal and survey board. The middle pennant line appears to enter the ice separately from the hatch’s left conduit. The distance makes the apparent break ambiguous."
+      ],
+      "resolutionCheck": "Check the pennant-to-hatch segment against C05. Show a continuous join if the ice is not intended to hide it."
+    },
+    {
+      "key": "echoes-of-hoth/scene/C05",
+      "id": "C05",
+      "file": "stories/echoes-of-hoth/images/C05.webp",
+      "sha256": "9888ef9a25e36c5df00ec2cdb89dad3cc3acbdc6b942666868dd60da2d6bd14d",
+      "locationGroups": [
+        "west-survey-cut"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "observations": [
+        "The three crossbars separate the thin upper survey cable, the pennant line and the capped measuring head. The middle line is visibly continuous into the hatch’s left fitting and the solid rail leaves the right side."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C06",
+      "id": "C06",
+      "file": "stories/echoes-of-hoth/images/C06.webp",
+      "sha256": "7310af067693667fc4a6ec0b6b873598ea8ec58dafc2370ffa88f3f6b2fdb332",
+      "locationGroups": [
+        "west-survey-cut"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "observations": [
+        "The mast’s top crossbar ends at a bare clamp with no upper cable. The pennant line descends at the far right and ends in ice while a separate conduit enters the left side of the ribbed hatch. C05 and the board show a continuous middle route at this same fixture."
+      ],
+      "correction": "Restore the upper ridge cable and route the pennant line into the hatch’s existing left fitting. Keep the solid rail leaving the right side."
+    },
+    {
+      "key": "echoes-of-hoth/scene/C07",
+      "id": "C07",
+      "file": "stories/echoes-of-hoth/images/C07.webp",
+      "sha256": "3935d720216fcb432fc0dea9a113450dea0234d7cc5741ac2a0272934356ba57",
+      "locationGroups": [
+        "west-survey-cut"
+      ],
+      "locationResult": "uncertain",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "observations": [
+        "The upper survey cable clearly crosses the open ridge. The middle line and separate hatch conduit have exposed-looking ends roughly 150 pixels apart in this view, although part of the join could run behind ice."
+      ],
+      "resolutionCheck": "Check the two endpoints against C05 and draw the short missing linkage if neither endpoint is intended to enter the ice."
+    },
+    {
+      "key": "echoes-of-hoth/scene/C08",
+      "id": "C08",
+      "file": "stories/echoes-of-hoth/images/C08.webp",
+      "sha256": "0bcefd3100062ef0fa622f0d76559856464c9d9bacfef2670f7e1e19fb1075ca",
+      "locationGroups": [
+        "west-survey-cut"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The fixed rail still has the same round tube and bolted posts beyond the hatch. The scraper reveals a dark anti-slip strip under the drift without moving the rail."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C09",
+      "id": "C09",
+      "file": "stories/echoes-of-hoth/images/C09.webp",
+      "sha256": "13f40f6f268be2e9b3854754395384a80585d35975c985b04a8967e188abba9e",
+      "locationGroups": [
+        "low-receiving-door"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "observations": [
+        "The yellow-framed low door establishes a slit window, flat receiving threshold, hazard-striped metal grate and an amber docking pedestal beyond."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C10",
+      "id": "C10",
+      "file": "stories/echoes-of-hoth/images/C10.webp",
+      "sha256": "2a9014a97923b5f5e5f055b4fa40592bf916280ff4fd22b609b8fe89b4976b2d",
+      "locationGroups": [
+        "low-receiving-door"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "observations": [
+        "The close exterior angle establishes the circular weather cap below and to the left of the narrow window. The yellow framing and diagonal outer stripes match H17."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C11",
+      "id": "C11",
+      "file": "stories/echoes-of-hoth/images/C11.webp",
+      "sha256": "72bbe5c8627a94497dacdae27d9a0c490b87f2bc4703fde019e1edae0e1e10ee",
+      "locationGroups": [
+        "low-receiving-door"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The inside shot puts the closed receiving door in a long marker corridor beside a bank of louvred boxes. The area directly inside the door has dark solid plates and lacks the striped grate visible at this same threshold in C09 and F10."
+      ],
+      "correction": "Carry the hazard-striped grating, immediate guardrail and local amber docking light into the inside reverse view. Keep the closed yellow-framed door and gloves clearing snow."
+    },
+    {
+      "key": "echoes-of-hoth/scene/C12",
+      "id": "C12",
+      "file": "stories/echoes-of-hoth/images/C12.webp",
+      "sha256": "38c0dc90a96bfee47bbfc9332340ef66fe57d4018e628ba6980c14fe498c7b8b",
+      "locationGroups": [
+        "freight-tunnel"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The enclosed freight approach establishes dark studded floor plates and the corridor board’s twin conduits, vented boxes and suspended rectangular lamps."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C13",
+      "id": "C13",
+      "file": "stories/echoes-of-hoth/images/C13.webp",
+      "sha256": "9abac06cee72c9ed66abcc443b39225b9893ad4d40cfb7b9afe0b51e02a31f57",
+      "locationGroups": [
+        "freight-tunnel"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The raised seam sits in a pale smooth floor bordered by wall-mounted cage lanterns, loose crates and exposed pipes. C12 and C15 establish dark tread plates and conduit-mounted boxes with caged ceiling lamps on this continuous walk. The page itself specifies a dark plate."
+      ],
+      "correction": "Use raised dark studded plates at the existing seam and restore the C12 fittings in the background. Keep the stopped carrier wheel and feeler."
+    },
+    {
+      "key": "echoes-of-hoth/scene/C14",
+      "id": "C14",
+      "file": "stories/echoes-of-hoth/images/C14.webp",
+      "sha256": "0eb4e802d63f78425b51604613d5f4415c2d27feee9ca59c8990513c20ed78b6",
+      "locationGroups": [
+        "freight-tunnel"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The low reverse view repeats C13’s pale smooth floor and wall lanterns instead of the C12/C15 fixed fittings. The shoe over the seam and the stop signal themselves read clearly."
+      ],
+      "correction": "Use the same dark plates and overhead cage lights as the corrected C13. Keep the wheel over the bridging shoe and glove outside its path."
+    },
+    {
+      "key": "echoes-of-hoth/scene/C15",
+      "id": "C15",
+      "file": "stories/echoes-of-hoth/images/C15.webp",
+      "sha256": "46139b26cd37b73af1d5d37f02584f86aec5eb9e501c7335b89248d9ecaa40dc",
+      "locationGroups": [
+        "freight-tunnel"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The receiving end restores the corridor’s dark treads, boxed twin conduit and rectangular overhead lamps. The chipped three-bar sign is visible beside the shut freight gate."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C16",
+      "id": "C16",
+      "file": "stories/echoes-of-hoth/images/C16.webp",
+      "sha256": "110f5396d11e0477f1cd94d88e23d2c5b3f1a8f1c61ee79b8172d55d673c24e5",
+      "locationGroups": [
+        "freight-tunnel"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The gate has opened by the time the card is removed. The angle looks into the receiving side, where the wall light and different floor treatment can belong to the distinct receiving space."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C17",
+      "id": "C17",
+      "file": "stories/echoes-of-hoth/images/C17.webp",
+      "sha256": "311f964acb1d5fb5519c698897f42fe0933feab55340e73b434c7f4c6e923796",
+      "locationGroups": [
+        "freight-tunnel"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The stair rises beside the low receiving desk and keeps the same gray rail and anti-slip treads. A narrow section of gray panelled underside is visible through the upper opening."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D17",
+      "id": "D17",
+      "file": "stories/echoes-of-hoth/images/D17.webp",
+      "sha256": "74a15aebd17e38a4415e1a4253f1cc3ac7da2dfbe46cd28b077ae3eca4f5b3ad",
+      "locationGroups": [
+        "echo-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The loose wrapping lies on the familiar anti-slip deck. The rectangular side door and small wall bin are local fittings, while the lamps and conduits carry through the connector."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D18",
+      "id": "D18",
+      "file": "stories/echoes-of-hoth/images/D18.webp",
+      "sha256": "aad65c716251b78e8c1c9be59ea690c9526afe8098d26eb442fb665f302bfc1d",
+      "locationGroups": [
+        "echo-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The small speaker is fixed above the twin conduit. Overhead light and vented wall box match A17, with a closer angle from the opposite side."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D19",
+      "id": "D19",
+      "file": "stories/echoes-of-hoth/images/D19.webp",
+      "sha256": "22780aa2a8b04babd0c13c3ab8a4a1e06de46fe5bf3f8fe56d35e6bd131828bc",
+      "locationGroups": [
+        "echo-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The triangular orange yoke and its three sockets match A04 and A19. The local socket is set into the usual vented corridor box instead of a ship console."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E11",
+      "id": "E11",
+      "file": "stories/echoes-of-hoth/images/E11.webp",
+      "sha256": "b4e4cbe76ce9976ee58578c1e21439417a4e949d32d259ebad0db9c2e6082a31",
+      "locationGroups": [
+        "echo-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The grated first stair treads, gray handrail, service cover and overhead lamp continue the support-corridor finish through a narrower doorway."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E17",
+      "id": "E17",
+      "file": "stories/echoes-of-hoth/images/E17.webp",
+      "sha256": "8eb8aa5b5931c9709eb714ceae92d8e72fc445f644b0c9d3412f95babff7d61c",
+      "locationGroups": [
+        "echo-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The tied-back medical screen is visible down the conduit-lined connector. The pouch stays closed and the blank opening fits the cleared landing."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E18",
+      "id": "E18",
+      "file": "stories/echoes-of-hoth/images/E18.webp",
+      "sha256": "aef73c5f1d6cc25819ad0961a74dc0da89ba6438d113778c7547f9548c5828e7",
+      "locationGroups": [
+        "echo-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The same type of twin conduits, vented box and amber ceiling light run along the lower corridor, with the route markers indicating the direction of travel from this viewpoint."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E19",
+      "id": "E19",
+      "file": "stories/echoes-of-hoth/images/E19.webp",
+      "sha256": "a211ec441b26e31e6801a81e97ceedb152c6e6c7b9486767cd1efceeabf616c0",
+      "locationGroups": [
+        "lower-stair-landing"
+      ],
+      "locationResult": "uncertain",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The guarded fan is at the named stair head. A run of bare ice steps rises away at left, whereas E20 shows a dark plated descent. The cropped image could show a separate upper flight meeting the fan landing."
+      ],
+      "resolutionCheck": "If these are the same flight, use E20’s metal treads and descending orientation. Otherwise clarify the upper return by showing the near landing edge."
+    },
+    {
+      "key": "echoes-of-hoth/scene/E20",
+      "id": "E20",
+      "file": "stories/echoes-of-hoth/images/E20.webp",
+      "sha256": "b98997f1a26bc67e2ff9e2b59eff633297429d2a8ab71d61d5f89245065d04d2",
+      "locationGroups": [
+        "lower-stair-landing"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The dark tread stair and paired rails descend toward the yellow-framed X-panel door seen at F01. The left-wall conduit and overhead lights remain consistent."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F01",
+      "id": "F01",
+      "file": "stories/echoes-of-hoth/images/F01.webp",
+      "sha256": "4d8d2b8a69d93aa82a84529402aa2aef64d19409ff92a6641e554658021e0411",
+      "locationGroups": [
+        "lower-stair-landing"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/drav.webp",
+          "sha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "Drav waits at the landing beyond the top view in E20. The yellow-framed X-panel lift door, handrails, wall box and overhead lamp agree. His medical patch remains on his anatomical left sleeve and the bag is closed."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F04",
+      "id": "F04",
+      "file": "stories/echoes-of-hoth/images/F04.webp",
+      "sha256": "f0fe43b5f57142fd46403c680f25ed397ec61ab71ff64ae26bec2f2c89d649e4",
+      "locationGroups": [
+        "lower-stair-landing"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/drav.webp",
+          "sha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The same closed X-panel lift door sits at image right and the refuge stair descends away to the left. The reverse angle can show this second flight without replacing the incoming support stair. Drav’s left sleeve patch remains consistent."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F09",
+      "id": "F09",
+      "file": "stories/echoes-of-hoth/images/F09.webp",
+      "sha256": "835031a3448057179b85cb3986acca8160c58f45686f7e28271107bc28be057b",
+      "locationGroups": [
+        "west-survey-cut"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "observations": [
+        "The walking view leads toward a closed ribbed mast hatch ahead. F08 places the escort beside that ribbed hatch and F09 begins by opening it and leading the workers through it, with the group behind the camera. The fixed pennant-line hardware itself matches C05."
+      ],
+      "correction": "Crop out the hatch or show it behind the route direction. Preserve the rail, middle line, upper cable and unseen group."
+    },
+    {
+      "key": "echoes-of-hoth/scene/F10",
+      "id": "F10",
+      "file": "stories/echoes-of-hoth/images/F10.webp",
+      "sha256": "b8572adb590816c748e8eb6fbc65294258fe58deb9dd1f72130b08ef8890da62",
+      "locationGroups": [
+        "low-receiving-door"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "observations": [
+        "The open yellow-framed door reveals the same level threshold, yellow-black grated crossing and amber docking hardware as C09. This wide opening provides the receiving-side anchor."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H15",
+      "id": "H15",
+      "file": "stories/echoes-of-hoth/images/H15.webp",
+      "sha256": "5da2f62afdc7ea51877bc5e989591b01ae3c9645f3abbf417f2345f3344e1d15",
+      "locationGroups": [
+        "echo-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The sealed thermal door has a manual wheel and different leaf from A06’s archive entry and A11’s curtained service exit. The prose puts it farther along the return route, so the distinction is deliberate."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H17",
+      "id": "H17",
+      "file": "stories/echoes-of-hoth/images/H17.webp",
+      "sha256": "6b75d2baff3e4b6fb1ebfbfe3357d0571fed350ebc9bc354bc5f870e216e3998",
+      "locationGroups": [
+        "west-survey-cut",
+        "low-receiving-door"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "observations": [
+        "The beacon cap, frosted slit, yellow frame and diagonal markings match C10. The view back along the rail still identifies the mast by the orange pennant."
+      ]
+    }
+  ],
+  "totals": {
+    "pass": 50,
+    "fail": 16,
+    "uncertain": 5,
+    "unreviewed": 0
+  }
+}

@@ -1,0 +1,554 @@
+{
+  "reviewer": "critic-hands-tower",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "the-last-broadcast",
+  "scope": "Independent main and same-location review of the 12 Doctor user-note corrections.",
+  "method": "Inspected the 1200 × 800 game WebPs, checked native source details for the reported anatomy and contact, compared current character, prop and location boards and same-location exports, and verified that the PNGs reproduce the exact game exports with cwebp 1.6.0.",
+  "producerRecord": "stories/the-last-broadcast/art-src/doctor-anatomy-followup-production.json",
+  "hashesVerifiedAt": "2026-11-09T02:56:30.856Z",
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/A03",
+      "id": "A03",
+      "file": "stories/the-last-broadcast/images/A03.webp",
+      "sha256": "7764d6254ffc1ab50a107ed4f312a111fbdd6de63dd3e1e9ec5d1533e819f932",
+      "sourceFile": "stories/the-last-broadcast/art-src/A03.png",
+      "sourceSha256": "2f29005a2b5de15344a518b167cc436a4113b153196f7d688f2dbbbfdba6701a",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A02.webp",
+          "sha256": "84b21d6498e75f978a06642e2d59c51494a5e9fa124aa5c70d1664cb3de6c5b4"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "village-green",
+      "observations": [
+        "Both wrists emerge from separate cream cuffs. The right hand rests on the wet sill with four distinct curled fingers and an upper thumb. The left presses against the upright trim beside his ear with four raised fingers and a thumb toward the glass. The striped awning, enclosed radio, scarf and rain on the green retain their established appearance. The church and houses tie the grocer view to A02."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B06",
+      "id": "B06",
+      "file": "stories/the-last-broadcast/images/B06.webp",
+      "sha256": "146bc641099a6efbd9e9c81a818c3dd769ea9ce5bafcd13e345d26d3bd2057fa",
+      "sourceFile": "stories/the-last-broadcast/art-src/B06.png",
+      "sourceSha256": "a5d8189d305f8e1abd2fc4db70460b1909ac5db4897855aee789b534c4a15984",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B02.webp",
+          "sha256": "c0cf7b8ca506d37272fc34dda8391f24731310f5ce2702cbe4b4e8c27c7125c5"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/F06.webp",
+          "sha256": "4fec41451730c85548789b1dc9e0410fffc8bfdd6f88269b1d109d187aaba84c"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "exchange-interior",
+      "observations": [
+        "Miriam’s near right sleeve connects to the hand supporting the directory, and the far left sleeve connects to the extended index at the lit switchboard row. Her pointing fingers fold toward her palm. The aisle aligns with B02 and the exchange board. The pointed door in this view is the front aisle door. F06 shows the separate rectangular rear door."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B07",
+      "id": "B07",
+      "file": "stories/the-last-broadcast/images/B07.webp",
+      "sha256": "9b580660fe446e27b94c9759595acb424e82996d299d6fe93fdb4fe378a4f847",
+      "sourceFile": "stories/the-last-broadcast/art-src/B07.png",
+      "sourceSha256": "ee733991115f08116545e7e5d065cf06db9e30cec2581974f1a15586fba2ef84",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveyprinter.webp",
+          "sha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B02.webp",
+          "sha256": "c0cf7b8ca506d37272fc34dda8391f24731310f5ce2702cbe4b4e8c27c7125c5"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B11.webp",
+          "sha256": "cc158bc526476350eddd513bcb248a303ea1900da52c507961e2a1e9e0b34cb3"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "exchange-printer",
+      "observations": [
+        "The Doctor’s left cuff leads to four closely spaced but separate raised fingers and an opposed thumb on the green upright. His right cuff terminates in the coat pocket. The four-screw outer guard protects the graphite printer and its simple three-block strip. The observation and assessment lamps are lit and the green authorisation lens is dark, as in B11."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B08",
+      "id": "B08",
+      "file": "stories/the-last-broadcast/images/B08.webp",
+      "sha256": "b73a41e00362a91173bb6debb05b86b6fed449e38057fafed614a6ddecba5e56",
+      "sourceFile": "stories/the-last-broadcast/art-src/B08.png",
+      "sourceSha256": "91979b582e13dbf95ed8b7180d1d038766f9c39b17fd3648c2f2969f6bb60bc3",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B02.webp",
+          "sha256": "c0cf7b8ca506d37272fc34dda8391f24731310f5ce2702cbe4b4e8c27c7125c5"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "exchange-interior",
+      "observations": [
+        "Miriam’s near right arm has a continuous shoulder, elbow, cuff and wrist into the single microphone grip. The far arm falls below the desk and the Doctor’s two hands hold the separate checklist. The ruled ledger, single green circuit light, wood switchboard, clock, arched glazing and rack bank agree with the scene and the exchange reference."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B09",
+      "id": "B09",
+      "file": "stories/the-last-broadcast/images/B09.webp",
+      "sha256": "aa052ef0af4cc3ace9d45fc5d6412cac4687a34d69c9d5b77a0c6b14faa2ebc2",
+      "sourceFile": "stories/the-last-broadcast/art-src/B09.png",
+      "sourceSha256": "7558eb5043a13a08f77cab29f7ff7b88c5ab160145d8c6a29cc7e236393c5d0f",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B02.webp",
+          "sha256": "c0cf7b8ca506d37272fc34dda8391f24731310f5ce2702cbe4b4e8c27c7125c5"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "exchange-interior",
+      "observations": [
+        "Miriam’s thumb and index pinch the textile loop, with the other fingers folded and the pin contacts untouched. The hanging black plug has two parallel silver pins and a single yellow collar. The drawer divider keeps ordinary leads separate and the green racks and arched chapel window fit B02 and the location board."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B12",
+      "id": "B12",
+      "file": "stories/the-last-broadcast/images/B12.webp",
+      "sha256": "d4cb7aa4a03f24c6b93d6461de25a411854d74170fae6c027b9c505b3e617382",
+      "sourceFile": "stories/the-last-broadcast/art-src/B12.png",
+      "sourceSha256": "79d73893acb4901007310dd810a58a56a53520f8fb76712396c6fc209e830121",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B02.webp",
+          "sha256": "c0cf7b8ca506d37272fc34dda8391f24731310f5ce2702cbe4b4e8c27c7125c5"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/F06.webp",
+          "sha256": "4fec41451730c85548789b1dc9e0410fffc8bfdd6f88269b1d109d187aaba84c"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "exchange-interior",
+      "observations": [
+        "The Doctor’s left index points at the edge of the guard, with the thumb and curled fingers separate and the opposite hand in his pocket. Miriam has two independently connected wrists and her right thumb lies on the inward edge toward her left hand. The red breaker and copper bridge remain behind reflective glass in the green rack. Arches, windows and switchboard preserve the exchange setting."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C08",
+      "id": "C08",
+      "file": "stories/the-last-broadcast/images/C08.webp",
+      "sha256": "2816c3826645ca2027494eebe92f29227456163fbb1d10892d47ee5e4617bdda",
+      "sourceFile": "stories/the-last-broadcast/art-src/C08.png",
+      "sourceSha256": "09dd1ebb6a0def60574d0eb9f859333540d6bb0f354871ad48bf621deb491e84",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C02.webp",
+          "sha256": "5baaf16f318140f0763f1ce0efe833f0227b370cedd83a8d873334249f6ad38a"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G04.webp",
+          "sha256": "715d96a244d06a1906d2fb2afcca09a1ee231ffc4e18e5dc33fc60d3a0a95378"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "quarry-weighbridge",
+      "observations": [
+        "The Doctor’s chest, neck, head and gaze all turn toward the scout. One continuous rust sleeve leads to the hand gripping the loop above the beam. The beam crosses the blank clipboard with the Doctor beyond its path. The low stone parapet, graphite sphere, closed hatch and right-side copper lead with a ground plate follow the quarry anchors."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C13",
+      "id": "C13",
+      "file": "stories/the-last-broadcast/images/C13.webp",
+      "sha256": "48a43df027d896b33d6951b4dc9db851dc3f19abb55c53a973010840d855bfac",
+      "sourceFile": "stories/the-last-broadcast/art-src/C13.png",
+      "sourceSha256": "3605aff7a88fdd022aabaeb932ce3002950373f4b721e671024ba3eb42fed7bf",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C04.webp",
+          "sha256": "e941706251fd07da692815b2d30a388e931c1f37ac2f5b67e30ce3d1ecf1d187"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G04.webp",
+          "sha256": "715d96a244d06a1906d2fb2afcca09a1ee231ffc4e18e5dc33fc60d3a0a95378"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "quarry-office-exterior",
+      "observations": [
+        "The Doctor’s left shoulder, elbow and cuff lead to a hand flat on the face of the solid green leaf above the knob, with four distinct fingers and the opposed thumb. The right hand separately holds the folded sheet. The windowless red-brick rear wall, green timber leaf and quarry setting match the reverse doorway view and the quarry reference."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F08",
+      "id": "F08",
+      "file": "stories/the-last-broadcast/images/F08.webp",
+      "sha256": "89bf3c46a4c9fe486c6d2e46dbaa3d7da458541600ce15cf54ced6f9af0bc43c",
+      "sourceFile": "stories/the-last-broadcast/art-src/F08.png",
+      "sourceSha256": "0128a52127f76833cbe43881acd028f6b68277dd5da1cb02b3580f1f808e1b8c",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B02.webp",
+          "sha256": "c0cf7b8ca506d37272fc34dda8391f24731310f5ce2702cbe4b4e8c27c7125c5"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "exchange-interior",
+      "observations": [
+        "Miriam’s thumb and index pinch the shaft against her supporting middle finger, with the remaining fingers folded. The ledger shows houses 12, 14, 17, 21, 23, 26, 30 and 32, eight contact ticks, two arrival ticks and a separate school confirmation sheet with an empty arrival line. The glowing local lamp, timber arches, green racks and pointed front door match the established exchange."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F14",
+      "id": "F14",
+      "file": "stories/the-last-broadcast/images/F14.webp",
+      "sha256": "05b676c6b62ce4c072a2ba08baeae3cdd07726df42f6622448234037b80a9c56",
+      "sourceFile": "stories/the-last-broadcast/art-src/F14.png",
+      "sourceSha256": "deb57fcd4a2bbee8551b8867d99a59976bcccc3b4a7d148ef4042164d2cada6f",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/F12.webp",
+          "sha256": "3942ec8c4124d055b70d178119e9a8034db309bda7a725e4c5a6acf712661d42"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/F15.webp",
+          "sha256": "c835b06f8586caf50bf36ef34b5cee3638a83cd71602b4241ad1f12153104db5"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "school-porch",
+      "observations": [
+        "A visible band of illuminated brick separates Miriam’s shoulder and side from the school jamb. Her continuous right sleeve leads to the hand extending the sheet toward the doorway while the Doctor waits farther along the porch. The amber glazed door, wall lamp, warm rectangular windows, timber canopy and open side align with the porch anchors."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G01",
+      "id": "G01",
+      "file": "stories/the-last-broadcast/images/G01.webp",
+      "sha256": "acb0ba94cba5f72850f7f3a256f21e61ae6c3804be636752a59465350a11d098",
+      "sourceFile": "stories/the-last-broadcast/art-src/G01.png",
+      "sourceSha256": "b209d49c024d9af5e0d40d63796b0134812520092eae7d24490490c64844ca7d",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/G04.webp",
+          "sha256": "715d96a244d06a1906d2fb2afcca09a1ee231ffc4e18e5dc33fc60d3a0a95378"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G05.webp",
+          "sha256": "e99a90223436e5664f996ba85016386b9849447c40c87cfa4d9bdd52b8d93db7"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "quarry-rear-gate-and-inspection-path",
+      "observations": [
+        "The Doctor’s forward boot plants as the heel of his trailing boot lifts, with the knees and hips aligned downhill. Arthur’s sleeves lead to two separate grips on the two flasks, and both costumes follow the character boards. The wet ash-lined descent overlooks the stepped slate cutting and pool, in agreement with the quarry route map and the adjoining higher inspection path."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H09",
+      "id": "H09",
+      "file": "stories/the-last-broadcast/images/H09.webp",
+      "sha256": "0f4ac0fcc65944ccc058525109e176fbe1427ba7bb1cf26099495a22b5d6bd0c",
+      "sourceFile": "stories/the-last-broadcast/art-src/H09.png",
+      "sourceSha256": "6ae21ee907c4ce30dbd5ee3385299cf8c416a28dea577f88c1389dc3d9868eab",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A06.webp",
+          "sha256": "5363961c786c2fcc0c73d15adec81d5dadbc7fbab3e6cf373848a1e551ae8c97"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H11.webp",
+          "sha256": "572823e3cb1a577f5035b875ef6cc7ae23c51c708969314f4d86cba8b86baf45"
+        }
+      ],
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T02:56:30.856Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "relay-control-room",
+      "observations": [
+        "Arthur’s right elbow bends toward his hand resting flat on the desk corner and his left arm hangs naturally at thigh height. The desk has two amber meters, six toggles, the cream telephone, empty twin-pin TEST socket and a dark round pilot. The brick and vent, solid lower sill panels and rain-facing glazing retain the control-room geometry."
+      ]
+    }
+  ]
+}

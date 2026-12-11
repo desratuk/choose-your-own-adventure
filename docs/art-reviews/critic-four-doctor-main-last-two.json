@@ -1,0 +1,156 @@
+{
+  "reviewer": "critic-four",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "the-last-broadcast",
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/C11",
+      "id": "C11",
+      "file": "stories/the-last-broadcast/images/C11.webp",
+      "sha256": "132bece51b41458fdedaefc62d86f5e48a1c498aa0d90e4df0ef7cf5e73dfe9b",
+      "sourceFile": "stories/the-last-broadcast/art-src/C11.png",
+      "sourceSha256": "e4ce51e6cca65e88a3d7445ffc4191b176db9ebed3472579395e99dd1f2b9cd2",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C10.webp",
+          "sha256": "0012be49961a37d3ec65537eccd033cf49a56a59e0fdd5900a475f30fbf3d691"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C12.webp",
+          "sha256": "8aa2b7469fdc208e840eda13d33766c139051b8e15c753eae9e8ff9d529f6e0b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H13.webp",
+          "sha256": "9e91db073e738224cb02608368b2c23700d07c88800f39a2d121f3771f888a1b"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:10:28.332548+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "C10 stay concealed and record"
+      ],
+      "anchors": [
+        "C10",
+        "C12",
+        "H13"
+      ],
+      "observations": [
+        "The background scout now has its copper lead entering a round port to the right of the open hatch and descending onto a low grounded plate, consistent with the connected states in C10 and C12. Three deployed treads lead into the open hatch. Krail is helmetless with his single disc on anatomical left. His lid hand and resting hand each show two fingers and one thumb. The case has three lower square windows, three reflective lid apertures, the upper-right copper seal and the purple shoulder strap, and rests on the quarry ledge."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J19",
+      "id": "J19",
+      "file": "stories/the-last-broadcast/images/J19.webp",
+      "sha256": "be46314441561d06825a35411e6ac72305c1c724d0a8b36b63c101e88afdb084",
+      "sourceFile": "stories/the-last-broadcast/art-src/J19.png",
+      "sourceSha256": "be4f849c673d3e109edda5e3dc706cedfeab63f54b099a313f687ab61ae87c5a",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/J10.webp",
+          "sha256": "c675b93ceff7ca3380c45dac1bf5620a5725aeaa41743e6426ab75eef0eff50d"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H11.webp",
+          "sha256": "a2bef7b4ab200387ad6698910e7d327f9898a27ace9e01dbe6e1113563a1e467"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:10:28.436489+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "J18 refuse certification"
+      ],
+      "anchors": [
+        "J10",
+        "H11"
+      ],
+      "observations": [
+        "Arthur's hand rests clear of the compact mesh-backed carrier isolation handle in the lower-right console cabinet. The handle is upright above the OFF marking while the amber pilot is lit and the yellow-collared plug remains seated in TEST. The console retains the two amber meters, six central toggles and cream telephone. The local carrier control is present for the stop decision while the separately locked west mains control remains established in H11."
+      ]
+    }
+  ],
+  "locationGroups": {
+    "Quarry scout and ledge": {
+      "scenes": [
+        "C11"
+      ],
+      "anchors": [
+        "C10",
+        "C12"
+      ]
+    },
+    "Relay control room": {
+      "scenes": [
+        "J19"
+      ],
+      "anchors": [
+        "J10",
+        "H11"
+      ]
+    }
+  },
+  "outstandingIds": [],
+  "totals": {
+    "pass": 2,
+    "fail": 0,
+    "uncertain": 0,
+    "unreviewed": 0
+  }
+}

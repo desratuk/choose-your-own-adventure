@@ -1,0 +1,66 @@
+{
+  "reviewer": "critic-five",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "isla-nublar-after-hours",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/F02",
+      "id": "F02",
+      "file": "stories/isla-nublar-after-hours/images/F02.webp",
+      "sha256": "61226a7245ec51c6725c91feb19934fceb98863437abb0b9da62a972c2d658b4",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/F03.webp",
+          "sha256": "d3a0700c1be3e2b669cf7cd36a69f415a2ba48430b7898433d4e54c6070ec115"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F04.webp",
+          "sha256": "9004fddc798e0d9bfdfceaa550155e3282994d3020174ef0326dc1c64c38032d"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F06.webp",
+          "sha256": "cf76a0e13e969fc5ccaad5d016e6660a78ca9aa34324fb8136cce96b9ef1dc19"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:16:46.032Z",
+      "result": "pass",
+      "resolvesFindingsFrom": [
+        "critic-five-main-late-exports.json"
+      ],
+      "arrivalEvidence": [
+        "F01"
+      ],
+      "anchors": [
+        "F03",
+        "F04",
+        "F06"
+      ],
+      "observations": [
+        "The closed X-braced bank gate now has two aligned steel hinges at x244 on its guardrail-side edge, matching the axis shown in F03 and F04 and the open gate in F06. The far edge ends at a narrow gap beside the bare timber catch post, leaving the gate free to swing.",
+        "The west wall still places the round louver and four-pane window on opposite sides of the outward-opening, right-hinged cream service door. The timber deck and diagonal braces remain intact above the concrete supports, and the fallen collector ring is visible at the gate in morning rain. The scene is empty of people and lettering."
+      ]
+    }
+  ],
+  "totals": {
+    "pass": 1,
+    "fail": 0,
+    "uncertain": 0,
+    "unreviewed": 0
+  },
+  "outstandingIds": []
+}

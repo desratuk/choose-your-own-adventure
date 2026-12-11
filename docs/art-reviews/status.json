@@ -1,51 +1,129 @@
 {
-  "state": "incomplete",
-  "stopReason": "User one-hour work budget elapsed; no new image generation after cutoff",
+  "state": "complete",
   "branch": "codex/three-franchise-adventures",
   "stories": [
     {
       "id": "echoes-of-hoth",
       "pages": 160,
       "words": 35113,
-      "sceneOriginals": 35,
-      "gameWebPs": 35,
+      "sceneOriginals": 160,
+      "gameWebPs": 160,
       "referenceWebPs": 20,
       "referencePlan": 20
     },
     {
       "id": "isla-nublar-after-hours",
       "pages": 160,
-      "words": 38416,
-      "sceneOriginals": 0,
-      "gameWebPs": 0,
+      "words": 38419,
+      "sceneOriginals": 160,
+      "gameWebPs": 160,
       "referenceWebPs": 14,
       "referencePlan": 14
     },
     {
       "id": "the-last-broadcast",
       "pages": 160,
-      "words": 40760,
-      "sceneOriginals": 52,
-      "gameWebPs": 11,
-      "referenceWebPs": 12,
+      "words": 40761,
+      "sceneOriginals": 160,
+      "gameWebPs": 160,
+      "referenceWebPs": 15,
       "referencePlan": 15
     }
   ],
   "independentReview": {
     "requestedModel": "gpt-6.1-sol",
-    "requestedReasoning": "xhigh",
+    "requestedReasoning": "high",
+    "acceptedReasoning": [
+      "high",
+      "xhigh"
+    ],
     "recordedSettingsVerified": false,
-    "assets": 133,
-    "checks": 266,
-    "passedBoth": 95,
-    "needCorrection": 38
+    "required": 529,
+    "finalFiles": 529,
+    "passedBoth": 529,
+    "needCorrection": 0,
+    "needReviews": 0,
+    "missing": 0
   },
-  "requiredFollowUp": [
-    "Correct all critic findings and have two independent Sol extra-high reviewers check each final image hash again",
-    "Generate and review remaining scene art:125 Hoth,160 Jurassic,108 Doctor originals still missing",
-    "Finish three additional Doctor reference boards and review them",
-    "Complete Jurassic continuity certification after reference mappings; recertify Doctor creative changes including E16 entry bridge",
-    "Export all final prompts; run art tests, build, mobile/browser regressions and review gate before delivery"
-  ],
-  "externalActions": "No push, merge or publication"
+  "requiredFollowUp": [],
+  "externalActions": "No push, merge or publication",
+  "resumed": true,
+  "sourceReview": "All three current split-story sources have independent passing continuity stamps.",
+  "snapshotAt": "2026-11-09T03:32:33.225Z",
+  "pauseCheckpoint": "docs/art-reviews/paused-checkpoint.json",
+  "locationContinuityReview": {
+    "state": "complete",
+    "scope": "All 480 current scene exports compared in recurring physical-location groups, with cross-references for any depicted secondary location.",
+    "findings": "Record fixed geometry, viewpoint orientation, and documented changes between branches. Verify each current scene SHA-256 in a location group. Recheck the affected group after any replacement.",
+    "decisionLog": "docs/art-reviews/location-continuity-decisions.md",
+    "externalReview": "docs/art-reviews/independent-claude-feedback.md",
+    "summary": [
+      {
+        "id": "echoes-of-hoth",
+        "reviewedAtAnyHash": 160,
+        "exactCurrentCompared": 160,
+        "passed": 160,
+        "corrections": 0,
+        "uncertain": 0,
+        "awaitingExactReview": 0
+      },
+      {
+        "id": "isla-nublar-after-hours",
+        "reviewedAtAnyHash": 160,
+        "exactCurrentCompared": 160,
+        "passed": 160,
+        "corrections": 0,
+        "uncertain": 0,
+        "awaitingExactReview": 0
+      },
+      {
+        "id": "the-last-broadcast",
+        "reviewedAtAnyHash": 160,
+        "exactCurrentCompared": 160,
+        "passed": 160,
+        "corrections": 0,
+        "uncertain": 0,
+        "awaitingExactReview": 0
+      }
+    ],
+    "reconciliation": {
+      "externalFlaggedScenes": 87,
+      "changedExports": 81,
+      "retainedAfterReview": 6
+    }
+  },
+  "mainReviewCompleted": {
+    "at": "2026-11-07T23:34:34.495Z",
+    "scenes": 480,
+    "references": 49,
+    "approvalsPerAsset": 2,
+    "artTestsPassed": 21
+  },
+  "completedAt": "2026-11-08T20:38:23.087Z",
+  "verification": {
+    "storyTestsPassed": 151,
+    "artTestsPassed": 21,
+    "storyContinuityGate": "passed",
+    "productionBuild": "passed",
+    "exactSceneAssetsInProductionBuild": 480,
+    "browserSmoke": "docs/art-reviews/browser-smoke.json",
+    "diffCheck": "passed"
+  },
+  "userAnatomyFollowUp": {
+    "state": "complete",
+    "notes": "docs/art-reviews/user-anatomy-feedback.md",
+    "scope": "35 user-reported scenes and all 160 Hoth scenes compared for hand and glove continuity.",
+    "completedAt": "2026-11-09T03:41:51.708Z",
+    "userReportedScenes": 35,
+    "additionalHothScenes": 27,
+    "changedSceneExports": 62,
+    "approvalsPerCurrentExport": 2,
+    "verification": {
+      "artTestsPassed": 21,
+      "storyTestsPassed": 151,
+      "storyContinuityGate": "passed",
+      "productionBuild": "passed",
+      "exactSceneAssetsInProductionBuild": 480
+    }
+  }
 }

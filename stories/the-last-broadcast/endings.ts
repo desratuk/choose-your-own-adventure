@@ -82,7 +82,7 @@ You look at the word protected in Miriam's copy. It sounded like an ending when 
 The village has peace for the night. It has traded away the right to call that peace its own decision.`),
 s('E07','The Reserve Is Gone From the Plan','relay',['arthur','console'],`Arthur isolates a low-reading relay console under dim amber light; loopback socket area cropped so no optional plug state is shown.`, `The next operation asks more of the protected controls than the reserve can safely provide. Arthur tries the required preparation, sees the return voltage fall and isolates the load before the local telephone is damaged. The automatic guard drops the distant channel out of supervision.
 
-Krail uses the loss of the controlled return to reclaim his scout's assessment path. The Earth-side evidence no longer has a stable route to the receiving office before his own abbreviated report departs. You hear the carrier change on the monitor, but no complete result arrives through the protected return for the local recorder to establish.
+Krail uses the loss of the controlled return to reclaim his scout's assessment path. He sends his abbreviated report. Whatever the receiving office has heard from Earth so far, you can no longer challenge his version over a stable line. You hear the carrier change on the monitor, but no complete result arrives through the protected return for the local recorder to establish.
 
 The people at the school are safe. Patel and Evans are free. Those earlier achievements remain real, and Miriam confirms them before anybody starts treating a failed technical hearing as a lost population.
 

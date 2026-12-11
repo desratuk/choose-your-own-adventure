@@ -1,0 +1,2143 @@
+{
+  "reviewer": "critic-five",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "the-last-broadcast",
+  "scope": "All 52 assets pending for this batch, including 50 scenes and the revised Krail and scout boards. Scene exports include both changed art and unchanged dependents needing new exact-board review.",
+  "method": "Inspected each asset and mandatory board at native resolution, with close crops where needed. Compared exact current exports, reference hashes, anchored physical locations and appropriate route states. The individual art result and spatial continuity result are separate.",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "locationGroups": [
+    {
+      "id": "krail-identity",
+      "invariant": "Krail has exactly two fingers plus one thumb on each hand and one maroon disc on his anatomical left shoulder. The right profile hides the disc.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A09.webp",
+          "sha256": "b17b660a91070525c49c4d982d0dedb5ad040ae7b6581a13605ebdd9b1021d60"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D14.webp",
+          "sha256": "0c40661b216123eae996b640271a19035d76d6c0d27191df1db09a5588d1a766"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H08.webp",
+          "sha256": "f6ed86bb8a9c598af6002baff3a7455e204820f0760c7a092bcdf6cfa41ddc71"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        }
+      ]
+    },
+    {
+      "id": "relay-south",
+      "invariant": "Red-brick south elevation, east glazing and two west-end lattice aerials. The green south service leaf is hinged on the east jamb and opens inward. Three risers include the upper landing.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A01.webp",
+          "sha256": "8c2da6413527bd870f5f39d9929f1d57fd830eadd61cdb21eccae244fd12ffb6"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/A04.webp",
+          "sha256": "ae7af28090e253eac7092decd8719de2d9de67ff42e34d1071dce59e7e92179b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B16.webp",
+          "sha256": "c887c62314b8f8fd1e5aa4861420d5dade4442d8aae678125cf77cdb223aafda"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G16.webp",
+          "sha256": "28a77818a70c9370d9603ed5d71ca1cb4173e3fd66a51c0211ac40a1161acbfc"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ]
+    },
+    {
+      "id": "relay-control",
+      "invariant": "Rainy east and south glazing, north-side brick door to the service corridor, fixed green console with paired meters and six toggles, separate recorder and a brick-side bench. Read-only case hardware retains three fields and its seal.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A06.webp",
+          "sha256": "5363961c786c2fcc0c73d15adec81d5dadbc7fbab3e6cf373848a1e551ae8c97"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/A08.webp",
+          "sha256": "c9dde0dfc7a6d9282397457ab6e67f05a44d357cc91366324b6e5a8ccb327b06"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D06.webp",
+          "sha256": "9e9b74ed674b1d2f08bb9c7c08daca00447ef1bebd87a7c279a28c7d88726382"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D10.webp",
+          "sha256": "030284ca99b38cea76e947b31623471786d222be131b9741d83481da1ef6e4d6"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J01.webp",
+          "sha256": "8f67755b5eb0197a9888658291e5d172ac0233de82826d7da5dcfb3f38adf37b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J04.webp",
+          "sha256": "f1220b86213f3aef4b304dc59d20ea345645cee6f9f254f20ae1673a60b1ec08"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J11.webp",
+          "sha256": "042639007ef71165683bda54648ed4dfe94dcda3cb5cb907793bd41c5ff9b102"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J19.webp",
+          "sha256": "be46314441561d06825a35411e6ac72305c1c724d0a8b36b63c101e88afdb084"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ]
+    },
+    {
+      "id": "relay-west",
+      "invariant": "Grey block and heavy conduit inside the west cable room. The yard-side west access is level, and the interior green door connects to the red-brick north corridor. The wall isolation handle differs from the console stop.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/D01.webp",
+          "sha256": "f3d7e61d17f19d139937b744d0d3ccc801558b923179c5c05796a2492719dd65"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D02.webp",
+          "sha256": "ef923567fd1404b8ce9617a037e7697512bfa64acd3798023523346f0f05e122"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D05.webp",
+          "sha256": "3ec7f08c595559f42e6b7a716d76edfdd97b5a16ef74029092f6e1d4221df694"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H11.webp",
+          "sha256": "a2bef7b4ab200387ad6698910e7d327f9898a27ace9e01dbe6e1113563a1e467"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ]
+    },
+    {
+      "id": "relay-north",
+      "invariant": "Red-brick windowless north passage, overhead fixtures and green interior doors. The glazed room is visible through its entrance and the west cable room has grey block.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/D01.webp",
+          "sha256": "f3d7e61d17f19d139937b744d0d3ccc801558b923179c5c05796a2492719dd65"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D15.webp",
+          "sha256": "d4f69c8196d03873bb34def31fd3abe9a9bf0f558940bc49f1d1ff4966c8b208"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H08.webp",
+          "sha256": "f6ed86bb8a9c598af6002baff3a7455e204820f0760c7a092bcdf6cfa41ddc71"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H11.webp",
+          "sha256": "a2bef7b4ab200387ad6698910e7d327f9898a27ace9e01dbe6e1113563a1e467"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ]
+    },
+    {
+      "id": "exchange-printer",
+      "invariant": "Chapel exchange with green rack aisles, arched windows and separate wooden switchboard. The small three-indicator printer sits behind a clear guard. The rightmost green authorisation lamp stays dark on the B11 beat.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B07.webp",
+          "sha256": "22c996ebe0d573775cfa6cf8ab786ee33ddeee91d83ece3d9b124265b99abf8f"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B08.webp",
+          "sha256": "df6f590a8e30e45cb01146e28008b3417a532d750e0f46e1fa4ed09b5ac64063"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B11.webp",
+          "sha256": "cc158bc526476350eddd513bcb248a303ea1900da52c507961e2a1e9e0b34cb3"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveyprinter.webp",
+          "sha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
+        }
+      ]
+    },
+    {
+      "id": "quarry-scout",
+      "invariant": "The six-metre graphite sphere has one equatorial seam, rectangular hatch and three fold-down steps. The circular uplink socket right of the hatch routes copper to the ground plate. The square beam emitter is separate.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C02.webp",
+          "sha256": "eda2353d95aad10b8c8357afe62b0a4917120dee584cca5fef1019817f24c7d0"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C06.webp",
+          "sha256": "85edce9ac517f874820b2003c23d3ed2d5146a31e558466415e329fdf65509ed"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C08.webp",
+          "sha256": "9bf643f65d554d26e23b6c311cfb82ea5de80cfdc1f73cab99266edb69953797"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C10.webp",
+          "sha256": "0012be49961a37d3ec65537eccd033cf49a56a59e0fdd5900a475f30fbf3d691"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C11.webp",
+          "sha256": "132bece51b41458fdedaefc62d86f5e48a1c498aa0d90e4df0ef7cf5e73dfe9b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C12.webp",
+          "sha256": "8aa2b7469fdc208e840eda13d33766c139051b8e15c753eae9e8ff9d529f6e0b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G02.webp",
+          "sha256": "befd97cdbd554dea71521499d542a8abd99bff2a7794f80ef8ce896682d565b2"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        }
+      ]
+    },
+    {
+      "id": "quarry-shelter",
+      "invariant": "The survey shelter has a small window left of the grey door. Its exterior storm bar and copper contact face the scout.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C03.webp",
+          "sha256": "2570ae4c214cb2e1f0b8369b41c2f52be6c31c990ff97ac937655df0b1f771ea"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C06.webp",
+          "sha256": "85edce9ac517f874820b2003c23d3ed2d5146a31e558466415e329fdf65509ed"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G08.webp",
+          "sha256": "d8f694a271319f51c0dfe501f71a1f426a9b9d6942b77d68a303a1ce2dd6bb71"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ]
+    },
+    {
+      "id": "quarry-office",
+      "invariant": "Timber on the quarry-facing window and cable-plan wall, exposed brick on the opposite rear-door wall facing the narrow walled path. The quarry panel is separate from the exchange printer.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C04.webp",
+          "sha256": "e941706251fd07da692815b2d30a388e931c1f37ac2f5b67e30ce3d1ecf1d187"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G06.webp",
+          "sha256": "fc3f832457f2a4eaaf5552e23cee3b3afde9115368a4c5dde2891ff6589f456b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G13.webp",
+          "sha256": "94995b6b7ea3ae988cf0435d0f43b6305265bdb1d125a2170fad2a304760fdae"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G14.webp",
+          "sha256": "859b825f09a1422d0241afa5d0691c3eb924cdf9382911c662330485f3f4e4a2"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "key": "the-last-broadcast/reference/krail",
+      "id": "krail",
+      "file": "stories/the-last-broadcast/references/krail.webp",
+      "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b",
+      "referenceHashes": [],
+      "exportVerification": {
+        "pixelWidth": 1536,
+        "pixelHeight": 1024,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "krail-identity",
+      "locationResult": "pass",
+      "observations": [
+        "Front and rear agree on one maroon disc on the anatomical left. The right profile leaves that shoulder out of view. The palm and back hand details each show two broad fingers plus one thumb, with the segmented graphite armour and silver collar consistent across the poses."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/reference/scout",
+      "id": "scout",
+      "file": "stories/the-last-broadcast/references/scout.webp",
+      "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c",
+      "referenceHashes": [],
+      "exportVerification": {
+        "pixelWidth": 1536,
+        "pixelHeight": 1024,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "The front and hatch detail show the round port to the right of the rectangular hatch, below the equatorial seam. The three-quarter illustration shows one continuous copper lead to a flat ground plate. Side and rear views omit this front fitting, and the open hatch has three broad steps."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A01",
+      "id": "A01",
+      "file": "stories/the-last-broadcast/images/A01.webp",
+      "sha256": "8c2da6413527bd870f5f39d9929f1d57fd830eadd61cdb21eccae244fd12ffb6",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-south",
+      "locationResult": "pass",
+      "observations": [
+        "Two west-end lattice aerials with one red lamp, a flat red-brick block and lit east glazing match the relay board. The green door sits above three concrete risers including the upper landing."
+      ],
+      "sceneSource": "stories/the-last-broadcast/arrival.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/A04",
+      "id": "A04",
+      "file": "stories/the-last-broadcast/images/A04.webp",
+      "sha256": "ae7af28090e253eac7092decd8719de2d9de67ff42e34d1071dce59e7e92179b",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-south",
+      "locationResult": "pass",
+      "observations": [
+        "Arthur holds a connected cream handset and carries the lantern with the other hand. The Doctor has two grounded feet across the yard and lower step, and the scarf bands repeat in order. The three risers lead to the green leaf, hinged on the east jamb and swung inward."
+      ],
+      "sceneSource": "stories/the-last-broadcast/arrival.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/A08",
+      "id": "A08",
+      "file": "stories/the-last-broadcast/images/A08.webp",
+      "sha256": "c9dde0dfc7a6d9282397457ab6e67f05a44d357cc91366324b6e5a8ccb327b06",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "Arthur steadies the cream and brown recorder with two hands on a separate wooden stool. Its twin reels, center meter and red right knob match the board. The Doctor's hand meets the closed blind, with the scarf's ordered bands visible from both angles."
+      ],
+      "sceneSource": "stories/the-last-broadcast/arrival.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/A09",
+      "id": "A09",
+      "file": "stories/the-last-broadcast/images/A09.webp",
+      "sha256": "b17b660a91070525c49c4d982d0dedb5ad040ae7b6581a13605ebdd9b1021d60",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-south",
+      "locationResult": "pass",
+      "observations": [
+        "Krail crosses the wet south yard in right profile, viewed under the blind. The far anatomical left shoulder is hidden, as in the revised profile board. A closer crop resolves the near hand into two downward fingers with the thumb partly occluded. The west cable-room door lies outside the view."
+      ],
+      "sceneSource": "stories/the-last-broadcast/arrival.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/A11",
+      "id": "A11",
+      "file": "stories/the-last-broadcast/images/A11.webp",
+      "sha256": "0fa12c45a6c4cb81a5c110c0f762eb85294da9d2e0bc7891a197eb075189fa53",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "Arthur holds the cream receiver to his ear and the Doctor points to the map while steadying it with the other hand. Both scarf bands follow the board. Lowered blinds, brick pier and control-room worktop fit the earlier interior."
+      ],
+      "sceneSource": "stories/the-last-broadcast/arrival.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/B07",
+      "id": "B07",
+      "file": "stories/the-last-broadcast/images/B07.webp",
+      "sha256": "22c996ebe0d573775cfa6cf8ab786ee33ddeee91d83ece3d9b124265b99abf8f",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveyprinter.webp",
+          "sha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "exchange-printer",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor observes the compact printer through a four-screw clear guard. His lifted hand stays outside the guard. Both scarf strands keep their order. The rack, arched windows and chapel rafters agree with the exchange board."
+      ],
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/B11",
+      "id": "B11",
+      "file": "stories/the-last-broadcast/images/B11.webp",
+      "sha256": "cc158bc526476350eddd513bcb248a303ea1900da52c507961e2a1e9e0b34cb3",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveyprinter.webp",
+          "sha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "exchange-printer",
+      "locationResult": "pass",
+      "observations": [
+        "Miriam's round spectacles and teal cardigan match her board. Both hands hold the call record beside the guarded rack printer. The copper authentication mark sits on the paper and the rightmost green authorisation square is dark while the other two have light."
+      ],
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/B14",
+      "id": "B14",
+      "file": "stories/the-last-broadcast/images/B14.webp",
+      "sha256": "7aeb916017acce41001f2febf713734280b96edd0f41a749987fedaf39dbdced",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor crouches behind the weighbridge parapet and grips the stone with separate hands. The closed scout hatch has three folded step sections below. Its round socket is right of the hatch and the copper lead enters a flat plate. The brick office edge and distant quarry walls fit the blind-side view."
+      ],
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/B15",
+      "id": "B15",
+      "file": "stories/the-last-broadcast/images/B15.webp",
+      "sha256": "8609859439e6fbe33d419d590feec6fe504adf34bb4d10a0355b19a1dc655dd1",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "Krail holds the closed graphite case at its top edge. Two fingers drape over it and the thumb braces at the rear. His other hand curls at his side and the disc is on his left. The open scout hatch, three steps and right-side uplink appear behind him."
+      ],
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/C02",
+      "id": "C02",
+      "file": "stories/the-last-broadcast/images/C02.webp",
+      "sha256": "eda2353d95aad10b8c8357afe62b0a4917120dee584cca5fef1019817f24c7d0",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "The low parapet conceals the Doctor except for the hat brim. The six-metre graphite sphere shows its equatorial seam, closed hatch and three folded sections, with a visible round port to the right and one copper lead into a ground plate."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/C03",
+      "id": "C03",
+      "file": "stories/the-last-broadcast/images/C03.webp",
+      "sha256": "2570ae4c214cb2e1f0b8369b41c2f52be6c31c990ff97ac937655df0b1f771ea",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-shelter",
+      "locationResult": "pass",
+      "observations": [
+        "The grey corrugated shelter has its small window left of the barred door. A round copper contact is below the catch, and both catch and bar face the scout side. The framing is confined to the shelter rather than the distant ship."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/C04",
+      "id": "C04",
+      "file": "stories/the-last-broadcast/images/C04.webp",
+      "sha256": "e941706251fd07da692815b2d30a388e931c1f37ac2f5b67e30ce3d1ecf1d187",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-office",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor curls four fingers around the green wooden leaf, with the thumb on its hidden side. Ordered scarf bands and the black telephone carry the established references. The exposed red brick rear-door wall opens onto the narrow walled path."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/C06",
+      "id": "C06",
+      "file": "stories/the-last-broadcast/images/C06.webp",
+      "sha256": "85edce9ac517f874820b2003c23d3ed2d5146a31e558466415e329fdf65509ed",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "The narrow white beam comes from a separate small square emitter left of the closed hatch and reaches the shelter window. The round copper uplink socket is visible to the hatch's right, with the lead terminating in the flat ground plate. The shelter bar faces the ship."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/C07",
+      "id": "C07",
+      "file": "stories/the-last-broadcast/images/C07.webp",
+      "sha256": "d6e11aa2be1a4867fd71336f89169a42380d9625655e4b8940f94061aae7a1ba",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-office",
+      "locationResult": "pass",
+      "observations": [
+        "The quarry monitoring panel has its own three square indicators. Amber and coral are lit and the rightmost authorisation position remains dark. Two faint marks appear on the strip under the Doctor's separate hands. Timber and the quarry-facing window match the office."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/C08",
+      "id": "C08",
+      "file": "stories/the-last-broadcast/images/C08.webp",
+      "sha256": "9bf643f65d554d26e23b6c311cfb82ea5de80cfdc1f73cab99266edb69953797",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor holds the blank clipboard by its loop with one hand and braces the parapet with the other. The separate square emitter sends the beam into the board. The round socket right of the closed hatch feeds a short copper lead into the ground plate, and the scarf repeats in order."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/C09",
+      "id": "C09",
+      "file": "stories/the-last-broadcast/images/C09.webp",
+      "sha256": "56642b8b0f17ba87541c02bee5da259fc5f3dd29c1f1ae577dfb562f9e585851",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-office",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor indicates the twin-pin socket without a plug fitted. Both hands connect cleanly to sleeves and the scarf keeps its band order. Timber behind the cable plan and the quarry-facing window match the office board and G13."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/C10",
+      "id": "C10",
+      "file": "stories/the-last-broadcast/images/C10.webp",
+      "sha256": "0012be49961a37d3ec65537eccd033cf49a56a59e0fdd5900a475f30fbf3d691",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "Krail stands at the open hatch lip, with left shoulder disc and the graphite collar and armour in view. The board's rectangular entrance and three broad steps match the frame. Copper leaves the round socket to the hatch's right and descends to the plate."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/C11",
+      "id": "C11",
+      "file": "stories/the-last-broadcast/images/C11.webp",
+      "sha256": "132bece51b41458fdedaefc62d86f5e48a1c498aa0d90e4df0ef7cf5e73dfe9b",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "Krail holds the lid with two thick fingers and an opposing thumb, with the second three-digit hand beside the case strap. The seal and three windows are intact. In the background, the copper lead visibly runs from the hatch-side socket to the ground plate beside the three steps."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/C12",
+      "id": "C12",
+      "file": "stories/the-last-broadcast/images/C12.webp",
+      "sha256": "8aa2b7469fdc208e840eda13d33766c139051b8e15c753eae9e8ff9d529f6e0b",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "The hatch is closed, the three steps folded and the copper lead still in use. It visibly connects the round right-of-hatch socket and low ground plate. The two aerials remain on the far relay ridge, separate from the sphere."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/D02",
+      "id": "D02",
+      "file": "stories/the-last-broadcast/images/D02.webp",
+      "sha256": "ef923567fd1404b8ce9617a037e7697512bfa64acd3798023523346f0f05e122",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-west",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor is bareheaded and holds the hat in one hand while raising the other open. The collar and left shoulder disc identify Krail inside the cable-room doorway. Grey block is visible through the opening from the red-brick service side."
+      ],
+      "sceneSource": "stories/the-last-broadcast/assessment.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/D03",
+      "id": "D03",
+      "file": "stories/the-last-broadcast/images/D03.webp",
+      "sha256": "761b578b8cef43077b69625af8b2145ac8473509d202648339ab5a24d9f96ac7",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-north",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor points to the map with one hand and braces the shelf with the other. Scarf order holds on both visible strands. Krail's two forward fingers and partly concealed thumb meet the shelf. The right profile hides his left disc. Red brick and conduit identify the north corridor."
+      ],
+      "sceneSource": "stories/the-last-broadcast/assessment.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/D04",
+      "id": "D04",
+      "file": "stories/the-last-broadcast/images/D04.webp",
+      "sha256": "a16a2368d0b5486ebb3e43a7a1b48f30e92a6d5da51d0b47020c160a95744e63",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "Arthur points to the console's left meter, while Krail stands beyond the yellow-black boundary with both arms lowered and a left shoulder disc. The paired meters, six toggles, cream phone and TEST plate match the green console beside the east glazing."
+      ],
+      "sceneSource": "stories/the-last-broadcast/assessment.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/D05",
+      "id": "D05",
+      "file": "stories/the-last-broadcast/images/D05.webp",
+      "sha256": "3ec7f08c595559f42e6b7a716d76edfdd97b5a16ef74029092f6e1d4221df694",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-west",
+      "locationResult": "pass",
+      "observations": [
+        "Arthur points to the separate cable-room isolation handle. The guard, labels and red vertical handle match the interior reference. Grey block, heavy cable runs and the red corridor through the doorway establish which room this is. The Doctor's scarf follows the ordered stripes."
+      ],
+      "sceneSource": "stories/the-last-broadcast/assessment.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/D06",
+      "id": "D06",
+      "file": "stories/the-last-broadcast/images/D06.webp",
+      "sha256": "9e9b74ed674b1d2f08bb9c7c08daca00447ef1bebd87a7c279a28c7d88726382",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor offers the unoccupied wooden stool with one open hand. Krail stays standing, with two fingers plus a thumb visible where his hands face the viewer and the disc on his left. The recorder remains on its own stool by the glazing and green console."
+      ],
+      "sceneSource": "stories/the-last-broadcast/assessment.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/D08",
+      "id": "D08",
+      "file": "stories/the-last-broadcast/images/D08.webp",
+      "sha256": "8d7fb7ac4078f0a9320d3aa73e02643638920a8be741bf95b4faac7964b6c0a0",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-west",
+      "locationResult": "pass",
+      "observations": [
+        "Arthur points to the ordinary wire while the separate copper return bridge remains behind the neighboring guard. Grey block and fixed heavy conduit keep the scene in the cable room. The Doctor's arms and hanging scarf ends are distinct, with the prescribed bands."
+      ],
+      "sceneSource": "stories/the-last-broadcast/assessment.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/D11",
+      "id": "D11",
+      "file": "stories/the-last-broadcast/images/D11.webp",
+      "sha256": "efd45e78921ecfb9d5b8a7a382b86b6179d550ffbe8f39bc1f5bcc21d53e16fd",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "The empty stool sits between the Doctor and Krail. The Doctor gestures with a single open hand and rests the other on his knee. Krail's hands are behind his body and the near left shoulder carries the disc. The control-room glass and green console edge match the same room."
+      ],
+      "sceneSource": "stories/the-last-broadcast/assessment.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/D14",
+      "id": "D14",
+      "file": "stories/the-last-broadcast/images/D14.webp",
+      "sha256": "0c40661b216123eae996b640271a19035d76d6c0d27191df1db09a5588d1a766",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "Krail's hand holds the case lid with two fingers and a curled thumb. His other hand rests by the case, all three digits visible. The disc is on his left. The Doctor stays clear of the case and its three windows and copper seal remain intact on the red-brick-side bench."
+      ],
+      "sceneSource": "stories/the-last-broadcast/assessment.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/D15",
+      "id": "D15",
+      "file": "stories/the-last-broadcast/images/D15.webp",
+      "sha256": "d4f69c8196d03873bb34def31fd3abe9a9bf0f558940bc49f1d1ff4966c8b208",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-north",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor stands in the threshold of the north door with the red-brick corridor visibly receding behind him. Krail stands in the control room with the left disc and three-digit hands. The glazing and green console preserve the opposite sides of the control-room angle."
+      ],
+      "sceneSource": "stories/the-last-broadcast/assessment.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/D17",
+      "id": "D17",
+      "file": "stories/the-last-broadcast/images/D17.webp",
+      "sha256": "70552ab43568cef5b026aebb4a92695ca0678021730bf0c9e6288b34c66b634c",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "The case rests closed on the bench with three square windows, strap and upper-right seal. Krail's cropped left arm ends in exactly two fingers and one thumb on the lid, depicting the immediate leave-behind beat specified by the prompt. Red brick and desk light match the bench."
+      ],
+      "sceneSource": "stories/the-last-broadcast/assessment.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/D18",
+      "id": "D18",
+      "file": "stories/the-last-broadcast/images/D18.webp",
+      "sha256": "51086fd92fcf6d2067511df21157e524fa6ea3da62cc2dc0146b87ad6182ad0c",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-south",
+      "locationResult": "pass",
+      "observations": [
+        "Krail carries the closed case by the strap and has one left shoulder disc. The Doctor faces him at the open south door with both scarf strands in order. The right-jamb hinge is visible with the leaf inside. The image shows the upper landing and next tread, with the lowest part of the flight cropped."
+      ],
+      "sceneSource": "stories/the-last-broadcast/assessment.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/G02",
+      "id": "G02",
+      "file": "stories/the-last-broadcast/images/G02.webp",
+      "sha256": "befd97cdbd554dea71521499d542a8abd99bff2a7794f80ef8ce896682d565b2",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor remains on the clear strip with separate lowered hands and the prescribed scarf. Krail stands at the open hatch with the left disc. The three broad steps, right-side copper socket and flat plate align with the scout board."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/G08",
+      "id": "G08",
+      "file": "stories/the-last-broadcast/images/G08.webp",
+      "sha256": "d8f694a271319f51c0dfe501f71a1f426a9b9d6942b77d68a303a1ce2dd6bb71",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-office",
+      "locationResult": "pass",
+      "observations": [
+        "Arthur's right hand holds the pencil, and the left steadies the status form. Only SHELTER LEFT is checked. Timber and the black two-button telephone match the office. The shelter is seen from the office side with the scout-facing door and bar out of view."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/G10",
+      "id": "G10",
+      "file": "stories/the-last-broadcast/images/G10.webp",
+      "sha256": "8f8f4c40bf28341bd2c13e804e027f02507152b259969af00c8a356985bdd27f",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor's open hand addresses Krail without approaching the stairs. Krail's lowered near hand has two fingers plus a thumb and the disc is on the near left shoulder. The three broad steps and right-of-hatch socket match the board. The copper lead continues out the right crop."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/G16",
+      "id": "G16",
+      "file": "stories/the-last-broadcast/images/G16.webp",
+      "sha256": "28a77818a70c9370d9603ed5d71ca1cb4173e3fd66a51c0211ac40a1161acbfc",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-south",
+      "locationResult": "pass",
+      "observations": [
+        "Doctor, Miriam and Arthur have distinct silhouettes and the expected scarf and costumes. The green door, east glazing and rails carry the established south face. Three risers including the landing remain visible between the figures."
+      ],
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/H03",
+      "id": "H03",
+      "file": "stories/the-last-broadcast/images/H03.webp",
+      "sha256": "7a644cc8a069ee40ab44c0017507a3d75e6a570dc60e1efeb7a58951b0d4cb7f",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "Miriam's folded arms stay distinct from the two count sheets on the dry bench. Krail tucks the closed case with its three windows and seal under his arm, with the left disc visible and fingers out of crop. Brick and rainy glazing place it in the control room."
+      ],
+      "sceneSource": "stories/the-last-broadcast/evidence.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/H04",
+      "id": "H04",
+      "file": "stories/the-last-broadcast/images/H04.webp",
+      "sha256": "dbdf9972da94278d11449fd17c4c40542a890b4f616e0c37e2e75340c5bc9713",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "Krail studies the open case. Three teal data fields are visible below the raised lid, with the route field on the right. The hands remain below the case edge. The left disc and copper seal are distinct, and the tight lamp-lit crop is compatible with the relay bench."
+      ],
+      "sceneSource": "stories/the-last-broadcast/evidence.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/H05",
+      "id": "H05",
+      "file": "stories/the-last-broadcast/images/H05.webp",
+      "sha256": "b6b583b7b7b79ef5d7b2316b1e70fbb7bb199c49d9ac71b9eee6fc9a48c783f7",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "Arthur grips the monitoring connector at the case's guarded side port. The lead goes into the case rather than into the relay TEST socket in this beat. Krail watches with his left disc visible. The lamp, conduit and red-brick bench surroundings match the relay."
+      ],
+      "sceneSource": "stories/the-last-broadcast/evidence.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/H08",
+      "id": "H08",
+      "file": "stories/the-last-broadcast/images/H08.webp",
+      "sha256": "f6ed86bb8a9c598af6002baff3a7455e204820f0760c7a092bcdf6cfa41ddc71",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-north",
+      "locationResult": "pass",
+      "observations": [
+        "Krail uses the corridor wall receiver with two fingers and thumb curved around it. The lowered left hand also has three digits and its shoulder carries the disc. The brick corridor, ceiling fixtures and open doorway to the glazed control room match H11 from the same corridor."
+      ],
+      "sceneSource": "stories/the-last-broadcast/evidence.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/H12",
+      "id": "H12",
+      "file": "stories/the-last-broadcast/images/H12.webp",
+      "sha256": "8af1735881128bbe1502eeb0405e97581f2cbe30419b4c0e5841e43d0fac8ae7",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "Arthur holds the cylindrical lead separate from the opened case port. Krail's two fingers rest on the case top and his thumb is behind the edge. The left shoulder disc and intact seal are visible. The three windows, side port and dry bench remain in the established layout."
+      ],
+      "sceneSource": "stories/the-last-broadcast/evidence.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/H17",
+      "id": "H17",
+      "file": "stories/the-last-broadcast/images/H17.webp",
+      "sha256": "c034b6195313e0361ad20feb40fe50c3e3850129174ed7bc0c6611c37f7d06df",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-north",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor gestures once and keeps the other hand in his pocket. The visible scarf follows the prescribed sequence. Krail's near right shoulder has no disc, and its hand has two fingers and thumb. The open green door gives onto the lit red-brick corridor."
+      ],
+      "sceneSource": "stories/the-last-broadcast/evidence.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/J03",
+      "id": "J03",
+      "file": "stories/the-last-broadcast/images/J03.webp",
+      "sha256": "b6da18902a0cbc740701768770eddd37b16792cdbdc0f9b5127fabf9cab47456",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor and Krail study the open case without hands on the controls. His visible scarf and Krail's left shoulder disc match their boards. The third window, intact seal, bench lamp and exposed brick agree with the other final relay angles."
+      ],
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/J08",
+      "id": "J08",
+      "file": "stories/the-last-broadcast/images/J08.webp",
+      "sha256": "d08350743a156d3323c04c88c2c1f99cc4e4a0a70169b48eb558ff4adb3453b5",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor and Krail lean over the case with arms clear of the face. Three teal blocks appear only in the rightmost routing display. The case, left shoulder disc and scarf bands agree with the references and the same brick-side bench."
+      ],
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/J12",
+      "id": "J12",
+      "file": "stories/the-last-broadcast/images/J12.webp",
+      "sha256": "185725f2c6f003023c76dfa5fed845c8ddb76e7ea90d529aa456f4afd24caef3",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor's folded hands sit clear of the open case. Krail is shown from his right, with the disc on the hidden side. The three windows and copper seal are intact. The louvred blind and brick edge are compatible with the control-room blind area."
+      ],
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/J16",
+      "id": "J16",
+      "file": "stories/the-last-broadcast/images/J16.webp",
+      "sha256": "3fbdeeb5c92ebfea24919e005c3276744d6e3d515a422c8521dc8a1db1fdfcea",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "The opposing profiles show the Doctor's ordered scarf and Krail's disc on the visible left shoulder. The rain-streaked glass and violet shadow fit the room. The sound source and both sets of hands are deliberately outside the close framing."
+      ],
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/J17",
+      "id": "J17",
+      "file": "stories/the-last-broadcast/images/J17.webp",
+      "sha256": "3c0cecb36168bc5541a9c83488f6284eed4708c06065afe5388fcfbac345eb5d",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "Krail is in right profile with the left disc hidden. His gaze is directed to the open case, whose rightmost display alone shows coral marks. The upper-right copper seal and strap remain intact on the same brick-side work surface."
+      ],
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/J18",
+      "id": "J18",
+      "file": "stories/the-last-broadcast/images/J18.webp",
+      "sha256": "c95c7d14b304b89e54e73e4ff0ee2bcb2493baa6d14891513bff608e4394d61f",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-north",
+      "locationResult": "pass",
+      "observations": [
+        "Krail turns toward the Doctor at the control-room threshold and opens one hand with exactly two fingers and a thumb. His near right shoulder is unbadged. The Doctor's scarf follows the board and the green door opens onto a windowless red-brick corridor."
+      ],
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/J23",
+      "id": "J23",
+      "file": "stories/the-last-broadcast/images/J23.webp",
+      "sha256": "7acda2a9713d4b9a44885da50911624041f811351e1b0fc5a80d6f897f54a96a",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-north",
+      "locationResult": "pass",
+      "observations": [
+        "The Doctor and Krail share the open control-room doorway. Krail's left disc and two fingers plus thumb are visible where the hands face the viewer. The Doctor's scarf bands remain ordered. Brick, overhead lights and the clear exit run continue behind them."
+      ],
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/E02",
+      "id": "E02",
+      "file": "stories/the-last-broadcast/images/E02.webp",
+      "sha256": "32bc8be8f40b0ffcf74521955dfcd7ceacb1415f9e536e97dab18fc73d46141d",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-control",
+      "locationResult": "pass",
+      "observations": [
+        "Krail stands beside the green console under coral warning light. The cream phone is off its cradle and a programme toggle is visibly displaced. His left shoulder disc and two fingers plus a thumb on each lowered hand match the board."
+      ],
+      "sceneSource": "stories/the-last-broadcast/endings.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/E03",
+      "id": "E03",
+      "file": "stories/the-last-broadcast/images/E03.webp",
+      "sha256": "84460a39920dfb24a15865a1d10b64e45383aa3225ebf7f28261e821580f052b",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-scout",
+      "locationResult": "pass",
+      "observations": [
+        "Krail is partly below the hatch sill inside the ship as he withdraws. The open moment precedes the hatch closing. The near left disc is just visible. The three fold-down steps, round socket to the hatch's right and copper lead to the plate match the scout board."
+      ],
+      "sceneSource": "stories/the-last-broadcast/endings.ts"
+    },
+    {
+      "key": "the-last-broadcast/scene/E11",
+      "id": "E11",
+      "file": "stories/the-last-broadcast/images/E11.webp",
+      "sha256": "7f24832cb9a44527c63a3afbbd890a762608e26832b11818991054edbdd04728",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:03:16.808754+00:00",
+      "result": "pass",
+      "locationGroup": "relay-south",
+      "locationResult": "pass",
+      "observations": [
+        "Krail holds the closed case to his chest, with two supporting fingers and a thumb at the lower edge and his left disc visible. The brick service threshold looks out onto rain and moor. The angle shows the upper threshold with the exterior risers below the crop."
+      ],
+      "sceneSource": "stories/the-last-broadcast/endings.ts"
+    }
+  ],
+  "totals": {
+    "main": {
+      "pass": 52
+    },
+    "location": {
+      "pass": 52
+    }
+  }
+}

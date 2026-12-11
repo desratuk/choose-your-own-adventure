@@ -1,0 +1,60 @@
+{
+  "state": "passed",
+  "scope": "Production Vite build. Checked the picker and both opening pages of each extended game on desktop and mobile.",
+  "desktop": {
+    "width": 1365,
+    "height": 900
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "results": [
+    {
+      "id": "echoes-of-hoth",
+      "initialGameWebPLoaded": true,
+      "desktopAndMobileScreenshotsInspected": true,
+      "noMobileHorizontalOverflow": true,
+      "saveReloadRetainsPage": true,
+      "mediumUndoReturnsPreviousPage": true,
+      "screenshots": [
+        "output/playwright/echoes-of-hoth-production-desktop.png",
+        "output/playwright/echoes-of-hoth-production-mobile.png"
+      ],
+      "secondGameWebPLoaded": true,
+      "firstChoiceAdvances": true
+    },
+    {
+      "id": "isla-nublar-after-hours",
+      "initialGameWebPLoaded": true,
+      "desktopAndMobileScreenshotsInspected": true,
+      "noMobileHorizontalOverflow": true,
+      "saveReloadRetainsPage": true,
+      "mediumUndoReturnsPreviousPage": true,
+      "screenshots": [
+        "output/playwright/isla-nublar-after-hours-production-desktop.png",
+        "output/playwright/isla-nublar-after-hours-production-mobile.png"
+      ],
+      "secondGameWebPLoaded": true,
+      "firstChoiceAdvances": true
+    },
+    {
+      "id": "the-last-broadcast",
+      "initialGameWebPLoaded": true,
+      "desktopAndMobileScreenshotsInspected": true,
+      "noMobileHorizontalOverflow": true,
+      "saveReloadRetainsPage": true,
+      "mediumUndoReturnsPreviousPage": true,
+      "screenshots": [
+        "output/playwright/the-last-broadcast-production-desktop.png",
+        "output/playwright/the-last-broadcast-production-mobile.png"
+      ],
+      "secondGameWebPLoaded": true,
+      "firstChoiceAdvances": true
+    }
+  ],
+  "notes": [
+    "The browser restored the second page after a reload. Medium undo returned to the opening page. The six screenshots were visually checked.",
+    "The browser console recorded a missing favicon on the picker."
+  ]
+}

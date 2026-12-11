@@ -16,7 +16,7 @@ repository except the excluded material listed in section 2. This includes:
 
 You may use this code, including to build your own games with your own stories.
 
-2. Back to the Future content: NOT licensed
+2. Franchise content: NOT licensed
 -------------------------------------------
 The following are excluded from the MIT License. No licence of any kind is
 granted for them:
@@ -27,6 +27,12 @@ granted for them:
   - stories/fratelli-run/    (story text, characters, dialogue, image prompts,
                               illustrations, theme and all other files in it)
   - docs/fratelli-run/       (story bible and outline)
+  - stories/echoes-of-hoth/  (Star Wars story pack, including text and artwork)
+  - docs/echoes-of-hoth/     (story bible, outline and reviews)
+  - stories/isla-nublar-after-hours/ (Jurassic Park story pack, including text and artwork)
+  - docs/isla-nublar-after-hours/    (story bible, outline and reviews)
+  - stories/the-last-broadcast/     (Doctor Who story pack, including text and artwork)
+  - docs/the-last-broadcast/        (story bible, outline and reviews)
   - reference/               (art reference images)
 
 "Back to the Future", its characters (including Doc Brown, Marty McFly and the
@@ -44,8 +50,14 @@ the Fratelli family), names, places and related marks are the property of their
 respective owners, including Warner Bros. and Amblin Entertainment. The same
 terms apply to the material from that film.
 
+"Star Wars", "Jurassic Park" and "Doctor Who", their characters, names,
+places, designs and related marks belong to their respective owners. The
+same exclusion and unofficial, non-commercial fan-project terms apply to
+the three corresponding story packs and their accompanying material.
+
 To build something of your own, replace everything in stories/stopped-clocks/
-and stories/fratelli-run/ with your own original story packs.
+and the other franchise story packs listed above with your own original
+story packs.
 
 3. Third-party components
 -------------------------

@@ -1,0 +1,575 @@
+{
+  "reviewer": "critic-five",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "the-last-broadcast",
+  "scope": "Native full review of revised A09 and exact independent adjudication of nine retained Claude findings. Location results assess fixed physical geometry separately from costume, text and character staging.",
+  "method": "Inspected the frozen native WebPs and every mandatory board, with detail crops of the scarf, collar and gate. Verified SHA-256 of each export and current required board against the coverage snapshot. For A09 also verified the source against the repair record. Compared source prose and exact visual anchors.",
+  "findingsSource": "docs/art-reviews/independent-claude-feedback.md",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "locationGroups": [
+    {
+      "id": "village-green",
+      "invariant": "Closed blue TARDIS with front hardware only, beside the village-green telephone shelter and road drain.",
+      "anchorHashes": [],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ]
+    },
+    {
+      "id": "relay-south-yard",
+      "invariant": "The control-room blinds overlook the wet south yard, with the west-end lattice aerials and Y-post perimeter visible according to framing.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A01.webp",
+          "sha256": "8c2da6413527bd870f5f39d9929f1d57fd830eadd61cdb21eccae244fd12ffb6"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/A08.webp",
+          "sha256": "c9dde0dfc7a6d9282397457ab6e67f05a44d357cc91366324b6e5a8ccb327b06"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D14.webp",
+          "sha256": "0c40661b216123eae996b640271a19035d76d6c0d27191df1db09a5588d1a766"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H08.webp",
+          "sha256": "f6ed86bb8a9c598af6002baff3a7455e204820f0760c7a092bcdf6cfa41ddc71"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        }
+      ]
+    },
+    {
+      "id": "quarry-weighbridge",
+      "invariant": "The low masonry coping overlooks the graphite scout from the quarry office blind side. The scout has one equatorial seam, rectangular hatch, three steps and the distinct hatch-side uplink.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B14.webp",
+          "sha256": "7aeb916017acce41001f2febf713734280b96edd0f41a749987fedaf39dbdced"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C06.webp",
+          "sha256": "85edce9ac517f874820b2003c23d3ed2d5146a31e558466415e329fdf65509ed"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C08.webp",
+          "sha256": "9bf643f65d554d26e23b6c311cfb82ea5de80cfdc1f73cab99266edb69953797"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        }
+      ]
+    },
+    {
+      "id": "exchange-interior",
+      "invariant": "The chapel nave has arched glazing, a green pointed door and rack aisles beside the separate wooden switchboard and work desk.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B05.webp",
+          "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ]
+    },
+    {
+      "id": "quarry-office-rear",
+      "invariant": "The wall with the quarry-facing window and cable plan is timber. The opposite rear wall is red brick with a green door onto the narrow stone-walled path.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C04.webp",
+          "sha256": "e941706251fd07da692815b2d30a388e931c1f37ac2f5b67e30ce3d1ecf1d187"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G08.webp",
+          "sha256": "d8f694a271319f51c0dfe501f71a1f426a9b9d6942b77d68a303a1ce2dd6bb71"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G13.webp",
+          "sha256": "94995b6b7ea3ae988cf0435d0f43b6305265bdb1d125a2170fad2a304760fdae"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G14.webp",
+          "sha256": "859b825f09a1422d0241afa5d0691c3eb924cdf9382911c662330485f3f4e4a2"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ]
+    },
+    {
+      "id": "quarry-rear-gate",
+      "invariant": "The green leaf is hinged to one stone pier and hooked clear of the narrow route between G05 and G14. A small overhang covers the gate area.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/G05.webp",
+          "sha256": "e99a90223436e5664f996ba85016386b9849447c40c87cfa4d9bdd52b8d93db7"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G14.webp",
+          "sha256": "859b825f09a1422d0241afa5d0691c3eb924cdf9382911c662330485f3f4e4a2"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ]
+    },
+    {
+      "id": "relay-control-room",
+      "invariant": "The green console sits beside the east and south windows. Its two amber meters, six toggles and separate phone, TEST socket and pilot remain in place. The north green door opens to the straight red-brick corridor.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H17.webp",
+          "sha256": "c034b6195313e0361ad20feb40fe50c3e3850129174ed7bc0c6611c37f7d06df"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H19.webp",
+          "sha256": "6ac36aadb399394281ed07e32b44fce0f863697e76515dbf64d25454c0b81a90"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J04.webp",
+          "sha256": "f1220b86213f3aef4b304dc59d20ea345645cee6f9f254f20ae1673a60b1ec08"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J19.webp",
+          "sha256": "be46314441561d06825a35411e6ac72305c1c724d0a8b36b63c101e88afdb084"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J28.webp",
+          "sha256": "39e3ad814a9d1b2c7f17dc806fdea94a73e6d6f9560e5825a6ba0739c54ee4e4"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        }
+      ]
+    },
+    {
+      "id": "relay-north-corridor",
+      "invariant": "The windowless red-brick passage reaches the glazed control room and the distinct grey-block cable room. The wall-mounted cable isolation lever is separate from the console stop.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H17.webp",
+          "sha256": "c034b6195313e0361ad20feb40fe50c3e3850129174ed7bc0c6611c37f7d06df"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H19.webp",
+          "sha256": "6ac36aadb399394281ed07e32b44fce0f863697e76515dbf64d25454c0b81a90"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J28.webp",
+          "sha256": "39e3ad814a9d1b2c7f17dc806fdea94a73e6d6f9560e5825a6ba0739c54ee4e4"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/A02",
+      "id": "A02",
+      "file": "stories/the-last-broadcast/images/A02.webp",
+      "sha256": "2747de662977bed5c993e7480a8863ffba7745698570c59aa2646895bfab361f",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/tardis.webp",
+          "sha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:38:56.868656+00:00",
+      "result": "fail",
+      "locationGroup": "village-green",
+      "locationResult": "pass",
+      "sourceFinding": "A02-1",
+      "observations": [
+        "The teaspoon-side scarf tail at x330–412, y630–720 has mustard knit directly against moss and plum fringe. The exposed mustard-to-moss seam remains visible below the sleeve, so the cuff cannot account for the absent cream and rust. The lifted opposite tail, spoon, drain, closed TARDIS and adjacent shelter otherwise match."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A09",
+      "id": "A09",
+      "file": "stories/the-last-broadcast/images/A09.webp",
+      "sha256": "690eb83d160517f57e7147e756282bd179bad5cf27b6570118c6defa0c5e94c0",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:38:56.868656+00:00",
+      "result": "pass",
+      "locationGroup": "relay-south-yard",
+      "locationResult": "pass",
+      "sourceFinding": "A09 collar",
+      "observations": [
+        "Krail appears in anatomical right profile through the blind gap. The silver collar band is plain in this profile, the maroon left disc stays on the hidden shoulder, and the near hand has two thick fingers and one thumb with the far hand partly foreshortened. Both legs and boots are distinct. The window cord, wet south yard, Y-post fence and partially framed west aerial agree with A01 and A08."
+      ],
+      "sourceFile": "stories/the-last-broadcast/art-src/A09.png",
+      "sourceSha256": "1e93dcd538360bb490ccaaaeca512f7fa0b3fd1fa3fcd6eebb13d9631e1c79d6",
+      "producerRecord": "stories/the-last-broadcast/art-src/continuity-A09-plain-right-collar.json"
+    },
+    {
+      "key": "the-last-broadcast/scene/C02",
+      "id": "C02",
+      "file": "stories/the-last-broadcast/images/C02.webp",
+      "sha256": "eda2353d95aad10b8c8357afe62b0a4917120dee584cca5fef1019817f24c7d0",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:38:56.868656+00:00",
+      "result": "fail",
+      "locationGroup": "quarry-weighbridge",
+      "locationResult": "pass",
+      "sourceFinding": "C02-1",
+      "observations": [
+        "At x90–385, y416–546 the brown hat sits behind the far edge of the coping. No curls, face, hand or coat on the near side establishes the Doctor concealed beside the viewpoint as prose requires. The coping and scout geometry themselves agree with the board and neighbor views, including the three folded steps and copper lead reaching the ground plate."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F08",
+      "id": "F08",
+      "file": "stories/the-last-broadcast/images/F08.webp",
+      "sha256": "62245003708aab34633d094db168cbbdf5012d4bce86f579d484551b8cc80dc4",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:38:56.868656+00:00",
+      "result": "fail",
+      "locationGroup": "exchange-interior",
+      "locationResult": "pass",
+      "sourceFinding": "F08-1",
+      "observations": [
+        "Miriam pauses above the arrival column and the school sheet is partly filled. At x345–540, y510–695, readable rows under CONTACTED say milk, coal, bread, gas, laundry, rent, repair and post. The prose tracks households, so these should read as neutral household identifiers or indistinct writing. The nave, rack aisle and switchboard agree with the board."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G06",
+      "id": "G06",
+      "file": "stories/the-last-broadcast/images/G06.webp",
+      "sha256": "fc3f832457f2a4eaaf5552e23cee3b3afde9115368a4c5dde2891ff6589f456b",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:38:56.868656+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-office-rear",
+      "locationResult": "pass",
+      "sourceFinding": "OFFICE-1",
+      "observations": [
+        "Arthur handles the isolated tester beside the correct two-button phone. The Doctor watches from the green rear door onto the walled inspection path. The visible brick wraps the rear doorway, as in C04 and G14. The window and cable-plan wall that G08 and G13 establish as timber is outside this view."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G09",
+      "id": "G09",
+      "file": "stories/the-last-broadcast/images/G09.webp",
+      "sha256": "01cd26a1ca5a21deb0b204016b73d482aae67ea5b38adb05c5e49faecee52360",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:38:56.868656+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-rear-gate",
+      "locationResult": "pass",
+      "sourceFinding": "G09-1",
+      "observations": [
+        "The green leaf and strap sit behind Arthur under the overhang, and the strip of stone at the leaf’s right is consistent with the adjacent wall. The open lane to the right runs under the roof edge and onward between the walls. No latch is visible across that lane. The crop supports the folded-leaf reading of G05 and G14, with Arthur concealing the hook and two red-capped flasks on the low wall."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G14",
+      "id": "G14",
+      "file": "stories/the-last-broadcast/images/G14.webp",
+      "sha256": "859b825f09a1422d0241afa5d0691c3eb924cdf9382911c662330485f3f4e4a2",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:38:56.868656+00:00",
+      "result": "pass",
+      "locationGroup": "quarry-office-rear",
+      "locationResult": "pass",
+      "sourceFinding": "OFFICE-1",
+      "observations": [
+        "The visible brick jambs flank the green rear office door. Arthur holds and writes the notice, and the Doctor watches the clear stone path through the visibly open green gate beneath its roof. The desk phone and tester match G06. The window and timber cable-plan wall remain outside the camera angle, so the brick does not conflict with G08 or G13."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H09",
+      "id": "H09",
+      "file": "stories/the-last-broadcast/images/H09.webp",
+      "sha256": "7c3d057f878cc50de230b5f62bd27ffc448313e4ae8c521d1a2609553cb4eae2",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:38:56.868656+00:00",
+      "result": "fail",
+      "locationGroup": "relay-control-room",
+      "locationResult": "pass",
+      "sourceFinding": "H09-1",
+      "observations": [
+        "Arthur’s horizontal thighs, low leaning torso and visible curved chair back depict him seated, with the hand hanging past the edge. The prose describes the restored-programme listening pose standing with one hand beside the controls. The six toggles, two meters, cream no-dial phone, empty TEST socket, dark pilot and glazed corner agree with the fixed layout."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H11",
+      "id": "H11",
+      "file": "stories/the-last-broadcast/images/H11.webp",
+      "sha256": "a2bef7b4ab200387ad6698910e7d327f9898a27ace9e01dbe6e1113563a1e467",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/arthur.webp",
+          "sha256": "01b13318669123f67f94dafdae69ff16462ead62bdd9194434c883c7190a02e9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:38:56.868656+00:00",
+      "result": "fail",
+      "locationGroup": "relay-north-corridor",
+      "locationResult": "pass",
+      "sourceFinding": "H11-1",
+      "observations": [
+        "At x376–427, y382–532 the Doctor’s visible strand breaks the five-colour repeat, with rust directly below moss and cream directly below plum before the final moss and plum. The figure and scarf remain readable at native size. The cable-room wall is grey block, the separate hall is red brick, and Arthur handles the guarded wall isolator as required."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H20",
+      "id": "H20",
+      "file": "stories/the-last-broadcast/images/H20.webp",
+      "sha256": "99affe3191607bd8ce94cffaecebcee15b5d56105e2981b3f27c2376db5ec271",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T01:38:56.868656+00:00",
+      "result": "fail",
+      "locationGroup": "relay-control-room",
+      "locationResult": "pass",
+      "sourceFinding": "H20-1",
+      "observations": [
+        "The two exposed scarf ends at x244–401, y324–409 each stop flat near the waistcoat after one sequence. Both terminations are visible ahead of the coat and without the repeated length or fringe anchored by the board and H19. Miriam’s folder, the rainy glazing and the green door into the brick north corridor match the scene."
+      ]
+    }
+  ],
+  "totals": {
+    "main": {
+      "fail": 6,
+      "pass": 4
+    },
+    "location": {
+      "pass": 10
+    }
+  }
+}

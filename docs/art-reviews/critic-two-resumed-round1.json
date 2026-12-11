@@ -1,0 +1,1116 @@
+{
+  "reviewer": "critic-two",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "method": "Individually viewed each source PNG and WebP at original resolution, compared current reference-manifest prompts and source jobs/arrival states. Historical approvals unchanged.",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/reference/player-workwear",
+      "kind": "reference",
+      "id": "player-workwear",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+      "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465",
+      "currentSha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/references/player-workwear.png",
+      "sourceSha256": "6d446d2931e49d8f3414fb51bfb3a2d49a16e77cb6306ac0245edf64b69143ab",
+      "result": "pass",
+      "stage": "reference source PNG and WebP",
+      "issues": [],
+      "observations": [
+        "Garment/rear/cropped views keep hood empty and all skin, hair, face, wrists and hands hidden. Olive shell, cream cuff inset, khaki trousers, dark rubber boots consistent."
+      ],
+      "referenceHashes": [],
+      "referenceManifestFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/manifest.json",
+      "referenceManifestSha256": "2fc84df382ba59c7309be9ff18449f09132ee0ad76afb516bfb94c06ba49c89d",
+      "promptSha256": "30257f9824b194914e3d3bd041cdabaa54a0934f6b93eaaf2277050a280116ec"
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/stair-shoring",
+      "kind": "reference",
+      "id": "stair-shoring",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/stair-shoring.webp",
+      "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432",
+      "currentSha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/references/stair-shoring.png",
+      "sourceSha256": "3d7819a06639af591584e2f73c5464b7f10c6a2dfaaea299711b19018993fd97",
+      "result": "pass",
+      "stage": "reference source PNG and WebP",
+      "issues": [],
+      "observations": [
+        "Revised source/WebP have exactly two coherent three-quarter blocks, front U-notch, end-grain rectangle and true top rectangle showing transverse notch boundaries. No floating bearer/load assembly or extra equipment."
+      ],
+      "referenceHashes": [],
+      "referenceManifestFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/manifest.json",
+      "referenceManifestSha256": "9f497962ab233d4d35e60921df52ddd98a6db6e49d73acb250cd77efceb24d82",
+      "promptSha256": "afbf2a84591f75c2fac3c4d67ccc169e39a9d63609afb14936de12a8dcc01268",
+      "previousVersionReviews": [
+        {
+          "sha256": "1c244b03bda2b1773a4e1b8116cf53d292b96c33d50781ade8ee3f720b826e03",
+          "sourceSha256": "3d7819a06639af591584e2f73c5464b7f10c6a2dfaaea299711b19018993fd97",
+          "result": "pending",
+          "issues": [
+            {
+              "severity": "minor",
+              "region": "lower orthographic views x190\u20131340/y315\u2013910",
+              "detail": "Long lower views repeat front/side U silhouettes; true overhead plan showing rectangular upper face and transverse notch is absent despite prompt requiring top orthographic. Block design itself coherent.",
+              "fix": "Replace one duplicate lower pair with true top-down views; preserve three-quarter pair and front/side views."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/reference/gallimimus-1993",
+      "kind": "reference",
+      "id": "gallimimus-1993",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/gallimimus-1993.webp",
+      "sha256": "189d123ed393f4a385457fbbb63bf7d3d38dcb4b6f9519636fadd4e97dcf66d7",
+      "currentSha256": "189d123ed393f4a385457fbbb63bf7d3d38dcb4b6f9519636fadd4e97dcf66d7",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/references/gallimimus-1993.png",
+      "sourceSha256": "9a35c29d2c801e1a4a45984ff565cb2b27bf19bf111c2a0dd7ad74b26cc82fc3",
+      "result": "pass",
+      "stage": "reference source PNG and WebP",
+      "issues": [],
+      "observations": [
+        "Exactly three distinct connected complete full-body studies; all necks/heads present. Coherent two forelimbs/two hindlimbs, three fingers/toes, horizontal tail, fixed ochre mottling/cream belly."
+      ],
+      "referenceHashes": [],
+      "referenceManifestFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/manifest.json",
+      "referenceManifestSha256": "2fc84df382ba59c7309be9ff18449f09132ee0ad76afb516bfb94c06ba49c89d",
+      "promptSha256": "166b248785b30ec4511a76e36566af44fa4aa53dc171439a5fba5e8b9b7b0f17"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P01",
+      "kind": "scene",
+      "id": "P01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P01.webp",
+      "sha256": "bcd580830ecde5e819910e1e36db497409b0e6ed87c42edee47316674a8c64b0",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P01.png",
+      "sourceSha256": "791856560709206e62067df34eb85a77ea21cd48f136bd1422b40f51238ad37f",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Mara matches reference face/curls/amber spectacles/olive cape/rust polo/khaki trousers/black boots. Natural anatomy, no extra cast; correct rainy afternoon. Empty road/low electric fence, no bus/dinosaurs."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "pageState": {
+        "margin": [
+          175,
+          135,
+          130
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "jobSha256": "300e10b5478d9cd4d6cc995f9d54ef071712e32b91e0ec72c98807ca5071d15f"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P02",
+      "kind": "scene",
+      "id": "P02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P02.webp",
+      "sha256": "be8fe989417df8428469ba61a6bef3580cb2a1192182974be13a863fd61905cd",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P02.png",
+      "sourceSha256": "f136c91e7b0243ce65fa65813d060cb065d7c0dd056460d6ebc8273f4ec645c3",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Mara matches reference face/curls/amber spectacles/olive cape/rust polo/khaki trousers/black boots. Natural anatomy, no extra cast; correct rainy afternoon. Exactly four blank outlined board spaces; boot shelves, plausible 1993 office, no text."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "pageState": {
+        "margin": [
+          175,
+          135,
+          130
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "jobSha256": "916e2eec4232159bc6a8afedf5f2edba6803935614eaefd8a069f0467618f125"
+    },
+    {
+      "key": "echoes-of-hoth/scene/B16",
+      "kind": "scene",
+      "id": "B16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B16.webp",
+      "sha256": "99b0dddd61ad01bfb02d0cfd685b51a873832bb04d36b273dde915e5fcd033ae",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B16.png",
+      "sourceSha256": "29b659a594036d452a7ad8b677e6e620aedcf5577615b89497c756bce7f7e060",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Cropped gloves with coherent grips/visible anatomy; no unlisted cast or optional gear; setting and machinery match scene/state and established Hoth treatment."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "pageState": {
+        "reserve": [
+          90,
+          75,
+          65,
+          95,
+          80,
+          70
+        ],
+        "aboard": [
+          false
+        ],
+        "recovery": [
+          "none"
+        ],
+        "ledger": [
+          true,
+          false
+        ],
+        "pulse": [
+          false
+        ],
+        "survey": [
+          false
+        ],
+        "cargo": [
+          false
+        ],
+        "relay": [
+          false
+        ],
+        "crew": [
+          false
+        ],
+        "tested": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/B17",
+      "kind": "scene",
+      "id": "B17",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B17.webp",
+      "sha256": "09a5a49c3c199f106772c7bd1e7e5fdf71846c1257859019b0e9f55569cf6e91",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B17.png",
+      "sourceSha256": "50808be327566755845f7b89dfa65f7bfc81308e3e80ee81d2e0ccb14c60fa3c",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Cropped gloves with coherent grips/visible anatomy; no unlisted cast or optional gear; setting and machinery match scene/state and established Hoth treatment."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "pageState": {
+        "reserve": [
+          90,
+          75,
+          65,
+          95,
+          80,
+          70
+        ],
+        "aboard": [
+          false
+        ],
+        "recovery": [
+          "none"
+        ],
+        "ledger": [
+          true,
+          false
+        ],
+        "pulse": [
+          false
+        ],
+        "survey": [
+          false
+        ],
+        "cargo": [
+          false
+        ],
+        "relay": [
+          false
+        ],
+        "crew": [
+          false
+        ],
+        "tested": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/B18",
+      "kind": "scene",
+      "id": "B18",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B18.webp",
+      "sha256": "802ade04488cf2c402614f12d2455ed1f7539eefa605a469e6587c6597729a2c",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B18.png",
+      "sourceSha256": "41db85a6844052ffdcd17fa69de539edbf4b178a909f4bfaec2a43c928481c14",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Cropped gloves with coherent grips/visible anatomy; no unlisted cast or optional gear; setting and machinery match scene/state and established Hoth treatment."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "pageState": {
+        "reserve": [
+          90,
+          75,
+          65,
+          85,
+          95,
+          70,
+          60,
+          80,
+          50,
+          55
+        ],
+        "aboard": [
+          false
+        ],
+        "recovery": [
+          "none"
+        ],
+        "ledger": [
+          true,
+          false
+        ],
+        "pulse": [
+          false,
+          true
+        ],
+        "survey": [
+          false
+        ],
+        "cargo": [
+          false
+        ],
+        "relay": [
+          false
+        ],
+        "crew": [
+          false
+        ],
+        "tested": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/B19",
+      "kind": "scene",
+      "id": "B19",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B19.webp",
+      "sha256": "a166f792096625f9dea36b51ee3678693d9f084bf2c7e0764bfe07f9bf6cef28",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B19.png",
+      "sourceSha256": "0bf3b93327fda0b6e1caeb4e6d1cf62afae9ad7a52826404f4f8ed11e1e1c375",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Coherent two-hand card grip; shut round pressure door, cold ice corridor and amber work lamps consistent."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "pageState": {
+        "reserve": [
+          90,
+          75,
+          65,
+          85,
+          95,
+          70,
+          60,
+          80,
+          50,
+          55
+        ],
+        "aboard": [
+          false
+        ],
+        "recovery": [
+          "none"
+        ],
+        "ledger": [
+          true,
+          false
+        ],
+        "pulse": [
+          false,
+          true
+        ],
+        "survey": [
+          false
+        ],
+        "cargo": [
+          false
+        ],
+        "relay": [
+          false
+        ],
+        "crew": [
+          false
+        ],
+        "tested": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/B20",
+      "kind": "scene",
+      "id": "B20",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/B20.webp",
+      "sha256": "47d665f05f7cd55aae9a35a966659f74a00f720c07505f843d34a249762dda25",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/B20.png",
+      "sourceSha256": "89bd0d2c763c1571dc71db71f79e45feee7293a0e274513714c9799cd9c4a4ce",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Cropped gloves/comlink and empty vestibule coherent; no optional companion/gear implied; cold daylight/amber lamps and route state consistent."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "pageState": {
+        "reserve": [
+          90,
+          75,
+          65,
+          85,
+          95,
+          70,
+          60,
+          80,
+          50,
+          55
+        ],
+        "aboard": [
+          false
+        ],
+        "recovery": [
+          "none"
+        ],
+        "ledger": [
+          true,
+          false
+        ],
+        "pulse": [
+          false,
+          true
+        ],
+        "survey": [
+          false
+        ],
+        "cargo": [
+          false
+        ],
+        "relay": [
+          false
+        ],
+        "crew": [
+          false
+        ],
+        "tested": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/C01",
+      "kind": "scene",
+      "id": "C01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C01.webp",
+      "sha256": "95382dde085ca4689d0c66bf03c9c5bfddf2fce2646b51ababf3fd84b8ea9558",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C01.png",
+      "sourceSha256": "8ddcea4111de81fa29c18a0010503a85481098a2f331988bc21e81f8afe6a641",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Cropped gloves/comlink and empty vestibule coherent; no optional companion/gear implied; cold daylight/amber lamps and route state consistent."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "pageState": {
+        "reserve": [
+          85,
+          70,
+          60,
+          80,
+          90,
+          65,
+          55,
+          75,
+          45,
+          50
+        ],
+        "aboard": [
+          false
+        ],
+        "recovery": [
+          "none"
+        ],
+        "ledger": [
+          true,
+          false
+        ],
+        "pulse": [
+          false,
+          true
+        ],
+        "survey": [
+          false
+        ],
+        "cargo": [
+          false
+        ],
+        "relay": [
+          false
+        ],
+        "crew": [
+          false
+        ],
+        "tested": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/C02",
+      "kind": "scene",
+      "id": "C02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C02.webp",
+      "sha256": "765dc3a696f1ceb367cbfce2d2ce30fa92224b0d7aa17a2d51f48238e0e21a94",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C02.png",
+      "sourceSha256": "2b820ddb89cf755cb4d3ed0e3cb6ee935ab968066ef853777fd1b84be1fcbc53",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Cropped gloves/comlink and empty vestibule coherent; no optional companion/gear implied; cold daylight/amber lamps and route state consistent."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "pageState": {
+        "reserve": [
+          85,
+          70,
+          60,
+          80,
+          90,
+          65,
+          55,
+          75,
+          45,
+          50
+        ],
+        "aboard": [
+          false
+        ],
+        "recovery": [
+          "none"
+        ],
+        "ledger": [
+          true,
+          false
+        ],
+        "pulse": [
+          false,
+          true
+        ],
+        "survey": [
+          false
+        ],
+        "cargo": [
+          false
+        ],
+        "relay": [
+          false
+        ],
+        "crew": [
+          false
+        ],
+        "tested": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/C03",
+      "kind": "scene",
+      "id": "C03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C03.webp",
+      "sha256": "fe577d81950ff4c4221cf0bbbaf992061abdbda7f36efd1c79751304bdaf5025",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C03.png",
+      "sourceSha256": "5e71d30f06fa6edb11610b1ffe1da65cb89b184c94ee04fe5f8b6cefa289bd7a",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Scene has no extra cast; cropped glove anatomy/grips coherent; three-bar grey mast and middle orange pennant where present, ribbed hatch/handrail, cold daylight and powder snow match reference/state."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "pageState": {
+        "reserve": [
+          85,
+          70,
+          60,
+          80,
+          90,
+          65,
+          55,
+          75,
+          45,
+          50
+        ],
+        "aboard": [
+          false
+        ],
+        "recovery": [
+          "none"
+        ],
+        "ledger": [
+          true,
+          false
+        ],
+        "pulse": [
+          false,
+          true
+        ],
+        "survey": [
+          false
+        ],
+        "cargo": [
+          false
+        ],
+        "relay": [
+          false
+        ],
+        "crew": [
+          false
+        ],
+        "tested": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/C04",
+      "kind": "scene",
+      "id": "C04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C04.webp",
+      "sha256": "53314fd3d10514267345290c20d06c51618959bd50b8a8db953f626f0608076f",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C04.png",
+      "sourceSha256": "18159739d031a4b3daff5a466e0639c9aedde434eccc65e61029ef344531f8e2",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Scene has no extra cast; cropped glove anatomy/grips coherent; three-bar grey mast and middle orange pennant where present, ribbed hatch/handrail, cold daylight and powder snow match reference/state."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "pageState": {
+        "reserve": [
+          80,
+          65,
+          55,
+          75,
+          85,
+          60,
+          50,
+          70,
+          40,
+          45
+        ],
+        "aboard": [
+          false
+        ],
+        "recovery": [
+          "none"
+        ],
+        "ledger": [
+          true,
+          false
+        ],
+        "pulse": [
+          false,
+          true
+        ],
+        "survey": [
+          false
+        ],
+        "cargo": [
+          false
+        ],
+        "relay": [
+          false
+        ],
+        "crew": [
+          false
+        ],
+        "tested": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/C05",
+      "kind": "scene",
+      "id": "C05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C05.webp",
+      "sha256": "9888ef9a25e36c5df00ec2cdb89dad3cc3acbdc6b942666868dd60da2d6bd14d",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C05.png",
+      "sourceSha256": "9747baa190a0ff9d396a51ae9555d1dd3157356933ab1ca408a208e16d0a9cae",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Scene has no extra cast; cropped glove anatomy/grips coherent; three-bar grey mast and middle orange pennant where present, ribbed hatch/handrail, cold daylight and powder snow match reference/state."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "pageState": {
+        "reserve": [
+          80,
+          65,
+          55,
+          75,
+          85,
+          60,
+          50,
+          70,
+          40,
+          45
+        ],
+        "aboard": [
+          false
+        ],
+        "recovery": [
+          "none"
+        ],
+        "ledger": [
+          true,
+          false
+        ],
+        "pulse": [
+          false,
+          true
+        ],
+        "survey": [
+          false
+        ],
+        "cargo": [
+          false
+        ],
+        "relay": [
+          false
+        ],
+        "crew": [
+          false
+        ],
+        "tested": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "echoes-of-hoth/scene/C06",
+      "kind": "scene",
+      "id": "C06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C06.webp",
+      "sha256": "7310af067693667fc4a6ec0b6b873598ea8ec58dafc2370ffa88f3f6b2fdb332",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C06.png",
+      "sourceSha256": "bb06b7d1a343879d5c8e17e767b8622971b87c83181169e4eee350d98ec2840c",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Scene has no extra cast; cropped glove anatomy/grips coherent; three-bar grey mast and middle orange pennant where present, ribbed hatch/handrail, cold daylight and powder snow match reference/state."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "pageState": {
+        "reserve": [
+          80,
+          65,
+          55,
+          75,
+          85,
+          60,
+          50,
+          70,
+          40,
+          45
+        ],
+        "aboard": [
+          false
+        ],
+        "recovery": [
+          "none"
+        ],
+        "ledger": [
+          true,
+          false
+        ],
+        "pulse": [
+          false,
+          true
+        ],
+        "survey": [
+          false
+        ],
+        "cargo": [
+          false
+        ],
+        "relay": [
+          false
+        ],
+        "crew": [
+          false
+        ],
+        "tested": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P03",
+      "kind": "scene",
+      "id": "P03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P03.webp",
+      "sha256": "7af97b8552a0824616ed9d4d86d52ec0fbbb166746dccbcff2ee22b3191d1def",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P03.png",
+      "sourceSha256": "0323e272d377e825543dbbdc66cc3d666b78b2b2e5a8953d8294b1f1cb27fe47",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Two matched orange radios have top-left aerial, top-right channel knob, upper speaker grille, left press-to-talk bar and bottom wrist loop. Both Mara hands five digits, no caller visible."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "pageState": {
+        "margin": [
+          175,
+          135,
+          130
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P04",
+      "kind": "scene",
+      "id": "P04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P04.webp",
+      "sha256": "9ea7e58528ed7ba18f97a59809fb4594e8a2d0a90350a947d1ddbc340239fdf4",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P04.png",
+      "sourceSha256": "d94e4f12f8b6f725c8ebe2021bcf078d7968788b011c2d0dc6833bf696e7cc0d",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Mara face/costume/watch consistent, both hands natural five digits. Blank-word map on supply crate, electric fence remains distant through doorway; no extra cast."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "pageState": {
+        "margin": [
+          175,
+          135,
+          130
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P05",
+      "kind": "scene",
+      "id": "P05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P05.webp",
+      "sha256": "070c6ba45bf55b22f416a3026eda653a6848f9851a26b6a120c011f0b5d6240f",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P05.png",
+      "sourceSha256": "fe57231c5ce40cff0d5376a4a25a7a2d085ca5e7e27567ef69d2dc7cb41f743c",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Key pinch and resting hand coherent; ordinary staff key and open induction booklet plausible. Mara reference identity/costume retained."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "pageState": {
+        "margin": [
+          175,
+          135,
+          130
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P06",
+      "kind": "scene",
+      "id": "P06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P06.webp",
+      "sha256": "55040e950937a8ac293dc061167d1cfd3f6ca219ec14e7514142a467e93ca141",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P06.png",
+      "sourceSha256": "c79beeb321b164666a3285b60b2119365a61bfa02082304e2e9b14df5b9d69a7",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Two reference-matching radios, one held/one counter; red rescue satchel retains single central black buckle, cream cross and single strap. Natural grip, no extra cast."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ],
+      "pageState": {
+        "margin": [
+          175,
+          135,
+          130
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      }
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P07",
+      "kind": "scene",
+      "id": "P07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P07.webp",
+      "sha256": "38fa01547c6a091e8b77b3116cdf6f98c3e1ae9aac867cdde02eb5cbd1255ffb",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P07.png",
+      "sourceSha256": "83b95fd209b43260f26060b21b3bf74cb036380fc184aebfe41379de7ca69cc3",
+      "result": "pass",
+      "stage": "source PNG and game WebP",
+      "issues": [],
+      "observations": [
+        "Mara holds one matched radio near doorway; hand anatomy/grip coherent, rain/evening/store continuity maintained. No radio-only callers visible."
+      ],
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "pageState": {
+        "margin": [
+          175,
+          135,
+          130
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3121 @@
+{
+  "reviewer": "critic-four",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "story": "isla-nublar-after-hours",
+  "countsTowardFullSceneApproval": false,
+  "scope": "All 105 Isla Nublar: After Hours scenes absent from critic-four-jurassic-location-audit-one.json. Supplemental comparisons cover only additional location questions in overlapping scenes and do not count toward the 105.",
+  "method": "Compared labeled sheets in location groups with approved boards, route prose and branch arrivals. Inspected native exports for disputed geometry, state and anatomy. Scene hashes identify the exact WebP snapshots inspected. A pass covers visible features and records relevant occlusion.",
+  "hashesVerifiedAt": "2026-11-08T00:06:07.200761+00:00",
+  "locationGroups": [
+    {
+      "id": "south-stores-exterior",
+      "scenes": [
+        "P01",
+        "P08",
+        "P10",
+        "P11",
+        "P12",
+        "A01"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/P01.webp",
+          "sha256": "bcd580830ecde5e819910e1e36db497409b0e6ed87c42edee47316674a8c64b0"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/P11.webp",
+          "sha256": "bc5444f8f1d3e5192642e85c0bf8282fbed0a0407763bfb9762462fe16ff9204"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/P12.webp",
+          "sha256": "9be75877cd0dd5df53915d8727b3a0b97d26aff3f13ef1b9be111f545f2e693b"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ]
+    },
+    {
+      "id": "south-stores-office",
+      "scenes": [
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P09",
+        "Z01"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/P03.webp",
+          "sha256": "7af97b8552a0824616ed9d4d86d52ec0fbbb166746dccbcff2ee22b3191d1def"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/P09.webp",
+          "sha256": "f7696386fb6ac9ea5699274332acdede9367f1801219af330b5611a820e73394"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z01.webp",
+          "sha256": "9baaf925f739e71ebabdb8bb674d8221cbf652cdffbad0f4af7ee2701ca49b02"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ]
+    },
+    {
+      "id": "annex-packing-and-records",
+      "scenes": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/A02.webp",
+          "sha256": "b325738d297a4fedca4b8be62323d03ca020c82a2f37ab3e73099f7f3af4eabd"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/A03.webp",
+          "sha256": "5f02ab292e7b47d83abc4bc1ca7462c92757c164ff5321e0dba1ee2974fc5d1a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/A05.webp",
+          "sha256": "3463fdf40d14c3429108e82fb9f664715fdf36c62d07b991259c196647b635b8"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/A06.webp",
+          "sha256": "98db8d7622591ef88d77bf8679750f916b2c81e4ed88e0b16df6eb268211a4d9"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ]
+    },
+    {
+      "id": "annex-back-corridor",
+      "scenes": [
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/A08.webp",
+          "sha256": "442b7c9d4a853c6f7fc58aedb2d5b06137b088c7eb2fedf5a7591cccd2222422"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/A10.webp",
+          "sha256": "ea28769e30a32f49d3c620a01a4762faa99f1f7117bb1849d5323589f9e72e98"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/A11.webp",
+          "sha256": "a69bdb45c4cad2eb7949c680b2a1cb5a2843fd87a54f5350b7b056fd69649187"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ]
+    },
+    {
+      "id": "annex-inspection-shelter",
+      "scenes": [
+        "A13",
+        "A14"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/A13.webp",
+          "sha256": "45b8cc372077afb387390d11687fcde334043827932fe604f46337213df80c69"
+        }
+      ],
+      "boardHashes": []
+    },
+    {
+      "id": "annex-old-stair",
+      "scenes": [
+        "A15",
+        "A16",
+        "A17"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/A15.webp",
+          "sha256": "2b01e38a7493b50932de6be7e79f349ca974e084fade7acd24e4990b0c91d827"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/A16.webp",
+          "sha256": "d83bdb8a68abd7564324a955f45e161399887b42f3101c022c1f90bf3b017b40"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-junction",
+      "scenes": [
+        "A17",
+        "A18",
+        "A19",
+        "A20",
+        "B18",
+        "B19",
+        "B20",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "D01"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/M01.webp",
+          "sha256": "6639d6285b1fa5b33d5ded72ce112fec163aa2e355a709b9fbc029aba3a97500"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/M03.webp",
+          "sha256": "2581ba2d68aa8ec427ceb946b6f125067bf694d8901467e656b4a607eef48e9b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/M07.webp",
+          "sha256": "38ef5ec8bca52fdd8c102136aa73a276fc565c10514c3f16bea5b8f0321d34a1"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/M08.webp",
+          "sha256": "239e6f32478b1c5f17dfb74d38ed8350c66a7e01ed3e762ab8e1d02ec23d4c73"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ]
+    },
+    {
+      "id": "observation-path",
+      "scenes": [
+        "B01",
+        "B05",
+        "B06",
+        "B13",
+        "B14",
+        "B15",
+        "B16",
+        "B17"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/B01.webp",
+          "sha256": "ce7cb6011de6fb29ecde5a2bac4463644c16f5732c633d06a6cb7f9b386329af"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/B05.webp",
+          "sha256": "1d791734fb131750a10d74e2c9054120bb0034b7e791b5530fbb2924a9ec6b54"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/B14.webp",
+          "sha256": "334dfbb18a765e8a269e5333b7334952a09fd911f0e2bf8d0f09e7c8f285c16c"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ]
+    },
+    {
+      "id": "observation-hut",
+      "scenes": [
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08",
+        "B09",
+        "B10",
+        "B11",
+        "B12",
+        "B13"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/B02.webp",
+          "sha256": "a0ad025b95c8c5c3abac12e1e278d0672d12752456c0057c1068a9044a2be8f7"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/B05.webp",
+          "sha256": "1d791734fb131750a10d74e2c9054120bb0034b7e791b5530fbb2924a9ec6b54"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/B07.webp",
+          "sha256": "c77222a372031ac0a5c40916a1da6b278cc596216f4c4f92167c134a301336ba"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/B09.webp",
+          "sha256": "a59f65edafb62673d14f6631847ce59ff22078b4bbe7753027ba5397468cf6ec"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/B11.webp",
+          "sha256": "20965af98849492f9d20ce14cad03914d17d9d51d58be01ecdb2249111f96d3b"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/gallimimus-1993.webp",
+          "sha256": "189d123ed393f4a385457fbbb63bf7d3d38dcb4b6f9519636fadd4e97dcf66d7"
+        }
+      ]
+    },
+    {
+      "id": "rectangular-culvert",
+      "scenes": [
+        "M02",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "Z03"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/M02.webp",
+          "sha256": "1aab08f7d2f06b0349ce368bfc6d11b30c825929dc375b02d1b4f92e94bfa1af"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C01.webp",
+          "sha256": "f1b49127ec3f018983ff6d58f2475b00226fe8eab472fca5eaf9640f128e6694"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C02.webp",
+          "sha256": "cd05af18670533d87c3444b43fb45d60bb2652c613b8c6f0258f899d0ffab499"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C04.webp",
+          "sha256": "69e22ceb6526e41a5e7f69da91a8e6e4a2f39ce8deb9d344560abdcc2ba18b37"
+        }
+      ],
+      "boardHashes": []
+    },
+    {
+      "id": "culvert-chamber",
+      "scenes": [
+        "C06",
+        "C07",
+        "C08",
+        "C09"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/C06.webp",
+          "sha256": "4a8e1289cc53d0b211d6bf808e32d9686050b1188f55b19500430a7ea03aabc0"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C07.webp",
+          "sha256": "01aa7f2b77232e3d8a7a369a05b2ee4c5bd63df0de2c3e52a90a4d4d20e5c67e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C09.webp",
+          "sha256": "40ee5c000f0ca2eb38b6783d3f28bab28f1fbdc7bdd8c9315c410f94df02ea77"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ]
+    },
+    {
+      "id": "inspection-yard",
+      "scenes": [
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "Z04"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/C09.webp",
+          "sha256": "40ee5c000f0ca2eb38b6783d3f28bab28f1fbdc7bdd8c9315c410f94df02ea77"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C10.webp",
+          "sha256": "e430d1fb05cfd305dfaa028e20acdf5e9960185aa9b8c38f0ea0682467fb4112"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C12.webp",
+          "sha256": "2993cb6ae206c5aba0b27fe993c0b27822a201ca0d811195539c6493ed530878"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ]
+    },
+    {
+      "id": "relay-ridge",
+      "scenes": [
+        "C15",
+        "C16",
+        "D14",
+        "D15",
+        "D16"
+      ],
+      "overlappingSceneHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/C17.webp",
+          "sha256": "2b41fc2a605ae27959aa1fc021176ae2f9d53237229e31b351ec9f86dbd1fb51"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C18.webp",
+          "sha256": "0cf9413ef953be240e43797e6e3289fcdd44b6344a2ac3e966b8084e5e8bd350"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/D17.webp",
+          "sha256": "5c325eefd02a95d7fb89e98d93254abf36d21ea9a5e9f84e2b78aef3e896ab7c"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/D18.webp",
+          "sha256": "88476f0cbe48e575b9c57dd4b622c6f7154f16eb037c53e270a5cd88ddad140a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R01.webp",
+          "sha256": "e021a72d48e7a8c2082a752f8bb254f7d471f5af2cd5ed3b6ee755704bf87c78"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R02.webp",
+          "sha256": "d7a736bd48e455d9598c9d844c4f68cc6d46a1be14340b300f79c223ac8d9368"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R03.webp",
+          "sha256": "ad4d260ef274c82d5c6297a963d62d88e6660b6cedac292b20365969db95b85a"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/C15.webp",
+          "sha256": "f21783ea522747734d03ce4a409c3a1cd389eb94007a7bc7ff32ea79f326fc22"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/D14.webp",
+          "sha256": "7ff78a23b76b7ddf2e03c2de50174227c39bc2e50c338371ede14e8a717c762b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R01.webp",
+          "sha256": "e021a72d48e7a8c2082a752f8bb254f7d471f5af2cd5ed3b6ee755704bf87c78"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R02.webp",
+          "sha256": "d7a736bd48e455d9598c9d844c4f68cc6d46a1be14340b300f79c223ac8d9368"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ]
+    },
+    {
+      "id": "ridge-path-bridge",
+      "scenes": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/D03.webp",
+          "sha256": "be9b6365a4e5b4563c20c3937b6c23adbd7b2966a4b7f004f7e1680413c4dbcd"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/D05.webp",
+          "sha256": "326f9e9ec90353e394ff2ebcb87684e1d3e7dae18960d3aaaa2330121a388689"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/D07.webp",
+          "sha256": "57b557b32adf606d46c46bee817255ae6a65ac5cde6b93c3caf91424b27aa704"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/D08.webp",
+          "sha256": "7950705d11070c2807d4a815676c3ad498d8c903b53c37516ba8b2876b2dd6ee"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ]
+    },
+    {
+      "id": "ridge-screened-bank",
+      "scenes": [
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "Z04"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/D11.webp",
+          "sha256": "47bc8cb1e6ad868b5003df12182178b143753f63e941d4908892d2e2fe440f53"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/D12.webp",
+          "sha256": "4fd343b47915da58611789d959eddf90d5dbcf0456860ad41828153ea22d9165"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/D13.webp",
+          "sha256": "5b4d3f7de41906da10b43c26b2fe48e18d89a547cc11753a2b4fdeaee6038fcf"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/gallimimus-1993.webp",
+          "sha256": "189d123ed393f4a385457fbbb63bf7d3d38dcb4b6f9519636fadd4e97dcf66d7"
+        }
+      ]
+    },
+    {
+      "id": "animal-valleys-and-paddocks",
+      "scenes": [
+        "A09",
+        "A15",
+        "B03",
+        "B04",
+        "B12",
+        "B13",
+        "C07",
+        "C11",
+        "D05",
+        "D06",
+        "D10"
+      ],
+      "overlappingSceneHashes": [],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/A15.webp",
+          "sha256": "2b01e38a7493b50932de6be7e79f349ca974e084fade7acd24e4990b0c91d827"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/B04.webp",
+          "sha256": "246fbf43108153bf4ae007f9f42205fb0f02893f88c3da20def84962aea14d79"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/B12.webp",
+          "sha256": "0c32397b933a8f253507b72098033ac5485136ebcc7114ddda837dc5452ae1f6"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C07.webp",
+          "sha256": "01aa7f2b77232e3d8a7a369a05b2ee4c5bd63df0de2c3e52a90a4d4d20e5c67e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C11.webp",
+          "sha256": "27a749530b26a6c5367cb15c238e82a2b4cef609698b57a3a62463795de87232"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/D05.webp",
+          "sha256": "326f9e9ec90353e394ff2ebcb87684e1d3e7dae18960d3aaaa2330121a388689"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/gallimimus-1993.webp",
+          "sha256": "189d123ed393f4a385457fbbb63bf7d3d38dcb4b6f9519636fadd4e97dcf66d7"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ]
+    },
+    {
+      "id": "inlet-gantry",
+      "scenes": [
+        "A04",
+        "A07",
+        "B09",
+        "B10",
+        "B11",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G12",
+        "Z02",
+        "Z07"
+      ],
+      "overlappingSceneHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/E14.webp",
+          "sha256": "21c1aae22d2c1332b6744af2637d3bdf843e5647ccd1a29ac8b1029239153075"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F14.webp",
+          "sha256": "6c4e6531133e925a81d019987e52ac6dbdc9cb713f5bcb366690195247d35894"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R13.webp",
+          "sha256": "37f6143e2e77fe3d5a38586d06291d5786db78760972df89fcdc35a8a1c1a7bd"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G07.webp",
+          "sha256": "99437ba06cbe5be30edab1bc8a5def9831892f3b1ac30a068fcb7f50afe57caf"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G08.webp",
+          "sha256": "7ab37496728841435a769098ab89292d316361a7606694323d652609c46ecdac"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z09.webp",
+          "sha256": "0ce617969eb9e93e920ae2132469c2b51ba7deaa655209fb09d6537d4607be69"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G01.webp",
+          "sha256": "0bf0240f8e03a69ffa9e8b2894e1b11eae6bd046e236f26ee1994c1979443743"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G02.webp",
+          "sha256": "6d045947a76e7b0ec651e63cb860232cd5923f2db9bcea551635b7904a0944cc"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G03.webp",
+          "sha256": "b380a09dbd4b8626cef7d220e735d3872a445c4f4767723346dfcc7b3678c2a0"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G05.webp",
+          "sha256": "d6c71bb90c681a02c9c9e890887ac4d47c2760fc24aea49d054d5a31fb4e334b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G06.webp",
+          "sha256": "131f9f18163d7c37cf0ca03aa5b3ae60606135bfecf3495326228c7ee6bc061c"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G08.webp",
+          "sha256": "7ab37496728841435a769098ab89292d316361a7606694323d652609c46ecdac"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G12.webp",
+          "sha256": "ffc58f2ead4dfbef16f9515816c0762ad67224fcaf624e188069fedafc05890c"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ]
+    },
+    {
+      "id": "inlet-pier-and-launch",
+      "scenes": [
+        "G09"
+      ],
+      "overlappingSceneHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G08.webp",
+          "sha256": "7ab37496728841435a769098ab89292d316361a7606694323d652609c46ecdac"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G10.webp",
+          "sha256": "ba68b3ce0a1ba0773edcbe3767044e20abe82fe3e13ab03ef11541f5eba1dc7e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G11.webp",
+          "sha256": "6a4244d80d8dcd25063defd58513dec32c71eb5e7d24970f82ead5c1d2e6655e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z08.webp",
+          "sha256": "59225e537b9c774201e5dffd6c7bfa0913e6d63c2b9a46abe8112bd1fe91e63c"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z09.webp",
+          "sha256": "0ce617969eb9e93e920ae2132469c2b51ba7deaa655209fb09d6537d4607be69"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z10.webp",
+          "sha256": "7d876c18a4537dc21da2988a6730c35a6702caaa6428e582b80e37c2ffabd894"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G08.webp",
+          "sha256": "7ab37496728841435a769098ab89292d316361a7606694323d652609c46ecdac"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G10.webp",
+          "sha256": "ba68b3ce0a1ba0773edcbe3767044e20abe82fe3e13ab03ef11541f5eba1dc7e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G11.webp",
+          "sha256": "6a4244d80d8dcd25063defd58513dec32c71eb5e7d24970f82ead5c1d2e6655e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z08.webp",
+          "sha256": "59225e537b9c774201e5dffd6c7bfa0913e6d63c2b9a46abe8112bd1fe91e63c"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z10.webp",
+          "sha256": "7d876c18a4537dc21da2988a6730c35a6702caaa6428e582b80e37c2ffabd894"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "pass": 95,
+    "fail": 9,
+    "uncertain": 1,
+    "unreviewed": 0
+  },
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/A01",
+      "id": "A01",
+      "file": "stories/isla-nublar-after-hours/images/A01.webp",
+      "sha256": "a3f172c6267760a75d2df368eec779faed31f3e194d008b0bd6cb83370ee3975",
+      "locationGroups": [
+        "south-stores-exterior",
+        "annex-packing-and-records"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The cream annex staff door visible on the paved route in P12 is now open. The concrete low roof and exterior rain gutters lead into the packing area."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A02",
+      "id": "A02",
+      "file": "stories/isla-nublar-after-hours/images/A02.webp",
+      "sha256": "b325738d297a4fedca4b8be62323d03ca020c82a2f37ab3e73099f7f3af4eabd",
+      "locationGroups": [
+        "annex-packing-and-records"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The high loading aperture, low wet slab and raised right-hand staff edge explain the safer route from A01 into the records area. The packing trolley is tied beside the right wall."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A03",
+      "id": "A03",
+      "file": "stories/isla-nublar-after-hours/images/A03.webp",
+      "sha256": "5f02ab292e7b47d83abc4bc1ca7462c92757c164ff5321e0dba1ee2974fc5d1a",
+      "locationGroups": [
+        "annex-packing-and-records"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "High louvers and concrete ceiling establish the records office. Filing cases and the brochure display sit on opposite sides of the desk."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A04",
+      "id": "A04",
+      "file": "stories/isla-nublar-after-hours/images/A04.webp",
+      "sha256": "ac6e72f7c2b115769173dbec2de69f75f69abd7bee8f36212dd58a68cb4debce",
+      "locationGroups": [
+        "annex-packing-and-records",
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The desk-level sketch shows the same two piers, single beam, red-wheel position and inclined green-screen plan that later scenes establish. It is a prior survey drawing."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A05",
+      "id": "A05",
+      "file": "stories/isla-nublar-after-hours/images/A05.webp",
+      "sha256": "3463fdf40d14c3429108e82fb9f664715fdf36c62d07b991259c196647b635b8",
+      "locationGroups": [
+        "annex-packing-and-records"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "High louvered light, wood desk and metal chart cases tie this leak-side angle to the same records office. The loose chair and rubber mat are still available."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A06",
+      "id": "A06",
+      "file": "stories/isla-nublar-after-hours/images/A06.webp",
+      "sha256": "98db8d7622591ef88d77bf8679750f916b2c81e4ed88e0b16df6eb268211a4d9",
+      "locationGroups": [
+        "annex-packing-and-records"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The shallow drawer, rubber mat and louver are the A05 workspace from closer in. The image stays branch-neutral about the chair."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A07",
+      "id": "A07",
+      "file": "stories/isla-nublar-after-hours/images/A07.webp",
+      "sha256": "0804f8cf09e94f17d3ec1c7f84f7c01b336a0be7772bb226ad0f74e249948af9",
+      "locationGroups": [
+        "annex-packing-and-records",
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "Both old photographs retain the same two piers, single beam, west wheel and inclined screen while showing different screen and leaf positions. They are historical comparison views, as the story requires."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A08",
+      "id": "A08",
+      "file": "stories/isla-nublar-after-hours/images/A08.webp",
+      "sha256": "442b7c9d4a853c6f7fc58aedb2d5b06137b088c7eb2fedf5a7591cccd2222422",
+      "locationGroups": [
+        "annex-back-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The corridor anchor has the high-pane cream door on the same wall as the closely spaced vertical window bars. The feed trailer is beyond that window and the emblem and pipe identify the approach."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A09",
+      "id": "A09",
+      "file": "stories/isla-nublar-after-hours/images/A09.webp",
+      "sha256": "2ad823bfdfa5eb1ae43e4793c3fdfc13e1ef6558612d611626f85ffbdcdc8432",
+      "locationGroups": [
+        "annex-back-corridor",
+        "animal-valleys-and-paddocks"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ],
+      "observations": [
+        "The native close view shows two large mullions framing three broad panes where A08/A10 establish a closely spaced run of metal bars. The trailer and folded-frill Dilophosaurus are correctly outside."
+      ],
+      "correction": "Overlay the correctly spaced narrow vertical bars on the glazing, matching A08/A10 without moving the trailer or dinosaur.",
+      "externalFindingDisposition": "Claude A09-1 persists."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A10",
+      "id": "A10",
+      "file": "stories/isla-nublar-after-hours/images/A10.webp",
+      "sha256": "ea28769e30a32f49d3c620a01a4762faa99f1f7117bb1849d5323589f9e72e98",
+      "locationGroups": [
+        "annex-back-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The cream door, high pane, low closed shutter, adjacent barred window and trailer match A08 from nearer the right wall."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A11",
+      "id": "A11",
+      "file": "stories/isla-nublar-after-hours/images/A11.webp",
+      "sha256": "a69bdb45c4cad2eb7949c680b2a1cb5a2843fd87a54f5350b7b056fd69649187",
+      "locationGroups": [
+        "annex-back-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The small sliding inspection shutter is on the same cream leaf shown in A08/A10, with the high pane outside the close crop. The trailer wheel remains in the view beyond it."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A12",
+      "id": "A12",
+      "file": "stories/isla-nublar-after-hours/images/A12.webp",
+      "sha256": "0770db6b5369c20cf4b98fe68117e0732f6cfc751249de77970f58c1024a3645",
+      "locationGroups": [
+        "annex-back-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The covered alcove continues the annex concrete fabric. Its side parapet and farther barrier separate the outside route from the trailer area."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A13",
+      "id": "A13",
+      "file": "stories/isla-nublar-after-hours/images/A13.webp",
+      "sha256": "45b8cc372077afb387390d11687fcde334043827932fe604f46337213df80c69",
+      "locationGroups": [
+        "annex-inspection-shelter"
+      ],
+      "locationResult": "uncertain",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The flat slab shelter is distinct from the junction roof in A18 and is correctly on top of the annex retaining wall. Three steel supports are visible.",
+        "The near, far and right roof vertices have corresponding posts. The fourth projected vertex is behind dense foliage at image left, so its post cannot be confirmed. The open area at x600 lies beyond the existing rightmost post under the same roof overhang."
+      ],
+      "correction": null,
+      "externalFindingDisposition": "Claude A13-1 treated the obscured support as missing and proposed an additional support near the rightmost corner. Native evidence supports occlusion at the left edge and does not establish a fourth-post omission."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A14",
+      "id": "A14",
+      "file": "stories/isla-nublar-after-hours/images/A14.webp",
+      "sha256": "62b31da583ba54db1b1288dff67975a2c94f0a334d4212f9ffc5d7854f753d0d",
+      "locationGroups": [
+        "annex-inspection-shelter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The white triangular marker and concrete retaining face belong to the shelter's gravel approach. The grate is alongside the walking strip and the view is distinct from the later observation-path marker."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A15",
+      "id": "A15",
+      "file": "stories/isla-nublar-after-hours/images/A15.webp",
+      "sha256": "2b01e38a7493b50932de6be7e79f349ca974e084fade7acd24e4990b0c91d827",
+      "locationGroups": [
+        "annex-old-stair",
+        "animal-valleys-and-paddocks"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ],
+      "observations": [
+        "The old stair and service fence separate the viewer from the valley. The high-shouldered Brachiosaurus matches B04/D05 and carries its tail above the ground."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A16",
+      "id": "A16",
+      "file": "stories/isla-nublar-after-hours/images/A16.webp",
+      "sha256": "d83bdb8a68abd7564324a955f45e161399887b42f3101c022c1f90bf3b017b40",
+      "locationGroups": [
+        "annex-old-stair"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The concrete rest niche is next to the old exterior steps and matching rail. It is a different stop from the kit niche reached through the observation branch."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A17",
+      "id": "A17",
+      "file": "stories/isla-nublar-after-hours/images/A17.webp",
+      "sha256": "c7301211a17213500e7a68d896b977adf90816768cd07c6cff80665e9bfffa05",
+      "locationGroups": [
+        "annex-old-stair",
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The concrete approach steps and overhead pipe are on the access path before the main junction slab. The route marker and distinct low and high lines lead toward M01."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A18",
+      "id": "A18",
+      "file": "stories/isla-nublar-after-hours/images/A18.webp",
+      "sha256": "5072edda98b25791fac0141f1f50b3f5e9a2beac7802686c14fbc3d6cee18d8d",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The gabled corrugated roof, caged unlit lamp, concrete bench and conduit align with B18 and M07. This is the open junction shelter reached after leaving the A13 retaining-wall shelter."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A19",
+      "id": "A19",
+      "file": "stories/isla-nublar-after-hours/images/A19.webp",
+      "sha256": "18a5ef28822465bfd2cca3f3a8036a1b20cb3ee922f19e8b3800402da12aee2d",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "observations": [
+        "The orange radio and strap rest on the dry concrete bench under the same shelter. The near timber post and distant ridge recur in B19."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A20",
+      "id": "A20",
+      "file": "stories/isla-nublar-after-hours/images/A20.webp",
+      "sha256": "b3915c1b12c18c80bfc88b31aac9974c52cbdb9a6729060f9ab5479cb2090130",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The camera looks out from a junction-shelter post and roof toward the rainy approach. The tighter angle crops the culvert and stair that M01 reveals."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B01",
+      "id": "B01",
+      "file": "stories/isla-nublar-after-hours/images/B01.webp",
+      "sha256": "ce7cb6011de6fb29ecde5a2bac4463644c16f5732c633d06a6cb7f9b386329af",
+      "locationGroups": [
+        "observation-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The roof modules, retaining wall and separated fence establish the sheltered path leading to the hut. The later B14 route continues along a similar retained gravel ledge after leaving it."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B02",
+      "id": "B02",
+      "file": "stories/isla-nublar-after-hours/images/B02.webp",
+      "sha256": "a0ad025b95c8c5c3abac12e1e278d0672d12752456c0057c1068a9044a2be8f7",
+      "locationGroups": [
+        "observation-hut"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The long valley window has a central mullion, right binocular bracket and three clearly visible interior horizontal bars. B05 and B12 show four separate bars at the same right jamb beneath its top casing.",
+        "The side window, lower slit and bench otherwise agree."
+      ],
+      "correction": "Align the bar count with the matching B05/B12 shots, or establish this complete wide view as the three-bar anchor and update the close views together. Preserve the mullion, right bracket, bench and side slit.",
+      "externalFindingDisposition": "Claude treated the wide window as four bars. Native B02 shows three bars creating four rows."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B03",
+      "id": "B03",
+      "file": "stories/isla-nublar-after-hours/images/B03.webp",
+      "sha256": "71cbdccb6c5c119eeb076069041bf368e9d8c7d48468cbbeedfad91d9611ecd4",
+      "locationGroups": [
+        "observation-hut",
+        "animal-valleys-and-paddocks"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The log lies on the hut desk beneath the timber window. The two pencil animal studies fit the log's role as a teaching and observation record."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B04",
+      "id": "B04",
+      "file": "stories/isla-nublar-after-hours/images/B04.webp",
+      "sha256": "246fbf43108153bf4ae007f9f42205fb0f02893f88c3da20def84962aea14d79",
+      "locationGroups": [
+        "observation-hut",
+        "animal-valleys-and-paddocks"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ],
+      "observations": [
+        "The full valley window has only two interior bars, no centre mullion and no binocular bracket at the right frame, unlike the main window established in B02 and B05. The dinosaur stands beyond the fence with its tail raised."
+      ],
+      "correction": "Restore the agreed matching bar count, centre mullion and binocular bracket at the right jamb while preserving the distant Brachiosaurus and wooded view.",
+      "externalFindingDisposition": "Claude B04-1 persists. The exact final bar count also needs to be reconciled across B02, B05 and B12."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B05",
+      "id": "B05",
+      "file": "stories/isla-nublar-after-hours/images/B05.webp",
+      "sha256": "1d791734fb131750a10d74e2c9054120bb0034b7e791b5530fbb2924a9ec6b54",
+      "locationGroups": [
+        "observation-path",
+        "observation-hut"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The right side of the valley window has the binocular bracket, beside the same timber side window, lower slit and wood handle. Four internal bars are visible at the right jamb and agree with B12. B02 has three and is flagged separately."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B06",
+      "id": "B06",
+      "file": "stories/isla-nublar-after-hours/images/B06.webp",
+      "sha256": "edf113686af231ae5ceed4c26b15d8fe2d59c1c061d60a43b32efac6a6790341",
+      "locationGroups": [
+        "observation-path",
+        "observation-hut"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The same side wall and timber handle are seen lower down. The slit now exposes the shallow run and gravel below the higher window, consistent with the open-shutter stage."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B07",
+      "id": "B07",
+      "file": "stories/isla-nublar-after-hours/images/B07.webp",
+      "sha256": "c77222a372031ac0a5c40916a1da6b278cc596216f4c4f92167c134a301336ba",
+      "locationGroups": [
+        "observation-hut"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The small drain beyond the low slit has its dark fixed marker stone and pale leaf. The gutter remains on the same side of the window."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B08",
+      "id": "B08",
+      "file": "stories/isla-nublar-after-hours/images/B08.webp",
+      "sha256": "54464191bdcbd02fa347d484050489cf3cbb5ba83dcdab05f77e1c0bdb02a330",
+      "locationGroups": [
+        "observation-hut"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The dark stone and diagonal pale mark match B07. The changed positions and count of the leaves show later water movement without relocating the drain."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B09",
+      "id": "B09",
+      "file": "stories/isla-nublar-after-hours/images/B09.webp",
+      "sha256": "a59f65edafb62673d14f6631847ce59ff22078b4bbe7753027ba5397468cf6ec",
+      "locationGroups": [
+        "observation-hut",
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The timber shelf carries the small two-pier gantry model, inclined screen and red wheel. A separate spare pawl is behind the clear box at the left."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B10",
+      "id": "B10",
+      "file": "stories/isla-nublar-after-hours/images/B10.webp",
+      "sha256": "6ce6b82978349774d248fc140f4cf56e9e8bf79bdfaa094d2fcbc471ab34f5cc",
+      "locationGroups": [
+        "observation-hut",
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The miniature shares the same shelf, rail inclination, cog and square weight as B09/B11. The square hangs above the fixed cradle as required at this stage."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B11",
+      "id": "B11",
+      "file": "stories/isla-nublar-after-hours/images/B11.webp",
+      "sha256": "20965af98849492f9d20ce14cad03914d17d9d51d58be01ecdb2249111f96d3b",
+      "locationGroups": [
+        "observation-hut",
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The miniature matches the B09/B10 architecture, with its square weight now fully seated. The part change follows the prescribed demonstration."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B12",
+      "id": "B12",
+      "file": "stories/isla-nublar-after-hours/images/B12.webp",
+      "sha256": "0c32397b933a8f253507b72098033ac5485136ebcc7114ddda837dc5452ae1f6",
+      "locationGroups": [
+        "observation-hut",
+        "animal-valleys-and-paddocks"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/gallimimus-1993.webp",
+          "sha256": "189d123ed393f4a385457fbbb63bf7d3d38dcb4b6f9519636fadd4e97dcf66d7"
+        }
+      ],
+      "observations": [
+        "The side window, lower slit, handle, right binocular bracket and four bars match B05. The ochre herd is beyond the retaining barrier with largely horizontal balancing tails."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B13",
+      "id": "B13",
+      "file": "stories/isla-nublar-after-hours/images/B13.webp",
+      "sha256": "22d801f4976450683e5f6c8a7899e6d71e940dea78bf732c5e9dda5210c2258c",
+      "locationGroups": [
+        "observation-path",
+        "observation-hut",
+        "animal-valleys-and-paddocks"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The timber window frames the same retaining wall and gate after the herd has moved out of view. The story says the viewpoint remains inside the hut for this check."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B14",
+      "id": "B14",
+      "file": "stories/isla-nublar-after-hours/images/B14.webp",
+      "sha256": "334dfbb18a765e8a269e5333b7334952a09fd911f0e2bf8d0f09e7c8f285c16c",
+      "locationGroups": [
+        "observation-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The departing worker remains on the wet staff ledge with the low retaining wall between them and the valley. This continues the exit shown outside the hut in B13."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B15",
+      "id": "B15",
+      "file": "stories/isla-nublar-after-hours/images/B15.webp",
+      "sha256": "33def55e4b352d68f5e263e71650da48ee17fb6b2a8f977430d0e05848906a9b",
+      "locationGroups": [
+        "observation-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The bracket-mounted white triangle and three short concrete steps belong to the observation route. They differ appropriately from the other branch's marker and grate in A14."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B16",
+      "id": "B16",
+      "file": "stories/isla-nublar-after-hours/images/B16.webp",
+      "sha256": "1d6014a1bfd4f50f8714e94b329764c4029fa315129a0a40f685c000eaa3dc4d",
+      "locationGroups": [
+        "observation-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ],
+      "observations": [
+        "The recessed concrete shelf and rain cover provide the dry kit stop beside the retained path. The red rescue bag has the fixed single buckle."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B17",
+      "id": "B17",
+      "file": "stories/isla-nublar-after-hours/images/B17.webp",
+      "sha256": "3fdb996f9016ebd5bdd7ea51f4efd4c74203a86a4e6c57a4221b521746df0ee1",
+      "locationGroups": [
+        "observation-path"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The high fenced staff slope looks down to a separate raised tour road. The parked vehicle remains across the barrier."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B18",
+      "id": "B18",
+      "file": "stories/isla-nublar-after-hours/images/B18.webp",
+      "sha256": "d2f5acca458085770fe4b96e1644a271505aeb4a63b19c4bec7a31225706286b",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The roof, concrete bench, unlit lamp and conduit match A18 and M07. The two onward routes are the two usable directions through this open shelter."
+      ],
+      "correction": "",
+      "externalFindingDisposition": "The number of usable paths does not require two closed walls. Claude's rejected art finding stays rejected."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B19",
+      "id": "B19",
+      "file": "stories/isla-nublar-after-hours/images/B19.webp",
+      "sha256": "45b3676f632726b87f68c6714708134bce12ab65cb2a3755e5166eb041dcd649",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "observations": [
+        "The same orange radio rests on the junction bench with the familiar strap and night ridge beyond. Crop hides the roof and lamp."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B20",
+      "id": "B20",
+      "file": "stories/isla-nublar-after-hours/images/B20.webp",
+      "sha256": "76e1078d1697bf209f1b3322ca76b80cfbb79a6d1191440532acabd11a7e762e",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/observation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The view from the shelter captures the right-hand stair and brown rail beyond the slab. Framing omits the left culvert entrance."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C01",
+      "id": "C01",
+      "file": "stories/isla-nublar-after-hours/images/C01.webp",
+      "sha256": "f1b49127ec3f018983ff6d58f2475b00226fe8eab472fca5eaf9640f128e6694",
+      "locationGroups": [
+        "rectangular-culvert"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The flat concrete roof and right raised walkway continue from M02. The brown rail follows the water edge, with the dry wall-side route kept clear."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C02",
+      "id": "C02",
+      "file": "stories/isla-nublar-after-hours/images/C02.webp",
+      "sha256": "cd05af18670533d87c3444b43fb45d60bb2652c613b8c6f0258f899d0ffab499",
+      "locationGroups": [
+        "rectangular-culvert"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The side escape flight turns away from the raised walkway. Six risers lead up to the grille, with its left handrail distinct from the lower channel rail."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C03",
+      "id": "C03",
+      "file": "stories/isla-nublar-after-hours/images/C03.webp",
+      "sha256": "f7e119df6f186ee1866144c44f1f83c62afa2bfb2f712b27a044d517874486b4",
+      "locationGroups": [
+        "rectangular-culvert"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The gauge close-up retains the rectangular roof, original stripe colours and raised right walkway. The increased water still runs below the main walking line."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C04",
+      "id": "C04",
+      "file": "stories/isla-nublar-after-hours/images/C04.webp",
+      "sha256": "69e22ceb6526e41a5e7f69da91a8e6e4a2f39ce8deb9d344560abdcc2ba18b37",
+      "locationGroups": [
+        "rectangular-culvert"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The fallen diagonal board blocks the upper route without changing the wall recess, tubular rail or water shelf below. This is the state before C05's safer move."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C05",
+      "id": "C05",
+      "file": "stories/isla-nublar-after-hours/images/C05.webp",
+      "sha256": "5fa799f1968baec8e884bad82a8f0b176ef53a8a6f60de17b74d223adcc0ccf4",
+      "locationGroups": [
+        "rectangular-culvert"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The same board now lies along the right wall below its recess. The water-side rail and clear main walking line match the action that moves it."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C06",
+      "id": "C06",
+      "file": "stories/isla-nublar-after-hours/images/C06.webp",
+      "sha256": "4a8e1289cc53d0b211d6bf808e32d9686050b1188f55b19500430a7ea03aabc0",
+      "locationGroups": [
+        "rectangular-culvert",
+        "culvert-chamber"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The flat-roofed widened gallery keeps the channel and rail at left. At right the cream glazed door, wall plan and farther mesh door establish the chamber anchor."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C07",
+      "id": "C07",
+      "file": "stories/isla-nublar-after-hours/images/C07.webp",
+      "sha256": "01aa7f2b77232e3d8a7a369a05b2ee4c5bd63df0de2c3e52a90a4d4d20e5c67e",
+      "locationGroups": [
+        "culvert-chamber",
+        "animal-valleys-and-paddocks"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ],
+      "observations": [
+        "The square low sliding shutter matches the bottom of the cream door in C06 and C08. The folded frill and cable drum are visible through the small opening."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C08",
+      "id": "C08",
+      "file": "stories/isla-nublar-after-hours/images/C08.webp",
+      "sha256": "575e0cd2b0c7d0c940afcc562032e874381dd5380b51745145b41d674f5f38dc",
+      "locationGroups": [
+        "culvert-chamber"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The closed cream door has the correct pane and shutter, but the right wall ends in a corner immediately beyond it, where C06 continues to the plan plate and mesh door. A sealed floor and slit bench replace the same chamber's rail and channel."
+      ],
+      "correction": "Frame the high slit and built-in step as part of C06's widened gallery. Retain a readable continuation to the right-wall plan and mesh door or the left channel rail, with clear room for both established views.",
+      "externalFindingDisposition": "Claude C08-1 persists."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C09",
+      "id": "C09",
+      "file": "stories/isla-nublar-after-hours/images/C09.webp",
+      "sha256": "40ee5c000f0ca2eb38b6783d3f28bab28f1fbdc7bdd8c9315c410f94df02ea77",
+      "locationGroups": [
+        "culvert-chamber",
+        "inspection-yard"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The view from the high slit shows the same drum and right-latched, left-hinged mesh gate as C10. The return-wall length is ambiguous through the slit and does not prove the pedestrian gate has moved."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C10",
+      "id": "C10",
+      "file": "stories/isla-nublar-after-hours/images/C10.webp",
+      "sha256": "e430d1fb05cfd305dfaa028e20acdf5e9960185aa9b8c38f0ea0682467fb4112",
+      "locationGroups": [
+        "inspection-yard"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The open cream entry, drum on chocks and broad mesh gate follow the same inspection-yard geometry seen from the slit. The dry approach stays clear of the lane."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C11",
+      "id": "C11",
+      "file": "stories/isla-nublar-after-hours/images/C11.webp",
+      "sha256": "27a749530b26a6c5367cb15c238e82a2b4cef609698b57a3a62463795de87232",
+      "locationGroups": [
+        "inspection-yard",
+        "animal-valleys-and-paddocks"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ],
+      "observations": [
+        "The closed mesh gate has its left hinges and right bolt. The open Dilophosaurus frill is a later threat display beyond the barrier."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C12",
+      "id": "C12",
+      "file": "stories/isla-nublar-after-hours/images/C12.webp",
+      "sha256": "2993cb6ae206c5aba0b27fe993c0b27822a201ca0d811195539c6493ed530878",
+      "locationGroups": [
+        "inspection-yard"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The heavy mesh gate and narrower bar gate meet at the right-angle pier. The raised pedestrian stair remains separate from the wider animal lane."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C13",
+      "id": "C13",
+      "file": "stories/isla-nublar-after-hours/images/C13.webp",
+      "sha256": "560c0806f800633713c48ffed906e936682c164f332ab87f347ffcd906b5b60b",
+      "locationGroups": [
+        "inspection-yard"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The close stair view continues the narrower path behind C12's pedestrian gate, with matching concrete wall and wet edge vegetation."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C14",
+      "id": "C14",
+      "file": "stories/isla-nublar-after-hours/images/C14.webp",
+      "sha256": "43760ec1c960ffc36ce945b38ecb7940aad3cba12a1a0a68380d46b4605a1242",
+      "locationGroups": [
+        "inspection-yard"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The higher landing has its own closed grey relay-path gate and clear concrete stopping area. It is a different barrier from the corner gates below."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C15",
+      "id": "C15",
+      "file": "stories/isla-nublar-after-hours/images/C15.webp",
+      "sha256": "f21783ea522747734d03ce4a409c3a1cd389eb94007a7bc7ff32ea79f326fc22",
+      "locationGroups": [
+        "relay-ridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The closed relay cabinet ahead and the low conduit on the near right establish the convergence. The tall animal fence remains farther across the slope, as in D14."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C16",
+      "id": "C16",
+      "file": "stories/isla-nublar-after-hours/images/C16.webp",
+      "sha256": "80fc4e23eac07a6bc8c7f3d820a213004be5bb6f959075e9b349180ae7e0e29d",
+      "locationGroups": [
+        "relay-ridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "referenceHashes": [],
+      "observations": [
+        "A partial view toward the ochre visitor-centre roof emerges through the same rainforest ridge layers seen from the other branch in D15."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D01",
+      "id": "D01",
+      "file": "stories/isla-nublar-after-hours/images/D01.webp",
+      "sha256": "3ad06c937b82b6ec6b5ee83e6b513494a9c52aedc62b6d8d03169654360356a2",
+      "locationGroups": [
+        "maintenance-junction",
+        "ridge-path-bridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The seven-riser concrete flight and right brown rail match M03/M08. A rear cropped figure climbs toward the same wet landing."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D02",
+      "id": "D02",
+      "file": "stories/isla-nublar-after-hours/images/D02.webp",
+      "sha256": "198bc87f09bc01ca97e23c7596b40a9ab643af516ec06955d73e7a7bf409fe08",
+      "locationGroups": [
+        "ridge-path-bridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The wet ledge retains the brown handrail on its valley edge. The root, shallow crack and retaining bank place this turn beyond D01's landing."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D03",
+      "id": "D03",
+      "file": "stories/isla-nublar-after-hours/images/D03.webp",
+      "sha256": "be9b6365a4e5b4563c20c3937b6c23adbd7b2966a4b7f004f7e1680413c4dbcd",
+      "locationGroups": [
+        "ridge-path-bridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The short two-support timber bridge with one brown rail crosses the narrow gully beside a concrete rest niche. It is distinct from the damaged junction inspection deck."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D04",
+      "id": "D04",
+      "file": "stories/isla-nublar-after-hours/images/D04.webp",
+      "sha256": "9b8ff7d6f1792d8d478525239ab00e465c9990e94b768d8825086d85c228ba57",
+      "locationGroups": [
+        "ridge-path-bridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The near view shows the D03 bridge's wet deck, rail and far footing from the crossing direction. The lower ridge gully is visible just off the deck."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D05",
+      "id": "D05",
+      "file": "stories/isla-nublar-after-hours/images/D05.webp",
+      "sha256": "326f9e9ec90353e394ff2ebcb87684e1d3e7dae18960d3aaaa2330121a388689",
+      "locationGroups": [
+        "ridge-path-bridge",
+        "animal-valleys-and-paddocks"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ],
+      "observations": [
+        "The ridge retaining lip separates the path from the large herbivore. The high shoulders, foreleg proportions and above-ground tail agree with A15/B04 and the creature board."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D06",
+      "id": "D06",
+      "file": "stories/isla-nublar-after-hours/images/D06.webp",
+      "sha256": "75b7600577a3b58c8ac870b494c67a2e8cd1e8979c32168bcd3e43f4aa3eb448",
+      "locationGroups": [
+        "ridge-path-bridge",
+        "animal-valleys-and-paddocks"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ],
+      "observations": [
+        "The Brachiosaurus turns away from the same low retaining lip. At approximately x430/y667 the dark tail tip bends down and appears to touch the puddle, contrary to the tail-clear profile in D05 and the board."
+      ],
+      "correction": "Lift the distal tail arc visibly off the puddle without changing the stance or low path-side retaining lip.",
+      "externalFindingDisposition": "Claude D06-1(a) persists. Its concern about the retaining lip remains rejected."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D07",
+      "id": "D07",
+      "file": "stories/isla-nublar-after-hours/images/D07.webp",
+      "sha256": "57b557b32adf606d46c46bee817255ae6a65ac5cde6b93c3caf91424b27aa704",
+      "locationGroups": [
+        "ridge-path-bridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The trunk and root ball block the path from inner bank to outer rail. The clear rock shelf on the inside establishes the bypass seen in D08/D09."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D08",
+      "id": "D08",
+      "file": "stories/isla-nublar-after-hours/images/D08.webp",
+      "sha256": "7950705d11070c2807d4a815676c3ad498d8c903b53c37516ba8b2876b2dd6ee",
+      "locationGroups": [
+        "ridge-path-bridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The closer view preserves the root ball on the inner shelf, trunk bearing on the outside rail and rocky space behind the roots. These are the same obstructions as D07."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D09",
+      "id": "D09",
+      "file": "stories/isla-nublar-after-hours/images/D09.webp",
+      "sha256": "64a910d6b5da39f40544693d82549b3f0c0827399f7e01951404bf1f386a67ff",
+      "locationGroups": [
+        "ridge-path-bridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The reverse view places the roots against the inside bank at image right and the bent valley rail at left, as expected after passing the tree. The rock bypass remains clear."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D10",
+      "id": "D10",
+      "file": "stories/isla-nublar-after-hours/images/D10.webp",
+      "sha256": "10b423f77db07211fbc8f605855ae15f1403d6d32680a211943f985f9a66890e",
+      "locationGroups": [
+        "ridge-screened-bank",
+        "animal-valleys-and-paddocks"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/gallimimus-1993.webp",
+          "sha256": "189d123ed393f4a385457fbbb63bf7d3d38dcb4b6f9519636fadd4e97dcf66d7"
+        }
+      ],
+      "observations": [
+        "The nearest Gallimimus has an upward tail sweep of roughly 30 to 40 degrees from the hips. The other two and B12 retain the design's long near-horizontal balancing tails. The valley remains beyond the safe stone wall."
+      ],
+      "correction": "Lower the nearest animal's tail to the near-horizontal board silhouette, retaining the same gait and separated viewpoint.",
+      "externalFindingDisposition": "Claude D10-1 persists."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D11",
+      "id": "D11",
+      "file": "stories/isla-nublar-after-hours/images/D11.webp",
+      "sha256": "47bc8cb1e6ad868b5003df12182178b143753f63e941d4908892d2e2fe440f53",
+      "locationGroups": [
+        "ridge-screened-bank"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The first view establishes a six-bar pedestrian gate on stone piers, with the hinge at left and bolt at right from this side. The stair behind it stays separated from the wider lane."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D12",
+      "id": "D12",
+      "file": "stories/isla-nublar-after-hours/images/D12.webp",
+      "sha256": "4fd343b47915da58611789d959eddf90d5dbcf0456860ad41828153ea22d9165",
+      "locationGroups": [
+        "ridge-screened-bank"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The same six-bar pedestrian gate and bolt are on the raised right route. A different distant gate closes the grassy lane below, as the branch decision requires."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D13",
+      "id": "D13",
+      "file": "stories/isla-nublar-after-hours/images/D13.webp",
+      "sha256": "5b4d3f7de41906da10b43c26b2fe48e18d89a547cc11753a2b4fdeaee6038fcf",
+      "locationGroups": [
+        "ridge-screened-bank"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The reverse downhill view retains six gate bars and puts the hinges on image right. The worker is inside the established narrow stair and the gate is closed above."
+      ],
+      "correction": null,
+      "externalFindingDisposition": "The earlier D13 bar-count mismatch is resolved on the current export."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D14",
+      "id": "D14",
+      "file": "stories/isla-nublar-after-hours/images/D14.webp",
+      "sha256": "7ff78a23b76b7ddf2e03c2de50174227c39bc2e50c338371ede14e8a717c762b",
+      "locationGroups": [
+        "relay-ridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The gravel route passes the square gatepost and same exposed low conduit seen near C15. The distant electric fence remains physically separate across the slope."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D15",
+      "id": "D15",
+      "file": "stories/isla-nublar-after-hours/images/D15.webp",
+      "sha256": "29a8fbd2316dbe49574c2167ac09baffbec766d0bc7ea1606a4eb5c83a65566a",
+      "locationGroups": [
+        "relay-ridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The visible visitor-centre roofs match C16's distant ochre roof forms. The slightly clearer ridge view follows the later light."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D16",
+      "id": "D16",
+      "file": "stories/isla-nublar-after-hours/images/D16.webp",
+      "sha256": "cb66aba35bd047ca0a29c8fa0c65ab83b6ad13518bdb3c7f9667d05fdc149a98",
+      "locationGroups": [
+        "relay-ridge"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ],
+      "observations": [
+        "The dry rock overhang and opening to the rainy ridge fit the kit-check stop just before relay convergence. Bag and radio match their shared boards and earlier staging."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G01",
+      "id": "G01",
+      "file": "stories/isla-nublar-after-hours/images/G01.webp",
+      "sha256": "0bf0240f8e03a69ffa9e8b2894e1b11eae6bd046e236f26ee1994c1979443743",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "From the inlet-path shelter, one yellow beam spans two concrete piers. The left approach gate, west five-spoke wheel and inclined screen are established. The screen lower rail is clear of the water before inspection."
+      ],
+      "correction": null,
+      "externalFindingDisposition": "Current export retains the correct pre-lowering stage."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G02",
+      "id": "G02",
+      "file": "stories/isla-nublar-after-hours/images/G02.webp",
+      "sha256": "6d045947a76e7b0ec651e63cb860232cd5923f2db9bcea551635b7904a0944cc",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "At the firm west pier the board's gate, wheel, two piers and sloping screen recur. The raised lower rail remains visibly above the water, consistent with G01/G04 before lowering."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G03",
+      "id": "G03",
+      "file": "stories/isla-nublar-after-hours/images/G03.webp",
+      "sha256": "b380a09dbd4b8626cef7d220e735d3872a445c4f4767723346dfcc7b3678c2a0",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The current five-spoke wheel, two shaft supports, square raised weight and short hooked rocker match the G05/G06 mechanism. The pivot is mounted to the fixed plate and the loose hook is retained."
+      ],
+      "correction": null,
+      "externalFindingDisposition": "The earlier high bare lever comparison is resolved on this exact export."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G04",
+      "id": "G04",
+      "file": "stories/isla-nublar-after-hours/images/G04.webp",
+      "sha256": "12ff2eb7f855842a776ef38783cbf47422ce7e0b5785fdf20cb9de206d9f3a6c",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The closer waterline view retains a single inclined panel between the two piers. The lower rail remains above the water and separate from the moving leaf. Its rail shoes do not read as bottom rollers."
+      ],
+      "correction": null,
+      "externalFindingDisposition": "Current export retains the board geometry and pre-lowering screen state."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G05",
+      "id": "G05",
+      "file": "stories/isla-nublar-after-hours/images/G05.webp",
+      "sha256": "d6c71bb90c681a02c9c9e890887ac4d47c2760fc24aea49d054d5a31fb4e334b",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The square weight hangs over its fixed cradle. The short curved pawl rocker rotates on the upper-right fixed plate beside the ratchet and retains the lower hook."
+      ],
+      "correction": null,
+      "externalFindingDisposition": "The earlier high bare lever comparison is resolved on this exact export."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G06",
+      "id": "G06",
+      "file": "stories/isla-nublar-after-hours/images/G06.webp",
+      "sha256": "131f9f18163d7c37cf0ca03aa5b3ae60606135bfecf3495326228c7ee6bc061c",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The same plate, lever, ratchet and cradle appear at the later stage. The square weight is seated and the lower hook contacts a tooth, consistent with the stop and release."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G09",
+      "id": "G09",
+      "file": "stories/isla-nublar-after-hours/images/G09.webp",
+      "sha256": "3d6e1b78e34d08af8d8a15026638ddc266c841a530f6e54d968f61ddb6e8bf88",
+      "locationGroups": [
+        "inlet-pier-and-launch"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "observations": [
+        "The concrete lip, wet landing surface, timber post and hooked inlet continue the west landing of G08. No launch is visible before the complete reply."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G12",
+      "id": "G12",
+      "file": "stories/isla-nublar-after-hours/images/G12.webp",
+      "sha256": "ffc58f2ead4dfbef16f9515816c0762ad67224fcaf624e188069fedafc05890c",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "From the inspection side, the west five-spoke wheel and seated weight match G06. The single beam and left approach gate remain fixed. The screen bottom is hidden behind the foreground concrete, so the image permits either completed or debris-limited closure."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/M01",
+      "id": "M01",
+      "file": "stories/isla-nublar-after-hours/images/M01.webp",
+      "sha256": "6639d6285b1fa5b33d5ded72ce112fec163aa2e355a709b9fbc029aba3a97500",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/junction.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The main anchor establishes a rectangular culvert at left, the four-post shelter in the middle and the first seven-riser stair flight at right. All three share the same apron."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/M02",
+      "id": "M02",
+      "file": "stories/isla-nublar-after-hours/images/M02.webp",
+      "sha256": "1aab08f7d2f06b0349ce368bfc6d11b30c825929dc375b02d1b4f92e94bfa1af",
+      "locationGroups": [
+        "maintenance-junction",
+        "rectangular-culvert"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/junction.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The rectangular entrance, water at left, raised walkway at right, tubular rail and three-colour gauge lead into the same culvert shown in C01/C03."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/M03",
+      "id": "M03",
+      "file": "stories/isla-nublar-after-hours/images/M03.webp",
+      "sha256": "2581ba2d68aa8ec427ceb946b6f125067bf694d8901467e656b4a607eef48e9b",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/junction.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The first rough concrete flight and right brown handrail match the M01/M08 high approach. Seven risers are visible before the landing."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/M04",
+      "id": "M04",
+      "file": "stories/isla-nublar-after-hours/images/M04.webp",
+      "sha256": "5529746272044681cd2f41a649c5d14a239f557bd2470c1f8c7fc0a76d9c993b",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/junction.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The short wooden inspection deck stands separate from both routes. Its top has the loose lip board beside the tubular rail. The position allows inspection from the safe apron."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/M05",
+      "id": "M05",
+      "file": "stories/isla-nublar-after-hours/images/M05.webp",
+      "sha256": "7b038a7cc7b4f16f99d62363285cfd1b2517cb5099e33c94f43a5055bc86c8b5",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/junction.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The same rail, deck boards and adjacent drainage are seen from below, with the split support revealed at the outside edge."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/M06",
+      "id": "M06",
+      "file": "stories/isla-nublar-after-hours/images/M06.webp",
+      "sha256": "2c4781a6ab5f857f7e47cf4fa7747a36eb9f7406cfb1ac3f71f3753190050a2a",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/junction.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "observations": [
+        "The concrete bench, timber roof post and stair silhouette place the radio exchange within the established junction shelter. The radio lies on the bench in this view."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/M07",
+      "id": "M07",
+      "file": "stories/isla-nublar-after-hours/images/M07.webp",
+      "sha256": "38ef5ec8bca52fdd8c102136aa73a276fc565c10514c3f16bea5b8f0321d34a1",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/junction.ts",
+      "referenceHashes": [],
+      "observations": [
+        "From within the shelter, the unlit caged lamp, conduit and concrete bench frame the rectangular culvert and right ridge stair. Both exits remain open."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/M08",
+      "id": "M08",
+      "file": "stories/isla-nublar-after-hours/images/M08.webp",
+      "sha256": "239e6f32478b1c5f17dfb74d38ed8350c66a7e01ed3e762ab8e1d02ec23d4c73",
+      "locationGroups": [
+        "maintenance-junction"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/junction.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The current export matches M01 in apron, culvert left, central shelter and right stair. The first flight contains seven risers, and the gauge and water-side rail remain in their established positions."
+      ],
+      "correction": "",
+      "externalFindingDisposition": "Current M08 layout survives the corrected exact export."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P01",
+      "id": "P01",
+      "file": "stories/isla-nublar-after-hours/images/P01.webp",
+      "sha256": "bcd580830ecde5e819910e1e36db497409b0e6ed87c42edee47316674a8c64b0",
+      "locationGroups": [
+        "south-stores-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "observations": [
+        "The timber bus shelter, caged light, office opening, fixed louver and roadside cable fence establish the same South Stores layout later seen from beneath the awning."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P02",
+      "id": "P02",
+      "file": "stories/isla-nublar-after-hours/images/P02.webp",
+      "sha256": "be8fe989417df8428469ba61a6bef3580cb2a1192182974be13a863fd61905cd",
+      "locationGroups": [
+        "south-stores-office"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "observations": [
+        "The four-space cork board is to the right of the boot rack and louvered window. The desk and ceiling lights are still live."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P03",
+      "id": "P03",
+      "file": "stories/isla-nublar-after-hours/images/P03.webp",
+      "sha256": "7af97b8552a0824616ed9d4d86d52ec0fbbb166746dccbcff2ee22b3191d1def",
+      "locationGroups": [
+        "south-stores-office"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "observations": [
+        "The window, boot rack, conduit, four-space cork board and desk form the office anchor. Both orange radios are on the desk in the established power-on state."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P04",
+      "id": "P04",
+      "file": "stories/isla-nublar-after-hours/images/P04.webp",
+      "sha256": "9ea7e58528ed7ba18f97a59809fb4594e8a2d0a90350a947d1ddbc340239fdf4",
+      "locationGroups": [
+        "south-stores-office"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "observations": [
+        "The adjacent stores space looks across the rain-wet yard to the familiar office entry and louver. The lit desk, board and boot rack are visible through the second opening."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P05",
+      "id": "P05",
+      "file": "stories/isla-nublar-after-hours/images/P05.webp",
+      "sha256": "070c6ba45bf55b22f416a3026eda653a6848f9851a26b6a120c011f0b5d6240f",
+      "locationGroups": [
+        "south-stores-office"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "observations": [
+        "The same louver, boot rack, four-space board and metal desk box remain visible around the key demonstration."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P06",
+      "id": "P06",
+      "file": "stories/isla-nublar-after-hours/images/P06.webp",
+      "sha256": "55040e950937a8ac293dc061167d1cfd3f6ca219ec14e7514142a467e93ca141",
+      "locationGroups": [
+        "south-stores-office"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ],
+      "observations": [
+        "Both hand radios and the single-buckle bag are on the same desk below the familiar louver and office rack. The mains desk lamp is still lit."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P07",
+      "id": "P07",
+      "file": "stories/isla-nublar-after-hours/images/P07.webp",
+      "sha256": "38fa01547c6a091e8b77b3116cdf6f98c3e1ae9aac867cdde02eb5cbd1255ffb",
+      "locationGroups": [
+        "south-stores-office"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "observations": [
+        "The doorway view preserves the boot rack, board, louver and desk lamp inside. The timber awning and its light are beyond the threshold."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P08",
+      "id": "P08",
+      "file": "stories/isla-nublar-after-hours/images/P08.webp",
+      "sha256": "7e8b970ef9718e1eed1a52517efa6adadbf05214038d21dbc038bc5549b58acf",
+      "locationGroups": [
+        "south-stores-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The same awning roof, office louver, rack, desk and fence are visible at dusk. The caged lamp and office lighting are dark after the power failure."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P09",
+      "id": "P09",
+      "file": "stories/isla-nublar-after-hours/images/P09.webp",
+      "sha256": "f7696386fb6ac9ea5699274332acdede9367f1801219af330b5611a820e73394",
+      "locationGroups": [
+        "south-stores-office"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "observations": [
+        "The louver, boot rack and cork board continue into the outage. The battery lantern on the familiar desk now lights the room."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P10",
+      "id": "P10",
+      "file": "stories/isla-nublar-after-hours/images/P10.webp",
+      "sha256": "6bafb706f4dff958f196331764e597544a407efae0302cb8bc4774dc54bec356",
+      "locationGroups": [
+        "south-stores-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "observations": [
+        "The player and Mara stand under the established timber roof beside the dark exterior lamp. Amber light now comes from the portable lantern inside the office."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P11",
+      "id": "P11",
+      "file": "stories/isla-nublar-after-hours/images/P11.webp",
+      "sha256": "bc5444f8f1d3e5192642e85c0bf8282fbed0a0407763bfb9762462fe16ff9204",
+      "locationGroups": [
+        "south-stores-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "observations": [
+        "The raised concrete office threshold, fixed louver and rack remain opposite the same caged awning light. Road runoff has spread toward the foreground as the storm continues."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P12",
+      "id": "P12",
+      "file": "stories/isla-nublar-after-hours/images/P12.webp",
+      "sha256": "9be75877cd0dd5df53915d8727b3a0b97d26aff3f13ef1b9be111f545f2e693b",
+      "locationGroups": [
+        "south-stores-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/opening.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "observations": [
+        "The annex is on the paved left route with a cream staff door. The right route remains a separate narrow vegetation-lined path toward the hut."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z01",
+      "id": "Z01",
+      "file": "stories/isla-nublar-after-hours/images/Z01.webp",
+      "sha256": "9baaf925f739e71ebabdb8bb674d8221cbf652cdffbad0f4af7ee2701ca49b02",
+      "locationGroups": [
+        "south-stores-office"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "observations": [
+        "The same boot rack, louver, four-place board and desk are present after the storm. The battery lamp maintains the established outage state."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z02",
+      "id": "Z02",
+      "file": "stories/isla-nublar-after-hours/images/Z02.webp",
+      "sha256": "74091605d65052d0057433cef4591effaf274bc8471050b7882d28cb870e59b8",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/isla-nublar-after-hours/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The raised square weight and bent lower pawl tip fit the failed branch, but the lever has a tall exposed upper elbow, with its main joint well above the fixed square plate. G03/G05/G06 put the short curved rocker on the plate itself."
+      ],
+      "correction": "Replace the tall exposed elbow with the compact plate-mounted rocker from G03/G05. Retain the bent narrow tip, raised square weight, fixed cradle and five-spoke wheel.",
+      "externalFindingDisposition": "The geometry mismatch grouped with G05-1 persists here after the G03/G05 replacements."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z03",
+      "id": "Z03",
+      "file": "stories/isla-nublar-after-hours/images/Z03.webp",
+      "sha256": "ac37307b158d3e66fb8cf041bc375f1ff4910fc046fc1c1fb60cc1b603ec70ad",
+      "locationGroups": [
+        "rectangular-culvert"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/isla-nublar-after-hours/endings.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The submerged service shelf and raised walkway are appropriate, but the tunnel ceiling and outlet are a rounded barrel vault. M02, C01 and C04 establish a flat concrete box at this location."
+      ],
+      "correction": "Restore the flat slab ceiling, straight walls and rectangular opening. Keep the surge below the raised walkway and cover the low service shelf.",
+      "externalFindingDisposition": "Claude Z03-1 persists."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z04",
+      "id": "Z04",
+      "file": "stories/isla-nublar-after-hours/images/Z04.webp",
+      "sha256": "c0e283d507b83a639a88b1f522832fcbff89817a9ee543b6b7374baf39568fdd",
+      "locationGroups": [
+        "inspection-yard",
+        "ridge-screened-bank"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/endings.ts",
+      "referenceHashes": [],
+      "observations": [
+        "The broad enclosed service lane and separate narrow fenced edge do not identify either branch's particular pedestrian gate. The shared ending remains plausible after both C12 and D12."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z07",
+      "id": "Z07",
+      "file": "stories/isla-nublar-after-hours/images/Z07.webp",
+      "sha256": "8cb2b00096435e49e59ac8cfa054add6ea30fd0208d201e2e80e27c9f3ca82af",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/isla-nublar-after-hours/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The green screen clearly enters the water with its bottom edge submerged. This fits the G08 arrival but contradicts G01 and the early-stop G03 arrival, when the panel has not been lowered."
+      ],
+      "correction": "Use a viewpoint or foreground pier that conceals the lower screen and water contact while retaining the two piers, yellow beam, clear west recess and absence of a boat.",
+      "externalFindingDisposition": "Claude Z07-1 persists."
+    }
+  ],
+  "supplementalComparisons": [
+    {
+      "key": "isla-nublar-after-hours/scene/E14",
+      "id": "E14",
+      "file": "stories/isla-nublar-after-hours/images/E14.webp",
+      "sha256": "21c1aae22d2c1332b6744af2637d3bdf843e5647ccd1a29ac8b1029239153075",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "observations": [
+        "The distant yellow beam seen from the roofed bank shelter sits in the same inlet direction as G07/G01. Its screen and mechanism are too small to judge."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F14",
+      "id": "F14",
+      "file": "stories/isla-nublar-after-hours/images/F14.webp",
+      "sha256": "6c4e6531133e925a81d019987e52ac6dbdc9cb713f5bcb366690195247d35894",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "observations": [
+        "The distant gantry from the same roof and bench viewpoint is consistent with E14 and G07. Screen geometry is not readable at this scale."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G07",
+      "id": "G07",
+      "file": "stories/isla-nublar-after-hours/images/G07.webp",
+      "sha256": "99437ba06cbe5be30edab1bc8a5def9831892f3b1ac30a068fcb7f50afe57caf",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The yellow beam remains visible beyond the foliage beside the bank shelter. This is the higher path shelter before the short move to G08's concrete landing."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G08",
+      "id": "G08",
+      "file": "stories/isla-nublar-after-hours/images/G08.webp",
+      "sha256": "7ab37496728841435a769098ab89292d316361a7606694323d652609c46ecdac",
+      "locationGroups": [
+        "inlet-gantry",
+        "inlet-pier-and-launch"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The timber-covered west landing, fixed bench and cleat anchor G09/G10/G11/Z09. The screen appears low, but its lower rail is not resolved through the distance and foreground perspective."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G10",
+      "id": "G10",
+      "file": "stories/isla-nublar-after-hours/images/G10.webp",
+      "sha256": "ba68b3ce0a1ba0773edcbe3767044e20abe82fe3e13ab03ef11541f5eba1dc7e",
+      "locationGroups": [
+        "inlet-pier-and-launch"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "observations": [
+        "Mara and Lin hold Tomas on opposite sides and his right boot is correctly raised. The cream rear-facing door matches the launch board.",
+        "At the actual transfer point the near green gunwale stops around x550, and the aluminium working deck appears to merge flush with the pier at a single seam. The prose requires a small but distinct gap between moving surfaces."
+      ],
+      "correction": "Separate the pier lip and boat with a visible narrow gap or dark water strip at the stepping point. Show where the low stern or gunwale ends while keeping Mara's boots ashore, Lin aboard and Tomas's left boot planted on deck.",
+      "externalFindingDisposition": "Claude G10-1 persists for the physical boarding gap. Its wheelhouse side-door interpretation does not match the board."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G11",
+      "id": "G11",
+      "file": "stories/isla-nublar-after-hours/images/G11.webp",
+      "sha256": "6a4244d80d8dcd25063defd58513dec32c71eb5e7d24970f82ead5c1d2e6655e",
+      "locationGroups": [
+        "inlet-pier-and-launch"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "observations": [
+        "The visible side glazing and separate front windows match the launch board's bow-side three-quarter view. The camera angle hides the aft door seen in G10/Z08/Z10. The gunwale, bow cleat and orange beacon stay in place."
+      ],
+      "correction": null,
+      "externalFindingDisposition": "The apparent missing wheelhouse door is an angle change, consistent with the approved board's rear-face door."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R13",
+      "id": "R13",
+      "file": "stories/isla-nublar-after-hours/images/R13.webp",
+      "sha256": "37f6143e2e77fe3d5a38586d06291d5786db78760972df89fcdc35a8a1c1a7bd",
+      "locationGroups": [
+        "inlet-gantry"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "Only the distant yellow beam and tiny pier ends can be read through the rain-streaked upper-room window. The launch is outside the inlet and screen position is unreadable."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z08",
+      "id": "Z08",
+      "file": "stories/isla-nublar-after-hours/images/Z08.webp",
+      "sha256": "59225e537b9c774201e5dffd6c7bfa0913e6d63c2b9a46abe8112bd1fe91e63c",
+      "locationGroups": [
+        "inlet-pier-and-launch"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "observations": [
+        "The stern-side departure viewpoint shows the cream aft door, both dark side windows, outboard and continuous green rubrail of the same launch."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z09",
+      "id": "Z09",
+      "file": "stories/isla-nublar-after-hours/images/Z09.webp",
+      "sha256": "0ce617969eb9e93e920ae2132469c2b51ba7deaa655209fb09d6537d4607be69",
+      "locationGroups": [
+        "inlet-gantry",
+        "inlet-pier-and-launch"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "observations": [
+        "The cropped timber landing bench and concrete cleats match G08. The far beam and panel are present after the attempted radio exchange. This image does not need a boat at the pier."
+      ],
+      "correction": null
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z10",
+      "id": "Z10",
+      "file": "stories/isla-nublar-after-hours/images/Z10.webp",
+      "sha256": "7d876c18a4537dc21da2988a6730c35a6702caaa6428e582b80e37c2ffabd894",
+      "locationGroups": [
+        "inlet-pier-and-launch"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/isla-nublar-after-hours/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "observations": [
+        "From the working deck, the rear face of the cream wheelhouse presents its windowed door as on the board. The continuous green rails and transom position remain consistent."
+      ],
+      "correction": null
+    }
+  ]
+}

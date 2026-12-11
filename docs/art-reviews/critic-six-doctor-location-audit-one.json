@@ -1,0 +1,2915 @@
+{
+  "reviewer": "critic-six",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "story": "the-last-broadcast",
+  "countsTowardFullSceneApproval": false,
+  "scope": "Independent location continuity comparison for 95 relay-related scenes across the south exterior and service door, west yard and cable aperture, north corridor, west cable room, and east control room.",
+  "method": "Compared labeled groups made from exact native WebP decodes and opened focal exports and board details at native resolution. Checked fixed geometry and distinguishing hardware before reading story states and route-dependent crops. Passes apply to visible features. The current D02, D05 and D08 exports were independently rechecked after their earlier snapshots were replaced.",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "hashesVerifiedAt": "2026-11-08T00:06:28.642509+00:00",
+  "locationGroups": [
+    {
+      "id": "relay-exterior-south",
+      "invariant": "One green south service door between the louvre and the east glass bay. The twin rails flank three risers including the landing. Two lattice masts stand at the west end and only the nearer has the red safety light.",
+      "scenes": [
+        "A01",
+        "A04",
+        "A12",
+        "B16",
+        "C12",
+        "C14",
+        "C16",
+        "D18",
+        "E04",
+        "E10",
+        "E16",
+        "F16",
+        "G16",
+        "H18",
+        "J06"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A12.webp",
+          "sha256": "ea5697d835065cd600466b8d7ca53e1fae3910c18b4db6d66cacecb098d78781"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/E10.webp",
+          "sha256": "997cf67e85d4af352f1d6a0b6439c3e710eb88f4f761faab384c9561cee2e1e5"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H18.webp",
+          "sha256": "58f992107ad4891be6a2b1c07769333efdbec99425fa2031decd8a4d6f8c2a32"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ]
+    },
+    {
+      "id": "relay-service-door",
+      "invariant": "The south leaf is hinged on the east jamb, at left from inside, and swings into the brick interior. D18 and D20 show opposite faces of that arrangement.",
+      "scenes": [
+        "A04",
+        "C16",
+        "D09",
+        "D18",
+        "D20"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/D18.webp",
+          "sha256": "51086fd92fcf6d2067511df21157e524fa6ea3da62cc2dc0146b87ad6182ad0c"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D20.webp",
+          "sha256": "9280795242eb05ce732218df7186e7cedd6046241a30cc050433b949d334074b"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ]
+    },
+    {
+      "id": "relay-west-yard",
+      "invariant": "The west cable-room exterior door sits at yard level with a louvre to its right. The east control-room blind looks out through south/east glazing, so the west-facing door itself is behind the intervening relay structure.",
+      "scenes": [
+        "A09",
+        "E11"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A09.webp",
+          "sha256": "20ba83df4ad4bcdb4b0d5b0930b69426849387437cf9b725c7e610afa8238072"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ]
+    },
+    {
+      "id": "relay-cable-aperture",
+      "invariant": "The exterior pitched shield protects a rectangular insulated cable aperture beside the east glazing. Three cable runs descend with the leftmost partly occluded by Arthur in J07.",
+      "scenes": [
+        "J07"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/J07.webp",
+          "sha256": "b872c713cc884c6ddb39607349d588caede65c652366ecacbc79c20bb49327f0"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ]
+    },
+    {
+      "id": "relay-north-corridor",
+      "invariant": "A straight rectangular red-brick service run has a flat ceiling and no windows. Green door leaves and rectangular lights remain distinct from the grey west cable room and glazed east control room.",
+      "scenes": [
+        "A05",
+        "D01",
+        "D02",
+        "D03",
+        "D05",
+        "D15",
+        "H08",
+        "H11",
+        "H17",
+        "H20",
+        "J18",
+        "J23",
+        "J26"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H11.webp",
+          "sha256": "a2bef7b4ab200387ad6698910e7d327f9898a27ace9e01dbe6e1113563a1e467"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J18.webp",
+          "sha256": "c95c7d14b304b89e54e73e4ff0ee2bcb2493baa6d14891513bff608e4394d61f"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ]
+    },
+    {
+      "id": "relay-west-cable-room",
+      "invariant": "The west room has grey concrete block and a grey-steel guard with a red isolation handle. The red-brick corridor ends at its green doorway. The guarded programme/return terminals are separate from the west isolator.",
+      "scenes": [
+        "D02",
+        "D05",
+        "D08",
+        "H11"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H11.webp",
+          "sha256": "a2bef7b4ab200387ad6698910e7d327f9898a27ace9e01dbe6e1113563a1e467"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D05.webp",
+          "sha256": "3ec7f08c595559f42e6b7a716d76edfdd97b5a16ef74029092f6e1d4221df694"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ]
+    },
+    {
+      "id": "relay-control-room",
+      "invariant": "Opaque north and west brick, south/east glazing, horizontal blinds and a flat ceiling frame a single green desk with two amber meters, six switches, left telephone and right TEST/pilot. The separate recorder has two brown reels, one right red knob and its own stool. The inward corridor door is left-hinged per the plan and repeated open views.",
+      "scenes": [
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "D04",
+        "D06",
+        "D07",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D16",
+        "D17",
+        "D19",
+        "E02",
+        "E05",
+        "E07",
+        "E08",
+        "E09",
+        "E13",
+        "E15",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10",
+        "H11",
+        "H12",
+        "H13",
+        "H14",
+        "H15",
+        "H16",
+        "H17",
+        "H19",
+        "H20",
+        "J01",
+        "J02",
+        "J03",
+        "J04",
+        "J05",
+        "J07",
+        "J08",
+        "J09",
+        "J10",
+        "J11",
+        "J12",
+        "J13",
+        "J14",
+        "J15",
+        "J16",
+        "J17",
+        "J18",
+        "J19",
+        "J20",
+        "J21",
+        "J22",
+        "J23",
+        "J24",
+        "J25",
+        "J26",
+        "J27",
+        "J28"
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/A06.webp",
+          "sha256": "5363961c786c2fcc0c73d15adec81d5dadbc7fbab3e6cf373848a1e551ae8c97"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/A10.webp",
+          "sha256": "4ea6a502fa355b1556aa0fbcc585b2217810e050d35c938424008ff6e7255301"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D06.webp",
+          "sha256": "9e9b74ed674b1d2f08bb9c7c08daca00447ef1bebd87a7c279a28c7d88726382"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H19.webp",
+          "sha256": "6ac36aadb399394281ed07e32b44fce0f863697e76515dbf64d25454c0b81a90"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J01.webp",
+          "sha256": "8f67755b5eb0197a9888658291e5d172ac0233de82826d7da5dcfb3f38adf37b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J10.webp",
+          "sha256": "c675b93ceff7ca3380c45dac1bf5620a5725aeaa41743e6426ab75eef0eff50d"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J13.webp",
+          "sha256": "cbc2c3bccb5139bbc17493a2185742cffcbeed5750183b0f952cc03cd6609743"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J26.webp",
+          "sha256": "492dfc5f87ceca5ef15836ee828af82c3eb4b6d38f922f5bf44ed8b34650c2ea"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J28.webp",
+          "sha256": "39e3ad814a9d1b2c7f17dc806fdea94a73e6d6f9560e5825a6ba0739c54ee4e4"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "boardObservations": [
+        "The east-facing interior illustration places the closed door handle at left. The plan and the west-facing interior illustration, backed by D15 and J18, establish the hinge at the left jamb when seen from the room.",
+        "The exterior sheet shows silhouettes resembling additional equipment cabinets through the glass. The dedicated interior sheet and plan separate the one desk and stool recorder in the east bay from the equipment hall. The interior sheet governs the visible equipment in A11."
+      ]
+    }
+  ],
+  "supersededSnapshots": [
+    {
+      "file": "stories/the-last-broadcast/images/D02.webp",
+      "priorSha256": "386727d7a8018bf6dbbeee7c979d32bf3fc24390bfd5a5cf2b64bebde46d800d",
+      "currentSha256": "ef923567fd1404b8ce9617a037e7697512bfa64acd3798023523346f0f05e122"
+    },
+    {
+      "file": "stories/the-last-broadcast/images/D05.webp",
+      "priorSha256": "727641753f199b3f023f025653daac45a97d5d8c5c11fbfd26a18ee9f942a159",
+      "currentSha256": "3ec7f08c595559f42e6b7a716d76edfdd97b5a16ef74029092f6e1d4221df694"
+    },
+    {
+      "file": "stories/the-last-broadcast/images/D08.webp",
+      "priorSha256": "617033adc1c393fd8d49a9e269e5cf2dec7c323dd0540bb41ee24995d54df43d",
+      "currentSha256": "8d7fb7ac4078f0a9320d3aa73e02643638920a8be741bf95b4faac7964b6c0a0"
+    }
+  ],
+  "totals": {
+    "pass": 87,
+    "fail": 7,
+    "uncertain": 1,
+    "unreviewed": 0
+  },
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/A01",
+      "id": "A01",
+      "file": "stories/the-last-broadcast/images/A01.webp",
+      "sha256": "7b7f15673017a2ccee657bae9f2c0aeb936d0512c7552895de56e06538c31eba",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The full stair has four distinct vertical faces from the puddled yard to the landing. The rest of the south elevation agrees with E10 and the relay board."
+      ],
+      "correction": "Remove one intermediate rise and retain two treads below the landing, three risers total, with both rails landing at yard level."
+    },
+    {
+      "key": "the-last-broadcast/scene/A04",
+      "id": "A04",
+      "file": "stories/the-last-broadcast/images/A04.webp",
+      "sha256": "d839f69c5cc12b6184fa041b320f57fb9e44b0de8f1cece9d5b41dd6a83e78ec",
+      "locationGroups": [
+        "relay-exterior-south",
+        "relay-service-door"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Two vertical stair faces are visible between the yard, the Doctor's tread, and Arthur's landing. The east-hinged green leaf stands out in front of the brick and east glazing, on the exterior side of the reveal. D18 shows the same hinge with the leaf inside."
+      ],
+      "correction": "Restore two treads below the landing for three risers. Move the open leaf behind the existing east jamb so it swings into the building as in D18. Keep Arthur and the Doctor at their respective heights."
+    },
+    {
+      "key": "the-last-broadcast/scene/A05",
+      "id": "A05",
+      "file": "stories/the-last-broadcast/images/A05.webp",
+      "sha256": "0dc760f3b9b11a6d2c8b899b1d59610d3a88911817d241ea46d92ff640f952ca",
+      "locationGroups": [
+        "relay-north-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The pinboard is fixed to the red-brick service passage beside exposed conduit and a shut service door. The close angle keeps the ends of the passage off frame."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A06",
+      "id": "A06",
+      "file": "stories/the-last-broadcast/images/A06.webp",
+      "sha256": "5363961c786c2fcc0c73d15adec81d5dadbc7fbab3e6cf373848a1e551ae8c97",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The glazed control-room wall frames the left cream telephone, two amber meters, six toggles, empty twin-pin socket and lit right pilot. This is the baseline desk arrangement."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A07",
+      "id": "A07",
+      "file": "stories/the-last-broadcast/images/A07.webp",
+      "sha256": "64be9c2f8d9937e172555729c44fc25dd5aa7304f1b47dee0b17f0edb54fd013",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The same window grid and left-hand phone base appear beside six toggles, grouped visually as three plus three, and the lit pilot. Both TEST holes remain free."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A08",
+      "id": "A08",
+      "file": "stories/the-last-broadcast/images/A08.webp",
+      "sha256": "2a08d15cc0bfbc4749d3e3feb8519f61d66e9d3406c7eef2759b48aff38b61af",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Horizontal Venetian slats now match A10, H07 and the blind detail. The still two-reel recorder is placed on its stool. The closed green interior leaf at frame left has a visible right-edge hinge and left-edge lever, reversing the plan and the same doorway from inside in J18 and D15. The board's east-facing illustration also shows the lever to the left, unlike its plan and west-facing view."
+      ],
+      "correction": "Use the west jamb hinge and opposite free-edge lever established by the plan and open interior views. Retain the lowered Venetian blind and recorder. Align the board's east-facing door detail to the plan when the board is next corrected."
+    },
+    {
+      "key": "the-last-broadcast/scene/A09",
+      "id": "A09",
+      "file": "stories/the-last-broadcast/images/A09.webp",
+      "sha256": "20ba83df4ad4bcdb4b0d5b0930b69426849387437cf9b725c7e610afa8238072",
+      "locationGroups": [
+        "relay-west-yard",
+        "relay-control-room"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The west exterior door itself is level, with its louvre on the right, as on the west elevation. But the viewer is behind A08's blind in the east control room, with only south/east glass. The building mass between that glass and the west-facing leaf blocks the direct view of the leaf and its louvre shown here."
+      ],
+      "correction": "Keep the blind gap and Krail crossing the wet yard toward the west corner. Take the direct view of the west-facing door out of the east control-room sightline."
+    },
+    {
+      "key": "the-last-broadcast/scene/A10",
+      "id": "A10",
+      "file": "stories/the-last-broadcast/images/A10.webp",
+      "sha256": "4ea6a502fa355b1556aa0fbcc585b2217810e050d35c938424008ff6e7255301",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The lowered horizontal blind and bottom light gap agree with A08. The console has six toggles, left cream phone, empty right TEST and a lit pilot while the notice sits on the desk."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/A11",
+      "id": "A11",
+      "file": "stories/the-last-broadcast/images/A11.webp",
+      "sha256": "fc63ca79889400c9f992b60f2497c3c276b5c849ccaa642876d47d01ef2790e2",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The lowered slats agree with A08 and A10, but three additional banks of instruments run directly under the window glazing behind Arthur and the Doctor. The interior plan and A06/D06 put the single desk and separate stool recorder in this room, with the main equipment racks in the adjacent hall."
+      ],
+      "correction": "Replace the added window-side racks with the control-room sill and lower panels, or show only the single established console and recorder where the crop permits."
+    },
+    {
+      "key": "the-last-broadcast/scene/A12",
+      "id": "A12",
+      "file": "stories/the-last-broadcast/images/A12.webp",
+      "sha256": "ea5697d835065cd600466b8d7ca53e1fae3910c18b4db6d66cacecb098d78781",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/arrival.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The right side of the full south flight shows two treads below the landing and three vertical rises. Twin rails, the west louvre, east glazing and paired masts establish this as the service entrance."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B16",
+      "id": "B16",
+      "file": "stories/the-last-broadcast/images/B16.webp",
+      "sha256": "c887c62314b8f8fd1e5aa4861420d5dade4442d8aae678125cf77cdb223aafda",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The path ends at the distant relay, with two masts over the western end and the brighter square glass bay to the east. The stairs are below reliable counting scale."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C12",
+      "id": "C12",
+      "file": "stories/the-last-broadcast/images/C12.webp",
+      "sha256": "8aa2b7469fdc208e840eda13d33766c139051b8e15c753eae9e8ff9d529f6e0b",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The two relay masts clear the far quarry wall. The nearer beacon is red while the western building face is hidden below the ridge."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C14",
+      "id": "C14",
+      "file": "stories/the-last-broadcast/images/C14.webp",
+      "sha256": "4893f870e3e3f3ecf466b4d15bf8465481acf4eda15eaaf5ee8142b3bb45395d",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "A single red mast light is visible beyond the wall and grass. The companion aerial and building are beyond the tight view, which contains no contradictory facade."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/C16",
+      "id": "C16",
+      "file": "stories/the-last-broadcast/images/C16.webp",
+      "sha256": "cf96c64b5eab4277483621617ea5d79aab09999f0e184e7b0edb0dec0bf0b92b",
+      "locationGroups": [
+        "relay-exterior-south",
+        "relay-service-door"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The south lamp and louvre sit by the entrance, with the east glazed extension on the opposite side of the door. The lower flight and much of the open leaf are obscured or below frame."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D01",
+      "id": "D01",
+      "file": "stories/the-last-broadcast/images/D01.webp",
+      "sha256": "f3d7e61d17f19d139937b744d0d3ccc801558b923179c5c05796a2492719dd65",
+      "locationGroups": [
+        "relay-north-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The corridor's red-brick walls, rectangular ceiling lamp and conduit follow a straight line to the closed green cable-room door. No windows interrupt the visible passage."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D02",
+      "id": "D02",
+      "file": "stories/the-last-broadcast/images/D02.webp",
+      "sha256": "ef923567fd1404b8ce9617a037e7697512bfa64acd3798023523346f0f05e122",
+      "locationGroups": [
+        "relay-north-corridor",
+        "relay-west-cable-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The Doctor's corridor-side brick stays red up to the jamb. Beyond it, Krail's room now has the larger grey blocks and surface conduits seen in H11. The physical boundary is readable at the door."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D03",
+      "id": "D03",
+      "file": "stories/the-last-broadcast/images/D03.webp",
+      "sha256": "761b578b8cef43077b69625af8b2145ac8473509d202648339ab5a24d9f96ac7",
+      "locationGroups": [
+        "relay-north-corridor"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The map lies on the service shelf beside brick and a conduit junction. The exposed edge of the narrow corridor behind it remains windowless."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D04",
+      "id": "D04",
+      "file": "stories/the-last-broadcast/images/D04.webp",
+      "sha256": "a16a2368d0b5486ebb3e43a7a1b48f30e92a6d5da51d0b47020c160a95744e63",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The one desk carries the six fixed toggles, twin empty TEST holes and lit pilot beneath the rain-streaked corner glazing. The safety stripe keeps Krail across the working boundary."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D05",
+      "id": "D05",
+      "file": "stories/the-last-broadcast/images/D05.webp",
+      "sha256": "3ec7f08c595559f42e6b7a716d76edfdd97b5a16ef74029092f6e1d4221df694",
+      "locationGroups": [
+        "relay-north-corridor",
+        "relay-west-cable-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The near walls are larger grey concrete blocks and the west isolator's outer frame is grey steel around the red handle and mesh. Red brick remains visible beyond the open green door. This repeats the finish and guard in H11."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D06",
+      "id": "D06",
+      "file": "stories/the-last-broadcast/images/D06.webp",
+      "sha256": "9e9b74ed674b1d2f08bb9c7c08daca00447ef1bebd87a7c279a28c7d88726382",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The bench desk and the reel recorder on its own stool remain beneath the corner glazing. The offered empty wooden stool is a separate object called for in the scene."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D07",
+      "id": "D07",
+      "file": "stories/the-last-broadcast/images/D07.webp",
+      "sha256": "d125937b68537f3faa09a5b8339867caeba2cc009f95f72ba8b99c48fd438481",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The phone remains on the left of the same two-meter desk. Six toggles, empty TEST and lit pilot are visible below the rain-streaked glazing. The stool recorder is outside the composition."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D08",
+      "id": "D08",
+      "file": "stories/the-last-broadcast/images/D08.webp",
+      "sha256": "8d7fb7ac4078f0a9320d3aa73e02643638920a8be741bf95b4faac7964b6c0a0",
+      "locationGroups": [
+        "relay-west-cable-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The two mesh guards remain on grey block, with separate ordinary and added copper terminals. The grey wall behind the green door and the exposed black cable bundles now match H11 and D05."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D09",
+      "id": "D09",
+      "file": "stories/the-last-broadcast/images/D09.webp",
+      "sha256": "b205f00c5349371c9c76c4da9440d42cb5cb63c49baec4c3f9d921925ad16d30",
+      "locationGroups": [
+        "relay-service-door"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "From indoors the green leaf appears on the inside-left side of the opening. The yard and fence through it distinguish the exterior service door from the interior corridor doorway. The cropped view does not expose the full stair or hinge hardware."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D10",
+      "id": "D10",
+      "file": "stories/the-last-broadcast/images/D10.webp",
+      "sha256": "030284ca99b38cea76e947b31623471786d222be131b9741d83481da1ef6e4d6",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The plan is spread on the dry work surface under the same steel mullions and ceiling fixture. The two-meter desk stays separate behind Miriam."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D11",
+      "id": "D11",
+      "file": "stories/the-last-broadcast/images/D11.webp",
+      "sha256": "efd45e78921ecfb9d5b8a7a382b86b6179d550ffbe8f39bc1f5bcc21d53e16fd",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The small stool sits between the figures near the corner windows and below a flat ceiling light. A green console edge remains in the near foreground."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D12",
+      "id": "D12",
+      "file": "stories/the-last-broadcast/images/D12.webp",
+      "sha256": "d2d4acc399239667b07d2cd04a3b643f2d257819c4bbc8ba921695bd1dc90002",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The isolated plain cover is seen close up. The cropped brick, conduit and steel-frame glazing still identify the control room."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D13",
+      "id": "D13",
+      "file": "stories/the-last-broadcast/images/D13.webp",
+      "sha256": "3697471dcc88353ee02f8a55548192fe524332ac1a1c5ccc201ef6a2596864ab",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Two meters have settled above six untouched toggles and an empty TEST socket, with the pilot lit. The same green door edge, brick and rain glass enclose the desk."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D14",
+      "id": "D14",
+      "file": "stories/the-last-broadcast/images/D14.webp",
+      "sha256": "0c40661b216123eae996b640271a19035d76d6c0d27191df1db09a5588d1a766",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The open case sits flat on the relay bench. The close overhead view keeps its display and upper-right seal together and exposes only a patch of brick beyond the bench."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D15",
+      "id": "D15",
+      "file": "stories/the-last-broadcast/images/D15.webp",
+      "sha256": "d4f69c8196d03873bb34def31fd3abe9a9bf0f558940bc49f1d1ff4966c8b208",
+      "locationGroups": [
+        "relay-north-corridor",
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The left-jamb green leaf opens into the control room, revealing the straight brick corridor and its rectangular fixtures. Glazing and desk remain on the room side."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D16",
+      "id": "D16",
+      "file": "stories/the-last-broadcast/images/D16.webp",
+      "sha256": "1c4a163d76db74a89fabe9bd403a5c532a92a6a48e0e36c48c158e384d7991b5",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Six toggles and the lit pilot accompany the empty TEST socket. The two brown reels turn on the separate stool behind the transparent guard that Arthur explicitly closes during this test."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D17",
+      "id": "D17",
+      "file": "stories/the-last-broadcast/images/D17.webp",
+      "sha256": "70552ab43568cef5b026aebb4a92695ca0678021730bf0c9e6288b34c66b634c",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The closed case, intact seal and desk lamp sit against the brick interior. The black-green workbench is the same dry working area used in D14."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D18",
+      "id": "D18",
+      "file": "stories/the-last-broadcast/images/D18.webp",
+      "sha256": "51086fd92fcf6d2067511df21157e524fa6ea3da62cc2dc0146b87ad6182ad0c",
+      "locationGroups": [
+        "relay-exterior-south",
+        "relay-service-door"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The south louvre, over-door light and glass bay place the green leaf inside the reveal on the east jamb. The rails and top landing are visible, but the lower flight leaves the frame."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D19",
+      "id": "D19",
+      "file": "stories/the-last-broadcast/images/D19.webp",
+      "sha256": "d051db59520534b95219421ad93795fe46467cc6183056a49ed9556e0a2008d9",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The cream receiver rests off-hook beside six undisturbed toggles, empty TEST and a dark pilot. Rain stays outside the steel-frame glazing."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D20",
+      "id": "D20",
+      "file": "stories/the-last-broadcast/images/D20.webp",
+      "sha256": "9280795242eb05ce732218df7186e7cedd6046241a30cc050433b949d334074b",
+      "locationGroups": [
+        "relay-service-door"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "From the interior the green leaf is on the left/east jamb and extends into the brick room, with the moor and rain beyond. The figures and the angle obscure the exterior flight below the sill."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E02",
+      "id": "E02",
+      "file": "stories/the-last-broadcast/images/E02.webp",
+      "sha256": "32bc8be8f40b0ffcf74521955dfcd7ceacb1415f9e536e97dab18fc73d46141d",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The same desk and glass wall frame the off-hook phone and a changed programme toggle. The coral warning wash is a state change, with the desk geometry intact."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E04",
+      "id": "E04",
+      "file": "stories/the-last-broadcast/images/E04.webp",
+      "sha256": "02dc3c62f7fbef2b937a92cbca0a65a536a3a2620c8457119ebc43cc5747db8c",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The distant daylight silhouette places the paired west masts and the glass east bay on the same low brick building. The distant stairs cannot be counted."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E05",
+      "id": "E05",
+      "file": "stories/the-last-broadcast/images/E05.webp",
+      "sha256": "3f8517301c4c3771ad7996a425e697fd81c87676b08e2d8431c2c3025a5263a3",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The open case remains on the dry bench under its lamp against brick and corner glass. All three body windows have gone dark, while the copper seal remains."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E07",
+      "id": "E07",
+      "file": "stories/the-last-broadcast/images/E07.webp",
+      "sha256": "4abd8b6574a1ab386849d70228f208c18e76ac30315f196d017900ded842e680",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The close low-reading desk keeps the cream phone and amber meters in place. Arthur and the right-hand crop conceal the socket as required across possible arrivals."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E08",
+      "id": "E08",
+      "file": "stories/the-last-broadcast/images/E08.webp",
+      "sha256": "f036b9048dc4f5a223d45147d7423633d60e3a2c564c1f0ec3da7b51723c5056",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The amber meter pair and left phone share the same desk under the wet glass. The right-hand socket is outside the crop and the arrival grid lies clear on the bench."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E09",
+      "id": "E09",
+      "file": "stories/the-last-broadcast/images/E09.webp",
+      "sha256": "92e0eb01b152490e488ced84f5c94acddd37726c12614f1285ea5bebbd7cc8a5",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The cream-and-brown recorder remains on a separate stool beside the console, obscuring the right socket area. The coral glow belongs to a separate monitor at the brick wall."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E10",
+      "id": "E10",
+      "file": "stories/the-last-broadcast/images/E10.webp",
+      "sha256": "997cf67e85d4af352f1d6a0b6439c3e710eb88f4f761faab384c9561cee2e1e5",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The quiet elevation shows three stair faces below the closed green door. The louvre, east glass, west aerials and single near red light agree with the relay board."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E11",
+      "id": "E11",
+      "file": "stories/the-last-broadcast/images/E11.webp",
+      "sha256": "7f24832cb9a44527c63a3afbbd890a762608e26832b11818991054edbdd04728",
+      "locationGroups": [
+        "relay-west-yard"
+      ],
+      "locationResult": "uncertain",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The visible sill is level with Krail's footing. Brick and a tight exterior view leave the door leaf, stair below any landing, and the west louvre outside the frame. This could be the west access or a south view framed above the stair."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E13",
+      "id": "E13",
+      "file": "stories/the-last-broadcast/images/E13.webp",
+      "sha256": "f2faec23e42d759707b34d8be80a53f2a27ab5ab34d170972af1c1f752570f79",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The reply recorder remains separate on its stool as Miriam labels it. The black-and-yellow plug is dry on the bench, the TEST holes are empty, and the pilot is dark after closure."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E15",
+      "id": "E15",
+      "file": "stories/the-last-broadcast/images/E15.webp",
+      "sha256": "987270dd5e260e56e848b8a14414084900970866d7b31450d291f762620c5589",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Both exposed recorder reels have stopped on their separate stool. The TEST holes are empty, the loose plug lies dry on the desk and the pilot is dark."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/E16",
+      "id": "E16",
+      "file": "stories/the-last-broadcast/images/E16.webp",
+      "sha256": "7c2e5a9124a859f6d883877a2c22b5a15b63963b248a2ed3003a6312370cc32f",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/endings.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The pair of masts remain on the distant ridge. The building is below the skyline and its door and facade cannot be checked from the green."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/F16",
+      "id": "F16",
+      "file": "stories/the-last-broadcast/images/F16.webp",
+      "sha256": "a3cb9ab505d72512a61377e750178721f081e47066cb1d936d5193417b22f749",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/village-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The allotment path rises toward the brick south facade, with west aerials and the east square bay. Three stair faces are discernible in the enlarged distant crop."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/G16",
+      "id": "G16",
+      "file": "stories/the-last-broadcast/images/G16.webp",
+      "sha256": "0703d61512c526b8e47e61cb18a4ebd416dd90f5d7753d030225908c4779c4cf",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The unobstructed section between the Doctor and Miriam shows the yard meeting one intermediate tread and the landing, two vertical risers. The closed green leaf and east glass identify the south rather than west doorway."
+      ],
+      "correction": "Add the missing intermediate tread below the landing and rejoin the stair to the yard as in A12 and E10."
+    },
+    {
+      "key": "the-last-broadcast/scene/H01",
+      "id": "H01",
+      "file": "stories/the-last-broadcast/images/H01.webp",
+      "sha256": "827621bf826661bee5ae1b72d7b045e93297e7167c054127066a727d2251b3d8",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The dry papers sit beneath the task lamp at the corner of red brick and rain glazing. The close working-table view does not show the console or corridor."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H02",
+      "id": "H02",
+      "file": "stories/the-last-broadcast/images/H02.webp",
+      "sha256": "fda28fa1d2bb376a9e42ddc50adc499d93e0b0545b905fad63b1cd42a0bacb75",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The left cream handset and base are together at the two-meter desk. Six toggles, empty TEST and dark round pilot agree with the protected local-call phase."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H03",
+      "id": "H03",
+      "file": "stories/the-last-broadcast/images/H03.webp",
+      "sha256": "7a644cc8a069ee40ab44c0017507a3d75e6a570dc60e1efeb7a58951b0d4cb7f",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The tally sheets and case are on the dry bench beneath the flat ceiling fixture. The green interior door and wet glazing remain on separate brick and glass faces."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H04",
+      "id": "H04",
+      "file": "stories/the-last-broadcast/images/H04.webp",
+      "sha256": "dbdf9972da94278d11449fd17c4c40542a890b4f616e0c37e2e75340c5bc9713",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The open case and task lamp occupy the work surface. Its copper seal stays at upper right of the body. The tight composition abstracts the wall."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H05",
+      "id": "H05",
+      "file": "stories/the-last-broadcast/images/H05.webp",
+      "sha256": "b6b583b7b7b79ef5d7b2316b1e70fbb7bb199c49d9ac71b9eee6fc9a48c783f7",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The closed case accepts the lead at the side port on the bench, with brick and the usual task lamp behind. Its three lid views and seal remain aligned."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H06",
+      "id": "H06",
+      "file": "stories/the-last-broadcast/images/H06.webp",
+      "sha256": "bcf77ca5af7c082d0401c25fedcb8d0b76fde1fc43eceeeb802723ed1daa3e92",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The microphone and cream recorder occupy separate surfaces, with the recorder on its wooden stool under the wall conduit. Two exposed reels and the red knob remain in their usual places."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H07",
+      "id": "H07",
+      "file": "stories/the-last-broadcast/images/H07.webp",
+      "sha256": "8dc3d295954696329f9a900778fa072283932c55cdfe6c715526fa825d9d04b2",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Lowered horizontal slats repeat the A08 and A10 blind. The three-column sheet stays on the dry workbench under the task lamp."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H08",
+      "id": "H08",
+      "file": "stories/the-last-broadcast/images/H08.webp",
+      "sha256": "f6ed86bb8a9c598af6002baff3a7455e204820f0760c7a092bcdf6cfa41ddc71",
+      "locationGroups": [
+        "relay-north-corridor",
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The wall phone is on the brick corridor side. Ceiling panels and lights run straight toward the far brick end; the glazed control room is visible through its side opening."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H09",
+      "id": "H09",
+      "file": "stories/the-last-broadcast/images/H09.webp",
+      "sha256": "7c3d057f878cc50de230b5f62bd27ffc448313e4ae8c521d1a2609553cb4eae2",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The two meters, six toggles, left phone, empty twin TEST and dark pilot remain in the desk positions. The brick vent, flat ceiling and corner glass match the room."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H10",
+      "id": "H10",
+      "file": "stories/the-last-broadcast/images/H10.webp",
+      "sha256": "bca9914ee2237fe7ea4a2951c497d5601913899381ba0ce1600639d08f832294",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Miriam handles the source note beside the two-reel machine on its own stool, with the cream fascia and single red knob unchanged."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H11",
+      "id": "H11",
+      "file": "stories/the-last-broadcast/images/H11.webp",
+      "sha256": "a2bef7b4ab200387ad6698910e7d327f9898a27ace9e01dbe6e1113563a1e467",
+      "locationGroups": [
+        "relay-north-corridor",
+        "relay-west-cable-room",
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The straight red-brick passage and ceiling fixtures recede past the doorway. Inside the near green jamb the finish changes to larger grey blocks around the grey-steel mesh isolator. Arthur locks it below the red handle, and the desk is glimpsed through the separate control-room entrance."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H12",
+      "id": "H12",
+      "file": "stories/the-last-broadcast/images/H12.webp",
+      "sha256": "8af1735881128bbe1502eeb0405e97581f2cbe30419b4c0e5841e43d0fac8ae7",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The closed case and isolated connector remain on the dry bench against conduit and brick. The separate cable room's guard does not enter this control-room view."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H13",
+      "id": "H13",
+      "file": "stories/the-last-broadcast/images/H13.webp",
+      "sha256": "9e91db073e738224cb02608368b2c23700d07c88800f39a2d121f3771f888a1b",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The dry bench, conduit junction and task lamp match the working corner in H04/H05. The case is open and its three data windows and copper seal stay in the body plane."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H14",
+      "id": "H14",
+      "file": "stories/the-last-broadcast/images/H14.webp",
+      "sha256": "3d680ebc35116cc60c607b5f519cda913a4f014d09634e97a7fb82b743bf2c90",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The case and protected selector sit on the separate work surface. At the green desk the two amber meters, cream phone, six toggles, empty TEST and dark pilot remain visible."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H15",
+      "id": "H15",
+      "file": "stories/the-last-broadcast/images/H15.webp",
+      "sha256": "ab756a372aabd9d1fc3c8260d1af306cf47d4a0a65e4d9c9f45e34bcf808e8ab",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Arthur labels the protected lead on the bench as Miriam writes. The brick wall, conduit junction and task lamp match the same work corner. The source switch is out of the crop."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H16",
+      "id": "H16",
+      "file": "stories/the-last-broadcast/images/H16.webp",
+      "sha256": "f34613d02ba78e5f9b14c98dcff2bb7100a7590aed8e074260ee49a81f478927",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The stopped recorder has both exposed brown reels banded on its separate stool. The cream case and right-front red knob still match the board."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H17",
+      "id": "H17",
+      "file": "stories/the-last-broadcast/images/H17.webp",
+      "sha256": "c034b6195313e0361ad20feb40fe50c3e3850129174ed7bc0c6611c37f7d06df",
+      "locationGroups": [
+        "relay-north-corridor",
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The green door opens inward on the room's left jamb. Beyond it the windowless brick passage recedes straight; the rain glass is inside the room to the right."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H18",
+      "id": "H18",
+      "file": "stories/the-last-broadcast/images/H18.webp",
+      "sha256": "58f992107ad4891be6a2b1c07769333efdbec99425fa2031decd8a4d6f8c2a32",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The south facade and three stair faces match E10. Teal light in the glass bay changes with alignment, while the single red safety lamp remains on the nearer west mast."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H19",
+      "id": "H19",
+      "file": "stories/the-last-broadcast/images/H19.webp",
+      "sha256": "6ac36aadb399394281ed07e32b44fce0f863697e76515dbf64d25454c0b81a90",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The partly lowered horizontal blind and flat ceiling frame the established desk. The six switches are visible and the TEST socket and dark pilot remain free of the disconnected plug."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/H20",
+      "id": "H20",
+      "file": "stories/the-last-broadcast/images/H20.webp",
+      "sha256": "99affe3191607bd8ce94cffaecebcee15b5d56105e2981b3f27c2376db5ec271",
+      "locationGroups": [
+        "relay-north-corridor",
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/evidence.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The evidence folder is on the control-room bench with rain glass at right. Through the open green left-hinged leaf the narrow brick service passage and ceiling lights remain visible."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J01",
+      "id": "J01",
+      "file": "stories/the-last-broadcast/images/J01.webp",
+      "sha256": "8f67755b5eb0197a9888658291e5d172ac0233de82826d7da5dcfb3f38adf37b",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The lowered slatted blind retains a narrow rainlight gap. The phone, six toggles, empty TEST, dark pilot and amber meters all stay in their established positions."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J02",
+      "id": "J02",
+      "file": "stories/the-last-broadcast/images/J02.webp",
+      "sha256": "529f50ccf07cd693e718bb4e43d17ecf0597f43307563e2001bc8d5098d7ef4a",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Miriam uses the separate local handset at her work surface. Arthur checks the fixed desk with two amber meters, six toggles, empty TEST and a dark pilot."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J03",
+      "id": "J03",
+      "file": "stories/the-last-broadcast/images/J03.webp",
+      "sha256": "b6da18902a0cbc740701768770eddd37b16792cdbdc0f9b5127fabf9cab47456",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The open case is on the dry bench under the same lamp and brick/conduit background. The crop excludes the console."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J04",
+      "id": "J04",
+      "file": "stories/the-last-broadcast/images/J04.webp",
+      "sha256": "f1220b86213f3aef4b304dc59d20ea345645cee6f9f254f20ae1673a60b1ec08",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The small guarded black isolation lever is beside the green control desk, separate from the red west-room mains handle. The desk's six toggles, two amber meters, empty TEST and dark pilot remain readable."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J05",
+      "id": "J05",
+      "file": "stories/the-last-broadcast/images/J05.webp",
+      "sha256": "2497243b6020b3eadd0a296dbf481958efba1b9ce780a4d719922db7f2feca7c",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The steady meter pair sits above six centered toggles. The right pilot stays dark and TEST empty, with the left phone below the rain glass."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J06",
+      "id": "J06",
+      "file": "stories/the-last-broadcast/images/J06.webp",
+      "sha256": "6cbc96ea4efd446beb0bdcb8731d15278ccedd065b86e9c234b877dba1e7f74f",
+      "locationGroups": [
+        "relay-exterior-south"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Two slim lattice aerials rise from the west end above the horizontal strip windows and louvre. The nearer mast still carries the red lamp, with a subtle teal trace on the farther mast."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J07",
+      "id": "J07",
+      "file": "stories/the-last-broadcast/images/J07.webp",
+      "sha256": "b872c713cc884c6ddb39607349d588caede65c652366ecacbc79c20bb49327f0",
+      "locationGroups": [
+        "relay-cable-aperture",
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The camera sees the two men through the wet steel-framed glass. The pitched rain shield sheds water outward above the rectangular cable plate and insulated conduits. The screws and cable coverage fit the board details and the weather hold."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J08",
+      "id": "J08",
+      "file": "stories/the-last-broadcast/images/J08.webp",
+      "sha256": "d08350743a156d3323c04c88c2c1f99cc4e4a0a70169b48eb558ff4adb3453b5",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The case remains on the dry workbench in front of brick. Three teal blocks appear only in its third body window during the acknowledgment."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J09",
+      "id": "J09",
+      "file": "stories/the-last-broadcast/images/J09.webp",
+      "sha256": "dfa964fb07187493f00b61e327851e362074a7ea2e0fff1461e99d53d359e117",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The unplugged black body with yellow collar, two equal pins and fabric loop sits dry on the desk. Six toggle bodies remain beside empty TEST and the dark pilot."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J10",
+      "id": "J10",
+      "file": "stories/the-last-broadcast/images/J10.webp",
+      "sha256": "c675b93ceff7ca3380c45dac1bf5620a5725aeaa41743e6426ab75eef0eff50d",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The black plug is seated at the right TEST socket, yellow collar flush and fabric loop hanging clear. The pilot is dark and all six toggles remain in line."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J11",
+      "id": "J11",
+      "file": "stories/the-last-broadcast/images/J11.webp",
+      "sha256": "042639007ef71165683bda54648ed4dfe94dcda3cb5cb907793bd41c5ff9b102",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "Arthur checks the tag on the prepared cable at the bench. The brick, wall conduit and adjacent vent retain the control-room working corner."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J12",
+      "id": "J12",
+      "file": "stories/the-last-broadcast/images/J12.webp",
+      "sha256": "185725f2c6f003023c76dfa5fed845c8ddb76e7ea90d529aa456f4afd24caef3",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The three lid apertures and three fixed dark body windows remain on the dry bench. Horizontal slats behind the characters agree with the window-blind detail."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J13",
+      "id": "J13",
+      "file": "stories/the-last-broadcast/images/J13.webp",
+      "sha256": "cbc2c3bccb5139bbc17493a2185742cffcbeed5750183b0f952cc03cd6609743",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The round pilot lights beside the still-seated yellow-collared plug. The telephone, six toggles and two meters retain the J10 positions."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J14",
+      "id": "J14",
+      "file": "stories/the-last-broadcast/images/J14.webp",
+      "sha256": "409783303b6e0231a41b6ee411483a237a551614f8194f90c2e97ab7ecf30121",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The pilot has dimmed to a dark amber face, while the plug and its loop remain at TEST and the six toggles stay untouched."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J15",
+      "id": "J15",
+      "file": "stories/the-last-broadcast/images/J15.webp",
+      "sha256": "dc2bded6aa971ff7c94d4273d30470ee8d99fa9fc5c42d1944acae58077e2b50",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Arthur checks the new local lead beside the separate wooden stool. The recorder still has two exposed brown reels and its single red right-front knob."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J16",
+      "id": "J16",
+      "file": "stories/the-last-broadcast/images/J16.webp",
+      "sha256": "3fbdeeb5c92ebfea24919e005c3276744d6e3d515a422c8521dc8a1db1fdfcea",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The close opposing profiles crop the equipment, with only steel mullions and distant wet glass confirming the listening position."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J17",
+      "id": "J17",
+      "file": "stories/the-last-broadcast/images/J17.webp",
+      "sha256": "3c0cecb36168bc5541a9c83488f6284eed4708c06065afe5388fcfbac345eb5d",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The open case stays on the bench against brick, with the third body window taking the coral pattern and the copper seal remaining in place."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J18",
+      "id": "J18",
+      "file": "stories/the-last-broadcast/images/J18.webp",
+      "sha256": "c95c7d14b304b89e54e73e4ff0ee2bcb2493baa6d14891513bff608e4394d61f",
+      "locationGroups": [
+        "relay-north-corridor",
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The left jamb has a visible hinge as the green leaf swings toward the camera inside the control room. The service passage behind is straight, windowless red brick with rectangular ceiling lights and exposed conduit."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J19",
+      "id": "J19",
+      "file": "stories/the-last-broadcast/images/J19.webp",
+      "sha256": "be46314441561d06825a35411e6ac72305c1c724d0a8b36b63c101e88afdb084",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "Arthur waits with his hand on the desk lip and clear of the guarded local lever. The plug is still seated at TEST, the meters have one needle each and the six toggles remain in line. The pilot's current glow is not fixed by the prose."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J20",
+      "id": "J20",
+      "file": "stories/the-last-broadcast/images/J20.webp",
+      "sha256": "b6a5d096ade5954f4756f78e2165295df630c06bc0d01b7afdf34205857668bc",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The open case and papers share the dry bench under the fixed task lamp. Rain glass and conduit on brick remain on their respective wall faces."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J21",
+      "id": "J21",
+      "file": "stories/the-last-broadcast/images/J21.webp",
+      "sha256": "773a389fd28db250411a5f5832e43607317deae78719aee17682c1786aac6f64",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The connected case and recorder remain on separate surfaces. The two turning reels stay on the stool side and the guarded line crosses to the dry case bench."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J22",
+      "id": "J22",
+      "file": "stories/the-last-broadcast/images/J22.webp",
+      "sha256": "326bd37a07b7d3099d0267ec1407d013908ec16abdaa1dcab1d938c19b1c26d5",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The loopback plug remains seated and the toggle row is unchanged. Scattered drops replace the earlier heavy rain on the same corner glazing, as called for in this beat."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J23",
+      "id": "J23",
+      "file": "stories/the-last-broadcast/images/J23.webp",
+      "sha256": "4a9937447dce991bd26265e754d6d87e3c787f0ea2a3f609078d8c33b5b5d3f4",
+      "locationGroups": [
+        "relay-north-corridor",
+        "relay-control-room"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The green leaf remains left-hinged and open into the room. Through it the brick courses and overhead conduit visibly bend around a curved wall, unlike the straight corridor in the relay-interior plan, J18 and H11."
+      ],
+      "correction": "Straighten the corridor wall, brick courses and conduit into a single rectangular passage with a consistent far vanishing point, leaving the threshold and both figures in place."
+    },
+    {
+      "key": "the-last-broadcast/scene/J24",
+      "id": "J24",
+      "file": "stories/the-last-broadcast/images/J24.webp",
+      "sha256": "ea5a71933bc771679a43d5a4467b9b66a8e62506d1222254b6de86ec10108447",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        }
+      ],
+      "observations": [
+        "The open case is still on the dry bench under the lamp and rain window. The lid aperture and body seal stay registered while the Doctor indicates the third window."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J25",
+      "id": "J25",
+      "file": "stories/the-last-broadcast/images/J25.webp",
+      "sha256": "411a68ca595d39858f4fc83af681f4232aef60ba8f0bdf0e7d6217a37ecf3ebd",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The single cream handset is at the local operating position, with the lead falling out of frame and a ledger below the steel-framed wet glass. The rest of the console is outside the close crop."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J26",
+      "id": "J26",
+      "file": "stories/the-last-broadcast/images/J26.webp",
+      "sha256": "492dfc5f87ceca5ef15836ee828af82c3eb4b6d38f922f5bf44ed8b34650c2ea",
+      "locationGroups": [
+        "relay-north-corridor",
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/recorder.webp",
+          "sha256": "8703c04736617ce036ad8ac3f47b44d584d5333e7887ab2c96fe528b30ffe1a4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The straight corridor remains visible through the inward green door. The plug stays seated, the pilot dims and the two reels remain on their independent stool as the reply closes."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J27",
+      "id": "J27",
+      "file": "stories/the-last-broadcast/images/J27.webp",
+      "sha256": "2c4be2480d3cf271d76eedc21e19d32c127e190cd5e41940addf1fcad0e87d36",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The papers and local ledger share the dry bench under the task lamp. The portrait crop abstracts the shell and no fixed equipment changes are shown."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/J28",
+      "id": "J28",
+      "file": "stories/the-last-broadcast/images/J28.webp",
+      "sha256": "39e3ad814a9d1b2c7f17dc806fdea94a73e6d6f9560e5825a6ba0739c54ee4e4",
+      "locationGroups": [
+        "relay-control-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/final-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/console.webp",
+          "sha256": "873a5d2d0cbd2801c5dbb76120ca4aeffe9a4e142e8c14cc53f8a8949c7a0bb5"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/plug.webp",
+          "sha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        }
+      ],
+      "observations": [
+        "The two meters have fallen, the right pilot is dark, and the loopback plug is out of the empty TEST socket on the dry desk. The ledger closes at the separate work position by the same rain glass."
+      ]
+    }
+  ]
+}

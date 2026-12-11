@@ -1,0 +1,1290 @@
+{
+  "reviewer": "critic-three",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "at": "2026-11-07T12:33:40.554Z",
+  "complete": true,
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/C06",
+      "id": "C06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C06.webp",
+      "sha256": "4a8e1289cc53d0b211d6bf808e32d9686050b1188f55b19500430a7ea03aabc0",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C06.png",
+      "sourceSha256": "f916e91be6d40331d79bbcbecfa09d58cbf2fca15defc5659e951c38937f7de6",
+      "referenceHashes": [],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/C01.png",
+          "sha256": "cce29a5b58c4a242610e19b89d123d5c6986ae18a9697e8b6ed0e2337e93c167"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C06.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C01.png"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Raised rail and walkway retain C01 geometry with all stormwater under the platform. The wider chamber shows a closed manual cream staff door with glazed high pane and square low shutter, a farther shut mesh door, and a bolted plan. The drum stays outside. Warm portable spill has no pictured fixture."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C07",
+      "id": "C07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C07.webp",
+      "sha256": "8917bacf7d55abf219015726e55d159d8f38102de5f711f44bf5c72fe5b4ee7d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C07.png",
+      "sourceSha256": "e0a8d18fcfc70992cc5f4da6872721ac80ab5603e6801b93c4ff3b0aae777b6d",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ],
+      "contextHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C07.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "fail",
+      "issues": [
+        {
+          "region": "1200×800 WebP x140–1120 y125–670",
+          "detail": "Both side jambs and the upper and lower aperture edges enclose a roughly 950 by 515 landscape opening. C06 and C08 show a small square shutter in this same cream door. C07 also requires that the shutter be kept narrow while peeking.",
+          "fix": "Frame through a partly slid square low shutter with a square or visibly narrower exposed gap. Keep the same sheltered animal, exact folded frill, drum and low eye line."
+        }
+      ],
+      "explanation": "The sheltered green-brown small predator matches the twin crests and folded frill on the board. Its head, one visible clawed limb and partly occluded tail have plausible physical continuity around the drum and post. The low barrier opening has drifted from the chamber door."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C08",
+      "id": "C08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C08.webp",
+      "sha256": "575e0cd2b0c7d0c940afcc562032e874381dd5380b51745145b41d674f5f38dc",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C08.png",
+      "sourceSha256": "bf6509e082c278927aabd597a3ff4d78cd20c96c5c0378913b15c8cbf6133e5f",
+      "referenceHashes": [],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/C06.png",
+          "sha256": "f916e91be6d40331d79bbcbecfa09d58cbf2fca15defc5659e951c38937f7de6"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C06.png"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "High slit and partly drooping black rubber flap sit over an integrated concrete worker step on the adjacent wall. The C06 door retains high glass, low square shutter, left hinges, right handle and closed state. The step is accessible from dry concrete."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C09",
+      "id": "C09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C09.webp",
+      "sha256": "50469910ecb96a6fdf6a0c1ccc23b192e145b6cc241109348772613f6939c6fb",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C09.png",
+      "sourceSha256": "ca37e31f2a23c6748ebf7b2ea69f04c97bcdeb63dc07d869de02324b622213dc",
+      "referenceHashes": [],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/C07.png",
+          "sha256": "e0a8d18fcfc70992cc5f4da6872721ac80ab5603e6801b93c4ff3b0aae777b6d"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/C12.png",
+          "sha256": "6a3e4eca3beccdeffd83be163d68289e7d01d88aec9da7ab2528aeb486068f4e"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C07.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C12.png"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "fail",
+      "issues": [
+        {
+          "region": "1200×800 WebP x515–695 y102–455",
+          "detail": "The wide square-wire gate matches C12's animal-lane gate. Its right latch post stands against foliage with an open route beside it, with gravel and greenery between the post and the overhang pillar. C12 places this post immediately against a solid wall separating the lane from the stair.",
+          "fix": "Continue the right latch post directly into the solid inspection-yard divider or frame that junction behind the slit edge. Keep the observed protected gravel route distinct from the service lane."
+        }
+      ],
+      "explanation": "The raised slit frames the same empty chocked drum and roof in rain after the animal has moved away on both routes. The closed mesh gate appears freestanding at its latch side."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C10",
+      "id": "C10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C10.webp",
+      "sha256": "3db258bf054ef93c0edde21ba90c9710d7e86aa213a0fa09286fd6ec7fa526cf",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C10.png",
+      "sourceSha256": "6e436ea51886d61e56973f80573c06c233efdc2bcde8c447a89e0cac94f10ee1",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/C12.png",
+          "sha256": "6a3e4eca3beccdeffd83be163d68289e7d01d88aec9da7ab2528aeb486068f4e"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C12.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C09.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "fail",
+      "issues": [
+        {
+          "region": "1200×800 WebP x1050–1195 y220–455",
+          "detail": "The C12-style wide service gate ends at a round right latch post with only vegetation outside it. The scene needs the service lane to remain separated by the gate and a solid corner. C12 attaches the right latch post directly to the concrete divider.",
+          "fix": "Reconnect the latch post to the C12 solid boundary at frame right. A partial glimpse of the divider is enough when the pedestrian gate falls outside this shot."
+        }
+      ],
+      "explanation": "The rear hood hides player identity and anatomy. Cream door, chocked drum, predawn roof and low warm torch spill are coherent. The service gate's bare latch post loses the wall that makes the later animal position safely separate."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C11",
+      "id": "C11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C11.webp",
+      "sha256": "27a749530b26a6c5367cb15c238e82a2b4cef609698b57a3a62463795de87232",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C11.png",
+      "sourceSha256": "1537e1ee41ea8668b69aea8dce61e1537b61d280f707488a548d979fbf254b66",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/C07.png",
+          "sha256": "e0a8d18fcfc70992cc5f4da6872721ac80ab5603e6801b93c4ff3b0aae777b6d"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C07.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C12.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "One small twin-crested Dilophosaurus with a fully deployed circular green-and-rust fan stays behind closed square mesh. Two hind feet share a believable wet ground plane. The mesh crossbar occludes the wrists without creating additional limbs. No spit, injury or person appears."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C12",
+      "id": "C12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C12.webp",
+      "sha256": "2993cb6ae206c5aba0b27fe993c0b27822a201ca0d811195539c6493ed530878",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C12.png",
+      "sourceSha256": "6a3e4eca3beccdeffd83be163d68289e7d01d88aec9da7ab2528aeb486068f4e",
+      "referenceHashes": [],
+      "contextHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C12.png"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Closed wide mesh on the left protects the level lane. Closed narrow rail gate on the right leads up the separate gravel stair with the fallen frond. The concrete return at the mesh latch and separated routes read clearly."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C13",
+      "id": "C13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C13.webp",
+      "sha256": "560c0806f800633713c48ffed906e936682c164f332ab87f347ffcd906b5b60b",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C13.png",
+      "sourceSha256": "10e8e3ad7f6f36dbccc3930984291a3e971f6b30f5228d4925f090b8aaae87a8",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/C12.png",
+          "sha256": "6a3e4eca3beccdeffd83be163d68289e7d01d88aec9da7ab2528aeb486068f4e"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C13.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C13.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C12.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "The stair is viewed from within the pedestrian boundary with the C12 concrete divider left and jungle bank right. The frond lies off the gravel walking line along the right bank. This depicts the cleared landing after the player has moved the frond.",
+      "notes": [
+        "The current story imagePrompt calls for the visible worker mid-action. The production precision explicitly directs an unpictured viewer after moving the frond, which is a state supported by current prose. Align the imagePrompt with the approved depicted moment if retaining this frame."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C14",
+      "id": "C14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C14.webp",
+      "sha256": "43760ec1c960ffc36ce945b38ecb7940aad3cba12a1a0a68380d46b4605a1242",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C14.png",
+      "sourceSha256": "15d40803cc7e5bb75c596573039b5dc9ac5ac857628899cded9ea04e85804861",
+      "referenceHashes": [],
+      "contextHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C14.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Distinct upper concrete pad and closed grey relay-path gate open a clear line toward a rising gravel route. Rain and faint blue horizon fit all arrivals. The player and carried kit remain off frame."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C15",
+      "id": "C15",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C15.webp",
+      "sha256": "f21783ea522747734d03ce4a409c3a1cd389eb94007a7bc7ff32ea79f326fc22",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C15.png",
+      "sourceSha256": "e7d24f8ae20112bf1a6732228b595e0d6282202a22a98bffa552d4187aba22bc",
+      "referenceHashes": [],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/R01.png",
+          "sha256": "ea32fbfdf5eea7fc7eeef6cd044703cb8b8d67506dc7106e46dab11cec3e8e9e"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C15.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R01.png"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Path climbs to the corrugated-hood relay cabinet established in R01. Bolted sealed conduit runs beside the path, independent of the distant lower containment fence. The fallen branch has plausible terrain support and clear space from the conduit."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C16",
+      "id": "C16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C16.webp",
+      "sha256": "80fc4e23eac07a6bc8c7f3d820a213004be5bb6f959075e9b349180ae7e0e29d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C16.png",
+      "sourceSha256": "9437457b3bac33022c04c672a2ba0609bb7ed61ab2ccb65370b2b257b35815db",
+      "referenceHashes": [],
+      "contextHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C16.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "A pale predawn band, windblown palms and only a distant peaked visitor-complex roof are visible. No people, dinosaurs or artificial lighting appear."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C17",
+      "id": "C17",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C17.webp",
+      "sha256": "2b41fc2a605ae27959aa1fc021176ae2f9d53237229e31b351ec9f86dbd1fb51",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C17.png",
+      "sourceSha256": "44521f907bdff55d11fe07c22fec40d022c6a7c11a19f4949f42ad640f21e934",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "contextHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C17.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C17.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/R01.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "The locked cabinet matches R01. The distant weather station has roof aerial, west louver/cream door/window, level guarded bank catwalk, separate south cream door and unshored stairs. Rain and foreground foliage limit footing detail. No fixture or occupants are visible."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C18",
+      "id": "C18",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C18.webp",
+      "sha256": "0cf9413ef953be240e43797e6e3289fcdd44b6344a2ac3e966b8084e5e8bd350",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C18.png",
+      "sourceSha256": "3e4ec88b9150cfe73ad87491148eb132e2e1f4cc72d7bf0c5f1584ec646fe692",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/C17.png",
+          "sha256": "44521f907bdff55d11fe07c22fec40d022c6a7c11a19f4949f42ad640f21e934"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/C18.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C18.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/C17.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "One cropped rear olive hood leaves identity concealed. West vent, cream catwalk door, four-pane window and bank gate match the C17 view and the board. A separate south cream stair door, five treads, concrete corner piers and roof aerial retain the station identity. The frame depicts the door after closing."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D01",
+      "id": "D01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D01.webp",
+      "sha256": "3ad06c937b82b6ec6b5ee83e6b513494a9c52aedc62b6d8d03169654360356a2",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D01.png",
+      "sourceSha256": "ea026045f86cd90107e1b0a08661ee936ff12f20369eb1722c8f3762dac7c3fe",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/M03.png",
+          "sha256": "d41f2f2840716b4541c66f1071ed947c35d1eb40a5f8af82fdd9c7c6edd17d1a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D01.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/M03.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "M03 concrete steps, runoff and bronze-brown right handrail recur. One rear olive hood and cape with khaki trousers and dark treaded boots climb at the rough side of the flight. The player’s face and hands remain concealed. Warm spill comes from outside the frame."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D02",
+      "id": "D02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D02.webp",
+      "sha256": "198bc87f09bc01ca97e23c7596b40a9ab643af516ec06955d73e7a7bf409fe08",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D02.png",
+      "sourceSha256": "e83ef41ea93a0c72a9dbcaa2979b36af2e8b8fbe83fbb2eb4b3ac3c633e24062",
+      "referenceHashes": [],
+      "contextHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D02.png"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Rain-soaked roots reach into the outer verge past the handrail, and the narrow edge break stops beside the concrete footing. The lit walking line remains along the inner rock. A separate boundary cable line and distant stone alcove establish the route."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D03",
+      "id": "D03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D03.webp",
+      "sha256": "be9b6365a4e5b4563c20c3937b6c23adbd7b2966a4b7f004f7e1680413c4dbcd",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D03.png",
+      "sourceSha256": "f4549c790b56c3c04bc7d3b41801fdbe01624244c99d9e01b2a6dc1b1ebe0690",
+      "referenceHashes": [],
+      "contextHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D03.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D03.png"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "A wooden one-rail bridge spans the brown gully. The longitudinal deck support has bolted steel brackets at the near and far concrete blocks. The recessed stone bench sits beside the near approach, and a distinct leaf pile marks the far seam and rock shelf."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D04",
+      "id": "D04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D04.webp",
+      "sha256": "9b8ff7d6f1792d8d478525239ab00e465c9990e94b768d8825086d85c228ba57",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D04.png",
+      "sourceSha256": "a878942a1db4af7d9f49f7b6b7a802848dd99c7e111ac95f0ed7106b297223de",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/D03.png",
+          "sha256": "f4549c790b56c3c04bc7d3b41801fdbe01624244c99d9e01b2a6dc1b1ebe0690"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D04.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D04.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D03.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Close first-person view preserves the single D03 rail on approach left, crosswise boards, brown gully and the far end seated at the concrete block. The narrow dark seam between the final plank and accessible rock shelf is partly hidden by wet leaves, at boot-step scale.",
+      "notes": [
+        "The current story imagePrompt calls for a visible rear worker. Production precision calls for a first-person crop with no visible body. The crop correctly illustrates the route's common gap inspection. Align imagePrompt with the actual depicted moment if retaining this frame."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D05",
+      "id": "D05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D05.webp",
+      "sha256": "326f9e9ec90353e394ff2ebcb87684e1d3e7dae18960d3aaaa2330121a388689",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D05.png",
+      "sourceSha256": "8aeedcc8706d199c273985acbb2fb46e8abe4a83c02ccaca7db4caaf25f1b462",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ],
+      "contextHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D05.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "One 1993 grey-green Brachiosaurus browses under rain, with small blunt crested head, high shoulders, long forelegs and four feet grounded in mud. Its path and the elevated narrow stone-edged human route remain physically separate."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D06",
+      "id": "D06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D06.webp",
+      "sha256": "75b7600577a3b58c8ac870b494c67a2e8cd1e8979c32168bcd3e43f4aa3eb448",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D06.png",
+      "sourceSha256": "d2549fb18c472f9f0a18940fe593ab59773cbb30471d5ae12c723bd2cc2419e0",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ],
+      "contextHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D06.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D05.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "The same grey-green animal faces away from the ridge in a slow stride. A lifted near hind foot and the partially occluded opposite forefoot resolve on the native PNG. The long tail stays below the retaining lip. The human route remains continuous without entering the clearing."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D07",
+      "id": "D07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D07.webp",
+      "sha256": "57b557b32adf606d46c46bee817255ae6a65ac5cde6b93c3caf91424b27aa704",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D07.png",
+      "sourceSha256": "62ceb3de20c3b6948fbb578862dc5878e98a841642edfa1bba02e388c54ffe66",
+      "referenceHashes": [],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/D02.png",
+          "sha256": "e83ef41ea93a0c72a9dbcaa2979b36af2e8b8fbe83fbb2eb4b3ac3c633e24062"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D07.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D02.png"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "The D02 brown tubular rail returns on the outer side. One uprooted tree visibly bears on it above the outer post. The inner stone shelf at left leads around the root plate independent of the dark arch under the trunk."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D08",
+      "id": "D08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D08.webp",
+      "sha256": "7950705d11070c2807d4a815676c3ad498d8c903b53c37516ba8b2876b2dd6ee",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D08.png",
+      "sourceSha256": "ddf917b1f9859297c9974972f0a108df298bb2f93f98da71bd2365837e41fd94",
+      "referenceHashes": [],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/D07.png",
+          "sha256": "62ceb3de20c3b6948fbb578862dc5878e98a841642edfa1bba02e388c54ffe66"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D07.png"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Close low view keeps the same trunk bearing directly on the outer rail, with intact bolted supports and an open but low arch. Fern and puddle mark the distinct inner bypass past the torn roots. No player or route-specific kit is shown."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D09",
+      "id": "D09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D09.webp",
+      "sha256": "64a910d6b5da39f40544693d82549b3f0c0827399f7e01951404bf1f386a67ff",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D09.png",
+      "sourceSha256": "255aa841ecc604a7fb7068ea1c536b2f78d561f017a3de4c3316866ab6435305",
+      "referenceHashes": [],
+      "contextHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/art-src/D07.png",
+          "sha256": "62ceb3de20c3b6948fbb578862dc5878e98a841642edfa1bba02e388c54ffe66"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D09.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D07.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D08.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "The reverse view correctly puts valley and load-bearing rail on the left, and the stone bank, shelf and visible bypass on the right. Roots and crown sit on their established sides. Both arrivals have used this same shelf. No optional gear or people appear."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D10",
+      "id": "D10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D10.webp",
+      "sha256": "c09ea2bffcb232faa490c4f6805e1fb2c97972dd3eb5c939cf51556d3c785570",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D10.png",
+      "sourceSha256": "bacb3245ab21c8e5d6973da573730d545fb2c4cdd2d98b6066195b4e34f48dc6",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/gallimimus-1993.webp",
+          "sha256": "189d123ed393f4a385457fbbb63bf7d3d38dcb4b6f9519636fadd4e97dcf66d7"
+        }
+      ],
+      "contextHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D10.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/gallimimus-1993.webp"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "careful",
+          "quick"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Three distinct 1993 ochre-tan Gallimimus move in separate strides below the ridge. The native PNG resolves the closest visible three forward toes and its small high hallux separately. Limbs stay attached, with perspective occlusion of the far right animal’s second forelimb. Long balanced tails and the unlit distant fence match the predawn observation."
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D11",
+      "id": "D11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D11.webp",
+      "sha256": "26f10ccef86d3a7f0d61dea5ce83134bb979a6cc28671d8bfd64b900a7421d8c",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D11.png",
+      "sourceSha256": "88d3ac920cbea59edbc5ce6fbad94b6cc7a8b4c02eb9e7b8513aad494903cd85",
+      "referenceHashes": [],
+      "contextHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/D11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/D11.png"
+      ],
+      "arrivals": {
+        "margin": [
+          130,
+          125,
+          120,
+          115,
+          110,
+          105,
+          90,
+          85,
+          80,
+          75,
+          70,
+          65,
+          60
+        ],
+        "running": [
+          true
+        ],
+        "local": [
+          "none"
+        ],
+        "outward": [
+          false
+        ],
+        "rehearsed": [
+          false
+        ]
+      },
+      "result": "fail",
+      "issues": [
+        {
+          "region": "1200×800 WebP x875–1020 y275–365",
+          "detail": "The bolt ends in an exposed capped tip in front of a flat two-screw jamb plate. The guides are on the moving gate and the jamb has no socket or projecting keeper to hold the bolt closed.",
+          "fix": "Give the jamb plate an aligned metal keeper that visibly encloses the extended tip while the gate remains shut."
+        },
+        {
+          "region": "1200×800 WebP x500–902 y513–658",
+          "detail": "Repeated stone riser faces are visible to the viewer on the ridge side of the gate, so the flight rises away from the viewer. The generation prompt even requested uphill steps. D11 calls this a line down from the ridge, D12 explicitly offers descent through the narrow gate, and D13 arrives at the valley-side lower landing.",
+          "fix": "Make the flight descend from the closed gate into a usable lower landing. Render tread tops from above with risers facing away from the viewer. Preserve the stone division between this path and the herd."
+        }
+      ],
+      "explanation": "The narrow gate, two hinges and trapped leaf fit the screened ridge view. The manual bolt keeper and downhill stair geometry conflict with how the gate and route work."
+    }
+  ],
+  "counts": {
+    "inspected": 24,
+    "pass": 20,
+    "fail": 4,
+    "stale": 0
+  }
+}

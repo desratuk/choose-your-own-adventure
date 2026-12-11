@@ -1,0 +1,33 @@
+{
+  "reviewer": "critic-one",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "assets": [
+    {
+      "key": "the-last-broadcast/reference/surveycase",
+      "kind": "reference",
+      "id": "surveycase",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp",
+      "sha256": "756f070097ccbed1975b7c937c97a14997e15c6b564b417578391e614ee4b563",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/references/surveycase.png",
+      "sourceSha256": "5c7b92fd16503c6a1e4073b58b4516966fe327f4a5e2f90226fb7dc8f9bd0adf",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "resolvesFindingsFrom": [
+        "critic-one-resumed-doctor.json",
+        "critic-one.json"
+      ],
+      "resolutionNote": "Independently inspected complete native board. In open view the round aperture is now at hinge-side right, so closure maps it over the fixed rear/upper-right body seal. All three square glazed lid apertures map over the same three body data windows; opening retains the controls on a single body plane. Earlier blank-body/control relocation and later free-edge aperture findings are resolved.",
+      "provenanceCheck": "Independent cwebp -q88 stdout SHA256 matched final WebP exactly; canonical source provenance now agrees."
+    }
+  ],
+  "hashesVerifiedAt": "2026-11-07T02:02:25.253284+00:00",
+  "counts": {
+    "pass": 1
+  }
+}

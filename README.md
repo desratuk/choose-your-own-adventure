@@ -83,6 +83,32 @@ An original fantasy adventure in Tallowmere, a city that makes its own seasons. 
 - **A visible ember-brick reserve.** Investigations, detours and heating compete for the fuel needed at the Conservatory.
 - **A fade transition** between the lakeside terminus, lower town, frozen Mere, hill incline and Conservatory.
 
+### Echoes of Hoth
+
+A *Star Wars* adventure during the evacuation of Echo Base. You are a Rebel technician trying to bring twelve overlooked workers out through the service tunnels before the transports leave. The battle keeps its familiar outcome; the people missing from the evacuation ledger are your responsibility.
+
+- **160 pages**, about **36,000 words** across all branches, **8 endings** and a **110-page best route**.
+- **A visible support reserve.** Surveying tunnels, checking cargo and testing the rescue equipment compete for the power needed to finish the evacuation.
+- **Textured oil and gouache illustrations** in cold Hoth blues and amber machinery light, with a restrained space-opera poster style.
+
+### Isla Nublar: After Hours
+
+A *Jurassic Park* adventure during the 1993 storm. A missed staff bus leads to two workers stranded at a weather station above a flooded inlet. With the park's central systems failing, you must establish a route, understand the animals around it and arrange a rescue that everyone has actually agreed to.
+
+- **160 pages**, about **39,000 words** across all branches, **10 endings** and a **99-page best route**.
+- **A visible rescue margin.** Observations, rehearsals and recoverable mistakes affect the time available to secure the station and reach the work launch.
+- **Transparent watercolor with precise pencil and ink**, using the film's 1993 dinosaur designs and grounded tropical field-work details.
+
+### The Last Broadcast
+
+A *Doctor Who* adventure in a rain-soaked northern English valley in 1976. The Fourth Doctor discovers that a Sontaran survey has recorded an inhabited village as empty. A telephone operator, a relay engineer and your own observations must make the people of Briar End impossible to erase from the record.
+
+- **160 pages**, about **41,000 words** across all branches, **16 endings** and a **113-page best route**.
+- **A visible holding-power reserve.** Keeping village communications alive competes with investigating the quarry and challenging the survey.
+- **1970s British science-fiction paperback art:** expressive black ink, flat gouache and offset-print texture in violet, teal and coral.
+
+All three extended adventures introduce their worlds for newcomers and use original player characters. They are unofficial fan works, unaffiliated with their respective franchise owners. Each of the 480 pages has its own illustration. Two independent reviewers approved the final scenes and 49 reference boards. A separate pass compared recurring locations across scenes. See the [review status](docs/art-reviews/status.json) and [location decisions](docs/art-reviews/location-continuity-decisions.md).
+
 ## Running it
 
 Requires Node 20.19+ or 22.12+ (use nvm to switch).
@@ -101,7 +127,7 @@ Open http://localhost:5173.
 | `npm run build` | Runs `check`, then builds a static site into `dist/`, which can be hosted anywhere (GitHub Pages, Netlify and so on). |
 | `npm run prompts` | Regenerates the image-generation prompts for each page. |
 | `npm run images` | Converts new or updated illustrations to the WebP files the game uses. |
-| `npm run test:art` | Checks that every page has a game WebP and that recurring subjects have reviewed reference sheets. |
+| `npm run test:art` | Checks game WebPs and reviewed references. The three extended games also require unique scene images and two independent GPT‑6.1‑Sol reviews at High or Extra High for every current image and its current references. |
 | `npm run story-dump -- <id>` | Prints a story as plain text with its branching logic, for review. |
 
 - `?story=<id>` opens a specific story, skipping the picker.
@@ -117,6 +143,7 @@ stories/<id>/   A story pack:
   story.ts            pages, choices, flags, meter, UI choices and art direction
   theme.css           colours; every selector scoped to [data-story='<id>']
   images/             <PAGE_ID>.webp illustrations used by the game
+  cover.webp          optional library and desktop title art from art-src/cover.png
   art-src/            full-size originals (not committed)
   image-prompts.md    generated prompts, one per page
 docs/<id>/      Each story's bible and design outline
@@ -183,4 +210,4 @@ The game picks up `images/<PAGE_ID>.webp` automatically. Pages without an image 
 
 ## Licence
 
-The engine, reader and tooling are available under the [MIT License](LICENSE), so you're welcome to build your own games with them. The *Back to the Future* and *Goonies* story packs (`stories/stopped-clocks/`, `stories/fratelli-run/`), their bibles (`docs/stopped-clocks/`, `docs/fratelli-run/`) and the art references are **not** licensed. *Back to the Future* and *The Goonies* and their characters belong to their respective owners, and this project isn't affiliated with or endorsed by them. See [LICENSE](LICENSE) for the details, including third-party font licences.
+The engine, reader and tooling are available under the [MIT License](LICENSE), so you're welcome to build your own games with them. The franchise story packs and their bibles and art references are excluded as listed in [LICENSE](LICENSE). Their characters and worlds belong to their respective owners; this project isn't affiliated with or endorsed by them. See the licence for details, including third-party font licences.

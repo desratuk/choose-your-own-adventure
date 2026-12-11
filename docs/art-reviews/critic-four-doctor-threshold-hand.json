@@ -1,0 +1,137 @@
+{
+  "reviewer": "critic-four",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "the-last-broadcast",
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/B13",
+      "id": "B13",
+      "file": "stories/the-last-broadcast/images/B13.webp",
+      "sha256": "d71b8145c99c4f416628f92adc13417981b943d3c0773497fe0fe78e1a49c890",
+      "sourceFile": "stories/the-last-broadcast/art-src/B13.png",
+      "sourceSha256": "4d767b52baf1dbeffe2107f1e7d1bc8aedac286721974d9e7c2be95914ce6731",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B01.webp",
+          "sha256": "42c9b8c4d8a51df2595309b039e35f7c37df7c2d3998c478170b23989684e510"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:22:14.322232+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "B12 continue investigating"
+      ],
+      "anchors": [
+        "B01"
+      ],
+      "observations": [
+        "The open near hand joins the Doctor's anatomical left forearm through the cuff and shows four fingers plus a separate thumb, with a continuous palm and wrist. The other hand braces on the brick at the left edge, partly occluded. The brown hat, rust coat and scarf remain recognizable. The flat-headed green rear door, square bell cote and three side arches identify the exchange, while a lifted shallow culvert cover shows the separate cable path beside the yard."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D15",
+      "id": "D15",
+      "file": "stories/the-last-broadcast/images/D15.webp",
+      "sha256": "d4f69c8196d03873bb34def31fd3abe9a9bf0f558940bc49f1d1ff4966c8b208",
+      "sourceFile": "stories/the-last-broadcast/art-src/D15.png",
+      "sourceSha256": "164e132a5ed4ac9d3d155a01498548b88e80edb1930c4940628ae453cae87896",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/H08.webp",
+          "sha256": "f6ed86bb8a9c598af6002baff3a7455e204820f0760c7a092bcdf6cfa41ddc71"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/H11.webp",
+          "sha256": "a2bef7b4ab200387ad6698910e7d327f9898a27ace9e01dbe6e1113563a1e467"
+        }
+      ],
+      "exportVerification": {
+        "producerManifest": "stories/the-last-broadcast/art-src/high-final-repairs.json",
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true
+      },
+      "checkedAt": "2026-11-07T23:22:14.433071+00:00",
+      "result": "pass",
+      "arrivalEvidence": [
+        "D14"
+      ],
+      "anchors": [
+        "H08",
+        "H11"
+      ],
+      "observations": [
+        "Both of the Doctor's feet are now planted in the open green doorway threshold, between Krail in the control room and the corridor visible behind him. His hands hang empty. Krail stands on the room side, helmetless and shorter, with a single maroon disc on anatomical left and two fingers plus a thumb on each visible hand. The green leaf opens into the control room, with the glazed extension to one side and a separate flat-ceilinged brick corridor beyond."
+      ]
+    }
+  ],
+  "locationGroups": {
+    "Exchange rear service yard": {
+      "scenes": [
+        "B13"
+      ],
+      "anchors": [
+        "B01"
+      ]
+    },
+    "Relay control-room threshold": {
+      "scenes": [
+        "D15"
+      ],
+      "anchors": [
+        "H08",
+        "H11"
+      ]
+    }
+  },
+  "outstandingIds": [],
+  "totals": {
+    "pass": 2,
+    "fail": 0,
+    "uncertain": 0,
+    "unreviewed": 0
+  }
+}

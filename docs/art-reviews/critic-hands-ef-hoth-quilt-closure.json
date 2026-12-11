@@ -1,0 +1,59 @@
+{
+  "reviewer": "critic-hands-ef",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "echoes-of-hoth",
+  "scope": "Independent native review of the current D05 left-glove quilt repair.",
+  "method": "Inspected exact game WebPs at native 1200×800. Compared anatomy, prop state and setting with story cues, current reference boards and listed location anchors. Derived each reference list through the runtime art reference planner, verified current reference hashes against the plan and frozen producer records, and reproduced each reviewed export from its exact source PNG.",
+  "hashesVerifiedAt": "2026-11-09T03:27:37.496Z",
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/D05",
+      "id": "D05",
+      "file": "stories/echoes-of-hoth/images/D05.webp",
+      "sha256": "14080fa06e72eb587b67a5df0477c6737996148d0ad8e518fa1664950406d43c",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D05.png",
+      "sourceSha256": "a7ae7287d1c8c5d433b7f79d71f249c78878b7329f76d1c649a02725426641d3",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D09.webp",
+          "sha256": "ead1534a7cdc878169e8556ac5aa05018b19914dec9280f40202270ae6b13eee"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D11.webp",
+          "sha256": "b92edba65d02844d7eebe299f80eaa4a9c6653a485fbc53de743a21c5b478626"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-gh-production.json",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:27:37.496Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-inspection-tower",
+      "observations": [
+        "The left dorsal panel now has diagonal seams crossing into the reference diamonds, matching the visible right dorsal panel. Each glove has four fingers and a thumb and joins its slate sleeve at a cream ribbed cuff. The left glove rests on the near latch plate and the right thumb and index flank the padlock with separate silhouettes.",
+        "The gate is closed, its padlock hangs from the hasp, and one service ladder descends beneath it. The caged amber lamp, grated platform, pale orange-striped hull, curved guarded bridge and separated gray stores bins remain aligned with the cradle reference and the wider junction views."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "reviewer": "critic-two",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/P12",
+      "kind": "scene",
+      "id": "P12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P12.webp",
+      "sha256": "9be75877cd0dd5df53915d8727b3a0b97d26aff3f13ef1b9be111f545f2e693b",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P12.png",
+      "sourceSha256": "f434897809f33769d8a709f05abe329f2a96d8fee7a48cd1bd9fa3ee45a8764b",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P12.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "One raised rear hood with continuous back seam, no skin or hands. Left knob and right hinges on the closed cream annex door match A01. Battery light through South Stores louvers and unlit annex."
+      ],
+      "resolvesFindingsFrom": [
+        "critic-two-jurassic-wave2.json"
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A01",
+      "kind": "scene",
+      "id": "A01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A01.webp",
+      "sha256": "a3f172c6267760a75d2df368eec779faed31f3e194d008b0bd6cb83370ee3975",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A01.png",
+      "sourceSha256": "9f077625631fa41be0b1bf0c4e3054f640f9508d36c3ac808ee518bc80a7fde2",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P12.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Current art retains right-side hinge axis and left knob on cream door as now established in corrected P12. Downward torch, dark building fixtures and hidden player face, skin and hands. Prior finding was solely relational and the corrected sibling resolves it."
+      ],
+      "resolvesFindingsFrom": [
+        "critic-two-jurassic-wave2.json"
+      ],
+      "siblingHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P12.webp",
+          "sha256": "9be75877cd0dd5df53915d8727b3a0b97d26aff3f13ef1b9be111f545f2e693b"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A05",
+      "kind": "scene",
+      "id": "A05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A05.webp",
+      "sha256": "3463fdf40d14c3429108e82fb9f664715fdf36c62d07b991259c196647b635b8",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A05.png",
+      "sourceSha256": "68fc57e798dd120c509b4d72d08fd6d22a1bd5d2b804d8e750f1b9ec84821a29",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A05.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Three high louvered bays above the desk match A03/A06. Chair, folded mat, chart drawers and ceiling leak remain. Torch is the only interior light."
+      ],
+      "resolvesFindingsFrom": [
+        "critic-two-jurassic-wave2.json"
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A20",
+      "kind": "scene",
+      "id": "A20",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A20.webp",
+      "sha256": "b3915c1b12c18c80bfc88b31aac9974c52cbdb9a6729060f9ab5479cb2090130",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A20.png",
+      "sourceSha256": "3daf94f01aaba1f8b31e121440feef4799d26849536c6d03d3e3e983f727a3c6",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A20.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Open shelter eave and concrete post match A18, with no extra wall lamp. Hood fully hides identity and torch pool stays low at wet junction."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z02",
+      "kind": "scene",
+      "id": "Z02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z02.webp",
+      "sha256": "74091605d65052d0057433cef4591effaf274bc8471050b7882d28cb870e59b8",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z02.png",
+      "sourceSha256": "451ed408af02b5c54d30e5ab4cc4c7a2daca3106bdc31358ea0faff97ea78c76",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z02.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Five-spoke west wheel, separately toothed round ratchet, bent linked pawl and one square weight above the cradle. At matching front and rear depth, U opening has clearance for the weight. No people."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z03",
+      "kind": "scene",
+      "id": "Z03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z03.webp",
+      "sha256": "ac37307b158d3e66fb8cf041bc375f1ff4910fc046fc1c1fb60cc1b603ec70ad",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z03.png",
+      "sourceSha256": "456be85b8bc68115e3f31fc247fbe2761ae96ebb608a9055e2bc50e52e66acdf",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z03.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Surge fully submerges the lower shelf and its arrow, below an open raised walkway. Both visible fixed lamps dark. No people or harm."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z04",
+      "kind": "scene",
+      "id": "Z04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z04.webp",
+      "sha256": "c0e283d507b83a639a88b1f522832fcbff89817a9ee543b6b7374baf39568fdd",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z04.png",
+      "sourceSha256": "b7ae9b05975c0b8833c486d15df275e21b4d07ab5b2ea27c011ab9197b526c47",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z04.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Closed gate latches to fixed post and right mesh extension meets rock boundary continuously. Separate path on left is divided by fence. Empty wet lane."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z05",
+      "kind": "scene",
+      "id": "Z05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z05.webp",
+      "sha256": "5ee6ba860730f164b3c3278728900e95ea02999e6bd21106e253034267e618a9",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z05.png",
+      "sourceSha256": "113495386e374ff8807891c00ba270b115063c48cf80f223c90b30888627f5f6",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z05.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Tomas’s right ankle, image left, is wrapped with blanket supporting calf. Loosened injured boot and tied other boot. Lin and Tomas match wardrobe and have anatomically coherent limbs."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z08",
+      "kind": "scene",
+      "id": "Z08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z08.webp",
+      "sha256": "1fc701f2c2a2ba3393212298d09a7ff406316fc65b6a9c83a0cca0c4d814f3f4",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z08.png",
+      "sourceSha256": "0b20204e9f2168e075c94094f0be7cf618e0ccac1837fe9234111084c38f6c15",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z08.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Outboard lower unit and waterline, final WebP x9–68/y729–799, source x18–84/y934–1015",
+          "detail": "The propeller hub sits at the visible surface and one bronze blade is fully exposed above it while the launch is depicted driving away with a continuous wake. The clear exposed prop reads as a raised drive rather than an immersed working propeller.",
+          "fix": "Extend the submerged lower unit or paint wake over the propeller blades, keeping the single stern outboard and all corrected deck details."
+        }
+      ],
+      "observations": [
+        "Correct aft-door hinges right and handle left, single roof aerial, bow lamp and no captain. Tomas’s anatomical right calf is supported and ankle wrapped. Mara and Lin retain their correct wardrobes."
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z10",
+      "kind": "scene",
+      "id": "Z10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z10.webp",
+      "sha256": "5fcc5c50ad05e33c413b537f72befe269cb2ede10c542c35f4a7b8a9ff3add95",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z10.png",
+      "sourceSha256": "15da6e0726c7deceec1a08feb1d188d6bf776d10acd79de0aeba6d2c16588680",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "c45a4bc4b0f4a4bbd4519fc69ced6fba926947106db1015a91a5c70361c68d58"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/Z10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/Z10.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Correct aft-door hinge and handle sides, roof antenna and no roof beacon. Four ticks on muster sheet raised with watch on Mara’s left wrist. Right calf blanket support and boot continuity, exactly three visible workers."
+      ]
+    }
+  ]
+}

@@ -77,7 +77,7 @@ s('F08','A Premature All-Clear','exchange',['miriam'],`Miriam pauses with pencil
 
 Arthur calls from the quarry route to ask whether the village operation is complete. He has reached the shelter's rear approach and needs to know whether the field circuits can be reduced after the workers come out. Reducing the load would preserve useful power for the relay confrontation.
 
-You could report the village clear now. Everyone has been told, the first passengers have arrived, and the rest know where to go. A confident answer would let Arthur finish his own work without another round of calls.
+You could report the village clear now. The first passengers have arrived. Surely word must have reached the last house by now. A confident answer would let Arthur finish his own work without another round of calls.
 
 Miriam keeps her pencil above the separate arrival column. She does not supply your answer. The Doctor, at the doorway with the notice copies, can hear the question but is not looking over your shoulder.
 

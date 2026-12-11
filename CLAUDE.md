@@ -12,9 +12,9 @@ A web choose-your-own-adventure engine with swappable **story packs**. Each stor
 | *The Midnight Signal* (original) | `midnight-signal` | Complete and illustrated |
 | *The Lantern Archive* (original) | `lantern-archive` | Complete and illustrated |
 | *The Glasshouse Express* (original) | `glasshouse-express` | Complete and illustrated |
-| *Echoes of Hoth* (Star Wars) | `echoes-of-hoth` | Drafted; art and independent image approvals incomplete |
-| *Isla Nublar: After Hours* (Jurassic Park) | `isla-nublar-after-hours` | Drafted; art and independent image approvals incomplete |
-| *The Last Broadcast* (Doctor Who) | `the-last-broadcast` | Drafted; art and independent approvals incomplete |
+| *Echoes of Hoth* (Star Wars) | `echoes-of-hoth` | Complete and illustrated |
+| *Isla Nublar: After Hours* (Jurassic Park) | `isla-nublar-after-hours` | Complete and illustrated |
+| *The Last Broadcast* (Doctor Who) | `the-last-broadcast` | Complete and illustrated |
 
 When more than one story is installed, the front page shows a story picker.
 

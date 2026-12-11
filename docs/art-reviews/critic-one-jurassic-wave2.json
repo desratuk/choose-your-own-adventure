@@ -1,0 +1,902 @@
+{
+  "reviewer": "critic-one",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "round": "jurassic-wave2",
+  "method": "Individual final WebP inspection at full native resolution, current reference anchors, and exact scene-jobs prose/arrivals. Results recorded incrementally; final hashes rechecked.",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/P03",
+      "kind": "scene",
+      "id": "P03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P03.webp",
+      "sha256": "7af97b8552a0824616ed9d4d86d52ec0fbbb166746dccbcff2ee22b3191d1def",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P03.png",
+      "sourceSha256": "0323e272d377e825543dbbdc66cc3d666b78b2b2e5a8953d8294b1f1cb27fe47",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b",
+          "snapshotSha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a",
+          "snapshotSha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P03.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "7af97b8552a0824616ed9d4d86d52ec0fbbb166746dccbcff2ee22b3191d1def",
+      "snapshotSourceSha256": "0323e272d377e825543dbbdc66cc3d666b78b2b2e5a8953d8294b1f1cb27fe47"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P04",
+      "kind": "scene",
+      "id": "P04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P04.webp",
+      "sha256": "9ea7e58528ed7ba18f97a59809fb4594e8a2d0a90350a947d1ddbc340239fdf4",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P04.png",
+      "sourceSha256": "d94e4f12f8b6f725c8ebe2021bcf078d7968788b011c2d0dc6833bf696e7cc0d",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b",
+          "snapshotSha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P04.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "9ea7e58528ed7ba18f97a59809fb4594e8a2d0a90350a947d1ddbc340239fdf4",
+      "snapshotSourceSha256": "d94e4f12f8b6f725c8ebe2021bcf078d7968788b011c2d0dc6833bf696e7cc0d"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P05",
+      "kind": "scene",
+      "id": "P05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P05.webp",
+      "sha256": "070c6ba45bf55b22f416a3026eda653a6848f9851a26b6a120c011f0b5d6240f",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P05.png",
+      "sourceSha256": "fe57231c5ce40cff0d5376a4a25a7a2d085ca5e7e27567ef69d2dc7cb41f743c",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b",
+          "snapshotSha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P05.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "070c6ba45bf55b22f416a3026eda653a6848f9851a26b6a120c011f0b5d6240f",
+      "snapshotSourceSha256": "fe57231c5ce40cff0d5376a4a25a7a2d085ca5e7e27567ef69d2dc7cb41f743c"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P06",
+      "kind": "scene",
+      "id": "P06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P06.webp",
+      "sha256": "55040e950937a8ac293dc061167d1cfd3f6ca219ec14e7514142a467e93ca141",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P06.png",
+      "sourceSha256": "c79beeb321b164666a3285b60b2119365a61bfa02082304e2e9b14df5b9d69a7",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b",
+          "snapshotSha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a",
+          "snapshotSha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2",
+          "snapshotSha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P06.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "55040e950937a8ac293dc061167d1cfd3f6ca219ec14e7514142a467e93ca141",
+      "snapshotSourceSha256": "c79beeb321b164666a3285b60b2119365a61bfa02082304e2e9b14df5b9d69a7"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P07",
+      "kind": "scene",
+      "id": "P07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P07.webp",
+      "sha256": "38fa01547c6a091e8b77b3116cdf6f98c3e1ae9aac867cdde02eb5cbd1255ffb",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P07.png",
+      "sourceSha256": "83b95fd209b43260f26060b21b3bf74cb036380fc184aebfe41379de7ca69cc3",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b",
+          "snapshotSha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a",
+          "snapshotSha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P07.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "38fa01547c6a091e8b77b3116cdf6f98c3e1ae9aac867cdde02eb5cbd1255ffb",
+      "snapshotSourceSha256": "83b95fd209b43260f26060b21b3bf74cb036380fc184aebfe41379de7ca69cc3"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P08",
+      "kind": "scene",
+      "id": "P08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P08.webp",
+      "sha256": "7e8b970ef9718e1eed1a52517efa6adadbf05214038d21dbc038bc5549b58acf",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P08.png",
+      "sourceSha256": "0b9d2a99f066162075d15a5ce957108ad277b5a316a935b72555fda59d3e30a3",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465",
+          "snapshotSha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P08.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "7e8b970ef9718e1eed1a52517efa6adadbf05214038d21dbc038bc5549b58acf",
+      "snapshotSourceSha256": "0b9d2a99f066162075d15a5ce957108ad277b5a316a935b72555fda59d3e30a3"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P09",
+      "kind": "scene",
+      "id": "P09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P09.webp",
+      "sha256": "f7696386fb6ac9ea5699274332acdede9367f1801219af330b5611a820e73394",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P09.png",
+      "sourceSha256": "bb69f7669dafd8ca5e2bd702c33edec90981ed55f56154078c8991e4090b18c5",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b",
+          "snapshotSha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a",
+          "snapshotSha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P09.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "f7696386fb6ac9ea5699274332acdede9367f1801219af330b5611a820e73394",
+      "snapshotSourceSha256": "bb69f7669dafd8ca5e2bd702c33edec90981ed55f56154078c8991e4090b18c5"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P10",
+      "kind": "scene",
+      "id": "P10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P10.webp",
+      "sha256": "6bafb706f4dff958f196331764e597544a407efae0302cb8bc4774dc54bec356",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P10.png",
+      "sourceSha256": "9baf7016c618ad732fa25842c3d3aa8b16c0fc7bc61ea5fde8be0605c12979f9",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465",
+          "snapshotSha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b",
+          "snapshotSha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P10.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "6bafb706f4dff958f196331764e597544a407efae0302cb8bc4774dc54bec356",
+      "snapshotSourceSha256": "9baf7016c618ad732fa25842c3d3aa8b16c0fc7bc61ea5fde8be0605c12979f9"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P11",
+      "kind": "scene",
+      "id": "P11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P11.webp",
+      "sha256": "bc5444f8f1d3e5192642e85c0bf8282fbed0a0407763bfb9762462fe16ff9204",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P11.png",
+      "sourceSha256": "02cfc8e9486e768b0fcfa74e789f22d3a71e57dde98ee0d41a59198afd05bf4a",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b",
+          "snapshotSha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P11.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "bc5444f8f1d3e5192642e85c0bf8282fbed0a0407763bfb9762462fe16ff9204",
+      "snapshotSourceSha256": "02cfc8e9486e768b0fcfa74e789f22d3a71e57dde98ee0d41a59198afd05bf4a"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/P12",
+      "kind": "scene",
+      "id": "P12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P12.webp",
+      "sha256": "e4591b4a206ae6695efdaa901370fd55d3fe08a4735de1d30cf2b362104315f5",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/P12.png",
+      "sourceSha256": "03420771af3c2bb2c545730f0e5683010aa9c3e41215306fde8cc1b8b5675501",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465",
+          "snapshotSha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/P12.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "e4591b4a206ae6695efdaa901370fd55d3fe08a4735de1d30cf2b362104315f5",
+      "snapshotSourceSha256": "03420771af3c2bb2c545730f0e5683010aa9c3e41215306fde8cc1b8b5675501"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A01",
+      "kind": "scene",
+      "id": "A01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A01.webp",
+      "sha256": "a3f172c6267760a75d2df368eec779faed31f3e194d008b0bd6cb83370ee3975",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A01.png",
+      "sourceSha256": "9f077625631fa41be0b1bf0c4e3054f640f9508d36c3ac808ee518bc80a7fde2",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465",
+          "snapshotSha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A01.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "a3f172c6267760a75d2df368eec779faed31f3e194d008b0bd6cb83370ee3975",
+      "snapshotSourceSha256": "9f077625631fa41be0b1bf0c4e3054f640f9508d36c3ac808ee518bc80a7fde2"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A02",
+      "kind": "scene",
+      "id": "A02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A02.webp",
+      "sha256": "b325738d297a4fedca4b8be62323d03ca020c82a2f37ab3e73099f7f3af4eabd",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A02.png",
+      "sourceSha256": "cbdbdf5d8e3480fc7aa93aaeb45c80278bb655fa1fbac98b2aa7d62e364c4cce",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A02.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "b325738d297a4fedca4b8be62323d03ca020c82a2f37ab3e73099f7f3af4eabd",
+      "snapshotSourceSha256": "cbdbdf5d8e3480fc7aa93aaeb45c80278bb655fa1fbac98b2aa7d62e364c4cce"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A03",
+      "kind": "scene",
+      "id": "A03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A03.webp",
+      "sha256": "5f02ab292e7b47d83abc4bc1ca7462c92757c164ff5321e0dba1ee2974fc5d1a",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A03.png",
+      "sourceSha256": "39f2b188ba0f20b3e78b7299358f4a1efee8592dd460b45361f21e6f12df760e",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A03.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "5f02ab292e7b47d83abc4bc1ca7462c92757c164ff5321e0dba1ee2974fc5d1a",
+      "snapshotSourceSha256": "39f2b188ba0f20b3e78b7299358f4a1efee8592dd460b45361f21e6f12df760e"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A04",
+      "kind": "scene",
+      "id": "A04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A04.webp",
+      "sha256": "ac6e72f7c2b115769173dbec2de69f75f69abd7bee8f36212dd58a68cb4debce",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A04.png",
+      "sourceSha256": "a3ca71659226dae1f8f09d101c23ce4121f890037f8cfc676f25dc946fc083cb",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712",
+          "snapshotSha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A04.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "ac6e72f7c2b115769173dbec2de69f75f69abd7bee8f36212dd58a68cb4debce",
+      "snapshotSourceSha256": "a3ca71659226dae1f8f09d101c23ce4121f890037f8cfc676f25dc946fc083cb"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A05",
+      "kind": "scene",
+      "id": "A05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A05.webp",
+      "sha256": "f5ad199891e4a2cc1f00b1e10e8d730a5217c7cb5e70bbefd484758993f7ed41",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A05.png",
+      "sourceSha256": "0d67fb4af9234bb78ef7b322a4cf741694c2995492c39d630ecfe71b5debc7c9",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A05.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "f5ad199891e4a2cc1f00b1e10e8d730a5217c7cb5e70bbefd484758993f7ed41",
+      "snapshotSourceSha256": "0d67fb4af9234bb78ef7b322a4cf741694c2995492c39d630ecfe71b5debc7c9"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A06",
+      "kind": "scene",
+      "id": "A06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A06.webp",
+      "sha256": "98db8d7622591ef88d77bf8679750f916b2c81e4ed88e0b16df6eb268211a4d9",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A06.png",
+      "sourceSha256": "c1dae558ce245d0d9b4a889abaffb57a0fd1f1dfb83f069fa5977d8fa0b40e5b",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A06.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "98db8d7622591ef88d77bf8679750f916b2c81e4ed88e0b16df6eb268211a4d9",
+      "snapshotSourceSha256": "c1dae558ce245d0d9b4a889abaffb57a0fd1f1dfb83f069fa5977d8fa0b40e5b"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A07",
+      "kind": "scene",
+      "id": "A07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A07.webp",
+      "sha256": "0804f8cf09e94f17d3ec1c7f84f7c01b336a0be7772bb226ad0f74e249948af9",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A07.png",
+      "sourceSha256": "5317c966cf044831834a27e25773ab65a69a49da3d4b33fa0344dfbb52d32668",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712",
+          "snapshotSha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A07.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "0804f8cf09e94f17d3ec1c7f84f7c01b336a0be7772bb226ad0f74e249948af9",
+      "snapshotSourceSha256": "5317c966cf044831834a27e25773ab65a69a49da3d4b33fa0344dfbb52d32668"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A08",
+      "kind": "scene",
+      "id": "A08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A08.webp",
+      "sha256": "442b7c9d4a853c6f7fc58aedb2d5b06137b088c7eb2fedf5a7591cccd2222422",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A08.png",
+      "sourceSha256": "94cb6554ce1c169eacc0662ab9193e85645e305f83f40a4e6c2cf1aa643c47be",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A08.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "442b7c9d4a853c6f7fc58aedb2d5b06137b088c7eb2fedf5a7591cccd2222422",
+      "snapshotSourceSha256": "94cb6554ce1c169eacc0662ab9193e85645e305f83f40a4e6c2cf1aa643c47be"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A09",
+      "kind": "scene",
+      "id": "A09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A09.webp",
+      "sha256": "2ad823bfdfa5eb1ae43e4793c3fdfc13e1ef6558612d611626f85ffbdcdc8432",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A09.png",
+      "sourceSha256": "801ef6d38e4477bf3e214faa5d7eb77261b52ecdf667b75f1534ba8c9cbc3ced",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/dilophosaurus-1993.webp",
+          "sha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8",
+          "snapshotSha256": "693b492228ffab674dbfbe502a99459d3d368e8a9151d6cbf771714e480f64a8"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A09.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "2ad823bfdfa5eb1ae43e4793c3fdfc13e1ef6558612d611626f85ffbdcdc8432",
+      "snapshotSourceSha256": "801ef6d38e4477bf3e214faa5d7eb77261b52ecdf667b75f1534ba8c9cbc3ced"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A10",
+      "kind": "scene",
+      "id": "A10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A10.webp",
+      "sha256": "ea28769e30a32f49d3c620a01a4762faa99f1f7117bb1849d5323589f9e72e98",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A10.png",
+      "sourceSha256": "05d9d8c74c69b01f3db051395caf0c7d37c50eef98990038a177d00423cd0ce1",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A10.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "ea28769e30a32f49d3c620a01a4762faa99f1f7117bb1849d5323589f9e72e98",
+      "snapshotSourceSha256": "05d9d8c74c69b01f3db051395caf0c7d37c50eef98990038a177d00423cd0ce1"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A11",
+      "kind": "scene",
+      "id": "A11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A11.webp",
+      "sha256": "a69bdb45c4cad2eb7949c680b2a1cb5a2843fd87a54f5350b7b056fd69649187",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A11.png",
+      "sourceSha256": "05d39a3b1e69033367928146eda37e6f307bd8e250a11fab5103ef07971f5347",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A11.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "a69bdb45c4cad2eb7949c680b2a1cb5a2843fd87a54f5350b7b056fd69649187",
+      "snapshotSourceSha256": "05d39a3b1e69033367928146eda37e6f307bd8e250a11fab5103ef07971f5347"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A12",
+      "kind": "scene",
+      "id": "A12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A12.webp",
+      "sha256": "0770db6b5369c20cf4b98fe68117e0732f6cfc751249de77970f58c1024a3645",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A12.png",
+      "sourceSha256": "e5596dba9e02b848c3bc51dacebd96e3f963db2c37212ae1ad265b1fd22c5081",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465",
+          "snapshotSha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A12.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "0770db6b5369c20cf4b98fe68117e0732f6cfc751249de77970f58c1024a3645",
+      "snapshotSourceSha256": "e5596dba9e02b848c3bc51dacebd96e3f963db2c37212ae1ad265b1fd22c5081"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A13",
+      "kind": "scene",
+      "id": "A13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A13.webp",
+      "sha256": "45b8cc372077afb387390d11687fcde334043827932fe604f46337213df80c69",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A13.png",
+      "sourceSha256": "d47cf2e167ee113e709d72688c4a427e939f3e0ed01acf7596a08a3de3cdd437",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A13.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "45b8cc372077afb387390d11687fcde334043827932fe604f46337213df80c69",
+      "snapshotSourceSha256": "d47cf2e167ee113e709d72688c4a427e939f3e0ed01acf7596a08a3de3cdd437"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A14",
+      "kind": "scene",
+      "id": "A14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A14.webp",
+      "sha256": "62b31da583ba54db1b1288dff67975a2c94f0a334d4212f9ffc5d7854f753d0d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A14.png",
+      "sourceSha256": "86eb2d1d9311599b838eb90a40459f2e587cf384a053f000983d65bf41ef943c",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A14.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "62b31da583ba54db1b1288dff67975a2c94f0a334d4212f9ffc5d7854f753d0d",
+      "snapshotSourceSha256": "86eb2d1d9311599b838eb90a40459f2e587cf384a053f000983d65bf41ef943c"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A15",
+      "kind": "scene",
+      "id": "A15",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A15.webp",
+      "sha256": "2b01e38a7493b50932de6be7e79f349ca974e084fade7acd24e4990b0c91d827",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A15.png",
+      "sourceSha256": "407b6f4217f6c4ce1a40d20b2ec943ea07a503a986cb68aa2ea4779ba8c51cb7",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711",
+          "snapshotSha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A15.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "2b01e38a7493b50932de6be7e79f349ca974e084fade7acd24e4990b0c91d827",
+      "snapshotSourceSha256": "407b6f4217f6c4ce1a40d20b2ec943ea07a503a986cb68aa2ea4779ba8c51cb7"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A16",
+      "kind": "scene",
+      "id": "A16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A16.webp",
+      "sha256": "d83bdb8a68abd7564324a955f45e161399887b42f3101c022c1f90bf3b017b40",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A16.png",
+      "sourceSha256": "f2cef1649e58cb579879df2f30059779c7fb70aa074dee5d7c5f6ca8c8a77f5e",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A16.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "d83bdb8a68abd7564324a955f45e161399887b42f3101c022c1f90bf3b017b40",
+      "snapshotSourceSha256": "f2cef1649e58cb579879df2f30059779c7fb70aa074dee5d7c5f6ca8c8a77f5e"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A17",
+      "kind": "scene",
+      "id": "A17",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A17.webp",
+      "sha256": "c7301211a17213500e7a68d896b977adf90816768cd07c6cff80665e9bfffa05",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A17.png",
+      "sourceSha256": "0647c054b04d6ee1e716d48ff1307e9514459424b5d5ee6b9d026d593e0ccf8b",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A17.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "c7301211a17213500e7a68d896b977adf90816768cd07c6cff80665e9bfffa05",
+      "snapshotSourceSha256": "0647c054b04d6ee1e716d48ff1307e9514459424b5d5ee6b9d026d593e0ccf8b"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A18",
+      "kind": "scene",
+      "id": "A18",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A18.webp",
+      "sha256": "5072edda98b25791fac0141f1f50b3f5e9a2beac7802686c14fbc3d6cee18d8d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A18.png",
+      "sourceSha256": "f6e3efc644b3372784095ef2cd9f98b303b47ae572086c81cd4e038dae67f02a",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A18.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "5072edda98b25791fac0141f1f50b3f5e9a2beac7802686c14fbc3d6cee18d8d",
+      "snapshotSourceSha256": "f6e3efc644b3372784095ef2cd9f98b303b47ae572086c81cd4e038dae67f02a"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A19",
+      "kind": "scene",
+      "id": "A19",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A19.webp",
+      "sha256": "39783a4d8681d7783e82f8e73a304245bf8e3d19cab6b7972975b053133e10af",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A19.png",
+      "sourceSha256": "09a20ab7deabeecb3085d85aef4d2fe48c09bea1acdfe0a9e1e613d347835c50",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a",
+          "snapshotSha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A19.webp"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "concrete bench backrest behind radio, x350\u20131200 y390\u2013620 in1200x800 WebP",
+          "detail": "A tall concrete backrest has appeared on the junction shelter bench. The same bench in adjacent A18 is a backless concrete slab on two supports.",
+          "fix": "Keep the radio design and night torchlight, but use the same backless slab bench established in A18."
+        }
+      ],
+      "visualResult": "fail",
+      "snapshotSha256": "39783a4d8681d7783e82f8e73a304245bf8e3d19cab6b7972975b053133e10af",
+      "snapshotSourceSha256": "09a20ab7deabeecb3085d85aef4d2fe48c09bea1acdfe0a9e1e613d347835c50",
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A18.webp",
+          "sha256": "5072edda98b25791fac0141f1f50b3f5e9a2beac7802686c14fbc3d6cee18d8d"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A20",
+      "kind": "scene",
+      "id": "A20",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A20.webp",
+      "sha256": "c35802ac9459cf83443054b7e36b393cbe6af5f6c093ec3922a4cc133e11a681",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/A20.png",
+      "sourceSha256": "881d2d3d23650e93277bde169392a3110b017e2c058130b0a6cfacd7cb58a9b0",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465",
+          "snapshotSha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/A20.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "c35802ac9459cf83443054b7e36b393cbe6af5f6c093ec3922a4cc133e11a681",
+      "snapshotSourceSha256": "881d2d3d23650e93277bde169392a3110b017e2c058130b0a6cfacd7cb58a9b0"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B01",
+      "kind": "scene",
+      "id": "B01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B01.webp",
+      "sha256": "ce7cb6011de6fb29ecde5a2bac4463644c16f5732c633d06a6cb7f9b386329af",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B01.png",
+      "sourceSha256": "a6d821f8d6abd3eefc769abe1e7d53c05c1a9d291752ec8806250787f4c5f913",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465",
+          "snapshotSha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B01.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "ce7cb6011de6fb29ecde5a2bac4463644c16f5732c633d06a6cb7f9b386329af",
+      "snapshotSourceSha256": "a6d821f8d6abd3eefc769abe1e7d53c05c1a9d291752ec8806250787f4c5f913"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B02",
+      "kind": "scene",
+      "id": "B02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B02.webp",
+      "sha256": "a0ad025b95c8c5c3abac12e1e278d0672d12752456c0057c1068a9044a2be8f7",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B02.png",
+      "sourceSha256": "534d8932df211a908c447ff2c0f238ad5a32594dd059d4fb8efd3a1ea58a864c",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B02.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "a0ad025b95c8c5c3abac12e1e278d0672d12752456c0057c1068a9044a2be8f7",
+      "snapshotSourceSha256": "534d8932df211a908c447ff2c0f238ad5a32594dd059d4fb8efd3a1ea58a864c"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B03",
+      "kind": "scene",
+      "id": "B03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B03.webp",
+      "sha256": "71cbdccb6c5c119eeb076069041bf368e9d8c7d48468cbbeedfad91d9611ecd4",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B03.png",
+      "sourceSha256": "415c39dc7ab6bf9b3034da652d1c10c706d21d2486b0284486b1c0b2723f5900",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B03.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "71cbdccb6c5c119eeb076069041bf368e9d8c7d48468cbbeedfad91d9611ecd4",
+      "snapshotSourceSha256": "415c39dc7ab6bf9b3034da652d1c10c706d21d2486b0284486b1c0b2723f5900"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B04",
+      "kind": "scene",
+      "id": "B04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B04.webp",
+      "sha256": "246fbf43108153bf4ae007f9f42205fb0f02893f88c3da20def84962aea14d79",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B04.png",
+      "sourceSha256": "b859271aa69b13aa2bd9a2959a6bb8990c6addd48e2adc105e17121e2f454d09",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/brachiosaurus-1993.webp",
+          "sha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711",
+          "snapshotSha256": "713f1d2a3db36ca409127e516ec68c7f05539b84072b6f7d102af0d0fc409711"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B04.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "246fbf43108153bf4ae007f9f42205fb0f02893f88c3da20def84962aea14d79",
+      "snapshotSourceSha256": "b859271aa69b13aa2bd9a2959a6bb8990c6addd48e2adc105e17121e2f454d09"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B05",
+      "kind": "scene",
+      "id": "B05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B05.webp",
+      "sha256": "1d791734fb131750a10d74e2c9054120bb0034b7e791b5530fbb2924a9ec6b54",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B05.png",
+      "sourceSha256": "28254300edade091b0f8a72d83ed803066d44b7807d9d647d58037c1468b87df",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B05.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "1d791734fb131750a10d74e2c9054120bb0034b7e791b5530fbb2924a9ec6b54",
+      "snapshotSourceSha256": "28254300edade091b0f8a72d83ed803066d44b7807d9d647d58037c1468b87df"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B06",
+      "kind": "scene",
+      "id": "B06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B06.webp",
+      "sha256": "5b627df3a6b85afd1260dcc25d57c5c3cec634679c16523bd2bef2d0d448ddf3",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B06.png",
+      "sourceSha256": "33743f7c4bfe3bc492171d94c35c8867bf9f528528896bd537b035e60a9f9ab8",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B06.webp"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "wooden shutter handle x1020\u20131120 y420\u2013550 in1200x800 WebP",
+          "detail": "The recurring low-window shutter handle has moved from below approximately the window midpoint in B02/B05 to its far-right corner in B06. Visible side-window bounds confirm a lateral position change rather than a simple camera translation.",
+          "fix": "Keep the shutter control at the same lateral position beneath the window as B02/B05 while showing the low slot open."
+        }
+      ],
+      "visualResult": "fail",
+      "snapshotSha256": "5b627df3a6b85afd1260dcc25d57c5c3cec634679c16523bd2bef2d0d448ddf3",
+      "snapshotSourceSha256": "33743f7c4bfe3bc492171d94c35c8867bf9f528528896bd537b035e60a9f9ab8",
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B02.webp",
+          "sha256": "a0ad025b95c8c5c3abac12e1e278d0672d12752456c0057c1068a9044a2be8f7"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B05.webp",
+          "sha256": "1d791734fb131750a10d74e2c9054120bb0034b7e791b5530fbb2924a9ec6b54"
+        }
+      ]
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B07",
+      "kind": "scene",
+      "id": "B07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B07.webp",
+      "sha256": "c77222a372031ac0a5c40916a1da6b278cc596216f4c4f92167c134a301336ba",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B07.png",
+      "sourceSha256": "d5e09a0e4871c82f5f089ca97c0c2e00ec4795fae01fee7a41b9f8364e39ef9d",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B07.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "c77222a372031ac0a5c40916a1da6b278cc596216f4c4f92167c134a301336ba",
+      "snapshotSourceSha256": "d5e09a0e4871c82f5f089ca97c0c2e00ec4795fae01fee7a41b9f8364e39ef9d"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B08",
+      "kind": "scene",
+      "id": "B08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B08.webp",
+      "sha256": "54464191bdcbd02fa347d484050489cf3cbb5ba83dcdab05f77e1c0bdb02a330",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B08.png",
+      "sourceSha256": "dfb0c486d4fc72149b398878f1e13769666c5386b48999cf563e87862ec99bb2",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B08.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "54464191bdcbd02fa347d484050489cf3cbb5ba83dcdab05f77e1c0bdb02a330",
+      "snapshotSourceSha256": "dfb0c486d4fc72149b398878f1e13769666c5386b48999cf563e87862ec99bb2"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/B09",
+      "kind": "scene",
+      "id": "B09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B09.webp",
+      "sha256": "a59f65edafb62673d14f6631847ce59ff22078b4bbe7753027ba5397468cf6ec",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/art-src/B09.png",
+      "sourceSha256": "a298adf8141a6a05ce8e74373df190c4f9aa016683c7b18d989ee931d0675bc4",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712",
+          "snapshotSha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/images/B09.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "visualResult": "pass",
+      "snapshotSha256": "a59f65edafb62673d14f6631847ce59ff22078b4bbe7753027ba5397468cf6ec",
+      "snapshotSourceSha256": "a298adf8141a6a05ce8e74373df190c4f9aa016683c7b18d989ee931d0675bc4"
+    }
+  ],
+  "counts": {
+    "pass": 37,
+    "fail": 2
+  },
+  "hashesVerifiedAt": "2026-11-07T02:32:57.597353+00:00",
+  "powerStateNote": "P03\u2013P07 pre-outage mains lighting; P08 switches off. Later visible fixed mains fixtures are unlit; light sources are portable torches/battery lamps. A07 lights occur inside historical instant photographs."
+}

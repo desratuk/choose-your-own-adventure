@@ -1,0 +1,131 @@
+{
+  "reviewer": "critic-five",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "the-last-broadcast",
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/B13",
+      "id": "B13",
+      "file": "stories/the-last-broadcast/images/B13.webp",
+      "sha256": "d71b8145c99c4f416628f92adc13417981b943d3c0773497fe0fe78e1a49c890",
+      "sceneSource": "stories/the-last-broadcast/exchange-route.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/B01.webp",
+          "sha256": "42c9b8c4d8a51df2595309b039e35f7c37df7c2d3998c478170b23989684e510"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B12.webp",
+          "sha256": "b5a0a7dfb26e0d37b1ce7f67abcf049e94b6231ede13ed775ee5dca0facfa632"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/B14.webp",
+          "sha256": "7aeb916017acce41001f2febf713734280b96edd0f41a749987fedaf39dbdced"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:19:51.419Z",
+      "result": "pass",
+      "resolvesFindingsFrom": [
+        "critic-five-main-late-exports.json"
+      ],
+      "arrivalEvidence": [
+        "B12"
+      ],
+      "anchors": [
+        "B01",
+        "B12",
+        "B14"
+      ],
+      "observations": [
+        "The hand extended toward the yard has an open palm, one raised thumb and four individually separated fingers, with the wrist joining the coat cuff. The other hand braces around the brick edge, partly obscured by that contact.",
+        "The Doctor retains the ochre, rust, cream, moss and plum scarf sequence, brown hat and chestnut coat. Three arched windows line the chapel side, with the off-center rectangular green rear door beside the walled service path. A lifted stone cover exposes the narrow cable culvert next to the path."
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/D15",
+      "id": "D15",
+      "file": "stories/the-last-broadcast/images/D15.webp",
+      "sha256": "d4f69c8196d03873bb34def31fd3abe9a9bf0f558940bc49f1d1ff4966c8b208",
+      "sceneSource": "stories/the-last-broadcast/assessment.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay.webp",
+          "sha256": "fada66dbb74554b2fdc18b02c2e8d1f2d793ca08ca358f9a97af5fab116b674e"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/relay-interior.webp",
+          "sha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/D14.webp",
+          "sha256": "0c40661b216123eae996b640271a19035d76d6c0d27191df1db09a5588d1a766"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/D16.webp",
+          "sha256": "1c4a163d76db74a89fabe9bd403a5c532a92a6a48e0e36c48c158e384d7991b5"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/J23.webp",
+          "sha256": "4a9937447dce991bd26265e754d6d87e3c787f0ea2a3f609078d8c33b5b5d3f4"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:19:51.419Z",
+      "result": "pass",
+      "resolvesFindingsFrom": [
+        "critic-five-main-late-exports.json"
+      ],
+      "arrivalEvidence": [
+        "D14"
+      ],
+      "anchors": [
+        "D14",
+        "D16",
+        "J23"
+      ],
+      "observations": [
+        "Both of the Doctor’s boots are now on the threshold between Krail and the visible corridor. His hands hang empty. Krail faces him with lowered hands, two thick overlapping fingers and a separate thumb on each, graphite segmented armour, a silver collar and one maroon disc on his anatomical left shoulder.",
+        "The relay interior’s west-facing reference matches the rain-streaked glazing on the left, left-hinged green door, red-brick windowless hall, overhead conduit and green console on the right. The Doctor’s scarf repeats ochre, rust, cream, moss and plum in both tails."
+      ]
+    }
+  ],
+  "totals": {
+    "pass": 2,
+    "fail": 0,
+    "uncertain": 0,
+    "unreviewed": 0
+  },
+  "outstandingIds": []
+}

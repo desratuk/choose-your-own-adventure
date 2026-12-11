@@ -1,0 +1,70 @@
+{
+  "reviewer": "critic-five",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "isla-nublar-after-hours",
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/scene/F11",
+      "id": "F11",
+      "file": "stories/isla-nublar-after-hours/images/F11.webp",
+      "sha256": "a7a593b1fdcbf5b1f2f2d608e22fae47e45d0b0d31c64c65ae9240d0cc7fab6f",
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "f28f2d705660d5ff9b8a409bd804b0389c1ac9c00188b70556f546026b2ad598"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/F10.webp",
+          "sha256": "88e2e842a104db990a28b23b04886db0be4461321a37f5461ef99a1fa5cbd12a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F12.webp",
+          "sha256": "55b21e6cb9eb19b2a7e4dfb1b694276e1d609a1049ff80a92074a50ca4b3eeb8"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-07T23:31:36.885Z",
+      "result": "pass",
+      "arrivalEvidence": [
+        "F10"
+      ],
+      "anchors": [
+        "F10",
+        "F12"
+      ],
+      "observations": [
+        "Lin’s visible dark pull-on boot emerges behind the near rear wheel, with the smooth rubber shaft, curved toe and separate treaded sole from her board. The toe extends to image right onto the gravel. The pale linkage crosses in front of the shaft and bends into the hub, leaving a distinct contour. The other boot is hidden behind the deck.",
+        "Tomas’s wrapped anatomical right ankle and unlaced boot are on image left, supported by the folded blanket. His two hands rest on his own thighs. The fixed bench stands beside the stopped flatbed, and the two cream seat slots and pusher-left brake, image-right in this view, match the trolley board. The distant hipped station roof and aerial remain visible in morning rain."
+      ]
+    }
+  ],
+  "totals": {
+    "pass": 1,
+    "fail": 0,
+    "uncertain": 0,
+    "unreviewed": 0
+  },
+  "outstandingIds": []
+}

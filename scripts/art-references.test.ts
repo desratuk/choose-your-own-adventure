@@ -1,14 +1,41 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
 import { stories } from '../stories';
-import { readReferencePlan, referencesForPage, validateReferences } from './art-references';
+import { readReferencePlan, referencePath, referencesForPage, validateReferences } from './art-references';
+
+interface ImageReview {
+  reportFile: string;
+  reviewer: string;
+  requestedModel: string;
+  requestedReasoning: string;
+  countsTowardFullSceneApproval?: boolean;
+  assets?: {
+    key: string;
+    file: string;
+    sha256: string;
+    result: string;
+    referenceHashes?: { file: string; sha256: string }[];
+    resolvesFindingsFrom?: string[];
+  }[];
+}
+
+const imageReviews: ImageReview[] = readdirSync('docs/art-reviews')
+  .filter((file) => file.endsWith('.json'))
+  .map((file) => ({ ...JSON.parse(readFileSync(`docs/art-reviews/${file}`, 'utf8')), reportFile: file }))
+  .filter((report) => report.reviewer && Array.isArray(report.assets));
+
+const sha256 = (file: string) => createHash('sha256').update(readFileSync(file)).digest('hex');
+const sameFile = (reviewedFile: string, file: string) => reviewedFile === file || reviewedFile.endsWith(`/${file}`);
 
 for (const story of stories) {
   test(`${story.id}: every page has a game WebP illustration`, () => {
     const files = story.pages.map((page) => `stories/${story.id}/images/${page.id}.webp`);
     assert.deepEqual(files.filter((file) => !existsSync(file)), [], 'Missing scene illustrations');
+    const unused = readdirSync(`stories/${story.id}/images`).filter((file) =>
+      file.endsWith('.webp') && !files.includes(`stories/${story.id}/images/${file}`));
+    assert.deepEqual(unused, [], 'Move retired illustrations out of the game bundle');
     for (const file of files) {
       const image = readFileSync(file);
       assert.equal(image.toString('ascii', 0, 4), 'RIFF', file);
@@ -21,6 +48,46 @@ for (const story of stories) {
       const hashes = story.pages.map((page) => createHash('sha256')
         .update(readFileSync(`stories/${story.id}/images/${page.id}.webp`)).digest('hex'));
       assert.equal(new Set(hashes).size, story.pages.length, 'Repeated images cannot substitute for the extended illustration set');
+    });
+    test(`${story.id}: every final illustration and reference passes two independent Sol reviews`, () => {
+      const references = readReferencePlan(story);
+      const assets = [
+        ...references.map((reference) => ({
+          key: `${story.id}/reference/${reference.id}`,
+          file: referencePath(story, reference),
+          references: [] as string[],
+        })),
+        ...story.pages.map((page) => ({
+          key: `${story.id}/scene/${page.id}`,
+          file: `stories/${story.id}/images/${page.id}.webp`,
+          references: referencesForPage(references, page).map((reference) => referencePath(story, reference)),
+        })),
+      ];
+      const incomplete: string[] = [];
+      for (const asset of assets) {
+        if (!existsSync(asset.file) || asset.references.some((file) => !existsSync(file))) {
+          incomplete.push(`${asset.key}: missing final file or reference`);
+          continue;
+        }
+        const hash = sha256(asset.file);
+        const referenceHashes = asset.references.map((file) => ({ file, hash: sha256(file) }));
+        const reviewsOfImage = imageReviews.flatMap((report) => (report.assets ?? [])
+          .filter((review) => review.key === asset.key && review.sha256 === hash && sameFile(review.file, asset.file))
+          .map((review) => ({ report, review })));
+        const currentReviews = reviewsOfImage.filter(({ review }) => referenceHashes.every(({ file, hash }) =>
+          review.referenceHashes?.some((reference) => sameFile(reference.file, file) && reference.sha256 === hash)));
+        const reviewers = new Set(currentReviews
+          .filter(({ report, review }) => report.countsTowardFullSceneApproval !== false
+            && review.result === 'pass' && report.requestedModel === 'gpt-6.1-sol'
+            && ['high', 'xhigh'].includes(report.requestedReasoning))
+          .map(({ report }) => report.reviewer));
+        const unresolved = reviewsOfImage.some(({ report, review }) => review.result === 'fail'
+          && !currentReviews.some((resolution) => resolution.report.reviewer === report.reviewer
+            && resolution.review.result === 'pass' && resolution.review.resolvesFindingsFrom?.includes(report.reportFile)));
+        if (unresolved) incomplete.push(`${asset.key}: unresolved finding on current image`);
+        else if (reviewers.size < 2) incomplete.push(`${asset.key}: ${reviewers.size}/2 independent current-hash approvals`);
+      }
+      assert.deepEqual(incomplete, [], 'Replaced images or references require fresh independent reviews');
     });
   }
 }

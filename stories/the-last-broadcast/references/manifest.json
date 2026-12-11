@@ -28,8 +28,8 @@
     "subjects": [
       "krail"
     ],
-    "prompt": "1970s British sci-fi paperback/book-cover illustration: expressive black ink contours, flat gouache, bold slightly offset screenprint-like shapes, eerie violet/teal/coral palette, paper grain; stylized fictional faces NO actor likeness. 3:2 landscape 1536x1024. Reference board, neutral coloured ground; consistent front/side/three-quarter views and detail callouts, no game scene. Field-Major Krail, short stocky Sontaran clone warrior: grey-brown skin, broad deeply wrinkled brow, close-set black eyes, flat broad nose, heavy cheeks, exactly THREE digits TOTAL per hand: TWO thick fingers and ONE opposable thumb. Dark graphite segmented armour, silver horseshoe collar, one maroon disc on LEFT shoulder. Neutral front/side/back helmetless figure plus separate domed graphite helmet and small helmet-on head view; rear collar has small probic vent. No weapons or human actor likeness.",
-    "reviewedSha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+    "prompt": "1970s British sci-fi paperback/book-cover illustration: expressive black ink contours, flat gouache, bold slightly offset screenprint-like shapes, eerie violet/teal/coral palette, paper grain; stylized fictional faces NO actor likeness. 3:2 landscape 1536x1024. Reference board, neutral coloured ground; consistent front/side/three-quarter views and detail callouts, no game scene. Field-Major Krail, short stocky Sontaran clone warrior: grey-brown skin, broad deeply wrinkled brow, close-set black eyes, flat broad nose, heavy cheeks, exactly THREE digits TOTAL per hand: TWO thick fingers and ONE opposable thumb. Dark graphite segmented armour, silver horseshoe collar, one maroon disc on anatomical LEFT shoulder. In the right profile the near shoulder is plain graphite. Neutral front/side/back helmetless figure plus separate domed graphite helmet and small helmet-on head view; rear collar has small probic vent. No weapons or human actor likeness.",
+    "reviewedSha256": "dfd745fb67cd6df09c667da4cb31203956e5424d897247c370e099c7e0d4060b"
   },
   {
     "id": "tardis",
@@ -43,7 +43,8 @@
       "E04",
       "E12",
       "E16"
-    ]
+    ],
+    "reviewedSha256": "a79a6c9f34792e2337e946dc15de3ba88fe4266613f6cf851efc301757dcbf5d"
   },
   {
     "id": "recorder",
@@ -84,7 +85,8 @@
       "J28",
       "E13",
       "E15"
-    ]
+    ],
+    "reviewedSha256": "49e47949a3e2716b8786322bc288238737fa8c0e5ad4c36291a78dad767ca0d4"
   },
   {
     "id": "relay",
@@ -197,7 +199,7 @@
       "exchange"
     ],
     "prompt": "1970s British sci-fi paperback/book-cover illustration: expressive black ink contours, flat gouache, bold slightly offset screenprint-like shapes, eerie violet/teal/coral palette, paper grain; stylized fictional faces NO actor likeness. 3:2 landscape 1536x1024. Reference board, neutral coloured ground; consistent front/side/three-quarter views and detail callouts, no game scene. Briar End telephone exchange in former red-brick Methodist chapel: central bottle-green narrow arched door; three tall arched windows each long side; small square brick bellcote with no bell, no steeple. Exterior front/side and interior of green metal telephone racks, wooden switchboard, cream enamel wall clock. Wet evening, no people. One plain rectangular bottle-green REAR service door opens into a narrow walled service yard toward the south end of the rear wall; match its opening in rear elevation and plan, without adding rear windows. Yard has a shallow cable culvert with a narrow inspection path beside it, not a walk-through tunnel.",
-    "reviewedSha256": "859fb6da53a45ef11024b38432f7fda27004f183a901bd3bbe62dd1ca5a44fa1",
+    "reviewedSha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33",
     "pages": [
       "A12",
       "B01",
@@ -229,8 +231,8 @@
     "subjects": [
       "scout"
     ],
-    "prompt": "1970s British sci-fi paperback/book-cover illustration: expressive black ink contours, flat gouache, bold slightly offset screenprint-like shapes, eerie violet/teal/coral palette, paper grain; stylized fictional faces NO actor likeness. 3:2 landscape 1536x1024. Reference board, neutral coloured ground; consistent front/side/three-quarter views and detail callouts, no game scene. Sontaran scout ship in Old Clee quarry: dull graphite sphere SIX METRES across, one equatorial seam, ONE rectangular front hatch with three broad fold-down steps. No legs/wings/guns/antennae. Exterior three-quarter, hatch-open detail, round interior wall with recessed square panels. No people.",
-    "reviewedSha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356",
+    "prompt": "1970s British sci-fi paperback/book-cover illustration: expressive black ink contours, flat gouache, bold slightly offset screenprint-like shapes, eerie violet/teal/coral palette, paper grain; stylized fictional faces NO actor likeness. 3:2 landscape 1536x1024. Reference board, neutral coloured ground; consistent front/side/three-quarter views and detail callouts, no game scene. Sontaran scout ship in Old Clee quarry: dull graphite sphere SIX METRES across, one equatorial seam, ONE rectangular front hatch with three broad fold-down steps. The single round uplink socket is on the viewer’s right of the hatch in head-on view. A deployed short copper lead runs from it to a flush plate in the ground. Show the bare socket in the hatch detail. No legs/wings/guns/antennae. Exterior three-quarter, hatch-open detail, round interior wall with recessed square panels. No people.",
+    "reviewedSha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c",
     "pages": [
       "B14",
       "B15",
@@ -295,7 +297,7 @@
     "subjects": [
       "surveycase"
     ],
-    "prompt": "1970s British sci-fi paperback/book-cover illustration: expressive black ink contours, flat gouache, bold slightly offset screenprint-like shapes, eerie violet/teal/coral palette, paper grain; stylized fictional faces NO actor likeness. 3:2 landscape 1536x1024. Reference board, neutral coloured ground; consistent front/side/three-quarter views and detail callouts, no game scene. Sontaran survey case, graphite metal rectangle THIRTY CENTIMETRES wide, hinged lid, THREE recessed square data windows, ONE copper round seal at UPPER RIGHT; dark fabric shoulder strap. Closed front/back and opened lid view, scale. No Earth lettering, no glowing magic, no contents that resemble weapons. Working geometry lock: a SINGLE fixed display plane in the case body holds all three data windows and the upper-right copper seal. The graphite hinged protective lid has three square glazed viewing apertures aligned over the fixed windows and one small round aperture that exposes the fixed seal for touch when closed. Open the lid to reveal the SAME body-mounted windows and seal; do not duplicate displays or relocate controls to a blank lid. Show open/closed views and a small underside maintenance-catch/external-port detail. The interior is a control surface, not three empty storage bins.",
+    "prompt": "1970s British sci-fi paperback/book-cover illustration: expressive black ink contours, flat gouache, bold slightly offset screenprint-like shapes, eerie violet/teal/coral palette, paper grain; stylized fictional faces NO actor likeness. 3:2 landscape 1536x1024. Reference board, neutral coloured ground; consistent front/side/three-quarter views and detail callouts, no game scene. Sontaran survey case, graphite metal rectangle THIRTY CENTIMETRES wide, hinged lid, THREE recessed square data windows, ONE copper round seal at UPPER RIGHT; dark fabric shoulder strap. Closed front/back and opened lid view, scale. No Earth lettering, no glowing magic, no contents that resemble weapons. Working geometry lock: a SINGLE fixed display plane in the case body holds all three data windows and the upper-right copper seal. The graphite hinged protective lid has three square glazed viewing apertures aligned over the fixed windows and one small round aperture that exposes the fixed seal for touch when closed. Open the lid to reveal the SAME body-mounted windows and seal; do not duplicate displays or relocate controls to a blank lid. Show open/closed views and a small underside maintenance-catch/external-port detail. The interior is a control surface, not three empty storage bins. The open lid round seal aperture is on its HINGE-SIDE right, not the free edge, positioned so it closes directly over the fixed body rear-right seal.",
     "pages": [
       "B15",
       "C11",
@@ -320,7 +322,8 @@
       "J24",
       "E05",
       "E11"
-    ]
+    ],
+    "reviewedSha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
   },
   {
     "id": "surveyprinter",
@@ -332,7 +335,8 @@
     "sources": [
       "stories/the-last-broadcast/references/exchange.webp"
     ],
-    "prompt": "1970s British sci-fi paperback illustration reference board: expressive black ink, flat gouache and offset screenprint-like violet/teal/coral shapes with cream paper grain. 1536x1024 landscape. No people. Reference views/geometry/details only, not a game scene. A small Sontaran survey printer, scarcely larger than a biscuit tin (about25cm wide), installed INSIDE a green telephone rack behind a clear protective guard. Compact graphite casing; three small square indicators in a horizontal row for observation, assessment, authorisation; one narrow cream paper strip with simple blocks and a tiny copper-coloured round PRINTED authentication mark beside a field. Two forms of the printed mark differ by a tiny border notch. Mark is ink on paper, NOT a loose metal medallion, not a trophy, not the survey case copper control. Show front/three-quarter/side, rack-installed guard view, and paper-strip close-up. It is the same single device in every view. No giant exhibit or unguarded tabletop transformer."
+    "prompt": "1970s British sci-fi paperback illustration reference board: expressive black ink, flat gouache and offset screenprint-like violet/teal/coral shapes with cream paper grain. 1536x1024 landscape. No people. Reference views/geometry/details only, not a game scene. A small Sontaran survey printer, scarcely larger than a biscuit tin (about25cm wide), installed INSIDE a green telephone rack behind a clear protective guard. Compact graphite casing; three small square indicators in a horizontal row for observation, assessment, authorisation; one narrow cream paper strip with simple blocks and a tiny copper-coloured round PRINTED authentication mark beside a field. Two forms of the printed mark differ by a tiny border notch. Mark is ink on paper, NOT a loose metal medallion, not a trophy, not the survey case copper control. Show front/three-quarter/side, rack-installed guard view, and paper-strip close-up. It is the same single device in every view. No giant exhibit or unguarded tabletop transformer.",
+    "reviewedSha256": "424955d677682ba446daa2dc8a7ba44bfcf0d7e1372f0505bb26c3b1e8f5c636"
   },
   {
     "id": "quarry",
@@ -371,7 +375,8 @@
     "sources": [
       "stories/the-last-broadcast/references/scout.webp"
     ],
-    "prompt": "1970s British sci-fi paperback illustration reference board: expressive black ink, flat gouache and offset screenprint-like violet/teal/coral shapes with cream paper grain. 1536x1024 landscape. No people. Reference views/geometry/details only, not a game scene. Old Clee quarry geography and ordinary structures in wet November evening. Slate cutting contains the existing6m graphite scout sphere; do not change its single rectangular hatch/equatorial seam/three steps. A small RED-BRICK quarry office has one quarry-facing window and one plain green wooden REAR door on the blind side; interior wooden desk, black service telephone with local/outside-line buttons, thermos, inspection forms and wall cable plan. An old low masonry weighbridge parapet joins its blind approach. The corrugated grey survey shelter is a small rectangular hut with a simple corrugated roof, ONE high opaque window and a front door facing the scout; ordinary external steel storm bar turns into an empty side bracket, small copper observation contact beneath lower catch. This is one door, not multiple locks. Behind the office a narrow walled inspection path passes a plain rear gate with ordinary iron hook and a dragging hinge, reaches lane meeting point under ash trees, then climbs toward relay on distant hill. The relay is NOT beside the ship in the quarry. Show a clear overhead route plan, office front/rear/interior, shelter closed/open bar variants, rear gate, phone detail. Do not add people, extra buildings, extra openings, weapons or person-sized tunnels."
+    "prompt": "1970s British sci-fi paperback illustration reference board: expressive black ink, flat gouache and offset screenprint-like violet/teal/coral shapes with cream paper grain. 1536x1024 landscape. No people. Reference views/geometry/details only, not a game scene. Old Clee quarry geography and ordinary structures in wet November evening. Slate cutting contains the existing6m graphite scout sphere; do not change its single rectangular hatch/equatorial seam/three steps. A small RED-BRICK quarry office has one quarry-facing window and one plain green wooden REAR door on the blind side; interior wooden desk, black service telephone with local/outside-line buttons, thermos, inspection forms and wall cable plan. An old low masonry weighbridge parapet joins its blind approach. The corrugated grey survey shelter is a small rectangular hut with a simple corrugated roof, ONE high opaque window and a front door facing the scout; ordinary external steel storm bar turns into an empty side bracket, small copper observation contact beneath lower catch. This is one door, not multiple locks. Behind the office a narrow walled inspection path passes a plain rear gate with ordinary iron hook and a dragging hinge, reaches lane meeting point under ash trees, then climbs toward relay on distant hill. The relay is NOT beside the ship in the quarry. Show a clear overhead route plan, office front/rear/interior, shelter closed/open bar variants, rear gate, phone detail. Do not add people, extra buildings, extra openings, weapons or person-sized tunnels.",
+    "reviewedSha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
   },
   {
     "id": "relay-interior",
@@ -461,6 +466,7 @@
       "stories/the-last-broadcast/references/console.webp",
       "stories/the-last-broadcast/references/recorder.webp"
     ],
-    "prompt": "1970s British sci-fi paperback reference board, expressive black ink/flat gouache/offset violet teal coral/cream paper grain. NO PEOPLE. Dedicated INTERIOR geometry sheet for Briar Fell relay: east square control-room extension has flat ceiling, red-brick opaque north/west walls, steel-framed south/east glazing, dry grey floor. Interior door at northwest joins the WINDOWLESS north service corridor, leading to west cable room. Show interior perspectives, small matching floor plan, blind/cable-aperture/rain-shield details and west cable-room guarded isolation panel. One green-grey console, EXACTLY2 amber analog meters each with ONE needle, EXACTLY6 black toggles, cream NO-DIAL telephone at left, black twin-pin TEST socket/right circular pilot lamp. One cream brown reel recorder with2 brown reels and1 red front-right knob on separate wooden stool; no futuristic screens. NO full relay exterior building visible through its OWN windows: outside is wet moor/distant village, station aerials are behind its west end, not a separate remote replacement. North corridor no windows; east control-room is an industrial flat-roof relay, never cottage/plaster/steep timber rafters. Match existing exterior plan and console identities. Reference board only, not a story scene."
+    "prompt": "1970s British sci-fi paperback reference board, expressive black ink/flat gouache/offset violet teal coral/cream paper grain. NO PEOPLE. Dedicated INTERIOR geometry sheet for Briar Fell relay: east square control-room extension has flat ceiling, red-brick opaque north/west walls, steel-framed south/east glazing, dry grey floor. Interior door at northwest joins the WINDOWLESS north service corridor, leading to west cable room. Show interior perspectives, small matching floor plan, blind/cable-aperture/rain-shield details and west cable-room guarded isolation panel. One green-grey console, EXACTLY2 amber analog meters each with ONE needle, EXACTLY6 black toggles, cream NO-DIAL telephone at left, black twin-pin TEST socket/right circular pilot lamp. One cream brown reel recorder with2 brown reels and1 red front-right knob on separate wooden stool; no futuristic screens. NO full relay exterior building visible through its OWN windows: outside is wet moor/distant village, station aerials are behind its west end, not a separate remote replacement. North corridor no windows; east control-room is an industrial flat-roof relay, never cottage/plaster/steep timber rafters. Match existing exterior plan and console identities. Reference board only, not a story scene.",
+    "reviewedSha256": "e0e5788bfc4aec95ca6ad2e4977918461ef73b944ee8bf25da6f937ba5267fa0"
   }
 ]

@@ -1,0 +1,1818 @@
+{
+  "reviewer": "critic-hands-ab",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "echoes-of-hoth",
+  "scope": "Independent main-scene and location review of 39 hand, arm, perspective and glove texture corrections.",
+  "method": "Inspected native 1200 × 800 scene exports, detailed source crops for close calls, archived originals, required boards and the recorded neighboring views. Reproduced each current WebP byte for byte from the source.",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "hashesVerifiedAt": "2026-11-09T03:19:52.773946+00:00",
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/A07",
+      "id": "A07",
+      "file": "stories/echoes-of-hoth/images/A07.webp",
+      "sha256": "433c9530c590fff875f959e606ef1dca82941a00162a2ceb2eb07f0c8636f679",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A07.png",
+      "sourceSha256": "a56039e953f852faf1c334be3a2a8efab4579fe5bcc002b8d103cc096990184e",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A06.webp",
+          "sha256": "548fb5c7344466dc04c6a553907595a6d6f119dc3d1872b4715af343a07b7ae9"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A09.webp",
+          "sha256": "03a0871fd474d62b1f2df7fc6abe64968def7ddf2b68f0655c407a9d60e38676"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "55bd024d7ffe7f5ed9fab1a0a12bca7f3d40b395b83042e4d61ad7472f53653f",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "archive",
+      "observations": [
+        "Left dorsal diamonds continue around the drawer-side knuckles. The opposite hand lifts the two-prong wafer and the drawer rim, dividers and portable lamp retain their approved positions."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A08",
+      "id": "A08",
+      "file": "stories/echoes-of-hoth/images/A08.webp",
+      "sha256": "b3c3e0c8ddab120ca9edbf81703425cca1ba6d57317d1a9b79cb8213fcd5c5d3",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A08.png",
+      "sourceSha256": "4c9301c84c157542f92bac192e5e42d89f2b2d53d835738a3cfd1f9c3ed6d800",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wafer.webp",
+          "sha256": "fa6fadb01e7124707fb59a7e4be8e6f052989c97e5f4161d3ba0311c4327a99b"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A09.webp",
+          "sha256": "03a0871fd474d62b1f2df7fc6abe64968def7ddf2b68f0655c407a9d60e38676"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A10.webp",
+          "sha256": "d634d510469bf3fb056a18b58002a8714895dc0b8fbe602a220f513c36b34b25"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "48b099c2a5913e0e0dfb1478064cc69734cba04446d8bf6530ca9c88b777ca6f",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "archive",
+      "observations": [
+        "The bracing left hand now has a quilted back, matching the pointing right glove. The upright wafer pocket, stepped reader shoulders and two rows of controls match the adjacent archive views."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A13",
+      "id": "A13",
+      "file": "stories/echoes-of-hoth/images/A13.webp",
+      "sha256": "f006537b0971397eb8321dfbde75d4f1e425cf5c895d6fca6133291ea0bee94e",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A13.png",
+      "sourceSha256": "44366696c53f1a1ce7b74e2ed4eb3a9fde165bcfe884ef436e595b9d092f0e2f",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A12.webp",
+          "sha256": "a5e93cf6f5e0e3a3e19ed0b824c640124a604953ea5be624a4bdc3f6504f30fd"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A14.webp",
+          "sha256": "f683e9a79314e9c0999055dd80121e63c96b4630245da1c99b1dd06cff29fe30"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "4fc8e9740f93f68983ed107d0eba32406021e1b19521e3d93b536384f523d240",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "heater-passage",
+      "observations": [
+        "The left palm lies on the tags and the exposed back carries the same diamonds as the right glove. The four fingers and thumb still contact the tags separately, beside the lit heater."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A14",
+      "id": "A14",
+      "file": "stories/echoes-of-hoth/images/A14.webp",
+      "sha256": "f683e9a79314e9c0999055dd80121e63c96b4630245da1c99b1dd06cff29fe30",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A14.png",
+      "sourceSha256": "f45bb866bd6e3e4e5b6a72abaeb5c73df91e7eb5e5558c0dcf82aeb5ff022fc7",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A12.webp",
+          "sha256": "a5e93cf6f5e0e3a3e19ed0b824c640124a604953ea5be624a4bdc3f6504f30fd"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A13.webp",
+          "sha256": "f006537b0971397eb8321dfbde75d4f1e425cf5c895d6fca6133291ea0bee94e"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "77a24904dbd39c45f40e1b9616157b0b063e4df95ac6a55558347b0a81efc52f",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "heater-passage",
+      "observations": [
+        "The left brace has diamonds on the exposed back and a continuous cuff. The right grip still holds the tweezers on the blue thread. The three rails and square grille stay in place."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/A18",
+      "id": "A18",
+      "file": "stories/echoes-of-hoth/images/A18.webp",
+      "sha256": "6c4dda194306d73f6e91133126f179734873cc361466d1c017ff32a960779d96",
+      "sourceFile": "stories/echoes-of-hoth/art-src/A18.png",
+      "sourceSha256": "b663e4fc7b751f1bd962be950543e4e9b9f787409d2339af264485261c830301",
+      "sceneSource": "stories/echoes-of-hoth/act-a.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A19.webp",
+          "sha256": "dc5cbc451a8c1fd544c8a2e19fb1377159fa6de5fbc771aa1be41deaf02ae23c"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/A20.webp",
+          "sha256": "f55e48e189d7913870538f08e4e2ce0502bd355ba16c196eda4b157fa8944eb0"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "19397291217312a19ff314177ba743a6c711d715e92fe88707898536a13fa907",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "western-transfer-counter",
+      "observations": [
+        "Both opposed ivory backs are quilted and their fingers rest over the counter. The square green indicator, amber lamp row and empty freight track retain their established placement."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B01",
+      "id": "B01",
+      "file": "stories/echoes-of-hoth/images/B01.webp",
+      "sha256": "cc066be79114ad38c096aa771ce3d44c99b9c3a7a73b27b0bb6d357be8a6a806",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B01.png",
+      "sourceSha256": "939c33973f36a1cd0818cfb8aa2e390928d3db58a4b84e3f28a74608c72a43c5",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/B02.webp",
+          "sha256": "22f6860bceb9de0a2eb04e9e3b21461136b80471bd87b255665a5ca22b26f7ce"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/B04.webp",
+          "sha256": "04fc6fb403bd04f960453e73105bce6579e6b3891d1e9fecb50859f46be8bc98"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "e26ba2a839b3a6f4379020cc792bb89538361cea110665386485042d68b3bb93",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coolant-exchange",
+      "observations": [
+        "The left grip now has the same dorsal stitching and cuff as the right. Curled fingertips bear on the unchanged stair rails above the two pump drums, copper pipe and central drain."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B04",
+      "id": "B04",
+      "file": "stories/echoes-of-hoth/images/B04.webp",
+      "sha256": "04fc6fb403bd04f960453e73105bce6579e6b3891d1e9fecb50859f46be8bc98",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B04.png",
+      "sourceSha256": "f82753c253b5182e4733297e6b2851466e5dbf6598b5b6cca93ffa1b8281e23d",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/B01.webp",
+          "sha256": "cc066be79114ad38c096aa771ce3d44c99b9c3a7a73b27b0bb6d357be8a6a806"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/B05.webp",
+          "sha256": "bcbb6c4740cbb232f65a69695642647e8d14cb9afef369669e8e40aeccc438c1"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "f2eae0951c68518a706b5a8383ee9cb945c2dc49b2b6348ed418fd9e7bff32a2",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coolant-exchange",
+      "observations": [
+        "Diamond seams follow the left and right backs. The inward thumbs and rounded fingers remain on the closed flush cover, with the same drums, windows and side opening beyond."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B08",
+      "id": "B08",
+      "file": "stories/echoes-of-hoth/images/B08.webp",
+      "sha256": "f603c3209e2f4a24e5de27e73dbf2bf8e72d1454ffca72d883274d5fe67376f0",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B08.png",
+      "sourceSha256": "795ca21cad97aa046c7c977c9d4867042b4947ebd5d99703bbfdfd25a133fef9",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/coolantRoom.webp",
+          "sha256": "eb712d9cc8ceb66e12ed4851cbd8b11a69efdc9f64b91a4cd924539312df6205"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/B05.webp",
+          "sha256": "bcbb6c4740cbb232f65a69695642647e8d14cb9afef369669e8e40aeccc438c1"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/B10.webp",
+          "sha256": "4a6a863e9508b145375384c610e32be2faab2b785151a58d9ad9941721248660"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "71eb780e96620b758502c2b85bdfd122bf2f97a93e1877a5867fbe2962e7934b",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coolant-exchange",
+      "observations": [
+        "The well-bracing left hand carries quilted stitches. The other hand hovers over the exposed contacts. R4, the three dark windows and the copper line agree with the neighboring well views."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B11",
+      "id": "B11",
+      "file": "stories/echoes-of-hoth/images/B11.webp",
+      "sha256": "40a5475528660661fb373b181f2fbddbd18fcb12094d3d59d9fb06a51540dfb6",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B11.png",
+      "sourceSha256": "4c893ff3199a6003a3dc9963cfdbdb2696a00e2a6aac49499701497ef84828fa",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/B10.webp",
+          "sha256": "4a6a863e9508b145375384c610e32be2faab2b785151a58d9ad9941721248660"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/B12.webp",
+          "sha256": "b104e37b031716509ced90e2bf7de1223da7a5da98d223b53b83bec1a98bf73a"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "b466145dc1fc92af129e1b01130ce7bd638d9e072f97c4ffe6f3dab8e9627aa8",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coolant-western-exit",
+      "observations": [
+        "The left upper-wheel grip has the same diamonds as the right. Both thumbs oppose the curled fingers against the original wheel rim, with the frosted door and corridor unchanged."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B12",
+      "id": "B12",
+      "file": "stories/echoes-of-hoth/images/B12.webp",
+      "sha256": "b104e37b031716509ced90e2bf7de1223da7a5da98d223b53b83bec1a98bf73a",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B12.png",
+      "sourceSha256": "d4a6c95c9ca2e860f4b17e87d44c45791b0a5bba3ade8bc67ad9fea0bc456ca8",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/B13.webp",
+          "sha256": "77a099bb92bd9429979fc58ff4ca9ffd08ebc4ceb2f2510993e1688a312ef541"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/B16.webp",
+          "sha256": "219a70a218df99bb2442c343267f39c34ca4ddb79cb3c71bed875bbf439934ed"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "32e83be704b56a90264d9e2b0921810949100faeedff7e95904ed5ff2129f659",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "freight-passage",
+      "observations": [
+        "Two five-digit hands press on the insulated bin, each with an inward thumb and quilted back. The floor stop, straps, tipped bins and parted freight curtain remain separate."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B13",
+      "id": "B13",
+      "file": "stories/echoes-of-hoth/images/B13.webp",
+      "sha256": "77a099bb92bd9429979fc58ff4ca9ffd08ebc4ceb2f2510993e1688a312ef541",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B13.png",
+      "sourceSha256": "bd452c9d4df72c7ab0bcadb8d7f99d014956cdae5e48ed2596e306c5aaa31c3e",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/B12.webp",
+          "sha256": "b104e37b031716509ced90e2bf7de1223da7a5da98d223b53b83bec1a98bf73a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/B16.webp",
+          "sha256": "219a70a218df99bb2442c343267f39c34ca4ddb79cb3c71bed875bbf439934ed"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "73fa6bd72f949f8f5ee7a7705997293464dd5638189c0c91e29510a5e878de22",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "freight-passage",
+      "observations": [
+        "The left splayed hand now has matching diamonds and stays against the wrapped filter. The right pinch is at the strap buckle. Open lid, quilted bin and amber passage retain their position."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B16",
+      "id": "B16",
+      "file": "stories/echoes-of-hoth/images/B16.webp",
+      "sha256": "219a70a218df99bb2442c343267f39c34ca4ddb79cb3c71bed875bbf439934ed",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B16.png",
+      "sourceSha256": "da37430b1679bde5d334fc9ecef16f51ae81e5909759ff936bbf75c0cb563f9d",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/B12.webp",
+          "sha256": "b104e37b031716509ced90e2bf7de1223da7a5da98d223b53b83bec1a98bf73a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/B15.webp",
+          "sha256": "68f513f75e8dce9e5aa313c3a1bb62c1bf124e99fe6c6377e1d81bcb84be605d"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ab-quilting-production.json",
+      "priorSha256": "99b0dddd61ad01bfb02d0cfd685b51a873832bb04d36b273dde915e5fcd033ae",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "freight-passage",
+      "observations": [
+        "Both grips have matching dorsal quilting and connect naturally to their cuffs. The left grip supports the short end of the chock and the right curls over the raised end, against the same rail and closed curtain."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/B18",
+      "id": "B18",
+      "file": "stories/echoes-of-hoth/images/B18.webp",
+      "sha256": "655ad219324c252d7e555f3adc9884c98ad6d9fbcfc455d14bff1ccef016809f",
+      "sourceFile": "stories/echoes-of-hoth/art-src/B18.png",
+      "sourceSha256": "725ff7c6bebea36a51bdfb3abce72265dbe5dddce96c8c925c91ad095468c384",
+      "sceneSource": "stories/echoes-of-hoth/act-b.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/A01.webp",
+          "sha256": "2a915f1fefce9c7a38627b8b32d6cb2c8bde241918ff272aa8616ebdaaa0a14d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/B17.webp",
+          "sha256": "09a5a49c3c199f106772c7bd1e7e5fdf71846c1257859019b0e9f55569cf6e91"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/B19.webp",
+          "sha256": "a166f792096625f9dea36b51ee3678693d9f084bf2c7e0764bfe07f9bf6cef28"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-tower-production.json",
+      "priorSha256": "802ade04488cf2c402614f12d2455ed1f7539eefa605a469e6587c6597729a2c",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "upper-support-corridor",
+      "observations": [
+        "Four bent digits and an opposed thumb brace each side of the same frosted conduit. Both dorsal panels have the expected quilting, with ribbed wrists, overhead amber lamps and route markers intact."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C02",
+      "id": "C02",
+      "file": "stories/echoes-of-hoth/images/C02.webp",
+      "sha256": "aa6e2a9956858138a41606e75c10921d0e9a27bec355db1b2d6d8feb4a6a0952",
+      "sourceFile": "stories/echoes-of-hoth/art-src/C02.png",
+      "sourceSha256": "0c15c9fac99784095956656229072783ce7cbc1781f00cc80840dbe1acf2c777",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C01.webp",
+          "sha256": "b2763023e6dda2795e34589276ecf6a8659688f7626b6a90aaaecb0c5476dda2"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C03.webp",
+          "sha256": "fe577d81950ff4c4221cf0bbbaf992061abdbda7f36efd1c79751304bdaf5025"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-cd-quilting-production.json",
+      "priorSha256": "765dc3a696f1ceb367cbfce2d2ce30fa92224b0d7aa17a2d51f48238e0e21a94",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "western-access-vestibule",
+      "observations": [
+        "The flat left hand shows four fingers, an inward thumb and diamond stitches across the back. The comlink's ribbed grip, round cream speaker and orange switch remain recognizable beside the closed board and narrow ice-facing slit."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C05",
+      "id": "C05",
+      "file": "stories/echoes-of-hoth/images/C05.webp",
+      "sha256": "e3785343de7b26b4007a9a981fd29d352338193e8df25e1e9485c97a0d4538ae",
+      "sourceFile": "stories/echoes-of-hoth/art-src/C05.png",
+      "sourceSha256": "1c373ebbbaf14430bf51adaedf68cc45f57c0e40d9d03745a6ca0d3ea9ec4ffc",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C04.webp",
+          "sha256": "69e3b0559c40f83b97d45d674a3acf703686668214127707f5bb92dc1482a495"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C06.webp",
+          "sha256": "82b1ff4bdbe3074fd13458d7b1fa9c630864bd711892c0795d389c5f6ab85c5a"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-cd-quilting-production.json",
+      "priorSha256": "9888ef9a25e36c5df00ec2cdb89dad3cc3acbdc6b942666868dd60da2d6bd14d",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "west-survey-cut",
+      "observations": [
+        "Diamonds now follow the left snow-covered rail grip. The mast's upper line continues toward the ridge, the pennant's middle line bends to the hatch conduit, and the walking rail leads separately to the right."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C08",
+      "id": "C08",
+      "file": "stories/echoes-of-hoth/images/C08.webp",
+      "sha256": "77c058fa92f395ff34005b02c5f8043faeb91d94301b5c609f81e395134c8d45",
+      "sourceFile": "stories/echoes-of-hoth/art-src/C08.png",
+      "sourceSha256": "b5b3e4b92357bec1f0e219cb974d9733d0ddc03ec4d4bf92dacf4342e1a4e487",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C06.webp",
+          "sha256": "82b1ff4bdbe3074fd13458d7b1fa9c630864bd711892c0795d389c5f6ab85c5a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C09.webp",
+          "sha256": "13f40f6f268be2e9b3854754395384a80585d35975c985b04a8967e188abba9e"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-cd-quilting-production.json",
+      "priorSha256": "0bcefd3100062ef0fa622f0d76559856464c9d9bacfef2670f7e1e19fb1075ca",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "west-survey-cut",
+      "observations": [
+        "Four fingers and an opposed thumb form the left rail grip, with stitches following its back. The right-hand scraper, snow-covered track and amber wall lamp line retain their original relationship."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C11",
+      "id": "C11",
+      "file": "stories/echoes-of-hoth/images/C11.webp",
+      "sha256": "7055ed14fc3e9449f87120175a98da01b6c8ca6455c55134fdef69b7fd5ecd40",
+      "sourceFile": "stories/echoes-of-hoth/art-src/C11.png",
+      "sourceSha256": "05a9b29c758a71ac992549b8c97f5d05589505beb847450006ce936223e25271",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C09.webp",
+          "sha256": "13f40f6f268be2e9b3854754395384a80585d35975c985b04a8967e188abba9e"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C10.webp",
+          "sha256": "2a9014a97923b5f5e5f055b4fa40592bf916280ff4fd22b609b8fe89b4976b2d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C12.webp",
+          "sha256": "38c0dc90a96bfee47bbfc9332340ef66fe57d4018e628ba6980c14fe498c7b8b"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-cd-quilting-production.json",
+      "priorSha256": "762b21832edd4667d83ac88fbf322960ecf9f63325dbe66f6a8674faf029617a",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "yellow-receiving-door",
+      "observations": [
+        "The left back has diamond quilting and grips the snowy guard rail. The other hand brushes snow off it. Yellow receiving door, threshold stripe, stairs and separate rail remain in place."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C13",
+      "id": "C13",
+      "file": "stories/echoes-of-hoth/images/C13.webp",
+      "sha256": "fa04e51e7e2a1fc32cb3c3828a7488156ff0792210f760cddb76ffe471c5fdab",
+      "sourceFile": "stories/echoes-of-hoth/art-src/C13.png",
+      "sourceSha256": "8fbdd36de358b4133e7d8852b8184d62a95eac49d452273e49550a3e9dafa9f4",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C03.webp",
+          "sha256": "fe577d81950ff4c4221cf0bbbaf992061abdbda7f36efd1c79751304bdaf5025"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/C14.webp",
+          "sha256": "e2a652170afa0c4e9c25d20858d16666a4cb4c6737f63e178d1524e2406985f8"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-cd-quilting-production.json",
+      "priorSha256": "546819d0c9a29d4f606e0701ce4421d9543a1d373b0c57d0abeb86592e08b39e",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "freight-tunnel",
+      "observations": [
+        "The left back now shows crossing seams as the hand bears on the floor. The right grip holds the thin feeler at the raised floor joint next to the stopped freight wheel. Tunnel pipes and lamps match the neighboring run."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C19",
+      "id": "C19",
+      "file": "stories/echoes-of-hoth/images/C19.webp",
+      "sha256": "868a05be819d5754e863788c2a1de5f64372bedd20df8d58d09550ff182eafc3",
+      "sourceFile": "stories/echoes-of-hoth/art-src/C19.png",
+      "sourceSha256": "82b8ca6fb4bb9ed0afcf146c61bfebca788afe861829e42f65f208bf00a59fe0",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C20.webp",
+          "sha256": "cec0a04d55a6e8a1e1cb312f2872557dd60ca16830a217e5f1e37bb4443cdf02"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D03.webp",
+          "sha256": "b64c17c34e953a48b9c76148b744588b7542ade46350375133156469772c4960"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-cd-quilting-production.json",
+      "priorSha256": "44e82c5add63b27a086ab423f557922219bf098e77ecda884f79ea34f6ff6ded",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-approach",
+      "observations": [
+        "Both gloved hands carry dorsal diamonds and grip the same curved rail. The grated deck, support pedestal, gray bins and long transport hull match the adjacent cradle views."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D03",
+      "id": "D03",
+      "file": "stories/echoes-of-hoth/images/D03.webp",
+      "sha256": "b64c17c34e953a48b9c76148b744588b7542ade46350375133156469772c4960",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D03.png",
+      "sourceSha256": "a2ba2cb07c6b029abc7b279707b66f0b8b78bb9e9298dfa9428329cc78c945a6",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C19.webp",
+          "sha256": "868a05be819d5754e863788c2a1de5f64372bedd20df8d58d09550ff182eafc3"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D04.webp",
+          "sha256": "bf498ff6a29e9f90ecaff6aafc308b3f2099d13ead97277ea1cf4100101dc893"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-cd-quilting-production.json",
+      "priorSha256": "ba4dbd668b2177c01a45537dd7c694a7002fa421f06169094fdb58dbe202b025",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-approach",
+      "observations": [
+        "The left rail grip now has the reference diamonds with the fingers still bent naturally around the rail. The three transport pedestals, inspection tower, ladder and stores stay in place."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D05",
+      "id": "D05",
+      "file": "stories/echoes-of-hoth/images/D05.webp",
+      "sha256": "fa235b5d0dea16441114f865dabeab04abbad0ab29396f36cd582b9cb36bf302",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D05.png",
+      "sourceSha256": "985c15afd17da1e39a3b281ab026d911814deb63a5cd0db6969b2a63330cbc03",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D06.webp",
+          "sha256": "47d32394cd40bca25b7417e77d219dab1bf248fed3b1a8eb16cfd01233fa6ab6"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D07.webp",
+          "sha256": "066710d6e15d74330ba23ebbacf06c6684ea2076169310af2e0f2fc05cd7b98a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D08.webp",
+          "sha256": "537bf69c5b657b752ad569d9dea6397039525041bc6c3b05d4f3dc8ce430985a"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-tower-production.json",
+      "priorSha256": "9d464254b2577fc3a239422f91c5f4910ef0ce82ca028000c839f8e92b0db42c",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "fail",
+      "locationResult": "pass",
+      "locationGroup": "cradle-inspection-tower",
+      "observations": [
+        "The right glove now has four distinct fingers and an opposed thumb at the closed gate lock. The protected ladder and bridge stay in place. The left hand's broad exposed back has only curved border seams despite pressing palm-down on the gate, unlike the right glove and player reference."
+      ],
+      "issues": [
+        "Add the canonical diamond stitching to the exposed left glove back without changing either contact pose or the locked gate."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D06",
+      "id": "D06",
+      "file": "stories/echoes-of-hoth/images/D06.webp",
+      "sha256": "47d32394cd40bca25b7417e77d219dab1bf248fed3b1a8eb16cfd01233fa6ab6",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D06.png",
+      "sourceSha256": "890e1b4e875f2eab89a82c070d9920d1641e520ef9d4f8190a2d9c9d31eedafc",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D05.webp",
+          "sha256": "fa235b5d0dea16441114f865dabeab04abbad0ab29396f36cd582b9cb36bf302"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D07.webp",
+          "sha256": "066710d6e15d74330ba23ebbacf06c6684ea2076169310af2e0f2fc05cd7b98a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D08.webp",
+          "sha256": "537bf69c5b657b752ad569d9dea6397039525041bc6c3b05d4f3dc8ce430985a"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-tower-production.json",
+      "priorSha256": "3c8c07823862e9d4369b558b81e796037be06ecd49c9a669118847272c6bf007",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-inspection-tower",
+      "observations": [
+        "The right palm is braced below the inspection glass, with four distinct fingers and a thumb. The right arm's smaller apparent scale follows the reach to the tower, while the other hand holds the lamp closer to the reader. R4 remains above the sealed window, left of the single ladder."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D08",
+      "id": "D08",
+      "file": "stories/echoes-of-hoth/images/D08.webp",
+      "sha256": "537bf69c5b657b752ad569d9dea6397039525041bc6c3b05d4f3dc8ce430985a",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D08.png",
+      "sourceSha256": "81bbdf619fec7fe73e92ebed9f75aa9d2f08ec19eccaf0c4469633be38691422",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D06.webp",
+          "sha256": "47d32394cd40bca25b7417e77d219dab1bf248fed3b1a8eb16cfd01233fa6ab6"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D07.webp",
+          "sha256": "066710d6e15d74330ba23ebbacf06c6684ea2076169310af2e0f2fc05cd7b98a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D09.webp",
+          "sha256": "ead1534a7cdc878169e8556ac5aa05018b19914dec9280f40202270ae6b13eee"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-tower-production.json",
+      "priorSha256": "deb29eda89bee11b484527496b430c43fd4b647b6cc14a66c6552c02c0f5440f",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-inspection-tower",
+      "observations": [
+        "The extended right index points toward the empty slot, while the thumb and three curled fingers read as one hand. The left grip supports the amber light. R4, the upper platform, sealed window and right-side ladder agree with D06."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D12",
+      "id": "D12",
+      "file": "stories/echoes-of-hoth/images/D12.webp",
+      "sha256": "6c415ba460674a433f78ef8ffe8b85499f938a09d8c798cf4fe3ddfc047616e6",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D12.png",
+      "sourceSha256": "238690cada491c67332588f7459f059751a06d706c0748af584ccf0c0c50c8d3",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D11.webp",
+          "sha256": "b92edba65d02844d7eebe299f80eaa4a9c6653a485fbc53de743a21c5b478626"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D13.webp",
+          "sha256": "b8bb53aab7630510dcd337f80d638cebbb7afba4af15e45480f081342af00517"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-cd-quilting-production.json",
+      "priorSha256": "d6d6258a0622e44e35f42e5a81329a15bbfa7ec209989fa7497f597ef1540bad",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-loading-platform",
+      "observations": [
+        "The left hand has a quilted back where it grasps the taped carton. Both inward thumbs and finger contacts remain. The separate hazard stripe, inspection tower, stores and docked transport are still identifiable."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D13",
+      "id": "D13",
+      "file": "stories/echoes-of-hoth/images/D13.webp",
+      "sha256": "b8bb53aab7630510dcd337f80d638cebbb7afba4af15e45480f081342af00517",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D13.png",
+      "sourceSha256": "4285ca9938b3d75e6f4820c81cc2b2444194292c5e987e2caf82037e4baff964",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D12.webp",
+          "sha256": "6c415ba460674a433f78ef8ffe8b85499f938a09d8c798cf4fe3ddfc047616e6"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D14.webp",
+          "sha256": "b518f67c35455e5e9a4dbd5544ae5d0c13df54a9d72e4b9183bc6f77e68e8193"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ef-production.json",
+      "priorSha256": "266640b2436b1bae96beeaaa9e3c398f5b8939451d626e600b8fc6fde01ca67b",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "fail",
+      "locationResult": "pass",
+      "locationGroup": "cradle-loading-platform",
+      "observations": [
+        "The extra bulge beneath the right thumb is gone and the carton naturally hides part of the curled grip. The gray carton, divided fastener rows and worktop remain. The lid-holding left glove still exposes a broad plain dorsal panel with curved perimeter seams where the board has crossing stitches."
+      ],
+      "issues": [
+        "Add diamond stitching to the broad left dorsal panel while keeping the thumb-side seam, lid grip and corrected right hand."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D15",
+      "id": "D15",
+      "file": "stories/echoes-of-hoth/images/D15.webp",
+      "sha256": "414f2de331de3325f10a6940322a721a9ba9fb7b4e185bb1b32f0581bd8e9ca2",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D15.png",
+      "sourceSha256": "364f85ad11384aa23c60c2b4db23829e0152c9d7434eb8b8af4e851cbec1e44e",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D14.webp",
+          "sha256": "b518f67c35455e5e9a4dbd5544ae5d0c13df54a9d72e4b9183bc6f77e68e8193"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D16.webp",
+          "sha256": "a5cfbaaa91688923ae14ab5dc6014b08570390183bcfc46e05196f23dcd3f141"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-cd-quilting-production.json",
+      "priorSha256": "08af69e2d7c7f7489ddc86c7341fbecc11121a56ce03f4aee9cc9f5e86a503d6",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "thermal-stores",
+      "observations": [
+        "The left glove has diamond stitching with a separate thumb and an extended index. The blank card and stack of three insulated liners remain under the same shelf lamp."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D16",
+      "id": "D16",
+      "file": "stories/echoes-of-hoth/images/D16.webp",
+      "sha256": "a5cfbaaa91688923ae14ab5dc6014b08570390183bcfc46e05196f23dcd3f141",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D16.png",
+      "sourceSha256": "8beca42a2b4d339b2552e1b1ce74e2008609bc2e1f58c8a3376296ab30c043fc",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "35c3d9ddc0117c0f7a7ea368ae15e88c784975b1316dfb6324e6c5e2e8c816bd"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D12.webp",
+          "sha256": "6c415ba460674a433f78ef8ffe8b85499f938a09d8c798cf4fe3ddfc047616e6"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D15.webp",
+          "sha256": "414f2de331de3325f10a6940322a721a9ba9fb7b4e185bb1b32f0581bd8e9ca2"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-cd-quilting-production.json",
+      "priorSha256": "932832671d68f2c5babb04c01930b29f727fa275c56384de5f365203e010b926",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-loading-platform",
+      "observations": [
+        "Both visible backs now show diamonds. Their thumbs bear on the liner and most fingers are concealed beneath it. The fixed rail, hazard line, loading tower and hull stay recognizable."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D20",
+      "id": "D20",
+      "file": "stories/echoes-of-hoth/images/D20.webp",
+      "sha256": "87e0fac99d12fcb7ae7ca25ae03e8c94230ce8796bac9868110d85190311e917",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D20.png",
+      "sourceSha256": "ef8ad25d7e785c2e559b481135c7f2c69fc596355a905b060a00a5ae702bc7bf",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/E01.webp",
+          "sha256": "5af190d21a5240a0a0b7e2763c0289969b55b8b2e704990afe98a43ba682cd30"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/E05.webp",
+          "sha256": "248c54718477802fb4e5241ab90a5c787b071038ecc37c59985802883d054de8"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-cd-quilting-production.json",
+      "priorSha256": "0f141a8ad3c5d64df58c815574c4155a5e555ae83acc46c44671825b42dad11f",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "relay-room",
+      "observations": [
+        "The left glove shows matching diamonds across its broad back, four fingers and one thumb at the jamb. The left approach, manual jack panel, three displays, crescent desk, printer and right grille match the relay room."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E01",
+      "id": "E01",
+      "file": "stories/echoes-of-hoth/images/E01.webp",
+      "sha256": "5af190d21a5240a0a0b7e2763c0289969b55b8b2e704990afe98a43ba682cd30",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E01.png",
+      "sourceSha256": "9293a1f13f9ba86318faeac2c87167122640c3225054034a8182587a98af2c20",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D20.webp",
+          "sha256": "87e0fac99d12fcb7ae7ca25ae03e8c94230ce8796bac9868110d85190311e917"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/E05.webp",
+          "sha256": "248c54718477802fb4e5241ab90a5c787b071038ecc37c59985802883d054de8"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/E02.webp",
+          "sha256": "9551c1f6f77d4d475f5d6848fff5708b2bae1d1b9f8638085297fa550fb0b372"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-gh-production.json",
+      "priorSha256": "34cf2012d489614d6c15b1c74fc7025a7c48e5d05d3b021825358619b348b218",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "relay-room",
+      "observations": [
+        "One anatomically right glove is beside the hanging strip. Its four fingertips meet the desk lip and the thumb stays separate, without a second unsupported sleeve. The three windows, jack panel, printer and under-desk conduits remain in place."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E05",
+      "id": "E05",
+      "file": "stories/echoes-of-hoth/images/E05.webp",
+      "sha256": "248c54718477802fb4e5241ab90a5c787b071038ecc37c59985802883d054de8",
+      "sourceFile": "stories/echoes-of-hoth/art-src/E05.png",
+      "sourceSha256": "10f3d351d6622c94b55369c5bda481b256f2244e92bd0b445ff7019d9bf71ae4",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D20.webp",
+          "sha256": "87e0fac99d12fcb7ae7ca25ae03e8c94230ce8796bac9868110d85190311e917"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/E01.webp",
+          "sha256": "5af190d21a5240a0a0b7e2763c0289969b55b8b2e704990afe98a43ba682cd30"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/E06.webp",
+          "sha256": "d64a3db0d539ce39fe06ff748846620ca084e6ea73cec18874c9ae4d785556ec"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ef-production.json",
+      "priorSha256": "c266e53af011472da99f68e378283b8304c989287b3e942198e0f06c8a58bedc",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "relay-room",
+      "observations": [
+        "The one right glove meets the near desk lip at a scale consistent with the shorter reach. Four fingers and an inward thumb continue from the cuff. The manual jacks, three displays, right grille and side stair remain readable."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F08",
+      "id": "F08",
+      "file": "stories/echoes-of-hoth/images/F08.webp",
+      "sha256": "8a01a841c96daaa2158a0af19ed10643a8a2180ca9863f8d21e89f7f2bbd647f",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F08.png",
+      "sourceSha256": "06e4e9a1545e69717dcf14609797667d59da961e88fd51487bc38ee5cbd158e2",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "f61825faeb1b7f4dc4fee9552034ef3ace6a3223bd21b5f3024114caba0e4524"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F04.webp",
+          "sha256": "f0fe43b5f57142fd46403c680f25ed397ec61ab71ff64ae26bec2f2c89d649e4"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/F09.webp",
+          "sha256": "520d928d966049f16f5ddd596b39ab3199bccc90d1343831d02b5a6e5c9435fa"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ef-production.json",
+      "priorSha256": "fde44f6c8c41c9dea0f52442ac9156fa0f3e5cc367398a4d98d741c63861a25b",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "refuge-east-door",
+      "observations": [
+        "The close position at the yellow door places its free edge within reach of a coherent right grip. The door stays immediately right of the square duct guard on the same wall. Both blue benches and the left red locker remain visible."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F17",
+      "id": "F17",
+      "file": "stories/echoes-of-hoth/images/F17.webp",
+      "sha256": "2c4ecdf13daaded13671fef9e4802d2defc7874c3e97fe157497e3a0de9fc1fd",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F17.png",
+      "sourceSha256": "ff8a5eb69e55b039b5c2288ae22a7ba744955542098ac6bbbfb3697ae8120dcf",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F16.webp",
+          "sha256": "28ff6236ee8b2901d97b0d7d7e8fcb37e48a0e8c3fa56778c19549bee0db4a9e"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/F18.webp",
+          "sha256": "f690794ebc66c5272a5a520f60af7413963a5db33d95d1e347428b159accfbc3"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-ef-production.json",
+      "priorSha256": "9481622967da77759d128055d5f0c08c0a00b8d0b37721cb41929fe7309211c8",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "boarding-gate",
+      "observations": [
+        "Four distinct upright fingers and one rightward thumb meet the gray gate face. The continuous left cuff and forearm stay inside the gate, with a narrow blue slit, amber fixtures and ochre stripe matching the neighboring connector."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F20",
+      "id": "F20",
+      "file": "stories/echoes-of-hoth/images/F20.webp",
+      "sha256": "d9eff39cfb65a8a4e38d7306b31453491ce6054035a3857a7184fe32f84e9ce2",
+      "sourceFile": "stories/echoes-of-hoth/art-src/F20.png",
+      "sourceSha256": "0d33c225b1de96b9772bd76c04e0825ff832d679ba32ae19e0dcb4d236a86f5e",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/G01.webp",
+          "sha256": "06c18292b17b9b2566bc2a4b437bc08c7c78493cdfd50237a3a68ce9accbc49c"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G06.webp",
+          "sha256": "c9d3e9f233046cb412a214b71a2cc56a567f29afeea3c1aeeda655e8df2b9eff"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-gh-production.json",
+      "priorSha256": "66008ecd6f5177972cfe075bedd153c29383b2d7ecdcfa538abf3abd0e547fc2",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coupling-deck",
+      "observations": [
+        "A single left cuff and open glove brace the near sill. The three left-wall bus housings, ochre floor stripe, closed lid and dark triangular window preserve the coupling-deck layout."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G06",
+      "id": "G06",
+      "file": "stories/echoes-of-hoth/images/G06.webp",
+      "sha256": "c9d3e9f233046cb412a214b71a2cc56a567f29afeea3c1aeeda655e8df2b9eff",
+      "sourceFile": "stories/echoes-of-hoth/art-src/G06.png",
+      "sourceSha256": "b81c8656ccdbb2e20e1dbd3b1753817ecdac0363dbe1f69b6e0d4b64e12df524",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F20.webp",
+          "sha256": "d9eff39cfb65a8a4e38d7306b31453491ce6054035a3857a7184fe32f84e9ce2"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G03.webp",
+          "sha256": "35fbe1688f498a76f205265d61cf903ebd18d85d832034bc7eb6283b6dfdb97e"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G09.webp",
+          "sha256": "d515372170cb0cd3811d6d9a4b417fc60f3bfe46c7ec1ba451be943345a8afe0"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-gh-production.json",
+      "priorSha256": "089ad72b22391e08012ab9d7f6f2d26de0b8afd7682f2a2e16d100caf8994a8d",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coupling-deck",
+      "observations": [
+        "The close viewpoint puts the guarded switch within the cropped left hand's reach. The index and thumb meet the switch and the other fingers are naturally folded. The diagnostic lead, round lens, two amber indicators and square contact retain their positions beside the dark triangular window and R4."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G10",
+      "id": "G10",
+      "file": "stories/echoes-of-hoth/images/G10.webp",
+      "sha256": "30f848e99ab44ad218a220a8098ec7013da77be855a134ad622e0e028ad378fd",
+      "sourceFile": "stories/echoes-of-hoth/art-src/G10.png",
+      "sourceSha256": "ce04a80b113ce8e330ed8c891ba77a03a5cb60f15e324f416c3ca422a50ff30f",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/G09.webp",
+          "sha256": "d515372170cb0cd3811d6d9a4b417fc60f3bfe46c7ec1ba451be943345a8afe0"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G11.webp",
+          "sha256": "f4e9c329fe6efe879575deaaaf7f8b2ad9cf41af5db2865a78afa63ea8b8a31a"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-gh-production.json",
+      "priorSha256": "65be2062cb5010ed139c3c617592c8c2a9e49b821ecd6071a3ed36270a0fbfcc",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coupling-deck",
+      "observations": [
+        "The card-steadying glove now carries diamond seams across its back. The writing hand keeps a single pencil grip. The aft panel, three bus housings, floor cover and triangular witness remain fixed."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G17",
+      "id": "G17",
+      "file": "stories/echoes-of-hoth/images/G17.webp",
+      "sha256": "2363745cd4a04b973aba738203d4d448fbfa978ff7913fa02e2efabf3f67db8b",
+      "sourceFile": "stories/echoes-of-hoth/art-src/G17.png",
+      "sourceSha256": "cca5527668256c912567836968626fa5398959a335eefcf43605e873fc8244b6",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/G16.webp",
+          "sha256": "404c8b1c8d307b0fdc210969d387eb4ebd521cfce94a87f75a4bd9a892156636"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G18.webp",
+          "sha256": "cd90f57a2acea667e14e943bde451a2eab0db25900047a369ec8a7fa4145f66e"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-gh-production.json",
+      "priorSha256": "7c252dce615b81e70c7faeef685d560a2ee43abdb27ac6208b1ad48c60accd7a",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "coupling-deck-connector",
+      "observations": [
+        "One left glove with four distinct fingers and a separate thumb rests across the near hatch edge. The source shows faint intersecting quilting on the back. The dark connector still has the ochre center stripe, amber fixtures and red pipe."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G19",
+      "id": "G19",
+      "file": "stories/echoes-of-hoth/images/G19.webp",
+      "sha256": "33ead08b9d92494e0bda505385619577bb5d118688cf9eb8e7ac9f56625c357b",
+      "sourceFile": "stories/echoes-of-hoth/art-src/G19.png",
+      "sourceSha256": "7c467a266c691ee85b15acf1d2a804aa151282ba8954c205c211f76bd44b0a9b",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/G18.webp",
+          "sha256": "cd90f57a2acea667e14e943bde451a2eab0db25900047a369ec8a7fa4145f66e"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G20.webp",
+          "sha256": "63bab51ba39cf781570ff8526af0e3e446049e8fa843c024e06ad1a6168349dd"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-gh-production.json",
+      "priorSha256": "6927f4c50a5e6c9b433fe1382f08ee1fb8dc200533de5d293d1ab4272dfcf124",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "bridge-access-rail",
+      "observations": [
+        "The exposed left back now has matching diamonds and cream rib knit. Each hand curls over the same red interior rail. The frost-rimmed side pane still looks onto the loading chamber, distinct from the bridge view."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G20",
+      "id": "G20",
+      "file": "stories/echoes-of-hoth/images/G20.webp",
+      "sha256": "63bab51ba39cf781570ff8526af0e3e446049e8fa843c024e06ad1a6168349dd",
+      "sourceFile": "stories/echoes-of-hoth/art-src/G20.png",
+      "sourceSha256": "7a6dd1b99bd986251d1a9bc557d1b5a7d6e093b8e093e101d3ccb1b81bdc318f",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/H01.webp",
+          "sha256": "c8a2d68d6ccf21758fbdec46067bfffeee158b6d3dbd0a3ea972cdd424f75569"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/H06.webp",
+          "sha256": "3c89fce1820c7ac9e6139498ed4baea6d93aa23bb1491c06a5af49fc3b7d8007"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-gh-production.json",
+      "priorSha256": "9698a67a9139d2e84461fc4ecbe6743104e84f07c09eb39e2ef9cee03310ef97",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "berthed-bridge",
+      "observations": [
+        "Four separate fingers and the inward thumb of a single left glove contact the doorway. The pilot seat, two consoles, red pipe and three inset windows retain the forward berth view established by H01."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H06",
+      "id": "H06",
+      "file": "stories/echoes-of-hoth/images/H06.webp",
+      "sha256": "3c89fce1820c7ac9e6139498ed4baea6d93aa23bb1491c06a5af49fc3b7d8007",
+      "sourceFile": "stories/echoes-of-hoth/art-src/H06.png",
+      "sourceSha256": "b4d77b9f8d12e28b3f4f46b66fb708dc790c171c48e7d7772ce647aa571dffe6",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "06b1f276ae4e943c09505b72c6d3924a5814f533cf8efa8a5e9d0651ef74102a"
+        }
+      ],
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/G20.webp",
+          "sha256": "63bab51ba39cf781570ff8526af0e3e446049e8fa843c024e06ad1a6168349dd"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/H01.webp",
+          "sha256": "c8a2d68d6ccf21758fbdec46067bfffeee158b6d3dbd0a3ea972cdd424f75569"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/H07.webp",
+          "sha256": "7e4d59fda6a2654bc8b7bc5a86e836fd2c8526744f9a4184d660dcf12acdbbee"
+        }
+      ],
+      "producerRecord": "stories/echoes-of-hoth/art-src/hoth-hands-gh-production.json",
+      "priorSha256": "f72dea54033b23da657b6ac4da0238349a5f4721c19f33b95999e3cc013c7793",
+      "exportVerification": {
+        "cwebpVersion": "1.6.0\nlibsharpyuv: 0.4.2",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:19:52.773946+00:00",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "berthed-bridge",
+      "observations": [
+        "The left glove now shows four fingertips and a separate inward thumb, with the same quilt and cuff as the right. Both hands remain beside the two separate closed sleeves on the bridge side shelf."
+      ]
+    }
+  ]
+}

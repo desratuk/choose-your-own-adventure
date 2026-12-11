@@ -1,0 +1,2081 @@
+{
+  "reviewer": "critic-five",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "isla-nublar-after-hours",
+  "scope": "The east-pane weather-station board and 52 scene exports from the frozen final Jurassic coverage snapshot. Includes changed artwork and exact revalidation of unchanged dependents against the current board.",
+  "method": "Reviewed every asset and mandatory board at native resolution and used close crops to resolve visible contacts. Verified exact WebP and required-board SHA-256 values against the current files and exact producer records where present. Production inputs can include older board versions. Compared physical locations separately from each asset’s composition, action, anatomy and route state.",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "locationGroups": [
+    {
+      "id": "annex-exterior",
+      "invariant": "Concrete annex and separate open post-roof inspection shelter on the gravel retaining-wall route. The feed trailer is visible from the barred corridor window.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/A01.webp",
+          "sha256": "c230ed023f27bbfd1eb7f1936ab7cbeb482e32ef2cd90ebb820b66a7098bb16a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/A06.webp",
+          "sha256": "98db8d7622591ef88d77bf8679750f916b2c81e4ed88e0b16df6eb268211a4d9"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/A09.webp",
+          "sha256": "ea63f74bdc330436a26b96835f8ed7b0da71b18da2341dc699f179256954ad99"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ]
+    },
+    {
+      "id": "inspection-chamber",
+      "invariant": "Dry platform opposite the channel guard. The cream door, bolted plan and mesh access share the wall opposite the guard. The high slit and step are isolated on a separate wall.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/C06.webp",
+          "sha256": "4a8e1289cc53d0b211d6bf808e32d9686050b1188f55b19500430a7ea03aabc0"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C07.webp",
+          "sha256": "01aa7f2b77232e3d8a7a369a05b2ee4c5bd63df0de2c3e52a90a4d4d20e5c67e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/C09.webp",
+          "sha256": "40ee5c000f0ca2eb38b6783d3f28bab28f1fbdc7bdd8c9315c410f94df02ea77"
+        }
+      ],
+      "boardHashes": []
+    },
+    {
+      "id": "relay-cabinet",
+      "invariant": "Corrugated cover over two supports, hinged door, handset upper left, separate battery box upper right and guarded lower radio.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/D18.webp",
+          "sha256": "a63d61c0eb8ff040faa0942dbe64136b8c7b512d08742bd4db45185d947cb115"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R02.webp",
+          "sha256": "d7a736bd48e455d9598c9d844c4f68cc6d46a1be14340b300f79c223ac8d9368"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R03.webp",
+          "sha256": "ad4d260ef274c82d5c6297a963d62d88e6660b6cedac292b20365969db95b85a"
+        }
+      ],
+      "boardHashes": []
+    },
+    {
+      "id": "station-exterior",
+      "invariant": "Distinct west catwalk, south stair and north ladder. The one-metre west catwalk runs straight and perpendicular from the cream door to a gate at deck level on the higher bank.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/D18.webp",
+          "sha256": "a63d61c0eb8ff040faa0942dbe64136b8c7b512d08742bd4db45185d947cb115"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R04.webp",
+          "sha256": "00792f6de0cb4dd233337027580792bc5127ff34d126b7fd34aea2d923a86742"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R05.webp",
+          "sha256": "095cafdb6f4d1261a736a4dc0fbbaa7c6a3ddfa7c39964fdde95113d4d59c195"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ]
+    },
+    {
+      "id": "north-ladder",
+      "invariant": "Four metal rungs on two rails bolted to the station under its separate cream north hatch. The base rests on rock.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/R05.webp",
+          "sha256": "095cafdb6f4d1261a736a4dc0fbbaa7c6a3ddfa7c39964fdde95113d4d59c195"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R06.webp",
+          "sha256": "afd58f9180f356c877d7ebd3a0fbb56f56e4cd93beaadad11544f313f9305509"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R07.webp",
+          "sha256": "f33f601d3491d6b39d39414b289b1362ae4fdbce8c4d315971b6ab4deb64e79f"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ]
+    },
+    {
+      "id": "station-interior",
+      "invariant": "Timber walls and braces, broad three-by-two east window and separate two-by-two west pane, cream access doors and black phone on the weather desk. The right ankle stays wrapped outside the cuff, with the heel supported when seated.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/R08.webp",
+          "sha256": "935b07564da82c83dca0f19bdb4f6a8faf85866ce4d7c56a7965f5cc755d40f2"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R12.webp",
+          "sha256": "9300fd44df54cb4f9055d44b0be63c0d5ab27bd63a3013736156de83d3a0f916"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R14.webp",
+          "sha256": "afed06381539a71519a053c01046507b03ae50efaa1835615bf57d02cc35e12a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F01.webp",
+          "sha256": "40d305254b4fbcd4c033e1c730df84f913ea156a0648751c4733b7ad71014733"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ]
+    },
+    {
+      "id": "south-stair",
+      "invariant": "Five treads below a separate landing whose guards end above the two stringers, with the lower east footing washed out before repair. Two parallel notched blocks sit on one exposed rock pad and contact the lower bearer after shoring. Tomas loads his left foot in the descent.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/R10.webp",
+          "sha256": "006c119a56eeaf90cebe9afdf034a58b6ea044e2896f33508cf7f7f4c23dcfcd"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/E03.webp",
+          "sha256": "cd7a18ddd39f45500b190e44f9347764c0d6075c29a3f79eaf7e9c42cd76a8a3"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/E05.webp",
+          "sha256": "91af7d3e087b2d59522a1dccc9146124e3c94f5f544f76d0305d1c3bbc72e030"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/E11.webp",
+          "sha256": "adce2a82fdd8fc738246288d055b2a914bd7d5536349b35689cce0048b8e9e82"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        }
+      ]
+    },
+    {
+      "id": "west-catwalk",
+      "invariant": "Both long guards follow the door-width straight deck from opposite jambs to one X-braced gate on the high bank. Brake lever and linkage stay on the pusher’s left rear hub, and the low seat engages its locating slots after preparation.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/R05.webp",
+          "sha256": "095cafdb6f4d1261a736a4dc0fbbaa7c6a3ddfa7c39964fdde95113d4d59c195"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/R11.webp",
+          "sha256": "900a701547f3bc79165e5b3aef185db9baa9ff53b33d0508a3087ac939c651da"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F05.webp",
+          "sha256": "a2d672c4da863c0c39e1a17144c882ce10ab688cd084d5c286050d0023ba8859"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F06.webp",
+          "sha256": "661f56d6ea807722e3291d8c9309f6f29449b883a05800ae47573881e117d674"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ]
+    },
+    {
+      "id": "bank-path-shelter",
+      "invariant": "The gravel path and drainage ditch lead past the bench to the post-and-corrugated-roof shelter with its open approach and view of the inlet.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/E12.webp",
+          "sha256": "ef00eec9d885ec4ae7e858827e0793f9ff2ddf5d0642d65cb04e47775a39e79f"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/E13.webp",
+          "sha256": "286c2be71c7076230a363bb1df1f36edb71963b694c9473b59ebea9e6244df80"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/E14.webp",
+          "sha256": "21c1aae22d2c1332b6744af2637d3bdf843e5647ccd1a29ac8b1029239153075"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F13.webp",
+          "sha256": "fe4319e76c4ea57bfa1143dc6775999ce64d8a580b258e3de0f7de62bb9e1f12"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/F14.webp",
+          "sha256": "6c4e6531133e925a81d019987e52ac6dbdc9cb713f5bcb366690195247d35894"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-launch",
+      "invariant": "The working launch has a single cream door on the aft wheelhouse face, dark side glazing, green rubrail and amber bow beacon.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G10.webp",
+          "sha256": "102b799b9ef3b18635b748199685c2497c012926e6d7556fdfe8608fac01b662"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G11.webp",
+          "sha256": "6a4244d80d8dcd25063defd58513dec32c71eb5e7d24970f82ead5c1d2e6655e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z08.webp",
+          "sha256": "59225e537b9c774201e5dffd6c7bfa0913e6d63c2b9a46abe8112bd1fe91e63c"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z10.webp",
+          "sha256": "7d876c18a4537dc21da2988a6730c35a6702caaa6428e582b80e37c2ffabd894"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ]
+    },
+    {
+      "id": "inlet-pier",
+      "invariant": "Wet west concrete and low seaward edge beside a timber-covered station. The orange hand radio and olive player cuff keep their reference construction.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/G01.webp",
+          "sha256": "0bf0240f8e03a69ffa9e8b2894e1b11eae6bd046e236f26ee1994c1979443743"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G05.webp",
+          "sha256": "d6c71bb90c681a02c9c9e890887ac4d47c2760fc24aea49d054d5a31fb4e334b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G10.webp",
+          "sha256": "102b799b9ef3b18635b748199685c2497c012926e6d7556fdfe8608fac01b662"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/images/G11.webp",
+          "sha256": "6a4244d80d8dcd25063defd58513dec32c71eb5e7d24970f82ead5c1d2e6655e"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ]
+    },
+    {
+      "id": "high-bank-refuge",
+      "invariant": "Plain concrete refuge above the inlet path, with dry bench and open access.",
+      "anchorHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/images/Z06.webp",
+          "sha256": "0067ebe989f8768ceda195d58d085291aba85b33ad803a8b38b0e0ad6e7fea3d"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "key": "isla-nublar-after-hours/reference/south-weather-station",
+      "id": "south-weather-station",
+      "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+      "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e",
+      "referenceHashes": [],
+      "exportVerification": {
+        "pixelWidth": 1536,
+        "pixelHeight": 1024,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "The east elevation now has three columns by two rows, while the west window remains two by two. The south landing guards end before the two stringers, with five treads below the separate landing. The north hatch retains four rungs, and the west door, both guards, gate and higher bank share one straight catwalk axis."
+      ],
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/references/south-weather-station.png",
+      "sourceSha256": "a4a4afb0ecda28074133b4a1f00a508b45536d5e3dff302f44aa16eb9bf47012",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/continuity-south-weather-station-east-panes-promoted.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/A01",
+      "id": "A01",
+      "file": "stories/isla-nublar-after-hours/images/A01.webp",
+      "sha256": "c230ed023f27bbfd1eb7f1936ab7cbeb482e32ef2cd90ebb820b66a7098bb16a",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "annex-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "The door’s upper and lower hinge barrels share one vertical axis on the near visible jamb edge. The cream leaf, free-edge knob, storm drip, wall lamp, storage crates and raised sill remain coherent. The worker’s wet olive hood hides the face."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/records.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/A01.png",
+      "sourceSha256": "86bbbf6b04e91e73ecdeb14e6ade4116d0a650fdaf540d3da33ace68905633ef",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C08",
+      "id": "C08",
+      "file": "stories/isla-nublar-after-hours/images/C08.webp",
+      "sha256": "15e6ba7bad606438f6f419b190206628b607487eae5410b4a9e1199005d199dc",
+      "referenceHashes": [],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "inspection-chamber",
+      "locationResult": "pass",
+      "observations": [
+        "The high slit, loose rubber flap and single integral concrete step are isolated in a tight detail on a separate wall. The drum, wet yard and mesh gate beyond match C09. The view does not insert a recess between the two doors and plan plate established by C06."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/C08.png",
+      "sourceSha256": "3c9f723aff7c411f25f13b96480d78b2cd1b74a53710a5c7f181011ef1f1f8f5",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C17",
+      "id": "C17",
+      "file": "stories/isla-nublar-after-hours/images/C17.webp",
+      "sha256": "0a927469e00da0ef160da1bd018aa265626a0d81415f884186eefbc1f47e8dcb",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "relay-cabinet",
+      "locationResult": "pass",
+      "observations": [
+        "The closed relay cabinet uses the same two feet, roof and left-mounted hinges as R01. The distant station's narrow west catwalk runs from cream door to the bank-side gate. The south landing and short separate flight remain distinct."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/C17.png",
+      "sourceSha256": "f3dd1b62603a670aa4dedad96a29902c38dd53bfd6def2dce3e121e9d801ddf8",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/C18",
+      "id": "C18",
+      "file": "stories/isla-nublar-after-hours/images/C18.webp",
+      "sha256": "a31f40c20564f15709dd2322bbf269b05a0b446684dc35db9359e23f73f0d93a",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "The hooded worker faces the station from the ridge. The railed west span is straight from the west jambs to the gate on the same gravel bank; both hinge barrels are on its right side from the bank, and the opposite upper metal fitting reads as latch hardware. The south doorway sits over a separate flight whose lower treads disappear into ferns."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/culvert.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/C18.png",
+      "sourceSha256": "5083a3e64bd49973796e963b28a22f935514b370867d360a768a9de38fdf25f0",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D17",
+      "id": "D17",
+      "file": "stories/isla-nublar-after-hours/images/D17.webp",
+      "sha256": "d8bfa4711775e9b0f37f7de1de6cc3a2b27c90be8ebc7c353126149fe3c8c57f",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "The west door, louver and four-pane window occupy one face. Two straight guards lead to the X-braced gate, which sits at bank level. Five south treads sit below their own landing; lower footing remains unshored."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/D17.png",
+      "sourceSha256": "ad0fab04dfaf1e13eaed2b652737bb0699a7455e4523a7cd25bc92c7fa4912fd",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/D18",
+      "id": "D18",
+      "file": "stories/isla-nublar-after-hours/images/D18.webp",
+      "sha256": "a63d61c0eb8ff040faa0942dbe64136b8c7b512d08742bd4db45185d947cb115",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/player-workwear.webp",
+          "sha256": "259699f23025d0fa0802b878674bc87aa7f94b12a935053f16d945f4ce57b465"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "The cabinet has its small corrugated lid and two supports. Behind it, the gated west span runs straight to the raised bank. The separate cream south doorway has a landing and five unshored treads. The player's hood conceals the face."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/ridge.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/D18.png",
+      "sourceSha256": "1c2660c49f1e406a81363dfe1d625e2909e466ed7f00ed0e0ea7ceea871b4ca9",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R01",
+      "id": "R01",
+      "file": "stories/isla-nublar-after-hours/images/R01.webp",
+      "sha256": "e10a4e705ef3e9ed72ac290060b0d29f0358284b50e58f510d68fa55d61fe227",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "relay-cabinet",
+      "locationResult": "pass",
+      "observations": [
+        "The cabinet latch and two hinges read on opposite sides, with both pedestal feet attached to the rock. The distant west catwalk reaches the raised bank. The south stairs remain separate and foliage crops the lower part of the flight."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/R01.png",
+      "sourceSha256": "8a2e606e78652c4d949b9deac2d2733268b77245f571c0b3038423e96f4f7b8e",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R02",
+      "id": "R02",
+      "file": "stories/isla-nublar-after-hours/images/R02.webp",
+      "sha256": "d7a736bd48e455d9598c9d844c4f68cc6d46a1be14340b300f79c223ac8d9368",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "relay-cabinet",
+      "locationResult": "pass",
+      "observations": [
+        "The open cabinet keeps its roof and hinged side. The handset, battery enclosure and guarded radio occupy distinct positions, and the lower radio placement carries through into R03."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R03",
+      "id": "R03",
+      "file": "stories/isla-nublar-after-hours/images/R03.webp",
+      "sha256": "ad4d260ef274c82d5c6297a963d62d88e6660b6cedac292b20365969db95b85a",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "relay-cabinet",
+      "locationResult": "pass",
+      "observations": [
+        "The lower radio close view preserves its grille, three controls and coiled handset lead inside the weathered cabinet. It isolates the working assembly without changing the cabinet layout established in R02."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R04",
+      "id": "R04",
+      "file": "stories/isla-nublar-after-hours/images/R04.webp",
+      "sha256": "00792f6de0cb4dd233337027580792bc5127ff34d126b7fd34aea2d923a86742",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "The two long west guards depart from opposite door jambs and the same-side hinges sit on one gate axis. The closed gate meets the high muddy bank. Five south treads drop from an independent guarded landing toward the washout, with the shoring blocks still stacked under the station."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/R04.png",
+      "sourceSha256": "b7695c00ec0902593d06ee49d069aaf02bb1546b545c162c1f45de19218c2f97",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R05",
+      "id": "R05",
+      "file": "stories/isla-nublar-after-hours/images/R05.webp",
+      "sha256": "095cafdb6f4d1261a736a4dc0fbbaa7c6a3ddfa7c39964fdde95113d4d59c195",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "The rear-left view separates the four-rung ladder under the north hatch from the west span. Both catwalk rails tie into the doorway, and the closed X gate sits at bank level with the trolley and fallen gauge still on the deck."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R06",
+      "id": "R06",
+      "file": "stories/isla-nublar-after-hours/images/R06.webp",
+      "sha256": "afd58f9180f356c877d7ebd3a0fbb56f56e4cd93beaadad11544f313f9305509",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "north-ladder",
+      "locationResult": "pass",
+      "observations": [
+        "Four fixed horizontal rungs meet two rails at the cream north hatch. Rock supports the base and the wet vine masks the upper fixing during inspection."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R07",
+      "id": "R07",
+      "file": "stories/isla-nublar-after-hours/images/R07.webp",
+      "sha256": "f33f601d3491d6b39d39414b289b1362ae4fdbce8c4d315971b6ab4deb64e79f",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "north-ladder",
+      "locationResult": "pass",
+      "observations": [
+        "The close view isolates the exposed fixing and a portion of the same ladder. The rail and plate are seated at the hatch wall, with the rest of the rung count outside this framing."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R08",
+      "id": "R08",
+      "file": "stories/isla-nublar-after-hours/images/R08.webp",
+      "sha256": "935b07564da82c83dca0f19bdb4f6a8faf85866ce4d7c56a7965f5cc755d40f2",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-interior",
+      "locationResult": "pass",
+      "observations": [
+        "The broad six-pane window, adjacent desk and black phone agree with R12. Tomas's right wrap is outside the cuff and his unlaced boot rests on the coat. Lin wears the cobalt jacket and pull-on boots."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R09",
+      "id": "R09",
+      "file": "stories/isla-nublar-after-hours/images/R09.webp",
+      "sha256": "bd9ee563535341abd85174b984dbbc45a73ed0b9024a6928be69a92f5b4cc76d",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-interior",
+      "locationResult": "pass",
+      "observations": [
+        "The opposite conversational view keeps the weather desk, black phone, broad glazing and distinct cream door. Tomas gestures with one hand while his wrapped right leg remains on the coat and stool."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R10",
+      "id": "R10",
+      "file": "stories/isla-nublar-after-hours/images/R10.webp",
+      "sha256": "006c119a56eeaf90cebe9afdf034a58b6ea044e2896f33508cf7f7f4c23dcfcd",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "south-stair",
+      "locationResult": "pass",
+      "observations": [
+        "Lin remains on the guarded upper landing as five visible wet treads drop toward the disturbed lower side. The cream leaf opens on its exterior-view right jamb and the two shoring blocks are still absent."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R11",
+      "id": "R11",
+      "file": "stories/isla-nublar-after-hours/images/R11.webp",
+      "sha256": "900a701547f3bc79165e5b3aef185db9baa9ff53b33d0508a3087ac939c651da",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "The camera looks straight down a narrow guarded deck, with rail endpoints aligned to the west jambs. The closed X-gate has both right-side hinges at the bank. Lin remains in the doorway, the red brake appears on image right from the front, and the fallen gauge still obstructs the working route."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/R11.png",
+      "sourceSha256": "b72114eee45ec40209a9c1a3e7082b845da72ce3bbb97a2bb6feef15765c59cf",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/continuity-jurassic-final-rail-launch-repairs.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R12",
+      "id": "R12",
+      "file": "stories/isla-nublar-after-hours/images/R12.webp",
+      "sha256": "9300fd44df54cb4f9055d44b0be63c0d5ab27bd63a3013736156de83d3a0f916",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-interior",
+      "locationResult": "pass",
+      "observations": [
+        "The rescue bag has the off-white cross, black strap and buckle. The six-pane window, wall brace and telephone agree with R08, and Tomas's wrapped right foot is supported on the stool."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R13",
+      "id": "R13",
+      "file": "stories/isla-nublar-after-hours/images/R13.webp",
+      "sha256": "37f6143e2e77fe3d5a38586d06291d5786db78760972df89fcdc35a8a1c1a7bd",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/inlet-gantry.webp",
+          "sha256": "284f92832e07cc7f028cdf98357a2beb542c006092129c6af212e0e289dff712"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-interior",
+      "locationResult": "pass",
+      "observations": [
+        "Two mullions and one transom reproduce the broad station window. The distant yellow beam and two piers appear below the weather station through the foliage."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/R14",
+      "id": "R14",
+      "file": "stories/isla-nublar-after-hours/images/R14.webp",
+      "sha256": "afed06381539a71519a053c01046507b03ae50efaa1835615bf57d02cc35e12a",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-interior",
+      "locationResult": "pass",
+      "observations": [
+        "The angle shows two separate cream doors and the small four-pane west window beside its door. Tomas raises one open hand and keeps his right boot on the coated stool while Lin remains standing."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/relay.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E01",
+      "id": "E01",
+      "file": "stories/isla-nublar-after-hours/images/E01.webp",
+      "sha256": "36a7aca44a617e811db3353ea4132f587103505c391b4d82f717b30938723e54",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-interior",
+      "locationResult": "pass",
+      "observations": [
+        "Lin points to the stair inspection sheet on the same wet-weather desk, with the six-pane window and black phone behind it. Tomas remains seated and supports the wrapped right ankle on the coat."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E02",
+      "id": "E02",
+      "file": "stories/isla-nublar-after-hours/images/E02.webp",
+      "sha256": "210a204278d29daaabcf5c5a1b6b70eaf8e33b2fa1fac9ce2b78bbeb904f85ad",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "south-stair",
+      "locationResult": "pass",
+      "observations": [
+        "Lin crouches on the safe rock side. Two identical notched blocks wait on exposed rock, the remainder stay under the station, and the five visible treads sit below the separate landing."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E03",
+      "id": "E03",
+      "file": "stories/isla-nublar-after-hours/images/E03.webp",
+      "sha256": "cd7a18ddd39f45500b190e44f9347764c0d6075c29a3f79eaf7e9c42cd76a8a3",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "south-stair",
+      "locationResult": "pass",
+      "observations": [
+        "Two matching blocks sit on exposed rock outside the load. The 2×2 pane visible at left is on the west face. At the south door the landing is separate from the five treads and the lower right stringer meets the washout before shoring."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E03.png",
+      "sourceSha256": "27fa3abab97226b4d671deb6f2ed4cfe085e3f3cb6dc32d27831695f8407f778",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E04",
+      "id": "E04",
+      "file": "stories/isla-nublar-after-hours/images/E04.webp",
+      "sha256": "654aed9b464abf4397d6f097b915bc43e40b296d5e567ef82ccadbfa5d2f75da",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "south-stair",
+      "locationResult": "pass",
+      "observations": [
+        "Two matching notches seat against the same lower crossmember, both blocks sit flat on one rock pad and the flanking stringer ends remain visible. Lin crouches to the side rather than in the load path."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E04.png",
+      "sourceSha256": "31d6abcbff1ce274683e830a8ea6e310ad728ea78f967080d846f29d5b3f1e8a",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E05",
+      "id": "E05",
+      "file": "stories/isla-nublar-after-hours/images/E05.webp",
+      "sha256": "91af7d3e087b2d59522a1dccc9146124e3c94f5f544f76d0305d1c3bbc72e030",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "south-stair",
+      "locationResult": "pass",
+      "observations": [
+        "The complete flight has five treads below the guarded landing. Both square blocks engage the same lower crossmember within the stringers and remain flat on the exposed rock, matching E04."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E05.png",
+      "sourceSha256": "882aaa2123505d9f8547188423547f37d4e8e661b91e85bb7aaeb84d1c11548c",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E06",
+      "id": "E06",
+      "file": "stories/isla-nublar-after-hours/images/E06.webp",
+      "sha256": "e45322b892dde9a38f201106c39b3fc2de40f2cd54c4252ec6115f83fc7861c3",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "south-stair",
+      "locationResult": "pass",
+      "observations": [
+        "The close view holds the same two flat rock contacts and notch-to-bearer joints. The visible lower portion of the flight agrees with E05 and the pooled reflection is separate from the structure."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E07",
+      "id": "E07",
+      "file": "stories/isla-nublar-after-hours/images/E07.webp",
+      "sha256": "c0de029c02d6bb202a522afa23f5765f8533c7be626f73f321eb476a65647c13",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "south-stair",
+      "locationResult": "pass",
+      "observations": [
+        "Lin watches the seated pair from beside the flight. The first five boards track the same stringers and rock contact as E05. The uppermost partial wood band reaches the top-right crop where the connection to the landing is out of frame."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E08",
+      "id": "E08",
+      "file": "stories/isla-nublar-after-hours/images/E08.webp",
+      "sha256": "81acbc230167d9e1d850cb557fe541c3175966d13fe3561546b4655d4ed0a679",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-interior",
+      "locationResult": "pass",
+      "observations": [
+        "Tomas braces against the wooden chair to prepare to stand, with his loose right boot still on the coat and Lin alongside. The six-pane window, desk, telephone and square red bag maintain their established forms."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E09",
+      "id": "E09",
+      "file": "stories/isla-nublar-after-hours/images/E09.webp",
+      "sha256": "07dbaff05c725e3b94129966bd89fd1c567117b829f6e6aba752b84c07f23bd0",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "south-stair",
+      "locationResult": "pass",
+      "observations": [
+        "Lin steadies Tomas's anatomical right arm. The wrapped right boot with open upper eyelets and loose laces is visibly above the landing while the left sole is planted. The cream leaf is on its catch and the landing guards frame the upper flight."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E09.png",
+      "sourceSha256": "777e375dc77e2aa2af203e6a5248fa5bf9acf6a038d19c5ed87aa3afe80576b2",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E10",
+      "id": "E10",
+      "file": "stories/isla-nublar-after-hours/images/E10.webp",
+      "sha256": "85abe4f1bc6535a889cf49bb429758434c948f316de6cb10eb97ea42a6a4aad5",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "south-stair",
+      "locationResult": "pass",
+      "observations": [
+        "Tomas's unwrapped left foot plants on the tread. The wrapped right sole, loose laces and separate shadow are clear of both landing and tread. Lin supports his right, and the tight composition omits the player on his left."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E10.png",
+      "sourceSha256": "f422b187ad5a8e4d2a763d774e01fef71287edc826413c8cb66aab673a1a66e3",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E11",
+      "id": "E11",
+      "file": "stories/isla-nublar-after-hours/images/E11.webp",
+      "sha256": "adce2a82fdd8fc738246288d055b2a914bd7d5536349b35689cce0048b8e9e82",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/stair-shoring.webp",
+          "sha256": "45da4c78c8a46e8f2e5d87b58a140fcff5bf9c2f8d5703180f2fa67aedadc432"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "south-stair",
+      "locationResult": "pass",
+      "observations": [
+        "The mid-flight cut shows four distinct boots. Tomas's right boot is suspended over the tread while his left bears weight. The five tread fronts and two installed blocks match the restored flight."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E12",
+      "id": "E12",
+      "file": "stories/isla-nublar-after-hours/images/E12.webp",
+      "sha256": "ef00eec9d885ec4ae7e858827e0793f9ff2ddf5d0642d65cb04e47775a39e79f",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-exterior",
+      "locationResult": "pass",
+      "observations": [
+        "Tomas rests the wrapped right ankle on a folded coat and Lin pauses with the bottle. The distant bank now meets the west gate at deck height, with a continuous gravel approach visible left of the leaf. The south door remains open on its separate landing."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E12.png",
+      "sourceSha256": "dda7eb7d1ee526f81ac47e4a615c8cfb044fce9435ae3598add051d67dd50379",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E13",
+      "id": "E13",
+      "file": "stories/isla-nublar-after-hours/images/E13.webp",
+      "sha256": "286c2be71c7076230a363bb1df1f36edb71963b694c9473b59ebea9e6244df80",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "bank-path-shelter",
+      "locationResult": "pass",
+      "observations": [
+        "Lin supports Tomas on his anatomical right. His wrapped right boot hangs clearly above the wet path and the left is planted. The ditch stays separate from the gravel line, and the post, bench and roof corner lead into the next shelter view."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/E13.png",
+      "sourceSha256": "7758161e5ba17588f1e36b78c53152bd80d204105cc95170f08f175ebb943a31",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/E14",
+      "id": "E14",
+      "file": "stories/isla-nublar-after-hours/images/E14.webp",
+      "sha256": "21c1aae22d2c1332b6744af2637d3bdf843e5647ccd1a29ac8b1029239153075",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "bank-path-shelter",
+      "locationResult": "pass",
+      "observations": [
+        "The open corrugated shelter keeps a bench and a clear route toward the yellow gantry. Mara's glasses, olive poncho and inspection sheet distinguish her from Lin. Tomas's wrapped right ankle remains supported."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/stair.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F01",
+      "id": "F01",
+      "file": "stories/isla-nublar-after-hours/images/F01.webp",
+      "sha256": "40d305254b4fbcd4c033e1c730df84f913ea156a0648751c4733b7ad71014733",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-interior",
+      "locationResult": "pass",
+      "observations": [
+        "Lin takes the inspection card from the wall clip beside the west door. The small west pane is to the left of that doorway from inside, consistent with its opposite apparent order from outside. Tomas has his wrapped right foot elevated."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F02",
+      "id": "F02",
+      "file": "stories/isla-nublar-after-hours/images/F02.webp",
+      "sha256": "8b7b6a342a1dae1f04b18b452f7c9f7b692929cbeaf693a5b293d84d10ae6dc8",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "The closed X-gate pivots on both plates attached to one right-bank-view post and its threshold meets the higher bank. Both long rails lead to opposite west jambs and diagonal braces support the level span. The image shows the initial support check and obstructing gauge; R11 and F03 show the trolley contact in the separate action views."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F02.png",
+      "sourceSha256": "6c957a90cdb7d52ed9b5baba769441800c1e3d10c444441853bddefc9552ee95",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F03",
+      "id": "F03",
+      "file": "stories/isla-nublar-after-hours/images/F03.webp",
+      "sha256": "ecd19ffb7900bed8be287335e04a8c8a7236fd9f7a0d39cc986d1efa3df48d30",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "The fallen struts now end at the wheel’s outer sidewall rather than pointing into its hub. Lin’s crouch and gesture stay inside the guard. The closed gate’s two hinge barrels share the same post and the front-quarter view places the red trolley brake at image right."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F03.png",
+      "sourceSha256": "04064dd99164b08850ef687a0815143cdea4ac1cf9f9a891cb92952f74d55070",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F04",
+      "id": "F04",
+      "file": "stories/isla-nublar-after-hours/images/F04.webp",
+      "sha256": "c84ab0f1fd7e45e2396821dc42ccb9e7c8caab2c483ff812f7f9a3fe229a6bec",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "Lin works inside the west threshold at the gauge catches while the trolley is free and unseated. The closed gate, two hinge plates, both rails meeting the cream door jambs and the narrow deck agree with the reference and R11. The red lever remains image right from the trolley front."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F04.png",
+      "sourceSha256": "922bbe59a5dbfc4b26fb1c9706ee905fc761899c98af66fc6fb67a36582dca1f",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F05",
+      "id": "F05",
+      "file": "stories/isla-nublar-after-hours/images/F05.webp",
+      "sha256": "a2d672c4da863c0c39e1a17144c882ce10ab688cd084d5c286050d0023ba8859",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "Seen from behind the handle, the red lever is image left and its rod ends on the near rear wheel hub. The two rails converge at opposite jambs of the west door, forming one narrow straight deck after the obstruction has been cleared."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F05.png",
+      "sourceSha256": "dbbd85664d2e01f3c36d5bde6d7a8a7155f32b3de9b697b4e143a7efed7f1fa1",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F06",
+      "id": "F06",
+      "file": "stories/isla-nublar-after-hours/images/F06.webp",
+      "sha256": "661f56d6ea807722e3291d8c9309f6f29449b883a05800ae47573881e117d674",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "The open leaf uses the two plates on one right-bank-view hinge post. The straight narrow deck meets the gravel turn and converges at the door jambs. The empty trolley’s left rear lever and linkage are clear from the rear view."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F06.png",
+      "sourceSha256": "50e46cf75409e876561eafc23eb23bcedea9238b9358e06b59164bec6dfe40f2",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/continuity-jurassic-final-rail-launch-repairs.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F07",
+      "id": "F07",
+      "file": "stories/isla-nublar-after-hours/images/F07.webp",
+      "sha256": "b7127966be8beb1686740d6ce89f39090fd7db9686f1b991d1a0b7f38290fff9",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "The empty trolley is beyond the gate on the gravel for the branch’s brake test. The open leaf leaves a clear path between the bank posts, both rails return to the west jambs, and the separate north hatch has four rungs. The rear linkage remains on the pusher’s left."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F07.png",
+      "sourceSha256": "ce423154f0b449f72ab6ad4e0889fd1b5e03ed4cfe30160ac537f91a45dcf9c6",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/continuity-jurassic-final-rail-launch-repairs.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F08",
+      "id": "F08",
+      "file": "stories/isla-nublar-after-hours/images/F08.webp",
+      "sha256": "60320a30b14ca3b533db2bf3516e64dcd95f8c471980a7486c2ed5b1d1371ea3",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "Lin seats the low pad's feet into the two cream locating slots. The wheels, hub brake linkage, handle and protective rails remain legible in the tight oblique view. The crop excludes the wall-to-bank length."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F09",
+      "id": "F09",
+      "file": "stories/isla-nublar-after-hours/images/F09.webp",
+      "sha256": "7b021b11031897f2b204762cbec9de99fcfc824aca31292a6d6db0dc42be913e",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "Both long guardrails now end beside the west door jambs, keeping the deck close to door width. Lin steadies Tomas from his anatomical right. His wrapped right boot hangs clear with the left supporting him. The fitted low seat, two slots and correct front-view brake remain distinct."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F09.png",
+      "sourceSha256": "5423217a35b31c7b63e9354438205ddfb3d08145e1f99495b4f9c902f527f3d3",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F10",
+      "id": "F10",
+      "file": "stories/isla-nublar-after-hours/images/F10.webp",
+      "sha256": "a55f5b057c11ac6a88bbde9c1083c2d4fc387a3027afca58a8a1d360154286bb",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "The rails return to the west jambs and the open gate is seen edge-on from the bank side. Tomas’s wrapped right leg is cushioned along the fitted trolley while Lin walks clear of the turning path. The rear-handle brake reads at image right from the front."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/F10.png",
+      "sourceSha256": "eb3129b07e4c810fd15bc699c03e25878fd2f96ed48ab094e9d4e22c7f8da3de",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/continuity-jurassic-final-rail-launch-repairs.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F11",
+      "id": "F11",
+      "file": "stories/isla-nublar-after-hours/images/F11.webp",
+      "sha256": "a7a593b1fdcbf5b1f2f2d608e22fae47e45d0b0d31c64c65ae9240d0cc7fab6f",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "bank-path-shelter",
+      "locationResult": "pass",
+      "observations": [
+        "The bank bench and roof over the hill establish the stop after the west platform. Lin's smooth pull-on rubber boot is distinct from the rear hub linkage. Tomas's wrapped right leg rests on the blanket and the lever is beside the correct rear hub."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F12",
+      "id": "F12",
+      "file": "stories/isla-nublar-after-hours/images/F12.webp",
+      "sha256": "55b21e6cb9eb19b2a7e4dfb1b694276e1d609a1049ff80a92074a50ca4b3eeb8",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-trolley.webp",
+          "sha256": "717a9a719795a52e4c4f30877807e18c6536f2b6cb411c734c47a7968b5bbf80"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "west-catwalk",
+      "locationResult": "pass",
+      "observations": [
+        "The empty trolley sits against a fixed stop, handle towards the wall, with the seat fitted and the correct rear linkage visible. In the distance the west gate is shut and the separate north ladder retains four rungs."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F13",
+      "id": "F13",
+      "file": "stories/isla-nublar-after-hours/images/F13.webp",
+      "sha256": "fe4319e76c4ea57bfa1143dc6775999ce64d8a580b258e3de0f7de62bb9e1f12",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "bank-path-shelter",
+      "locationResult": "pass",
+      "observations": [
+        "The side view shows Lin stabilising Tomas's near right arm and the wrapped right boot carried clear of the gravel. The path keeps its runoff ditch, corrugated overhang, posts and open bench bay."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/F14",
+      "id": "F14",
+      "file": "stories/isla-nublar-after-hours/images/F14.webp",
+      "sha256": "6c4e6531133e925a81d019987e52ac6dbdc9cb713f5bcb366690195247d35894",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "bank-path-shelter",
+      "locationResult": "pass",
+      "observations": [
+        "The shelter roof, posts, back boards and side path to the gantry match the stair-branch arrival. Mara, Lin and Tomas occupy separate readable positions. His right heel stays cushioned above the ground."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/platform.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G09",
+      "id": "G09",
+      "file": "stories/isla-nublar-after-hours/images/G09.webp",
+      "sha256": "6f51b3b211c8c24f971bb122887112948f0e30ebe28925341ca62cdbafb989bd",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/hand-radio.webp",
+          "sha256": "3caf7fcaf8484e2345fa1eabe9c28a2669d2393b7d469569787c5a890aac630a"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "inlet-pier",
+      "locationResult": "pass",
+      "observations": [
+        "The bare right hand has four fingers and one thumb on the side push-to-talk switch, with the olive shell and cream cuff restored. The orange radio retains its aerial, dial, speaker grille and loop. The wet concrete, low seaward wall and covered timber edge match the inlet station."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/G09.png",
+      "sourceSha256": "595814a837c714015b68e25d84b99af4829f036ad5b9492151d7a9a73a723ff9",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/root-location-continuity-exports.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/G10",
+      "id": "G10",
+      "file": "stories/isla-nublar-after-hours/images/G10.webp",
+      "sha256": "102b799b9ef3b18635b748199685c2497c012926e6d7556fdfe8608fac01b662",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/maintenance-launch.webp",
+          "sha256": "24e333939d4d2472cbea0a327ddb6b58f5f74d7cb0e9a55ce4f6695a08df73dc"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "maintenance-launch",
+      "locationResult": "fail",
+      "observations": [
+        "The supported transfer is clear, with Mara on the pier, Lin on deck and Tomas loading only his left boot. The one aft cabin door, side glazing, beacon, outboard and mooring line read correctly. At x250–780 the near side drops to deck level through most of the aft working area. G11 and both launch-board profiles show a continuous full-height side and green rubrail through that same interval. The gap has no visible hinge, gate or removable section to explain the geometry change."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/finale.ts",
+      "sourceFile": "stories/isla-nublar-after-hours/art-src/G10.png",
+      "sourceSha256": "2a4f7c071406a0c284df515610977e1ac2e104be1126def55060246de5ae35a3",
+      "producerRecord": "stories/isla-nublar-after-hours/art-src/continuity-jurassic-final-rail-launch-repairs.json"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z05",
+      "id": "Z05",
+      "file": "stories/isla-nublar-after-hours/images/Z05.webp",
+      "sha256": "5ee6ba860730f164b3c3278728900e95ea02999e6bd21106e253034267e618a9",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "station-interior",
+      "locationResult": "pass",
+      "observations": [
+        "The six-pane station window and diagonal brace remain in view while movable benches frame the later wait. Lin's two pull-on boots and Tomas's wrapped right leg and supported heel remain distinct."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/endings.ts"
+    },
+    {
+      "key": "isla-nublar-after-hours/scene/Z06",
+      "id": "Z06",
+      "file": "stories/isla-nublar-after-hours/images/Z06.webp",
+      "sha256": "0067ebe989f8768ceda195d58d085291aba85b33ad803a8b38b0e0ad6e7fea3d",
+      "referenceHashes": [
+        {
+          "file": "stories/isla-nublar-after-hours/references/mara-velez.webp",
+          "sha256": "61c9633aef609bd62f11f3cc06cc2e2babb498e3b86a5e28c2a3ae660dc0975b"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/lin-chen.webp",
+          "sha256": "0976d21917c856f2a86c44826728610ceda39a9d81c73d5095b07f957856aab4"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/tomas-reed.webp",
+          "sha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/rescue-bag.webp",
+          "sha256": "fbe2802ae5532e1ce415c6121a8887e9d237ed70cbb508f4ff5860daaf711ba2"
+        },
+        {
+          "file": "stories/isla-nublar-after-hours/references/south-weather-station.webp",
+          "sha256": "ff532ce44162be95b3e947dfb1d374e99853e017c9cd3988307ea2867383274e"
+        }
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-08T19:30:29.991390+00:00",
+      "result": "pass",
+      "locationGroup": "high-bank-refuge",
+      "locationResult": "pass",
+      "observations": [
+        "The distinct concrete refuge has a dry bench, open access from the wet high path and a supported right ankle. The three visible workers and intact rescue bag agree with the high-refuge ending; the first-person worker is outside the composition."
+      ],
+      "sceneSource": "stories/isla-nublar-after-hours/endings.ts"
+    }
+  ],
+  "totals": {
+    "main": {
+      "pass": 53
+    },
+    "location": {
+      "pass": 52,
+      "fail": 1
+    }
+  }
+}

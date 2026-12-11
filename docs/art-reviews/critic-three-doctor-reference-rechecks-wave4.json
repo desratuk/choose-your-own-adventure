@@ -1,0 +1,271 @@
+{
+  "reviewer": "critic-three",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "at": "2026-11-07T10:48:51.944293+00:00",
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/B01",
+      "id": "B01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B01.webp",
+      "sha256": "d768e61642acb5dcf22b970c0b98b0fe186916b1b28331ac3b3dae7d92374273",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/B01.png",
+      "sourceSha256": "1cd0f5d5d7e10ab3b0ddf795c0cbcdd6d77b2eacb60616272c247ce5a2a4242f",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/B01.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/miriam.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/exchange.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B11.webp"
+      ],
+      "arrivals": {
+        "power": [
+          190,
+          170,
+          155
+        ],
+        "running": [
+          true
+        ],
+        "mistake": [
+          false
+        ],
+        "signed": [
+          true
+        ],
+        "complete": [
+          false
+        ]
+      },
+      "result": "fail",
+      "issues": [
+        {
+          "region": "1200×800 WebP, door opening x0–173/y0–154 and green arched leaf x229–365/y46–180",
+          "detail": "A full-height arched solid door leaf swings beside a fixed green horizontal crossbar with apparent glazing above it inside the same arched aperture. The leaf would collide with the bar when shut. The exchange board shows one solid arched opening and a separate small higher window in the facade.",
+          "fix": "Remove the fixed crossbar and its apparent glazed transom from the active arched opening. Keep the full arched green leaf and chain, with any higher window structurally separate."
+        },
+        {
+          "region": "1200×800 WebP, wall clock x1076–1199/y41–208",
+          "detail": "The long hand is near 8–9 and short hand near 7–8, reading approximately 7:42. B11 is later on the same exchange route but its current clock reads about 6:40. The clock stays in its canonical position above the switchboard.",
+          "fix": "Reset these hands to an earlier wet-evening time, with B01 before B08 and both before B11."
+        }
+      ],
+      "explanation": "Doctor and Miriam match costumes and readable scarf sequence. Miriam has released the chain and the door is open. The entrance has a conflicting fixed transom and the wall clock runs ahead of later B11.",
+      "contextHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B11.webp",
+          "sha256": "b719a443eeef578577d2ed56c4e8acb412692d376bb5d5cacc02f0c6077f0372"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B05",
+      "id": "B05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B05.webp",
+      "sha256": "b2e85efa3169a551b4c95ba7be4bec9e086244d9800d57a1241b80c847a37e4d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/B05.png",
+      "sourceSha256": "c7b9e83b0a87326e827137df3d25de4a12413ddc9a6f9f94129ba9c7aec9482f",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/B05.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/miriam.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/exchange.webp"
+      ],
+      "arrivals": {
+        "power": [
+          190,
+          175,
+          170,
+          155,
+          140
+        ],
+        "running": [
+          true
+        ],
+        "mistake": [
+          false,
+          true
+        ],
+        "signed": [
+          true
+        ],
+        "complete": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "One earpiece is between the Doctor and Miriam. The close-up retains both faces, brass spectacles, teal cardigan and visible ochre/rust/cream/moss/plum bands. Visible hand grips are coherent. Background exchange racks and wooden switchboard agree, and the cropped monitor view is valid after either patch choice."
+    },
+    {
+      "key": "the-last-broadcast/scene/B08",
+      "id": "B08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B08.webp",
+      "sha256": "0fff02e7b732c0940dcb706709b2ca8082aec470bf0380b197b92b9ffc659494",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/B08.png",
+      "sourceSha256": "923b8dbcfa3afb0f7cf03388cb1a5741fae316a34b70b333436e9cb72d5ec409",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+          "sha256": "bd38a93f05d1d3c5782d48e140093bf82520335a8de3d6709f2cda91b5aab08b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/miriam.webp",
+          "sha256": "3707e4cb06c5bbeced41da32fd93390fa75d9e9288c50daf811bc2b049239deb"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/exchange.webp",
+          "sha256": "745f33e364af90ec3f2a103032d2df66bca2e2422201adc81a9c4b4a58b91a33"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/B08.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/doctor.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/miriam.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/exchange.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B11.webp"
+      ],
+      "arrivals": {
+        "power": [
+          185,
+          170,
+          165,
+          150,
+          135
+        ],
+        "running": [
+          true
+        ],
+        "mistake": [
+          false
+        ],
+        "signed": [
+          true
+        ],
+        "complete": [
+          false
+        ]
+      },
+      "result": "fail",
+      "issues": [
+        {
+          "region": "1200×800 WebP, switchboard jack and lamp rows x900–1187/y392–565",
+          "detail": "The board shows gold sockets and unlit controls, with no visible isolated green line lamp. The current image description calls for that one green lamp as the local-test state cue.",
+          "fix": "Add one small lit green line indicator at the isolated test socket. Keep all other lamps dark."
+        },
+        {
+          "region": "1200×800 WebP, wall clock x960–1145/y17–211",
+          "detail": "The long hand is near 8–9 and short hand near 7–8, reading approximately 7:42. B11 is later on the same exchange route but its current clock reads about 6:40. The clock stays in its canonical position above the switchboard.",
+          "fix": "Reset these hands to an earlier wet-evening time, with B01 before B08 and both before B11."
+        }
+      ],
+      "explanation": "Miriam speaks into one black microphone and the Doctor holds a checklist. Visible hands and scarf agree. The required isolated green lamp is missing, and the clock runs ahead of later B11.",
+      "contextHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B11.webp",
+          "sha256": "b719a443eeef578577d2ed56c4e8acb412692d376bb5d5cacc02f0c6077f0372"
+        }
+      ]
+    },
+    {
+      "key": "the-last-broadcast/scene/B15",
+      "id": "B15",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B15.webp",
+      "sha256": "bd5b30d4c35512eec9ce09dba9b85bfd499ba2e977742ffe0bc871cd9023462d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/B15.png",
+      "sourceSha256": "fbba4b8b161895541f844697d9766d6aa630630548f6e7293513863ba452d004",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+          "sha256": "964e6b565c992b7b9e5c719aa68ecd702f97658f35242222af7adf06703de4b9"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/scout.webp",
+          "sha256": "05f3406d931dfa686fd9d889288d6a2d5d6a72aeef66ddcb3683ad41f5c9a356"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp",
+          "sha256": "4283218bf21b605881ad675c4c6ffb7400f15e5d035ff465930584623a2eeaa7"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/images/B15.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/art-src/B15.png",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/krail.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/scout.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/surveycase.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/the-last-broadcast/references/quarry.webp"
+      ],
+      "arrivals": {
+        "power": [
+          185,
+          170,
+          165,
+          150,
+          135
+        ],
+        "running": [
+          true
+        ],
+        "mistake": [
+          false
+        ],
+        "signed": [
+          true
+        ],
+        "complete": [
+          false
+        ]
+      },
+      "result": "pass",
+      "issues": [],
+      "explanation": "Three fold-down steps and curved panelled scout interior agree. Krail has his maroon disc on his own left shoulder, two thick fingers and a thumb on his case grip, and a closed three-window case with one seal and continuous strap. No player or Doctor is visible."
+    }
+  ],
+  "counts": {
+    "inspected": 4,
+    "pass": 2,
+    "fail": 2,
+    "stale": 0
+  },
+  "notes": [
+    "Reviewed each final WebP and native source PNG independently against current actual references and source pages. The engine returned zero errors.",
+    "Each current source PNG recompressed to its current WebP byte for byte at q75 and 1200×800. References match the current manifest."
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "state": "paused_at_user_request",
+  "workspace": "/Users/carl/src/create-your-own-adventure-opus",
+  "branch": "codex/three-franchise-adventures",
+  "pausedAt": "2026-11-07T14:10:38.533Z",
+  "rootJurassic": {
+    "allSourceScenesPresent": 160,
+    "newExports": [
+      "F10",
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05"
+    ],
+    "candidates": [
+      [
+        "F11",
+        "platform-F11-blanket-actually-under-calf.png",
+        "Supported right calf, check open upper lace and lever position before freeze."
+      ],
+      [
+        "G06",
+        "gantry-G06-pivot-midpoint.png",
+        "Seated weight, engaged pawl, mount behind actual fixed lever midpoint."
+      ],
+      [
+        "G07",
+        "gantry-G07-supported-stand.png",
+        "Support contacts and right-only wrap; check top eyelets before freeze."
+      ],
+      [
+        "G08",
+        "gantry-G08-two-pier-unlit.png",
+        "Two piers and dark lamp. Verify screen bottom is not visible and no wrong roller."
+      ],
+      [
+        "G09",
+        "gantry-G09-radio-in-hand.png",
+        "Reference radio, cream cuff, thumb plus four fingers."
+      ],
+      [
+        "G10",
+        "gantry-G10-exact-aft-door.png",
+        "Correct square dark aft-door window, right-lifted ankle, matching supports. Check hinges, crew and threshold."
+      ],
+      [
+        "G11",
+        "gantry-G11-real-calf-and-hull.png",
+        "Good calf support and bow lamp. Alternative gantry-G11-rubrail-continuous.png adds low rubrail but darkens bow lamp. Select or refine upon resume."
+      ],
+      [
+        "G12",
+        "gantry-G12-fully-locked.png",
+        "Seated weight, pawl engages, screen edge out of view. Verify fixed pivot support."
+      ]
+    ],
+    "records": [
+      "gantry-production-review.json",
+      "platform-production-review.json",
+      "tomas-ankle-reference-revision.json",
+      "ridge-finish-production-review.json"
+    ],
+    "tomasReferenceSha256": "17124ea4ed8cae3dbb60135bee854736d03ee7696c76fd902b37c45e55df6625",
+    "sceneE11Sha256": "ad936b99d250c1cc33c4cf523ff79b2cc9099177d798cf871e2741df0742b653",
+    "tomasFollowUp": "Dedicated ankle audits proved E11 first-draft right-to-left reversal; replacement and revised board are preserved. Need two full independent current-native passes on new board and all scene exports that depend on it. Use stable Sol xhigh critic identities and separate anatomy/continuity checks. Specialty audits do not count as full scene approvals.",
+    "resumptionPriority": "Open two independent review slots once current native image candidates are frozen. Jurassic reviewer waves include R03/R10/R11, all E and F scenes, all latest G and D12–D18, repaired owned scenes, and all Tomas-dependent exports. Use live exact coverage to select."
+  },
+  "hoth": {
+    "next": "See critic-two-hoth-final-wave6.json and critic-three-hoth-final-wave6.json; production corrections may be preserved as candidates. Review repaired exact exports independently twice."
+  },
+  "doctor": {
+    "next": "See producer pause checkpoint and new-scene-wave6.json. Finish final export of all 160 source scenes, then remaining review correction queue. Keep prior source approvals."
+  },
+  "lastChecks": [
+    "npm run check passed for 11 engines",
+    "npm run test:story passed 151/151 after latest story changes",
+    "npm run story-gate passed for all three",
+    "Preliminary browser smoke passed for all three, desktop and mobile",
+    "Final prompts, art gate, build and final browser smoke outstanding"
+  ],
+  "processCleanup": "Idle Vite preview stopped and TCP 5173 verified closed. No Playwright browser process remained.",
+  "externalActions": "No push, merge or publication",
+  "agentCheckpoints": {
+    "hoth": "stories/echoes-of-hoth/art-src/wave6-paused-checkpoint.json",
+    "jurassic": "stories/isla-nublar-after-hours/art-src/ridge-finish-pause-checkpoint.json",
+    "doctor": "stories/the-last-broadcast/art-src/paused-wave6-checkpoint.json"
+  },
+  "snapshot": {
+    "stories": [
+      {
+        "id": "echoes-of-hoth",
+        "pages": 160,
+        "words": 35113,
+        "sceneOriginals": 160,
+        "gameWebPs": 160,
+        "referenceWebPs": 20,
+        "referencePlan": 20
+      },
+      {
+        "id": "isla-nublar-after-hours",
+        "pages": 160,
+        "words": 38415,
+        "sceneOriginals": 160,
+        "gameWebPs": 152,
+        "referenceWebPs": 14,
+        "referencePlan": 14
+      },
+      {
+        "id": "the-last-broadcast",
+        "pages": 160,
+        "words": 40761,
+        "sceneOriginals": 160,
+        "gameWebPs": 128,
+        "referenceWebPs": 15,
+        "referencePlan": 15
+      }
+    ],
+    "independentReview": {
+      "requestedModel": "gpt-6.1-sol",
+      "requestedReasoning": "xhigh",
+      "recordedSettingsVerified": false,
+      "required": 529,
+      "finalFiles": 489,
+      "passedBoth": 362,
+      "needCorrection": 46,
+      "needReviews": 81,
+      "missing": 40
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "reviewer": "critic-six",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "story": "the-last-broadcast",
+  "countsTowardFullSceneApproval": false,
+  "scope": "Four quarry location rows whose shared scout anchor was replaced after the 160-scene location sweep.",
+  "method": "Compared exact native decodes of the four scenes, current scout and quarry boards, and the linked shelter and scout views. Separated fixed landmarks, action states and crop limits.",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "hashesVerifiedAt": "2026-11-08T01:45:23.129425+00:00",
+  "locationGroups": [
+    {
+      "id": "quarry-shelter",
+      "invariant": "The scout-facing corrugated face has a high opaque window left of one door. The right-pivoted storm bar and the left catch and observation contact are fixed; the office faces the blank side.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C03.webp",
+          "sha256": "2570ae4c214cb2e1f0b8369b41c2f52be6c31c990ff97ac937655df0b1f771ea"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C06.webp",
+          "sha256": "85edce9ac517f874820b2003c23d3ed2d5146a31e558466415e329fdf65509ed"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G03.webp",
+          "sha256": "f996ff00581bd07647d1b10362b025a409cd4098762fe82a72bd08215db62642"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G07.webp",
+          "sha256": "3caaabb4b979c74526bb91dfebe19caa3f57ea254393387bed1683ce0e471af9"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G08.webp",
+          "sha256": "d8f694a271319f51c0dfe501f71a1f426a9b9d6942b77d68a303a1ce2dd6bb71"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G12.webp",
+          "sha256": "ea7222ab2cdb7a3ae6e7eac52476b08a6fc34d8b79c8350b4ffc0f7e9f94493e"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        }
+      ]
+    },
+    {
+      "id": "quarry-cutting",
+      "invariant": "The board and shell views anchor the round port below the equatorial seam right of the hatch and the copper lead to a flush plate. The quarry drain shows an intermediate cable run away from the hatch.",
+      "anchorHashes": [
+        {
+          "file": "stories/the-last-broadcast/images/C06.webp",
+          "sha256": "85edce9ac517f874820b2003c23d3ed2d5146a31e558466415e329fdf65509ed"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C10.webp",
+          "sha256": "0012be49961a37d3ec65537eccd033cf49a56a59e0fdd5900a475f30fbf3d691"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C11.webp",
+          "sha256": "132bece51b41458fdedaefc62d86f5e48a1c498aa0d90e4df0ef7cf5e73dfe9b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/C12.webp",
+          "sha256": "8aa2b7469fdc208e840eda13d33766c139051b8e15c753eae9e8ff9d529f6e0b"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G02.webp",
+          "sha256": "befd97cdbd554dea71521499d542a8abd99bff2a7794f80ef8ce896682d565b2"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G10.webp",
+          "sha256": "8f8f4c40bf28341bd2c13e804e027f02507152b259969af00c8a356985bdd27f"
+        },
+        {
+          "file": "stories/the-last-broadcast/images/G11.webp",
+          "sha256": "93805e863448b72888510df674248ed8a08e9c2f801d93b8fcb90b8366d1f420"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "key": "the-last-broadcast/scene/G03",
+      "id": "G03",
+      "file": "stories/the-last-broadcast/images/G03.webp",
+      "sha256": "f996ff00581bd07647d1b10362b025a409cd4098762fe82a72bd08215db62642",
+      "locationGroups": [
+        "quarry-shelter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        }
+      ],
+      "observations": [
+        "Arthur stands by the corrugated face with the high opaque window left of the single barred door. The copper observation contact is below the left catch. C06 establishes that this is the scout-facing face; the sphere and its hatch-side uplink are outside this crop."
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      }
+    },
+    {
+      "key": "the-last-broadcast/scene/G07",
+      "id": "G07",
+      "file": "stories/the-last-broadcast/images/G07.webp",
+      "sha256": "3caaabb4b979c74526bb91dfebe19caa3f57ea254393387bed1683ce0e471af9",
+      "locationGroups": [
+        "quarry-shelter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        }
+      ],
+      "observations": [
+        "The close view shows the bar pivoting upward at the same right jamb, with the ordinary catch and copper observation contact below and left. The bar is in motion between the horizontal position in G03 and the parked position in G12. The revised scout port is outside the shot."
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      }
+    },
+    {
+      "key": "the-last-broadcast/scene/G11",
+      "id": "G11",
+      "file": "stories/the-last-broadcast/images/G11.webp",
+      "sha256": "93805e863448b72888510df674248ed8a08e9c2f801d93b8fcb90b8366d1f420",
+      "locationGroups": [
+        "quarry-cutting"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        }
+      ],
+      "observations": [
+        "The scene is on the route through the cutting between the scout and office. One insulated cable is raised on a temporary timber bracket above the rubble-blocked drain. Neither its far endpoints nor the scout are in frame. This intermediate section of the field run is compatible with the separate scout-port-to-ground-plate segment anchored in C10–C12."
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      }
+    },
+    {
+      "key": "the-last-broadcast/scene/G12",
+      "id": "G12",
+      "file": "stories/the-last-broadcast/images/G12.webp",
+      "sha256": "ea7222ab2cdb7a3ae6e7eac52476b08a6fc34d8b79c8350b4ffc0f7e9f94493e",
+      "locationGroups": [
+        "quarry-shelter"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/the-last-broadcast/quarry-operation.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/the-last-broadcast/references/quarry.webp",
+          "sha256": "e6b8cbeb7cedc4920bbde9fe233e1682e62af00fb3bad5f538b83d6bc59dc3b1"
+        },
+        {
+          "file": "stories/the-last-broadcast/references/scout.webp",
+          "sha256": "13a165d0240213c1070b5ea67db7f4447162549ede4b4a81b40e40e30d53ae4c"
+        }
+      ],
+      "observations": [
+        "The same high window remains left of the single doorway, with the former locking bar parked outside the right jamb and the copper observation contact still beneath the left catch. The now-open door reveals an empty shelter. Arthur is at the separate wall-mounted guarded extension junction. The crop does not include the scout shell or its uplink."
+      ],
+      "exportVerification": {
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "nativeResolutionInspected": true
+      }
+    }
+  ]
+}

@@ -64,7 +64,7 @@ All costs are in holding-power **units**. Starting power: Easy 200, Medium 180, 
 
 D16 explicitly establishes the twenty-unit minimum operating buffer required to obtain a complete authenticated reply. Clean final reserve 55/35/20. One fifteen-unit correction leaves 40/20/5: best remains possible on Easy/Medium, while Hard obtains ordinary good E15 if all evidence choices are correct. Inadequate power for a further operation leads to E07; every non-ending arrival retains positive power. No recharge, cycles, accumulating counters or hidden new deadline.
 
-`power`, `running`, `mistake`, `signed`, `complete` are the only flags. `signed` records H14's complete read-only source versus edited working package; J11 can re-prepare the original for 15 units. `complete` records J20's full constraints record versus reassuring summary. The best result is `signed && complete && power >= 20`. No flag requires doing both mutually exclusive investigations or both player-led ground operations.
+`power`, `running`, `mistake`, `signed` and `complete` govern the hearing. A one-scene `delegated` flag records how the player shares an assignment. H01, H09, J01, J06 and J24 allow a shorter account of parallel work with the usual power costs. H17 offers the UNIT handover and J22 allows the player to stop on the recorded approval hold. `signed` records H14's complete read-only source versus edited working package; J11 can re-prepare the original for 15 units. `complete` records J20's full constraints record versus reassuring summary. The best result is `signed && complete && power >= 20`. No flag requires doing both mutually exclusive investigations or both player-led ground operations.
 
 ## Endings and exact scope
 
@@ -89,7 +89,7 @@ D16 explicitly establishes the twenty-unit minimum operating buffer required to 
 
 ## Validation
 
-`npm run typecheck` passed. Direct `checkStory` on the unregistered pack passed with 160 pages, 16/16 endings reached, 1,636 reachable states, 6,616 distinct paths, zero errors/warnings. `npx tsx docs/the-last-broadcast/validate-routes.ts` asserts all four investigation/ground-operation combinations on all three difficulties, the Medium/Hard one-slip distinction, edited-source repair, and incomplete-constraint outcomes. Each complete best route visits 113 substantial pages. All 160 pages contain at least 221 narrative words before counting alternative rendered paths; total narrative exceeds 40,000 words, excluding art prompts, cast, choices and bible. The executable validation prints current exact counts.
+`npm run typecheck` passed. The structural check reached all 16 endings across 160 pages, 1,768 reachable states and 1,167,386 distinct paths with no errors or warnings. `npx tsx docs/the-last-broadcast/validate-routes.ts` asserts all four investigation/ground-operation combinations on all three difficulties, the Medium/Hard one-slip distinction, edited-source repair, and incomplete-constraint outcomes. The four full investigations each visit 113 pages. Sharing all five shorter assignments brings that down to 108. All 160 pages contain at least 221 narrative words before counting alternative rendered paths; total narrative exceeds 40,000 words, excluding art prompts, cast, choices and bible. The executable validation prints current exact counts.
 
 Independent continuity review and finished illustration integration belong to main orchestration. This document records implementation checks, not an independent editorial stamp. Never self-stamp `.continuity-review`.
 

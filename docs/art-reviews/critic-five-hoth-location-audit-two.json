@@ -1,0 +1,2699 @@
+{
+  "reviewer": "critic-five",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": false,
+  "story": "echoes-of-hoth",
+  "scope": "Remaining twelve Hoth location groups. This report covers 92 original scene exports, including three transitional scenes also covered in the first report. Together the two reports cover 160 unique scenes at the reviewed hashes.",
+  "method": "Compared labeled location sheets to pinned anchors and reference boards. Checked the exact native exports where perspective, hands, ladder geometry or control state needed closer inspection. Compared continuous actions and route variants with story prose and arrival states. Original exports replaced during the review are identified by their reviewed hash and matching archive file.",
+  "decisionsSource": "docs/art-reviews/location-continuity-decisions.md",
+  "hashesVerifiedAt": "2026-11-07T23:42:42.105117+00:00",
+  "locationGroups": [
+    {
+      "id": "cradle-hangar",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C18.webp",
+          "sha256": "a9be61eef970b709c43ff8a989f805539ad7071a0f5e9ff106a184f76c71a8b3"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D11.webp",
+          "sha256": "b92edba65d02844d7eebe299f80eaa4a9c6653a485fbc53de743a21c5b478626"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/wayfarer.webp",
+          "sha256": "77cdfe1e5b65e5026219eb112d4c549d22b6c09045fcde893779d953bd52a55f"
+        }
+      ],
+      "scenes": [
+        "C18",
+        "C19",
+        "C20",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D16",
+        "F10",
+        "G19"
+      ]
+    },
+    {
+      "id": "cradle-inspection-window",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D09.webp",
+          "sha256": "ead1534a7cdc878169e8556ac5aa05018b19914dec9280f40202270ae6b13eee"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/D11.webp",
+          "sha256": "b92edba65d02844d7eebe299f80eaa4a9c6653a485fbc53de743a21c5b478626"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "scenes": [
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D11"
+      ]
+    },
+    {
+      "id": "relay-room",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/D20.webp",
+          "sha256": "0f141a8ad3c5d64df58c815574c4155a5e555ae83acc46c44671825b42dad11f"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/E05.webp",
+          "sha256": "c266e53af011472da99f68e378283b8304c989287b3e942198e0f06c8a58bedc"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "scenes": [
+        "D20",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "id": "medical-landing",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/E12.webp",
+          "sha256": "bb12618546e717392ba5c00ffa9768400c5ab9a33a57723ae26d12108ecedc0c"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/E14.webp",
+          "sha256": "143a9fa3a45ddf84081672caaa890c70ec54f1f7cbb041762f8f1eb320e61365"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/drav.webp",
+          "sha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5"
+        }
+      ],
+      "scenes": [
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ]
+    },
+    {
+      "id": "refuge-exterior",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F02.webp",
+          "sha256": "a7807f6031a36a55951f5919a898fa4a6fe57debbb3624577dc4fc1ae5b823d9"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-refuge-east-door-plan-board/refuge.webp"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplers.webp",
+          "sha256": "2e2a89d1795444b49da5d95e0463fc8b49eba734ae9ed47fd28f94a23f79c15b"
+        }
+      ],
+      "scenes": [
+        "F02",
+        "F03",
+        "F05"
+      ]
+    },
+    {
+      "id": "refuge-interior",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F06.webp",
+          "sha256": "fd4768a4c0eea86e6a1ac8f3a51169f18b0c4bf5d668cf7d14855fd3ad8ba014"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-refuge-east-door-plan-board/refuge.webp"
+        }
+      ],
+      "scenes": [
+        "F06",
+        "F07",
+        "F08"
+      ]
+    },
+    {
+      "id": "scheduled-lift-station",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F12.webp",
+          "sha256": "d08ffbc19bd28dc1f46baaecfc8a63170c5271efb0005b4696e2c840e45624ef"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "scenes": [
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16"
+      ]
+    },
+    {
+      "id": "wayfarer-interior-connectors",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/F18.webp",
+          "sha256": "f690794ebc66c5272a5a520f60af7413963a5db33d95d1e347428b159accfbc3"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/G19.webp",
+          "sha256": "6927f4c50a5e6c9b433fe1382f08ee1fb8dc200533de5d293d1ab4272dfcf124"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "scenes": [
+        "F11",
+        "F17",
+        "F18",
+        "F19",
+        "G17",
+        "G18",
+        "G19"
+      ]
+    },
+    {
+      "id": "coupling-deck",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/G01.webp",
+          "sha256": "06c18292b17b9b2566bc2a4b437bc08c7c78493cdfd50237a3a68ce9accbc49c"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/F20.webp",
+          "sha256": "66008ecd6f5177972cfe075bedd153c29383b2d7ecdcfa538abf3abd0e547fc2"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "scenes": [
+        "F20",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12",
+        "G13",
+        "G14",
+        "G15",
+        "G16",
+        "H16"
+      ]
+    },
+    {
+      "id": "bridge-berthed",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/G20.webp",
+          "sha256": "8ecc74a355ef8c2cf2b5dd501764952617b5c1843efc2c07ce8663d4ae36a93f",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-G20-berthed-bridge-window/G20.webp"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/H05.webp",
+          "sha256": "4a284034122a113ae4ef138b62d81e1a73969b2fed606d404da9ab2f1f352929",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H05-berthed-bridge-window/H05.webp"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "scenes": [
+        "G20",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10",
+        "H11",
+        "H12"
+      ]
+    },
+    {
+      "id": "space-exterior-and-cabin",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/H13.webp",
+          "sha256": "626a105a05406263fd72d0593a06779e4b9351ce6754a3019b99229d619cc779"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/H20.webp",
+          "sha256": "db20e8107263d746051199a501b1c8f2cda3e167aa555728801c2172f5a4cb9d"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/wayfarer.webp",
+          "sha256": "77cdfe1e5b65e5026219eb112d4c549d22b6c09045fcde893779d953bd52a55f"
+        }
+      ],
+      "scenes": [
+        "H13",
+        "H18",
+        "H19",
+        "H20"
+      ]
+    },
+    {
+      "id": "external-service-hatch",
+      "anchorHashes": [
+        {
+          "file": "stories/echoes-of-hoth/images/C03.webp",
+          "sha256": "fe577d81950ff4c4221cf0bbbaf992061abdbda7f36efd1c79751304bdaf5025"
+        },
+        {
+          "file": "stories/echoes-of-hoth/images/H14.webp",
+          "sha256": "99c02aa3c5a491b98a8b7d3db81cd02603869b31ca251af3babe62ff920c2ea2"
+        }
+      ],
+      "boardHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "scenes": [
+        "H14"
+      ]
+    }
+  ],
+  "boardFindings": [
+    {
+      "file": "stories/echoes-of-hoth/references/bridge.webp",
+      "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp",
+      "locationResult": "fail",
+      "observations": [
+        "The original board establishes the chair, consoles, burgundy overhead pipe and three-pane frame. Its front panes show an open snowfield and distant mountains, which conflicts with the decided still-berthed departure lane."
+      ],
+      "correction": "Retain the interior and place nearby cut ice in both outer panes, with a small rectangular daylight exit in the center pane."
+    },
+    {
+      "file": "stories/echoes-of-hoth/references/cradle.webp",
+      "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp",
+      "locationResult": "fail",
+      "observations": [
+        "The main view has the service ladder immediately right of the inspection window. Its close detail inset places the ladder on the left, despite showing the same loading-facing side."
+      ],
+      "correction": "Align the inset to the main view and D09. Keep the aft-side snowy opening visible in the wider bay where appropriate."
+    },
+    {
+      "file": "stories/echoes-of-hoth/references/refuge.webp",
+      "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-refuge-east-door-plan-board/refuge.webp",
+      "locationResult": "fail",
+      "observations": [
+        "The original main view and F06 place the yellow door to the right of the square guard on the same east wall. The plan instead places the door on the perpendicular right-hand wall."
+      ],
+      "correction": "Place the door and guard on the east wall in the plan, with the door to the right. Retain the opposite benches and left locker."
+    }
+  ],
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/C18",
+      "id": "C18",
+      "file": "stories/echoes-of-hoth/images/C18.webp",
+      "sha256": "a9be61eef970b709c43ff8a989f805539ad7071a0f5e9ff106a184f76c71a8b3",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/wayfarer.webp",
+          "sha256": "77cdfe1e5b65e5026219eb112d4c549d22b6c09045fcde893779d953bd52a55f"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The wide view establishes the ochre-banded bow, red dorsal housing, three lit supports, curved grated crossing and ladder immediately right of the inspection window."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C19",
+      "id": "C19",
+      "file": "stories/echoes-of-hoth/images/C19.webp",
+      "sha256": "44e82c5add63b27a086ab423f557922219bf098e77ecda884f79ea34f6ff6ded",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The turn along the graded loading crossing retains the same industrial railing and amber pedestal fixtures. The tight angle shows a portion of the berth."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/C20",
+      "id": "C20",
+      "file": "stories/echoes-of-hoth/images/C20.webp",
+      "sha256": "cec0a04d55a6e8a1e1cb312f2872557dd60ca16830a217e5f1e37bb4443cdf02",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-c.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The hazard-marked service area uses the same grated surface, rail and grey fittings as the loading junction. Its tighter panel view fits the stores-side approach."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D01",
+      "id": "D01",
+      "file": "stories/echoes-of-hoth/images/D01.webp",
+      "sha256": "2d8685bff3f4c80f0761cced400378a81d0141853c33eac16d482a6412f4a99d",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/kesh.webp",
+          "sha256": "8f389474c372397b9fbd9f91cc4b84bbf11658d009f0547e2f6cb2158781ce09"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The broad return to the loading deck keeps the ochre bow band at the left, red dorsal blister, three supports and the engine end toward the snowy side opening."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D02",
+      "id": "D02",
+      "file": "stories/echoes-of-hoth/images/D02.webp",
+      "sha256": "93f5ab345c685a279dd30878f66ac91ee6ff05ae146f6410b190247fb04bb365",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "R4 is at the upper control-side doorway. The near crop retains the rail and amber fittings of the tower landing."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D03",
+      "id": "D03",
+      "file": "stories/echoes-of-hoth/images/D03.webp",
+      "sha256": "ba4dbd668b2177c01a45537dd7c694a7002fa421f06169094fdb58dbe202b025",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The rail, grated approach, amber supports and ship's ochre and red markings carry over from the broad cradle views."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D04",
+      "id": "D04",
+      "file": "stories/echoes-of-hoth/images/D04.webp",
+      "sha256": "bf498ff6a29e9f90ecaff6aafc308b3f2099d13ead97277ea1cf4100101dc893",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        }
+      ],
+      "observations": [
+        "The ice shoulder and radio occlude the near rail. The exposed crossing and warm docking fixtures read as the same loading bay."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D05",
+      "id": "D05",
+      "file": "stories/echoes-of-hoth/images/D05.webp",
+      "sha256": "bcb57dfedbb7958c84e2799eaa67832450bfb45bac44da1ceaae0cbd03fdcde5",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The service-gate view takes in the lower tower from the raised junction. The grey window housing below and amber upper control fit the transition to D06."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D06",
+      "id": "D06",
+      "file": "stories/echoes-of-hoth/images/D06.webp",
+      "sha256": "bae19197f4d7a04d00169f96b87044f9edc85ffd90801cfb207810a0cbc9c67f",
+      "locationGroups": [
+        "cradle-inspection-window"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "At the loading-facing inspection window, exposed conduits and a brace occupy the ladder position to the immediate right. The bridge, bins and bow appear left of the window. D08 and D09 keep the ladder and loading approach on the right."
+      ],
+      "correction": "Add the ladder immediately to the right of the window and align the visible loading approach with D09. Preserve R4 on the isolated upper control, the lit work light and the parked block."
+    },
+    {
+      "key": "echoes-of-hoth/scene/D07",
+      "id": "D07",
+      "file": "stories/echoes-of-hoth/images/D07.webp",
+      "sha256": "b9b4189e7137f91c1a39b86d7fd8e4b31123f22dddecb126613bff2bcf422b13",
+      "locationGroups": [
+        "cradle-inspection-window"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The native close-up reveals the curved grated bridge, bins and ochre bow on the left of the same inspection face. D08 and D09 put that loading approach on the right. A distant ladder is visible at left, in contrast to the adjacent right-hand ladder in D09."
+      ],
+      "correction": "Show tower plating at the left of the window, or reveal the loading approach and near ladder on the right. Preserve the parked block and empty witness slot. A tight crop can exclude the ladder."
+    },
+    {
+      "key": "echoes-of-hoth/scene/D08",
+      "id": "D08",
+      "file": "stories/echoes-of-hoth/images/D08.webp",
+      "sha256": "2ab6533657a452e9d5ddf8da4767872cb74e6197b785a6678f2fd834c1352f85",
+      "locationGroups": [
+        "cradle-inspection-window"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The anchored ladder, parked block and R4 are in the right places, but the gloves point and grip a raised rail several metres from the inspection slot. The page takes place below the cradle while the player shifts the work light across that slot."
+      ],
+      "correction": "Put the camera and gloves within working reach of the window and show the caged light illuminating the empty slot. Preserve the window-left, ladder-right arrangement and R4 at the isolated control above."
+    },
+    {
+      "key": "echoes-of-hoth/scene/D09",
+      "id": "D09",
+      "file": "stories/echoes-of-hoth/images/D09.webp",
+      "sha256": "ead1534a7cdc878169e8556ac5aa05018b19914dec9280f40202270ae6b13eee",
+      "locationGroups": [
+        "cradle-inspection-window"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The ladder sits immediately to the right of the window, with bridge and hull beyond it. Two silver bars now cross the slot, as required after the controlled seating. The lit lamp can depict the verification before the final switch-off."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D10",
+      "id": "D10",
+      "file": "stories/echoes-of-hoth/images/D10.webp",
+      "sha256": "cc0ff0198d5b578f4edb154a661758438dfbf8aa96622604067e6b2e72476601",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The wider loading view retains the amber-supported ship, curved bridge and rail. Its hull-side angle follows the stores route."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D11",
+      "id": "D11",
+      "file": "stories/echoes-of-hoth/images/D11.webp",
+      "sha256": "b92edba65d02844d7eebe299f80eaa4a9c6653a485fbc53de743a21c5b478626",
+      "locationGroups": [
+        "cradle-hangar",
+        "cradle-inspection-window"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The full tower view places the window to the left of the service ladder and the curved grated bridge and ship beyond the ladder."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D12",
+      "id": "D12",
+      "file": "stories/echoes-of-hoth/images/D12.webp",
+      "sha256": "d6d6258a0622e44e35f42e5a81329a15bbfa7ec209989fa7497f597ef1540bad",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The load handover occurs beside the fixed rail and grate, with the same dock lighting and hull shape behind the participants."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D13",
+      "id": "D13",
+      "file": "stories/echoes-of-hoth/images/D13.webp",
+      "sha256": "266640b2436b1bae96beeaaa9e3c398f5b8939451d626e600b8fc6fde01ca67b",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The washers and sleeve case are shown tightly at the cargo shelf. The visible shelf and hardware fit the stores route without changing the cradle layout."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D14",
+      "id": "D14",
+      "file": "stories/echoes-of-hoth/images/D14.webp",
+      "sha256": "b518f67c35455e5e9a4dbd5544ae5d0c13df54a9d72e4b9183bc6f77e68e8193",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The dock railing, work surface and partial hull retain the loading platform's established geometry. Portable loading props account for the changed foreground."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D15",
+      "id": "D15",
+      "file": "stories/echoes-of-hoth/images/D15.webp",
+      "sha256": "08af69e2d7c7f7489ddc86c7341fbecc11121a56ce03f4aee9cc9f5e86a503d6",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The blanket and cargo shelves occupy a stores close-up. No fixed element of the inspection tower or raised crossing has moved."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D16",
+      "id": "D16",
+      "file": "stories/echoes-of-hoth/images/D16.webp",
+      "sha256": "932832671d68f2c5babb04c01930b29f727fa275c56384de5f365203e010b926",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "The threshold-to-dock view preserves the grated approach and amber lamps around the berthed ship, with the loading rail in the expected alignment."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/D20",
+      "id": "D20",
+      "file": "stories/echoes-of-hoth/images/D20.webp",
+      "sha256": "0f141a8ad3c5d64df58c815574c4155a5e555ae83acc46c44671825b42dad11f",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "observations": [
+        "Establishes the left entrance and six-by-three jack grid, three amber displays, right grille and crescent relay bench with the printer on its right end."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E01",
+      "id": "E01",
+      "file": "stories/echoes-of-hoth/images/E01.webp",
+      "sha256": "34cf2012d489614d6c15b1c74fc7025a7c48e5d05d3b021825358619b348b218",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "observations": [
+        "The relay station keeps the three display windows and right-end printer. The wall openings excluded by this angle remain compatible with D20 and E05."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E02",
+      "id": "E02",
+      "file": "stories/echoes-of-hoth/images/E02.webp",
+      "sha256": "9551c1f6f77d4d475f5d6848fff5708b2bae1d1b9f8638085297fa550fb0b372",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "observations": [
+        "The local desk switch and comlink sit against the same bench and amber display row. The closer perspective keeps the fixed fittings in their established order."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E03",
+      "id": "E03",
+      "file": "stories/echoes-of-hoth/images/E03.webp",
+      "sha256": "9fc91f097508fb977e4dc1fa1e041f28706d725f611723de13116ce281de2e93",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/repeater.webp",
+          "sha256": "f6ac7ec02c80ac65b913d67e9328225ff6026e2d7a27d90672e5d0a63da06d7f"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "observations": [
+        "The notes and work surface are in the same relay arc, with the jack panel to the left and the three windows above the desk."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E04",
+      "id": "E04",
+      "file": "stories/echoes-of-hoth/images/E04.webp",
+      "sha256": "b8efe35790e7a376e9319b12b001e8f22d2b3dbb7a47374337840b0981994d7c",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "observations": [
+        "The printer and desk equipment remain on the right end. The work beat involves manipulating the log and does not require keeping earlier plug counts visible from this angle."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E05",
+      "id": "E05",
+      "file": "stories/echoes-of-hoth/images/E05.webp",
+      "sha256": "c266e53af011472da99f68e378283b8304c989287b3e942198e0f06c8a58bedc",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "observations": [
+        "The right exit is visible from the left entrance side. Amber windows, jack plate and the curve of the console align with D20. The exit is the side stair to the medical route."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E06",
+      "id": "E06",
+      "file": "stories/echoes-of-hoth/images/E06.webp",
+      "sha256": "d64a3db0d539ce39fe06ff748846620ca084e6ea73cec18874c9ae4d785556ec",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "observations": [
+        "Three gray leads remain seated while the player holds the removed lead. The relay prose calls for this isolation. The six-by-three socket grid, right grille and amber windows are stationary."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E07",
+      "id": "E07",
+      "file": "stories/echoes-of-hoth/images/E07.webp",
+      "sha256": "ed37819d7c2d037666cf5cee4e14564507b691adda2915f06f87b8699a8e8297",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "observations": [
+        "The fresh call and contact take place at the same panel and console. The green return is meant to cycle during the manual test, with the stored lead isolated."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E08",
+      "id": "E08",
+      "file": "stories/echoes-of-hoth/images/E08.webp",
+      "sha256": "122eac8d8f58f447a751d7e08f73b5e79e3ede11923c4b578d32263732d36ea2",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "observations": [
+        "The dark indicator and occupied desk fit an identified caller speaking from the refuge while the player remains at the relay. The windows and printer stay in their established locations."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E09",
+      "id": "E09",
+      "file": "stories/echoes-of-hoth/images/E09.webp",
+      "sha256": "e5b33d13409ee2cfca6908d0846a7892655f441bd30d38fdadcbbd7f8f54901a",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "observations": [
+        "The retained printout and fresh count sit at the same relay desk. Amber windows and grille stay in place. The current log being lit is compatible with a separate manual exchange."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E10",
+      "id": "E10",
+      "file": "stories/echoes-of-hoth/images/E10.webp",
+      "sha256": "df9c9ee907961a0fc4eaba1dd93af47d150fd1eae2964635795d51c192011b90",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/repeater.webp",
+          "sha256": "f6ac7ec02c80ac65b913d67e9328225ff6026e2d7a27d90672e5d0a63da06d7f"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "observations": [
+        "The printer remains on the right end of the crescent console. The wall grid and three amber windows retain their position during the receipt handoff."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E11",
+      "id": "E11",
+      "file": "stories/echoes-of-hoth/images/E11.webp",
+      "sha256": "b4e4cbe76ce9976ee58578c1e21439417a4e949d32d259ebad0db9c2e6082a31",
+      "locationGroups": [
+        "relay-room"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The relay branch leaves by a side stair into the base. The return view toward the landing is compatible with E12 showing the same flight rising away from the call-box level."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E12",
+      "id": "E12",
+      "file": "stories/echoes-of-hoth/images/E12.webp",
+      "sha256": "bb12618546e717392ba5c00ffa9768400c5ab9a33a57723ae26d12108ecedc0c",
+      "locationGroups": [
+        "medical-landing"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The base steps rise out of the call-box landing at left. Twin conduits and a yellow marker extend beside the circular socket. The left hand supports the temporary unit while the right makes the connection."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E13",
+      "id": "E13",
+      "file": "stories/echoes-of-hoth/images/E13.webp",
+      "sha256": "d28aeeb3e32d14d25e8633d4b88e2f4d79845aa8f7c32aa253732417da93998c",
+      "locationGroups": [
+        "medical-landing"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The two-button box and its short curved lead still meet the circular wall socket. The tight interaction leaves the same landing geometry intact."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E14",
+      "id": "E14",
+      "file": "stories/echoes-of-hoth/images/E14.webp",
+      "sha256": "143a9fa3a45ddf84081672caaa890c70ec54f1f7cbb041762f8f1eb320e61365",
+      "locationGroups": [
+        "medical-landing"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/drav.webp",
+          "sha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "Drav is at the treatment station near the medical landing. His left sleeve patch and the hanging privacy screen establish the working side of the space."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E15",
+      "id": "E15",
+      "file": "stories/echoes-of-hoth/images/E15.webp",
+      "sha256": "e7f63cdd0d3266c3fe20c09fab0badf6bf9b8175be775f9768b177902e5bd11a",
+      "locationGroups": [
+        "medical-landing"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The call box retains the same square button pair, right-side socket and adjacent run of conduit as E12 and E13."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E16",
+      "id": "E16",
+      "file": "stories/echoes-of-hoth/images/E16.webp",
+      "sha256": "498fb7039905eb7b9cc63d93a22ce44f09c5b73e00de18b1d2d31352ea9464e7",
+      "locationGroups": [
+        "medical-landing"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/drav.webp",
+          "sha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "Drav stays at the treatment station with his left patch visible. The screen has been pulled back for the handover, a change in staging rather than a new wall."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E17",
+      "id": "E17",
+      "file": "stories/echoes-of-hoth/images/E17.webp",
+      "sha256": "8eb8aa5b5931c9709eb714ceae92d8e72fc445f644b0c9d3412f95babff7d61c",
+      "locationGroups": [
+        "medical-landing"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-e.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The empty treatment landing follows Drav's transfer. The established corridor fixtures mark the junction with the separate lower route."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F02",
+      "id": "F02",
+      "file": "stories/echoes-of-hoth/images/F02.webp",
+      "sha256": "a7807f6031a36a55951f5919a898fa4a6fe57debbb3624577dc4fc1ae5b823d9",
+      "locationGroups": [
+        "refuge-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-refuge-east-door-plan-board/refuge.webp"
+        }
+      ],
+      "observations": [
+        "The refuge entrance has a frost-rimmed yellow frame, exterior-side hinges and the mechanical service port. Its perspective is compatible with approaching from the stair."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F03",
+      "id": "F03",
+      "file": "stories/echoes-of-hoth/images/F03.webp",
+      "sha256": "b1cd31947bede4cd5fc71e46bec5575f6885fc2989aa469679b63f04c96db134",
+      "locationGroups": [
+        "refuge-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplers.webp",
+          "sha256": "2e2a89d1795444b49da5d95e0463fc8b49eba734ae9ed47fd28f94a23f79c15b"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-refuge-east-door-plan-board/refuge.webp"
+        }
+      ],
+      "observations": [
+        "The guarded vent service is beside the refuge entrance. The cover hinges on the right, with the blue supply on the left under a visibly gapped latch and the red return on the right."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F05",
+      "id": "F05",
+      "file": "stories/echoes-of-hoth/images/F05.webp",
+      "sha256": "22157a59e7db90c048343d2fc831ec9fac61cd29f5f890f5417c399befa4742e",
+      "locationGroups": [
+        "refuge-exterior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplers.webp",
+          "sha256": "2e2a89d1795444b49da5d95e0463fc8b49eba734ae9ed47fd28f94a23f79c15b"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-refuge-east-door-plan-board/refuge.webp"
+        }
+      ],
+      "observations": [
+        "The same guard, box, hinges and left-blue/right-red arrangement carry over from F03. The thumb presses the seated blue latch after reseating while the red side remains connected."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F06",
+      "id": "F06",
+      "file": "stories/echoes-of-hoth/images/F06.webp",
+      "sha256": "fd4768a4c0eea86e6a1ac8f3a51169f18b0c4bf5d668cf7d14855fd3ad8ba014",
+      "locationGroups": [
+        "refuge-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-refuge-east-door-plan-board/refuge.webp"
+        }
+      ],
+      "observations": [
+        "The room establishes the square vent guard and yellow-framed door side by side on the east wall, with the red locker on the left and opposing blue benches."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F07",
+      "id": "F07",
+      "file": "stories/echoes-of-hoth/images/F07.webp",
+      "sha256": "913ce29bbb554bb825d56d660dae0383a2879efe4125fec72aa603c2310017c6",
+      "locationGroups": [
+        "refuge-interior"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/repeater.webp",
+          "sha256": "f6ac7ec02c80ac65b913d67e9328225ff6026e2d7a27d90672e5d0a63da06d7f"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-refuge-east-door-plan-board/refuge.webp"
+        }
+      ],
+      "observations": [
+        "The close-up keeps the locker at left and the cropped yellow jamb at right. The visible repeater and background are compatible with the F06 room."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F08",
+      "id": "F08",
+      "file": "stories/echoes-of-hoth/images/F08.webp",
+      "sha256": "89770c11c1c862a947dd7905597d972c5302d5bd1f314533d3631f833f68f1e3",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-F08-door-beside-vent/F08.webp",
+      "locationGroups": [
+        "refuge-interior"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-refuge-east-door-plan-board/refuge.webp"
+        }
+      ],
+      "observations": [
+        "The door jamb's upper edge rises toward the viewer along the right side wall. The squared fan guard remains on the rear east wall. In F06 the same yellow jamb is coplanar with the guard."
+      ],
+      "correction": "Place the yellow frame in the east wall immediately right of the guard. Keep the door swung inward and the glove on its free edge, with both bench and locker locations maintained."
+    },
+    {
+      "key": "echoes-of-hoth/scene/F10",
+      "id": "F10",
+      "file": "stories/echoes-of-hoth/images/F10.webp",
+      "sha256": "b8572adb590816c748e8eb6fbc65294258fe58deb9dd1f72130b08ef8890da62",
+      "locationGroups": [
+        "cradle-hangar"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-cradle-ladder-board/cradle.webp"
+        }
+      ],
+      "observations": [
+        "From this approach the open yellow frame leads directly to the grated bridge and its hazard stripe. The berthed vessel, red blister and three supports match C18. The open snow at the aft-side hangar mouth is distinct from the forward bridge view."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F11",
+      "id": "F11",
+      "file": "stories/echoes-of-hoth/images/F11.webp",
+      "sha256": "12fa335e3c9dc06355233881dbecaa7b7c506ef69da0142fed35c5bbcba6ea1a",
+      "locationGroups": [
+        "wayfarer-interior-connectors"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The service note rests on the sill at the marked ship connector. Through the frame, the amber fittings and vent align with the near connector views."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F12",
+      "id": "F12",
+      "file": "stories/echoes-of-hoth/images/F12.webp",
+      "sha256": "d08ffbc19bd28dc1f46baaecfc8a63170c5271efb0005b4696e2c840e45624ef",
+      "locationGroups": [
+        "scheduled-lift-station"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The scheduled lift establishes the square two-leaf door, fixed side control and grille above. It is a separate loading route from the refuge."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F13",
+      "id": "F13",
+      "file": "stories/echoes-of-hoth/images/F13.webp",
+      "sha256": "2515902a49afdfe8374006fdf8d01465fc2c1341e8635275251dcdc95505c2a6",
+      "locationGroups": [
+        "scheduled-lift-station"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The receiving call uses the same fixed side box and square lift doors. The approach framing retains the F12 threshold arrangement."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F14",
+      "id": "F14",
+      "file": "stories/echoes-of-hoth/images/F14.webp",
+      "sha256": "286f025a4d9e6e27c7b7ff6fb004714a57e165790c428d353107f682faac60ff",
+      "locationGroups": [
+        "scheduled-lift-station"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The lift's square leaves, wall-side controls and upper grille stay in place during boarding."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F15",
+      "id": "F15",
+      "file": "stories/echoes-of-hoth/images/F15.webp",
+      "sha256": "f450abf892a1c3b45754d78fd545bbbd4d98164e95f82806e15c0daab47b3c44",
+      "locationGroups": [
+        "scheduled-lift-station"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The fixed control cover is closed after the count. Its location next to the same lift frame is consistent."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F16",
+      "id": "F16",
+      "file": "stories/echoes-of-hoth/images/F16.webp",
+      "sha256": "28ff6236ee8b2901d97b0d7d7e8fcb37e48a0e8c3fa56778c19549bee0db4a9e",
+      "locationGroups": [
+        "scheduled-lift-station"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "observations": [
+        "The service stair rises from plated ice treads to a bolted metal upper flight and square ship-side door. It is the separate scheduled-route service stair described here."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F17",
+      "id": "F17",
+      "file": "stories/echoes-of-hoth/images/F17.webp",
+      "sha256": "9481622967da77759d128055d5f0c08c0a00b8d0b37721cb41929fe7309211c8",
+      "locationGroups": [
+        "wayfarer-interior-connectors"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The small hatch, yellow threshold mark and amber vertical panel fit the ship interior connector. The observed open/closed state fits access through the threshold."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F18",
+      "id": "F18",
+      "file": "stories/echoes-of-hoth/images/F18.webp",
+      "sha256": "f690794ebc66c5272a5a520f60af7413963a5db33d95d1e347428b159accfbc3",
+      "locationGroups": [
+        "wayfarer-interior-connectors"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "Looking aft places the burgundy overhead pipe, vertical amber light and louvred vent on the viewer's left. G17 and G18 show those fixtures on the right while looking forward."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F19",
+      "id": "F19",
+      "file": "stories/echoes-of-hoth/images/F19.webp",
+      "sha256": "56c3e5b61c5074bd4b596d5725c1f71435151710ca6df372d20c0f5b4920d811",
+      "locationGroups": [
+        "wayfarer-interior-connectors"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        }
+      ],
+      "observations": [
+        "The yoke is handled in the same connector, with the red pipe and warm hatch fixtures present behind it. The yoke's orange body and disconnected lead follow the aft-work setup."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F20",
+      "id": "F20",
+      "file": "stories/echoes-of-hoth/images/F20.webp",
+      "sha256": "66008ecd6f5177972cfe075bedd153c29383b2d7ecdcfa538abf3abd0e547fc2",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-f.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The octagonal opening reveals three louvred cabinets on the left, an ochre floor line, circular floor cover and panel to the left of the triangular witness window."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G01",
+      "id": "G01",
+      "file": "stories/echoes-of-hoth/images/G01.webp",
+      "sha256": "06c18292b17b9b2566bc2a4b437bc08c7c78493cdfd50237a3a68ce9accbc49c",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The deck retains the three louvred housings, circular hatch, ochre stripe and witness assembly. R4 stands beyond the floor cover."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G02",
+      "id": "G02",
+      "file": "stories/echoes-of-hoth/images/G02.webp",
+      "sha256": "3e53d230f6b1a14155f9fe1e8a2620564f2ebb6d869f0fceb383660b58ebad2e",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The lamp illuminates the triangular witness window. Its horizontal bar with the pale mark, panel to its left and nearby louvres agree with G01."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G03",
+      "id": "G03",
+      "file": "stories/echoes-of-hoth/images/G03.webp",
+      "sha256": "35fbe1688f498a76f205265d61cf903ebd18d85d832034bc7eb6283b6dfdb97e",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The comlink action uses the same deck approach. The witness bar, row of louvres and floor cover retain their positions."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G04",
+      "id": "G04",
+      "file": "stories/echoes-of-hoth/images/G04.webp",
+      "sha256": "af4c58de472bb6b79cc16d41846cf5be0cc31eecd1406589ef5d3f884660c8f2",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The orange yoke and free lead are foreground props. The control panel and triangular witness window stay next to each other on the rear bulkhead."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G05",
+      "id": "G05",
+      "file": "stories/echoes-of-hoth/images/G05.webp",
+      "sha256": "fb420a9d109c51b2e341ce0bb19298a37d9c8959250c2d8ac4a9de1875c2e6d1",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "R4's position near the louvres accounts for the foreground change. The witness bar and housing, stripe and circular cover still align with G01."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G06",
+      "id": "G06",
+      "file": "stories/echoes-of-hoth/images/G06.webp",
+      "sha256": "6e95e7a46cb147c3b360db40dc153590a64ecf670b322ec6296366cf07ed19a5",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The player works the isolated panel with R4 beside the triangular window. The connected test lead is a valid deeper-comparison state."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G07",
+      "id": "G07",
+      "file": "stories/echoes-of-hoth/images/G07.webp",
+      "sha256": "31aa3810a37c21f0439f45be69f8deb376ad08520f2ddd8b940f73f9c9d42757",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The work light illuminates the same bar through the triangular window. The nearby cable and unchanged witness geometry fit the continuing isolated comparison."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G08",
+      "id": "G08",
+      "file": "stories/echoes-of-hoth/images/G08.webp",
+      "sha256": "fd593ba396c7f17a337964c979d2cde6e76f5a2ae078917ae630f488903360e6",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The selector is immediately left of the witness window, with R4 to the right. The low lead and nearby louvres carry over from the preceding diagnostic setup."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G09",
+      "id": "G09",
+      "file": "stories/echoes-of-hoth/images/G09.webp",
+      "sha256": "d515372170cb0cd3811d6d9a4b417fc60f3bfe46c7ec1ba451be943345a8afe0",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The manual contact and green lamp are visible on the panel next to the unchanged witness bar. The image can depict the fresh contact before the page's release."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G10",
+      "id": "G10",
+      "file": "stories/echoes-of-hoth/images/G10.webp",
+      "sha256": "65be2062cb5010ed139c3c617592c8c2a9e49b821ecd6071a3ed36270a0fbfcc",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The note is written from near the threshold, with the full fixed sequence of louvres, stripe, cover and witness window behind it."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G11",
+      "id": "G11",
+      "file": "stories/echoes-of-hoth/images/G11.webp",
+      "sha256": "f4e9c329fe6efe879575deaaaf7f8b2ad9cf41af5db2865a78afa63ea8b8a31a",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The temporary test lead is now free and R4 is still aft by the louvres. The visible panel and triangular witness window match the established deck."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G12",
+      "id": "G12",
+      "file": "stories/echoes-of-hoth/images/G12.webp",
+      "sha256": "ff894afeb4c3b343345c5737544e84460696800cb3fe1c2568431a124416c271",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The supervised route verifies the same selector and protected physical witness. Its absent optional loop agrees with bypassing the deeper diagnostic branch."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G13",
+      "id": "G13",
+      "file": "stories/echoes-of-hoth/images/G13.webp",
+      "sha256": "066e765353c7583e657022b390f668a6db53e38f0319d052726cc0edd4195ef9",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The comlink is used beside the selector, with the empty jack and witness window maintaining the supervised-route layout."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G14",
+      "id": "G14",
+      "file": "stories/echoes-of-hoth/images/G14.webp",
+      "sha256": "933394ee2ab99ef2c5ebb4a35b8fb3e19a75abc622ac6684ef8fd5bf1d292f59",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        }
+      ],
+      "observations": [
+        "The orange triangular yoke stays disconnected. The close-up shows its three sockets and selector on the same textured deck without adding a second fixed station."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G15",
+      "id": "G15",
+      "file": "stories/echoes-of-hoth/images/G15.webp",
+      "sha256": "defb1f4f686ac688a14196fabed6aefaf93427edd829b3d4610f996bb621239c",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The lamp plays across the same triangular witness bezel and the horizontal bar with its pale index. Its crop excludes the selector panel."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G16",
+      "id": "G16",
+      "file": "stories/echoes-of-hoth/images/G16.webp",
+      "sha256": "0cf4acdde059eb262827d867ae5a265772c6cd96aebaeeb7f6b585e2a63e1387",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "uncertain",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The fixed clip and aft-deck fixtures line up. At native size, a separate thumb reaches the card and curled tips are visible below it. A large gap in the arch above makes the curled index and opposing contact hard to read."
+      ],
+      "resolutionCheck": "The external review flags the original glove. At the same exact export, verify that an opposing fingertip visibly meets the card beneath its left edge, or make that contact explicit in a repair."
+    },
+    {
+      "key": "echoes-of-hoth/scene/G17",
+      "id": "G17",
+      "file": "stories/echoes-of-hoth/images/G17.webp",
+      "sha256": "7c252dce615b81e70c7faeef685d560a2ee43abdb27ac6208b1ad48c60accd7a",
+      "locationGroups": [
+        "wayfarer-interior-connectors"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The hatch reveals the connector from the aft end. Pipe, louvres and vertical amber light reverse viewer side relative to F18 as expected."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G18",
+      "id": "G18",
+      "file": "stories/echoes-of-hoth/images/G18.webp",
+      "sha256": "cd90f57a2acea667e14e943bde451a2eab0db25900047a369ec8a7fa4145f66e",
+      "locationGroups": [
+        "wayfarer-interior-connectors"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The forward-looking pipe, amber strip and right-hand vent carry over from G17. The switch sits on the right hatch panel next to the corridor."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G19",
+      "id": "G19",
+      "file": "stories/echoes-of-hoth/images/G19.webp",
+      "sha256": "6927f4c50a5e6c9b433fe1382f08ee1fb8dc200533de5d293d1ab4272dfcf124",
+      "locationGroups": [
+        "cradle-hangar",
+        "wayfarer-interior-connectors"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The side observation slit shows nearby blue ice and the closing gate. Its position beyond the burgundy rail is separate from the three forward bridge panes."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/G20",
+      "id": "G20",
+      "file": "stories/echoes-of-hoth/images/G20.webp",
+      "sha256": "8ecc74a355ef8c2cf2b5dd501764952617b5c1843efc2c07ce8663d4ae36a93f",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-G20-berthed-bridge-window/G20.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-g.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "All three front panes in the first wide bridge view show an open snowfield with distant peaks and wind-driven snow. G19 and the arrival state place the ship inside the cradle berth."
+      ],
+      "correction": "Put nearby cut ice in the outer panes and show the small rectangular daylight exit ahead in the central pane. Keep the three-pane bridge frame and interior."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H01",
+      "id": "H01",
+      "file": "stories/echoes-of-hoth/images/H01.webp",
+      "sha256": "d946748a59fb1e17ed6dd10cceb8f45b54748db7e7069048aeb7ee2b8d7acfc1",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H01-berthed-bridge-window/H01.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "The snow panorama behind Sella and the pilot chair opens across the forward panes while the ship remains berthed."
+      ],
+      "correction": "Carry the G20 ice-lane arrangement into the visible pane areas. Preserve Sella and the bridge fittings."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H02",
+      "id": "H02",
+      "file": "stories/echoes-of-hoth/images/H02.webp",
+      "sha256": "6ddcaef70a19a9e5d82f708d424e2a6e24912313134e5fe7ca01c0139d646c93",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H02-berthed-bridge-window/H02.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "The yoke and hands are correctly in the foreground, but the forward panes above them expose a continuous open snowfield."
+      ],
+      "correction": "Repaint the panes as cut ice around the central daylight exit. Preserve the yoke, hands and bridge."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H03",
+      "id": "H03",
+      "file": "stories/echoes-of-hoth/images/H03.webp",
+      "sha256": "d94406ccd0d75b45e0f2d08733bffba09d2b3c0f09dd6eb050624c230e6b6fab",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H03-berthed-bridge-window/H03.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "Behind the console, the mountains and blowing snow span the three panes before lift."
+      ],
+      "correction": "Replace the panorama with the berth lane and centered rectangular exit. Preserve the angled console view."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H04",
+      "id": "H04",
+      "file": "stories/echoes-of-hoth/images/H04.webp",
+      "sha256": "ee9f377411473ea132a0ab902845126547558eb21892c7a9a9c0648e4ca4c910",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H04-berthed-bridge-window/H04.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "The close-up uses the same bridge console, but the exposed leftmost pane gives an unobstructed exterior mountain horizon."
+      ],
+      "correction": "Show nearby cut ice in the single visible outer-pane crop. Preserve the comlink and glove."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H05",
+      "id": "H05",
+      "file": "stories/echoes-of-hoth/images/H05.webp",
+      "sha256": "4a284034122a113ae4ef138b62d81e1a73969b2fed606d404da9ab2f1f352929",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H05-berthed-bridge-window/H05.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "Sella works at the console while all three panes show blowing snow and distant mountains. The brightening ice opening described in this beat is missing."
+      ],
+      "correction": "Keep close lane walls in the outer panes and brighten the small rectangular daylight opening in the center."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H06",
+      "id": "H06",
+      "file": "stories/echoes-of-hoth/images/H06.webp",
+      "sha256": "0b6cf4281d7793a170d01fe0aceffa07715ead6d9fd0eaf5791b7abdf9425d32",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H06-berthed-bridge-window/H06.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "The dossier view looks over the chair toward the same open panorama while the handover is still taking place in the berth."
+      ],
+      "correction": "Replace exterior imagery within the panes with the lane and centered exit. Keep both packets and the desk."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H07",
+      "id": "H07",
+      "file": "stories/echoes-of-hoth/images/H07.webp",
+      "sha256": "f778772163b44e4a92bae8388915fdde407feaaec134f213ea4dd40dea81df69",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H07-berthed-bridge-window/H07.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "The window background behind Sella and the papers shows mountains and blown snow while docked."
+      ],
+      "correction": "Keep the visible outer view against cut ice and show the centered daylight exit only through its visible area."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H08",
+      "id": "H08",
+      "file": "stories/echoes-of-hoth/images/H08.webp",
+      "sha256": "b51edc76cb0a55a6b7662f8555351fc735c2ac79a4907c166f75f8bfb1e8eac7",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H08-berthed-bridge-window/H08.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "The active-console close-up exposes the same exterior landscape across the bridge panes during the berth procedure."
+      ],
+      "correction": "Show nearby cut ice and the same centered lane exit. Keep the controls and glove."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H09",
+      "id": "H09",
+      "file": "stories/echoes-of-hoth/images/H09.webp",
+      "sha256": "3b4d20e7de19b03c4abc785ecace920f23694d52a194144e9daf2512abc94bad",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H09-berthed-bridge-window/H09.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "The right pane shows a dark cave mouth set in an exterior cliff, while the other panes look over the snowfield. The ship is still inside the chamber and faces the departure lane."
+      ],
+      "correction": "Remove the exterior reverse view. Reuse the G20 direction, with nearby ice and a small rectangular opening down the lane."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H10",
+      "id": "H10",
+      "file": "stories/echoes-of-hoth/images/H10.webp",
+      "sha256": "126cefe008cee43699ac1bae267b6fcefaee7651828b5b4f27080a64fc87dc41",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H10-berthed-bridge-window/H10.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/sella.webp",
+          "sha256": "6fdbe5b88c3752e1614d0ef3f7a286591b6c137dc4fd17ef0cd93acfcaeb377d"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "Sella works beside the cabinet as the open exterior horizon remains visible behind the chair."
+      ],
+      "correction": "Keep the exterior as the ice lane through the exposed panes while preserving Sella and the cabinet action."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H11",
+      "id": "H11",
+      "file": "stories/echoes-of-hoth/images/H11.webp",
+      "sha256": "8fdadc802e6371eec307af0b04d0653a99ed7cad45df94f8aebef31786cac86c",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H11-berthed-bridge-window/H11.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "The open snowfield and mountains persist in the windows. This beat calls for the ice opening to brighten as a rectangle."
+      ],
+      "correction": "Keep outer panes against cut ice and make the small rectangular exit brighter at center."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H12",
+      "id": "H12",
+      "file": "stories/echoes-of-hoth/images/H12.webp",
+      "sha256": "04bca6ed69421ba9946bf868625fcf32983f5eca3ffcb6311df55e4aea693700",
+      "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-H12-berthed-bridge-window/H12.webp",
+      "locationGroups": [
+        "bridge-berthed"
+      ],
+      "locationResult": "fail",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/bridge.webp",
+          "sha256": "c4a7beda0cd9f9fa2df8e4549025939e6bb87a883f143b8ade5f4fd095c22bd4",
+          "archiveFile": "stories/echoes-of-hoth/art-src/corrections/before-continuity-bridge-berth-windows-board/bridge.webp"
+        }
+      ],
+      "observations": [
+        "The restraint buckle is visibly being fastened before the prose's subsequent climb. All three panes already expose the open snowfield."
+      ],
+      "correction": "Use the still-berthed lane view behind the jump-seat action. Keep both hands and buckle halves."
+    },
+    {
+      "key": "echoes-of-hoth/scene/H13",
+      "id": "H13",
+      "file": "stories/echoes-of-hoth/images/H13.webp",
+      "sha256": "626a105a05406263fd72d0593a06779e4b9351ce6754a3019b99229d619cc779",
+      "locationGroups": [
+        "space-exterior-and-cabin"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/wayfarer.webp",
+          "sha256": "77cdfe1e5b65e5026219eb112d4c549d22b6c09045fcde893779d953bd52a55f"
+        }
+      ],
+      "observations": [
+        "The transport is already clear of the berth. Its forward quarter shows the ochre band and red dorsal unit against the planet, consistent with the Wayfarer board and H18/H20."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H14",
+      "id": "H14",
+      "file": "stories/echoes-of-hoth/images/H14.webp",
+      "sha256": "99c02aa3c5a491b98a8b7d3db81cd02603869b31ca251af3babe62ff920c2ea2",
+      "locationGroups": [
+        "external-service-hatch"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The white cloth is held outside the western station's marked service hatch. Its exterior rectangular frame and nearby marker are compatible with the separate access shown in C03's route context."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H16",
+      "id": "H16",
+      "file": "stories/echoes-of-hoth/images/H16.webp",
+      "sha256": "481a580c043a0a6d8f87fae368c2b137dca53fa00b75706e8f989857907696b1",
+      "locationGroups": [
+        "coupling-deck"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "stories/echoes-of-hoth/references/couplingDeck.webp",
+          "sha256": "e3cf443881d7c744c0ac786047c540f4d175670d516c400008bbb08052511e5e"
+        }
+      ],
+      "observations": [
+        "The aborted check remains at the berth. R4 isolates the aft panel, and the louvres, triangular witness bar, stripe and floor cover match the earlier deck views."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H18",
+      "id": "H18",
+      "file": "stories/echoes-of-hoth/images/H18.webp",
+      "sha256": "dee47afd9a0fc3434a3b837d17d406d974fc15b3796b084c97524a19e3495296",
+      "locationGroups": [
+        "space-exterior-and-cabin"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/wayfarer.webp",
+          "sha256": "77cdfe1e5b65e5026219eb112d4c549d22b6c09045fcde893779d953bd52a55f"
+        }
+      ],
+      "observations": [
+        "The rear-quarter view shows the same dorsal blister, bow stripe, cargo modules and three amber engine exhausts. The altered image direction is a camera change."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H19",
+      "id": "H19",
+      "file": "stories/echoes-of-hoth/images/H19.webp",
+      "sha256": "47c6ffd114bd0fbecd5c5e64f37dda32b6132fd339086d947451ccb4ba69fdf8",
+      "locationGroups": [
+        "space-exterior-and-cabin"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "observations": [
+        "The assigned space has a small ship-side pane, burgundy pipe and caged lamp. Stars are appropriate after launch. Both gloves visibly wrap the cup."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/H20",
+      "id": "H20",
+      "file": "stories/echoes-of-hoth/images/H20.webp",
+      "sha256": "db20e8107263d746051199a501b1c8f2cda3e167aa555728801c2172f5a4cb9d",
+      "locationGroups": [
+        "space-exterior-and-cabin"
+      ],
+      "locationResult": "pass",
+      "sceneSource": "stories/echoes-of-hoth/act-h.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/wayfarer.webp",
+          "sha256": "77cdfe1e5b65e5026219eb112d4c549d22b6c09045fcde893779d953bd52a55f"
+        }
+      ],
+      "observations": [
+        "The aft view resolves the three amber engines, red dorsal blister and ochre bow band. Its view of the planet is appropriate after departure."
+      ]
+    }
+  ],
+  "totals": {
+    "pass": 74,
+    "fail": 17,
+    "uncertain": 1,
+    "unreviewed": 0
+  }
+}

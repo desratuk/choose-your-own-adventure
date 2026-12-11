@@ -60,7 +60,7 @@ You realise that the distant receiver has given you an opening no human accusati
 The Doctor does not gloat. He suggests a read-only link through the relay's protected monitor branch, supervised by Arthur and visible to Krail. Nobody needs to steal the case. Its owner needs to let his own command see what it actually contains.`),
 s('H05','Read Without Rewriting','relay',['arthur','krail','surveycase'],`Arthur connects the survey case to a separate protected monitoring lead under Krail's supervision; no loopback plug inserted at desk yet.`, `Arthur makes the read-only connection only after Krail isolates the case's external port. The Doctor translates the port markings; Arthur checks the Earth-side voltage and keeps the guard over every unrelated terminal. The test draws its fixed allowance from holding power.
 
-On the relay recorder, the archive sounds like a rough sequence of tones mixed with clipped voices. You recognise the shelter protest, the surgery response and Krail's own instruction to remain indoors. The raw store has kept more of the valley than its final zero admits.
+On the relay recorder, the archive sounds like a rough sequence of tones mixed with clipped voices. Miriam picks out the surgery response from her call notes. Beside it on the tape are the protest from the shelter and Krail's order to remain indoors. The raw store has kept more of the valley than its final zero admits.
 
 Miriam notes the start and end of the sample without adding a spoken interpretation over it. Her written list can explain what the sound means later. Recording commentary on top of the source would make it harder to compare with the original.
 

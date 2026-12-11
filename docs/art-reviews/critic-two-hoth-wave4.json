@@ -1,0 +1,719 @@
+{
+  "reviewer": "critic-two",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/D20",
+      "kind": "scene",
+      "id": "D20",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D20.webp",
+      "sha256": "0f141a8ad3c5d64df58c815574c4155a5e555ae83acc46c44671825b42dad11f",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D20.png",
+      "sourceSha256": "873142a205f176f8acc91fb0a4e94c4283cc0912742db1dca60d93ce5b442225",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D20.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Corrected open left glove shows four fingers plus thumb, natural pinky and wrist. Three amber displays and clear desk."
+      ],
+      "resolvesFindingsFrom": [
+        "critic-two-hoth-wave3.json"
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E02",
+      "kind": "scene",
+      "id": "E02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E02.webp",
+      "sha256": "9551c1f6f77d4d475f5d6848fff5708b2bae1d1b9f8638085297fa550fb0b372",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E02.png",
+      "sourceSha256": "a487adc39afc549a955af9a864ede840269068fcf18ec24f0298ab46b6df4320",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E02.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Six open top-row jacks. One square green acknowledgement now on desk near printer, with coherent five-digit comlink grip."
+      ],
+      "resolvesFindingsFrom": [
+        "critic-two-hoth-wave3.json"
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E15",
+      "kind": "scene",
+      "id": "E15",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E15.webp",
+      "sha256": "e7f63cdd0d3266c3fe20c09fab0badf6bf9b8175be775f9768b177902e5bd11a",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E15.png",
+      "sourceSha256": "605f27effecefd6ec40d7cbf8aff6cc251ce18b26dc79353f8034ededa76ee0b",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E15.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Two-button box and one curved lead match E12/E13. Correct two glove grips and card still shows one mark."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E16",
+      "kind": "scene",
+      "id": "E16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E16.webp",
+      "sha256": "498fb7039905eb7b9cc63d93a22ce44f09c5b73e00de18b1d2d31352ea9464e7",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E16.png",
+      "sourceSha256": "43c789cadd46b6819f6437125878d48b492f81d68312071098deb4d5c9ef2480",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/drav.webp",
+          "sha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E16.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Drav’s near left sleeve carries one medical patch. Coherent grips on same closed two-strap bag beside tied-back thermal screen."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E17",
+      "kind": "scene",
+      "id": "E17",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E17.webp",
+      "sha256": "8eb8aa5b5931c9709eb714ceae92d8e72fc445f644b0c9d3412f95babff7d61c",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E17.png",
+      "sourceSha256": "3c5ae0689b08f616814ae801ff705dec1faa430179eb9e9db2f06cce463286fc",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E17.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Empty screened landing, closed service pouch and plausible grips. Correct blue corridor and amber lights."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E18",
+      "kind": "scene",
+      "id": "E18",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E18.webp",
+      "sha256": "aef73c5f1d6cc25819ad0961a74dc0da89ba6438d113778c7547f9548c5828e7",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E18.png",
+      "sourceSha256": "d1d4afcc8210ad24e33e67bb2d6ef2898ca0980c44ec361947a96c5974bb4677",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E18.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Two bracing gloves, small square speaker, single direction of yellow route markers and empty corridor."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E19",
+      "kind": "scene",
+      "id": "E19",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E19.webp",
+      "sha256": "a211ec441b26e31e6801a81e97ceedb152c6e6c7b9486767cd1efceeabf616c0",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E19.png",
+      "sourceSha256": "523cae0ef2f8c32b016d778397441ed778759dcfca2a35148e5eaa637aeaa9a9",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E19.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Two pinches hold paper outside the square guard. Airflow bends paper toward duct; hands stay clear of fan."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/E20",
+      "kind": "scene",
+      "id": "E20",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E20.webp",
+      "sha256": "b98997f1a26bc67e2ff9e2b59eff633297429d2a8ab71d61d5f89245065d04d2",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E20.png",
+      "sourceSha256": "63a47e7b8b5cff93333efd956041687bb56688ffd6c029f67e1c59515b8a5207",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E20.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "One cropped rail grip, closed yellow-framed door and coherent descending stair; Drav outside view."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F01",
+      "kind": "scene",
+      "id": "F01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F01.webp",
+      "sha256": "4d8d2b8a69d93aa82a84529402aa2aef64d19409ff92a6641e554658021e0411",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F01.png",
+      "sourceSha256": "856dab6790dfbe5c88e5654a74ae69cc95633620771195beca0b3aef84aae566",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/drav.webp",
+          "sha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F01.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Only Drav at E20 landing, correct left patch, rust scarf and closed bag. No refuge port on scheduled branch door."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F02",
+      "kind": "scene",
+      "id": "F02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F02.webp",
+      "sha256": "a7807f6031a36a55951f5919a898fa4a6fe57debbb3624577dc4fc1ae5b823d9",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F02.png",
+      "sourceSha256": "947e8343e43d78e0eeec5c18f057b660680fa064322519708b4e47af2ffd3f35",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F02.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Port and hinge handedness correctly reverse the refuge interior board. One gloved latch grip and a glimpse of one bench only."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F03",
+      "kind": "scene",
+      "id": "F03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F03.webp",
+      "sha256": "b1cd31947bede4cd5fc71e46bec5575f6885fc2989aa469679b63f04c96db134",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F03.png",
+      "sourceSha256": "d9694a5c541e09cc655870fe9411b2ffcd1518a306261e2e6d4f75b8f9445f74",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplers.webp",
+          "sha256": "2e2a89d1795444b49da5d95e0463fc8b49eba734ae9ed47fd28f94a23f79c15b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F03.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Two matching square blue/red blocks, circular socket on each, visibly raised blue latch and red unchanged. Hands clear of guarded blades."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F04",
+      "kind": "scene",
+      "id": "F04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F04.webp",
+      "sha256": "f0fe43b5f57142fd46403c680f25ed397ec61ab71ff64ae26bec2f2c89d649e4",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F04.png",
+      "sourceSha256": "75d3ab4328eccbc3921567e899d7dfca460978bfe3693dabe29bf8074afc4b88",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/drav.webp",
+          "sha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F04.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Drav at marked split with one closed bag and anatomical left patch. No other characters."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F05",
+      "kind": "scene",
+      "id": "F05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F05.webp",
+      "sha256": "22157a59e7db90c048343d2fc831ec9fac61cd29f5f890f5417c399befa4742e",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F05.png",
+      "sourceSha256": "c2871f7138a2fbf44500c094f555f8af58c054d2b5fa6bca555d63a65c70cbc8",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/couplers.webp",
+          "sha256": "2e2a89d1795444b49da5d95e0463fc8b49eba734ae9ed47fd28f94a23f79c15b"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F05.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Blue latch seated, unchanged red return and motionless guarded fan. Coherent pressing and bracing gloves."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F06",
+      "kind": "scene",
+      "id": "F06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F06.webp",
+      "sha256": "fd4768a4c0eea86e6a1ac8f3a51169f18b0c4bf5d668cf7d14855fd3ad8ba014",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F06.png",
+      "sourceSha256": "d1f357a1239bbf2eba1eb0d3783dedc9ca7ed31bf7c1d2b45cc2b91c9c13d279",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F06.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Two blue benches and one red locker match refuge board. One plain count card, coherent grip, no additional cast."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F07",
+      "kind": "scene",
+      "id": "F07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F07.webp",
+      "sha256": "913ce29bbb554bb825d56d660dae0383a2879efe4125fec72aa603c2310017c6",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F07.png",
+      "sourceSha256": "c4a0245d7751bdaf8b249bcb96b63466e6b220d79aba8e8e341c0c0df1660dab",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/repeater.webp",
+          "sha256": "f6ac7ec02c80ac65b913d67e9328225ff6026e2d7a27d90672e5d0a63da06d7f"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F07.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Two black aerials, one ivory button and one green square on repeater. Two plausible gloves and recognizable refuge."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F08",
+      "kind": "scene",
+      "id": "F08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F08.webp",
+      "sha256": "89770c11c1c862a947dd7905597d972c5302d5bd1f314533d3631f833f68f1e3",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F08.png",
+      "sourceSha256": "ee382c0ad62db23c1b18e0fe7167ce1bd5873b693b7a22f24d92c9f263fe6274",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/refuge.webp",
+          "sha256": "0c915cacfdb3ab9d305b7d99315e581fea306bea26d0da3e630e74237b7dab1a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F08.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Empty matching refuge, both benches and red locker, fan still. One coherent grip drawing door nearly closed."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F09",
+      "kind": "scene",
+      "id": "F09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F09.webp",
+      "sha256": "835031a3448057179b85cb3986acca8160c58f45686f7e28271107bc28be057b",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F09.png",
+      "sourceSha256": "0d4acd20090deb82a78f3a0956e432c538e22aff1ee780839bf2ec7e8f8a9432",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/surveyMast.webp",
+          "sha256": "d0d2298253d3461b26c94634c8a95ef319e0c7a7284042892fcedcae3e6ba1ac"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F09.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Upper cable on ridge, orange pennant and ribbed hatch match survey board. Dark strip and sheltered rail, escorted group outside frame."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F10",
+      "kind": "scene",
+      "id": "F10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F10.webp",
+      "sha256": "4c6849ce90372f11d6f8e0e0debbba3f014272058c8835bd90505dbefe3271ca",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F10.png",
+      "sourceSha256": "8596d0e3350d337a5cbe40041cffc68b033406c9a2da2729c5cd1cbf87453490",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F10.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Single glazed receiving leaf, final WebP x886–1199/y0–799",
+          "detail": "The same forward view toward the loading bridge and yellow floor stripe has its open leaf on the right jamb. C09 puts that leaf on the left jamb when viewed toward the same bridge, with the same recessed grip and window.",
+          "fix": "Place the open leaf and matching handle on the C09 left pivot side while retaining the clear passage and crate-free threshold."
+        }
+      ],
+      "observations": [
+        "One horizontal glazed pane, one five-digit hand and empty striped path to correctly docked Wayfarer."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F11",
+      "kind": "scene",
+      "id": "F11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F11.webp",
+      "sha256": "12fa335e3c9dc06355233881dbecaa7b7c506ef69da0142fed35c5bbcba6ea1a",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F11.png",
+      "sourceSha256": "072e2e559f5d15390fcbb7d4a1c1719248b51fa15d5b0da86dfccbe26f9922d5",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F11.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "One unreadable receipt between coherent cropped gloves at ship vestibule, no optional gear or crowd."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F12",
+      "kind": "scene",
+      "id": "F12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F12.webp",
+      "sha256": "d08ffbc19bd28dc1f46baaecfc8a63170c5271efb0005b4696e2c840e45624ef",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F12.png",
+      "sourceSha256": "ec3dd7ca27713f8171ec86befc2b00f527f45925bb6c1ddb6e2904d2ef6b7885",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F12.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Two distinct hands clear of closed lift. One amber status light and two square controls establish hardware."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F13",
+      "kind": "scene",
+      "id": "F13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F13.webp",
+      "sha256": "2515902a49afdfe8374006fdf8d01465fc2c1341e8635275251dcdc95505c2a6",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F13.png",
+      "sourceSha256": "653f6cdad02160cb7fb4f7fb9820b93f65dccb44e6df9692dc24fa364734b1dc",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F13.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Same two controls, one light and door as F12. Five-digit hand at lower button and visible level threshold."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F14",
+      "kind": "scene",
+      "id": "F14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F14.webp",
+      "sha256": "286f025a4d9e6e27c7b7ff6fb004714a57e165790c428d353107f682faac60ff",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F14.png",
+      "sourceSha256": "796ed38eaf396569e5d6ca5c173f08c66ff4c867ba81af14c95f0b91c055e2e9",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F14.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Same closed doors and fixed panel, two coherent rail grips. One overhead position indicator and clear lane."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F15",
+      "kind": "scene",
+      "id": "F15",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F15.webp",
+      "sha256": "7b709215d8b8b90d9edbca0fae2db16019a9be2d9931fcb7ae9f660a9d376922",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F15.png",
+      "sourceSha256": "33bc60d6815cddd10037f43d8aabc8a46a60cd2732dd6ae9f6716080561efb3c",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F15.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F15.png"
+      ],
+      "result": "fail",
+      "issues": [
+        {
+          "region": "Lift-wall triangle, final WebP x179–228/y284–352",
+          "detail": "F12 and F13 establish a right-pointing painted triangle on the ice just left of the lift. The same marking reverses to a left-pointing flat painted triangle here, with no light housing or other physical sign of a switchable withdrawal indicator.",
+          "fix": "Keep the prior fixed mark and use a separate lit left-pointing withdrawal marker, or show an unmistakably switchable lamp at this position."
+        }
+      ],
+      "observations": [
+        "Two hands close and secure control cover, lift remains shut."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F16",
+      "kind": "scene",
+      "id": "F16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F16.webp",
+      "sha256": "28ff6236ee8b2901d97b0d7d7e8fcb37e48a0e8c3fa56778c19549bee0db4a9e",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F16.png",
+      "sourceSha256": "3d3dff0c71413a5ff73f5697a1b17a2ad7c2f047c0b9a79212263c6d9e538e03",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F16.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Ice steps transition into bolted steel stairs at ship threshold. Coherent hand on continuous rail."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F17",
+      "kind": "scene",
+      "id": "F17",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F17.webp",
+      "sha256": "9481622967da77759d128055d5f0c08c0a00b8d0b37721cb41929fe7309211c8",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F17.png",
+      "sourceSha256": "52012a671c7a9487d70e2af40fd72a9377af18acfc5b4ae53b54756a7b72d3aa",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F17.webp"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Ship-side gate with same bolted center panel. Hands on edge and sill, sliver of blue base stair remains."
+      ]
+    },
+    {
+      "key": "echoes-of-hoth/scene/F18",
+      "kind": "scene",
+      "id": "F18",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F18.webp",
+      "sha256": "f690794ebc66c5272a5a520f60af7413963a5db33d95d1e347428b159accfbc3",
+      "sourceFile": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F18.png",
+      "sourceSha256": "36db85b0b72f2e5d39089c14f6b8cc5eaabcc46acb93457426c834f0c724e7bf",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/F18.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/F18.png"
+      ],
+      "result": "pass",
+      "issues": [],
+      "observations": [
+        "Five bracing digits, one overhead burgundy rail and ochre line, empty connector valid across both crew arrivals."
+      ]
+    }
+  ]
+}

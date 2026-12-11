@@ -467,7 +467,7 @@
       "stage": "source PNG and game WebP",
       "issues": [
         {
-          "region": "left foreground glove, source x100–660 y350–800",
+          "region": "left foreground glove, source x100\u2013660 y350\u2013800",
           "detail": "Six digits: thumb at left, four upward fingers, and an extra right-facing digit at approximately (600,625).",
           "fix": "Remove the extra right-facing digit; redraw the outer palm edge so the glove has four fingers and one thumb."
         }
@@ -739,7 +739,7 @@
       "stage": "source PNG and game WebP",
       "issues": [
         {
-          "region": "foreground open inspection well, source x730–1110 y800–900",
+          "region": "foreground open inspection well, source x730\u20131110 y800\u2013900",
           "detail": "The same inspection well now has five insulated gold-topped contacts, while B05 shows seven; fixed machinery changes between adjacent actions.",
           "fix": "Keep a single fixed terminal layout between B05 and B08; redraw this row with the same seven contacts and base spacing."
         }
@@ -954,7 +954,7 @@
       "stage": "reference WebP",
       "issues": [
         {
-          "region": "upper row rear three-quarter Gallimimus, x1160–1350 y120–400",
+          "region": "upper row rear three-quarter Gallimimus, x1160\u20131350 y120\u2013400",
           "detail": "This full-body study has a torso, tail and limbs but no readable neck or head; the long-neck silhouette disappears entirely unlike the adjacent front/side/rear studies.",
           "fix": "Restore the long neck and small head in the rear three-quarter study, connected visibly above the shoulders and matching the other views."
         }
@@ -963,7 +963,13 @@
       "viewedFiles": [
         "/Users/carl/src/create-your-own-adventure-opus/stories/isla-nublar-after-hours/references/gallimimus-1993.webp"
       ],
-      "snapshotSha256": "a1efdf2b10f03bdeaa829fffd96284ff9b39ded7b081fab52e39949d73588313"
+      "snapshotSha256": "a1efdf2b10f03bdeaa829fffd96284ff9b39ded7b081fab52e39949d73588313",
+      "adjudication": {
+        "result": "upheld",
+        "sha256": "a1efdf2b10f03bdeaa829fffd96284ff9b39ded7b081fab52e39949d73588313",
+        "detail": "Re-viewed full sheet and native-resolution crop x650\u20131536/y0\u2013420. Top row has five distinct full-body silhouettes. Side-profile body at x~900 connects to neck/head at x~1120/y25 and a tail pointing left. Separate rear-three-quarter body at x1165\u20131348/y125\u2013400 has its own two legs, hanging forelimb and right-curving tail, separated from side profile by clear paper-white gap. It has no connected neck/head. Far-right rear study has its own neck/head at x~1430/y25. Finding is not a mistaken segmentation of the side-profile tail.",
+        "evidenceCrop": "/tmp/critic-two-gallimimus-topology.png"
+      }
     },
     {
       "key": "isla-nublar-after-hours/reference/hand-radio",
@@ -1130,7 +1136,7 @@
       "stage": "reference WebP",
       "issues": [
         {
-          "region": "hand-for-scale inset, x750–1045 y545–990",
+          "region": "hand-for-scale inset, x750\u20131045 y545\u2013990",
           "detail": "The plug is drawn roughly thumb-tip size in the palm, contradicting the specified palm-sized body and the larger detailed views.",
           "fix": "Enlarge the inset plug body to fill the palm; retain two silver pins, yellow collar and black pull loop."
         }
@@ -1153,7 +1159,7 @@
       "stage": "reference WebP",
       "issues": [
         {
-          "region": "interior exchange establishing panel, central entrance x395–485 y510–710",
+          "region": "interior exchange establishing panel, central entrance x395\u2013485 y510\u2013710",
           "detail": "Interior front entrance is a square-topped green door under a large glazed arched transom, while exterior front/detail show a solid arched green door filling the arch.",
           "fix": "Redraw the interior face of the entrance as the same full-height solid bottle-green arched door, without the additional glazed transom."
         }
@@ -1193,7 +1199,7 @@
       "stage": "reference WebP",
       "issues": [
         {
-          "region": "open-case study, x970–1440 y10–420",
+          "region": "open-case study, x970\u20131440 y10\u2013420",
           "detail": "Opening the case removes the copper seal entirely and turns the three populated data windows into empty wells. The solid lid has none of the three glazed apertures or round seal aperture required by the updated fixed-display design.",
           "fix": "Redraw open lid with three apertures plus small round aperture; show the same populated windows and copper seal fixed in the case body."
         }
@@ -1262,7 +1268,7 @@
       "stage": "source PNG and game WebP",
       "issues": [
         {
-          "region": "Doctor's long left scarf tail, x510–640 y520–930",
+          "region": "Doctor's long left scarf tail, x510\u2013640 y520\u2013930",
           "detail": "The left tail continues after its third plum band into additional ochre and rust bands, ending in rust fringe, unlike the fixed reference where both tails end in plum after the same repeated stripe count.",
           "fix": "Keep the fixed scarf length/stripe repeat; end both tails with the reference plum band and plum fringe."
         }
@@ -1330,7 +1336,7 @@
       "stage": "source PNG and game WebP",
       "issues": [
         {
-          "region": "right voltmeter, source x1225–1395 y260–380",
+          "region": "right voltmeter, source x1225\u20131395 y260\u2013380",
           "detail": "Two black meter needles radiate from the same pivot, one to zero and another near 230; the reference meter and A06 have a single pointer.",
           "fix": "Remove the zero-pointing diagonal and retain one coherent pointer for the intended reading."
         }
@@ -1367,8 +1373,8 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "Krail torso and arms, source x395–765 y390–675",
-          "detail": "Krail has three arms and three hands: an extra trailing arm/hand at x400–465,y450–650 alongside both normal arms.",
+          "region": "Krail torso and arms, source x395\u2013765 y390\u2013675",
+          "detail": "Krail has three arms and three hands: an extra trailing arm/hand at x400\u2013465,y450\u2013650 alongside both normal arms.",
           "fix": "Remove the extra trailing arm/hand completely; retain exactly two arms with two fingers and one thumb on each hand."
         }
       ],
@@ -1399,7 +1405,7 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "right voltmeter, source x845–1040 y290–445",
+          "region": "right voltmeter, source x845\u20131040 y290\u2013445",
           "detail": "Two black needles form a V from the same pivot, one pointing to zero and one near 230, unlike the single-pointer reference.",
           "fix": "Remove the extra zero-pointing needle and leave one pointer for the intended reading."
         }
@@ -1523,7 +1529,7 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "background exchange entrance, x150–245 y240–480",
+          "region": "background exchange entrance, x150\u2013245 y240\u2013480",
           "detail": "Interior entrance uses a rectangular green door under a large arched glazed transom, inconsistent with solid arched exterior door and B01.",
           "fix": "Replace door and transom with the matching full-height solid bottle-green arched leaf."
         }
@@ -1555,12 +1561,12 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "background exchange entrance, x440–580 y310–640",
+          "region": "background exchange entrance, x440\u2013580 y310\u2013640",
           "detail": "Rectangular green interior door plus large glazed arched transom conflicts with solid arched exterior leaf and B01.",
           "fix": "Use the same full-height solid arched green door as exterior/B01."
         },
         {
-          "region": "wall clock, x1230–1460 y15–280",
+          "region": "wall clock, x1230\u20131460 y15\u2013280",
           "detail": "Clock reads about 7:15, whereas B01 and B04 show about 7:45 earlier in this exchange sequence.",
           "fix": "Advance the clock consistently after B04, for example about 7:50; keep one shared timeline across exchange scenes."
         }
@@ -1648,7 +1654,7 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "wall clock, x1255–1520 y10–345",
+          "region": "wall clock, x1255\u20131520 y10\u2013345",
           "detail": "Clock reads about 6:50, moving backwards from B01/B04's approximately 7:45 and B06's 7:15.",
           "fix": "Set a coherent later clock time in sequence; use one shared exchange timeline."
         }
@@ -1684,7 +1690,7 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "background wall clock, x565–645 y265–350",
+          "region": "background wall clock, x565\u2013645 y265\u2013350",
           "detail": "Clock reads about 7:10, earlier than B01/B04 (~7:45) despite being later in the exchange sequence.",
           "fix": "Set a coherent later clock time following preceding exchange scenes."
         }
@@ -1720,12 +1726,12 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "exchange rear elevation, x540–840 y10–705",
+          "region": "exchange rear elevation, x540\u2013840 y10\u2013705",
           "detail": "Rear entrance is depicted as the front arched green door beneath a near bellcote. Reference rear elevation has a rectangular off-centre service door and plain gable, with bellcote at the opposite/front end.",
           "fix": "Redraw rear yard facade using the reference rear rectangular off-centre door and relocate visible bellcote to far front roof end."
         },
         {
-          "region": "Doctor left scarf tail, x105–260 y685–900",
+          "region": "Doctor left scarf tail, x105\u2013260 y685\u2013900",
           "detail": "Tail adds ochre/rust after the expected final plum, ending rust rather than reference plum.",
           "fix": "End tail with fixed reference plum band/fringe and matching repeat length."
         }
@@ -1787,12 +1793,12 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "relay backdrop, x1040–1455 y0–505",
+          "region": "relay backdrop, x1040\u20131455 y0\u2013505",
           "detail": "Relay changes into a tall stepped/two-storey building with roughly five TV-style aerials. Reference/A01 show one-storey long red-brick block, east glass extension, and exactly two lattice masts.",
           "fix": "Replace backdrop with correct fixed relay architecture and two masts."
         },
         {
-          "region": "both scarf ends, x560–700 y700–860 and x960–1080 y680–840",
+          "region": "both scarf ends, x560\u2013700 y700\u2013860 and x960\u20131080 y680\u2013840",
           "detail": "Both tails add ochre/rust after final plum and end rust instead of the reference plum.",
           "fix": "Match reference repeat count and end both tails in plum/fringe."
         }
@@ -1878,7 +1884,7 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "Doctor's left scarf tail, x250–345 y790–980",
+          "region": "Doctor's left scarf tail, x250\u2013345 y790\u2013980",
           "detail": "Tail continues ochre/rust after plum and ends rust, unlike fixed plum-ended reference.",
           "fix": "Match the reference repeat length and end in plum band/fringe."
         }
@@ -1954,12 +1960,12 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "Doctor's left shoulder, x435–515 y395–485",
+          "region": "Doctor's left shoulder, x435\u2013515 y395\u2013485",
           "detail": "Doctor wears Krail's maroon shoulder disc on his chestnut coat; the Doctor reference has no armour disc.",
           "fix": "Remove the maroon disc and restore plain chestnut coat shoulder."
         },
         {
-          "region": "foreground survey case, x850–1345 y775–985",
+          "region": "foreground survey case, x850\u20131345 y775\u2013985",
           "detail": "Unlisted survey case appears on desk despite page cast and prompt requiring Doctor comparing circuit plan/socket; it also gains a brown carry handle and brass corner fittings absent from graphite strap-only reference.",
           "fix": "Remove the unlisted survey case from this scene; keep empty desk or the specified circuit material."
         }
@@ -1987,12 +1993,12 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "Krail hand on lid, source x390–625 y330–505",
+          "region": "Krail hand on lid, source x390\u2013625 y330\u2013505",
           "detail": "Hand on lid has three thick fingers plus a separate thumb (four digits total), exceeding Krail's exactly two fingers plus thumb.",
           "fix": "Remove one thick finger; rebuild the grip with exactly two fingers and one thumb."
         },
         {
-          "region": "open survey case, x280–960 y430–900",
+          "region": "open survey case, x280\u2013960 y430\u2013900",
           "detail": "Data windows and copper seal are attached to raised lid while case body is empty; updated design requires a fixed display in body visible through lid apertures.",
           "fix": "Move the three windows and seal to fixed display plane in body; put matching apertures in lid."
         }
@@ -2029,7 +2035,7 @@
           "fix": "Remove near relay building; carry cable to a relay duct and show only distant correct two masts above quarry rim."
         },
         {
-          "region": "scout front, x435–755 y435–815",
+          "region": "scout front, x435\u2013755 y435\u2013815",
           "detail": "Scout simultaneously has solid closed hatch and deployed three-step hatch panel below it. Reference hatch itself folds down into steps.",
           "fix": "For specified closed hatch, fold/retract the stair panel; preserve cable exiting a small lower cable recess."
         }
@@ -2114,7 +2120,7 @@
           "fix": "Redraw scene from inside the service corridor, closed cable-room door ahead, shaded lamp and only leakage at external threshold."
         },
         {
-          "region": "Doctor right scarf tail, x835–930 y750–900",
+          "region": "Doctor right scarf tail, x835\u2013930 y750\u2013900",
           "detail": "Tail ends in added ochre/rust instead of reference plum.",
           "fix": "Keep reference repeat count and plum end/fringe."
         }
@@ -2180,7 +2186,7 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "Arthur neck and torso, x150–300 y165–730",
+          "region": "Arthur neck and torso, x150\u2013300 y165\u2013730",
           "detail": "Arthur wears the Doctor's long ochre/rust/cream/moss/plum striped scarf; Arthur reference has no scarf.",
           "fix": "Remove striped scarf and restore Arthur's plain shirt/navy overalls under mustard jacket."
         }
@@ -2256,12 +2262,12 @@
       "stage": "source PNG draft",
       "issues": [
         {
-          "region": "Arthur neck and torso, x235–550 y270–840",
+          "region": "Arthur neck and torso, x235\u2013550 y270\u2013840",
           "detail": "Arthur wears Doctor's striped scarf, absent from his reference and surrounding Arthur scenes.",
           "fix": "Remove Doctor scarf from Arthur; restore plain collar and overalls."
         },
         {
-          "region": "view through control-room window, x675–1535 y25–450",
+          "region": "view through control-room window, x675\u20131535 y25\u2013450",
           "detail": "Entire identical relay building appears across the yard outside its own glass control room, duplicating the sole location.",
           "fix": "Replace duplicate building with appropriate exterior moor/fence and the two masts in their established position."
         }

@@ -1,0 +1,50 @@
+{
+  "reviewer": "critic-hands-tower",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "high",
+  "runtimeSettingsVerified": false,
+  "countsTowardFullSceneApproval": true,
+  "story": "echoes-of-hoth",
+  "scope": "Independent main and location review of the current D13 glove quilting correction.",
+  "method": "Inspected the 1200 × 800 game export, the native PNG, the current player board and the archived previously reviewed D13 view. Re-encoded the PNG and verified byte identity.",
+  "producerRecord": "stories/echoes-of-hoth/art-src/hands-D13-left-quilt-after-anatomy.json",
+  "hashesVerifiedAt": "2026-11-09T03:27:17.046Z",
+  "assets": [
+    {
+      "key": "echoes-of-hoth/scene/D13",
+      "id": "D13",
+      "file": "stories/echoes-of-hoth/images/D13.webp",
+      "sha256": "401887271fbab8e0028322abf9485b10fd7eac36f80b87e797ec73e9ed61858e",
+      "sourceFile": "stories/echoes-of-hoth/art-src/D13.png",
+      "sourceSha256": "f1d36a8207615192c84315cc9b043b0910e7466ebba661d817cbee1d55a91482",
+      "sceneSource": "stories/echoes-of-hoth/act-d.ts",
+      "referenceHashes": [
+        {
+          "file": "stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "anchorHashes": [],
+      "baseline": {
+        "file": "stories/echoes-of-hoth/art-src/corrections/before-hands-D13-left-quilt-after-anatomy/D13.webp",
+        "sha256": "b8bb53aab7630510dcd337f80d638cebbb7afba4af15e45480f081342af00517"
+      },
+      "exportVerification": {
+        "cwebpVersion": "1.6.0",
+        "quality": 75,
+        "pixelWidth": 1200,
+        "pixelHeight": 800,
+        "byteIdentical": true,
+        "nativeResolutionInspected": true
+      },
+      "checkedAt": "2026-11-09T03:27:17.046Z",
+      "result": "pass",
+      "locationResult": "pass",
+      "locationGroup": "cradle-stores-worktop",
+      "observations": [
+        "The left glove lifts the lid with the thumb and index meeting the edge and the remaining fingers curling behind it. Its exposed back now shows the ivory diamond quilting found on the player sheet and opposite glove. Both ribbed cuffs meet the slate sleeves. The single right thumb still braces the front wall and the other fingers wrap the far corner.",
+        "The gray carton, divided rows of hardware, dark worktop and amber lamp match the prior approved composition. The close crop contains no fixed cradle landmark."
+      ]
+    }
+  ]
+}

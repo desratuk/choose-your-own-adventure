@@ -1,0 +1,1057 @@
+{
+  "reviewer": "critic-one",
+  "requestedModel": "gpt-6.1-sol",
+  "requestedReasoning": "xhigh",
+  "recordedSettingsVerified": false,
+  "round": "Hoth wave 3",
+  "method": "Independent individual native final WebP inspection against current reference boards, page prose and reachable arrivals. Final and source hashes verified against frozen snapshots; required reference hashes verified against current manifest.",
+  "counts": {
+    "pass": 30
+  },
+  "hashesVerifiedAt": "2026-11-07T09:02:48.504830+00:00",
+  "assets": [
+    {
+      "id": "drav",
+      "kind": "reference",
+      "key": "echoes-of-hoth/reference/drav",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/drav.webp",
+      "sha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/references/drav.png",
+      "sourceSha256": "1ff53af61270b64b20ff4ebf36a358e787d197df3117b98197b626cd8827e9dc",
+      "snapshotSha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5",
+      "snapshotSourceSha256": "1ff53af61270b64b20ff4ebf36a358e787d197df3117b98197b626cd8827e9dc",
+      "referenceHashes": [],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/drav.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/references/drav.png"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "A single consistent orderly is shown from front, anatomical right side and back plus face study. The red patch is on the anatomical left upper sleeve in both front and back; the right profile has no patch.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q88 at native size."
+    },
+    {
+      "id": "C09",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/C09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C09.webp",
+      "sha256": "13f40f6f268be2e9b3854754395384a80585d35975c985b04a8967e188abba9e",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C09.png",
+      "sourceSha256": "7e53338dc8d231971b8b01e27916e916a5c5942b978770c14328ec7c3b26eeb3",
+      "snapshotSha256": "13f40f6f268be2e9b3854754395384a80585d35975c985b04a8967e188abba9e",
+      "snapshotSourceSha256": "7e53338dc8d231971b8b01e27916e916a5c5942b978770c14328ec7c3b26eeb3",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "snapshotSha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The low yellow-framed maintenance door opens from blowing powder snow onto a level grated threshold with one amber pedestal in view. Glove anatomy and hardware are coherent.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "C11",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/C11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C11.webp",
+      "sha256": "72bbe5c8627a94497dacdae27d9a0c490b87f2bc4703fde019e1edae0e1e10ee",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C11.png",
+      "sourceSha256": "c3e9448c1c60e834d42dc2c72be22eb301456db1c000c979ce40c5790bbfc2a4",
+      "snapshotSha256": "72bbe5c8627a94497dacdae27d9a0c490b87f2bc4703fde019e1edae0e1e10ee",
+      "snapshotSourceSha256": "c3e9448c1c60e834d42dc2c72be22eb301456db1c000c979ce40c5790bbfc2a4",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597",
+          "snapshotSha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The yellow-framed door is closed from inside, with the station corridor and amber practical lamps. Both five-digit gloves brush snow from the rail.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "C16",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/C16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C16.webp",
+      "sha256": "110f5396d11e0477f1cd94d88e23d2c5b3f1a8f1c61ee79b8172d55d673c24e5",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/C16.png",
+      "sourceSha256": "9e314dd3af321f8d0bfb5f33d3b2f4bfb56d613e48bb7b8e86506c76697d604c",
+      "snapshotSha256": "110f5396d11e0477f1cd94d88e23d2c5b3f1a8f1c61ee79b8172d55d673c24e5",
+      "snapshotSourceSha256": "9e314dd3af321f8d0bfb5f33d3b2f4bfb56d613e48bb7b8e86506c76697d604c",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/C16.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The carrier guide and card clip are clearly distinct. One glove steadies the guide and the other releases the clip; only the cargo hardware is present.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D02",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D02.webp",
+      "sha256": "93f5ab345c685a279dd30878f66ac91ee6ff05ae146f6410b190247fb04bb365",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D02.png",
+      "sourceSha256": "3c3786a1426688b08631fc22dc87dd362fbd80d13a94199b7d9ec668bd72ec45",
+      "snapshotSha256": "93f5ab345c685a279dd30878f66ac91ee6ff05ae146f6410b190247fb04bb365",
+      "snapshotSourceSha256": "3c3786a1426688b08631fc22dc87dd362fbd80d13a94199b7d9ec668bd72ec45",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+          "sha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a",
+          "snapshotSha256": "fa375e4930cd3053ccf04348dc11f550056936d40b99e337f2a07fd423816f8a"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "snapshotSha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/r4.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "One R4 has the burgundy head, square optic and cream checker-band body with three planted feet. The grated lift meets the lane before the stripe.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D09",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D09.webp",
+      "sha256": "ead1534a7cdc878169e8556ac5aa05018b19914dec9280f40202270ae6b13eee",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D09.png",
+      "sourceSha256": "9e3183d925c9f4d5286c2559f46a40a0ec908bed6165ac452e37cc6d5a0478f9",
+      "snapshotSha256": "ead1534a7cdc878169e8556ac5aa05018b19914dec9280f40202270ae6b13eee",
+      "snapshotSourceSha256": "9e3183d925c9f4d5286c2559f46a40a0ec908bed6165ac452e37cc6d5a0478f9",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "snapshotSha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Exactly two silver latch bars are visible behind the inspection glass, and the gloved work light is outside the mechanism.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D11",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D11.webp",
+      "sha256": "b92edba65d02844d7eebe299f80eaa4a9c6653a485fbc53de743a21c5b478626",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D11.png",
+      "sourceSha256": "73e6f9ba944fa6133341ddbb839687c7aa2f77eec2a102430274555ff3cc5ed2",
+      "snapshotSha256": "b92edba65d02844d7eebe299f80eaa4a9c6653a485fbc53de743a21c5b478626",
+      "snapshotSourceSha256": "73e6f9ba944fa6133341ddbb839687c7aa2f77eec2a102430274555ff3cc5ed2",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "snapshotSha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The personnel aisle is empty, the two-bar witness is seated, and the rail grip reads naturally.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D12",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D12.webp",
+      "sha256": "d6d6258a0622e44e35f42e5a81329a15bbfa7ec209989fa7497f597ef1540bad",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D12.png",
+      "sourceSha256": "b65e79a22b2b93d9e7c3fd5d17dd92251eb58b69628d69544e8dd1798d0518ef",
+      "snapshotSha256": "d6d6258a0622e44e35f42e5a81329a15bbfa7ec209989fa7497f597ef1540bad",
+      "snapshotSourceSha256": "b65e79a22b2b93d9e7c3fd5d17dd92251eb58b69628d69544e8dd1798d0518ef",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "snapshotSha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Three small cartons are behind the stripe and the center aisle is clear. The rubbed box label is unreadable.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D13",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D13.webp",
+      "sha256": "266640b2436b1bae96beeaaa9e3c398f5b8939451d626e600b8fc6fde01ca67b",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D13.png",
+      "sourceSha256": "ddb7880076662d5d0e99a71d285858d92ca9c6ffd235a30a7aa716de84719419",
+      "snapshotSha256": "266640b2436b1bae96beeaaa9e3c398f5b8939451d626e600b8fc6fde01ca67b",
+      "snapshotSourceSha256": "ddb7880076662d5d0e99a71d285858d92ca9c6ffd235a30a7aa716de84719419",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D13.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The two partitioned rows show ordinary restraint hardware in the gray carton, with coherent glove grips and no additional equipment.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D14",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D14.webp",
+      "sha256": "b518f67c35455e5e9a4dbd5544ae5d0c13df54a9d72e4b9183bc6f77e68e8193",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D14.png",
+      "sourceSha256": "90340076da646d08115060fb9db6718932428b8ce8035901dbf036fe04eef12f",
+      "snapshotSha256": "b518f67c35455e5e9a4dbd5544ae5d0c13df54a9d72e4b9183bc6f77e68e8193",
+      "snapshotSourceSha256": "90340076da646d08115060fb9db6718932428b8ce8035901dbf036fe04eef12f",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "snapshotSha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D14.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "One carton already sits in the marked stores square and the two gloved hands move the other clear of the marked aisle.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D15",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D15",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D15.webp",
+      "sha256": "08af69e2d7c7f7489ddc86c7341fbecc11121a56ce03f4aee9cc9f5e86a503d6",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D15.png",
+      "sourceSha256": "d478d1fac10a140bd1667d50b8dd2c0f8f0ca170a999e106122901c79aae7649",
+      "snapshotSha256": "08af69e2d7c7f7489ddc86c7341fbecc11121a56ce03f4aee9cc9f5e86a503d6",
+      "snapshotSourceSha256": "d478d1fac10a140bd1667d50b8dd2c0f8f0ca170a999e106122901c79aae7649",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D15.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Exactly three folded liners and the plain load card are on the shelf. The pointing hand has a coherent curled grip.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D16",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D16",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D16.webp",
+      "sha256": "932832671d68f2c5babb04c01930b29f727fa275c56384de5f365203e010b926",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D16.png",
+      "sourceSha256": "6c3eb88018ff725d81ccae1f2e7373ecf640a0e48005e110120c54cd06dd24ee",
+      "snapshotSha256": "932832671d68f2c5babb04c01930b29f727fa275c56384de5f365203e010b926",
+      "snapshotSourceSha256": "6c3eb88018ff725d81ccae1f2e7373ecf640a0e48005e110120c54cd06dd24ee",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp",
+          "sha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea",
+          "snapshotSha256": "17fcdb7dc84235ea420363992705d409746a93e2ef2162943ba37302f17ffbea"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D16.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/cradle.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Two matching ivory gloves support one folded thermal liner at the striped threshold. The receiver and crew stay outside the frame.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D17",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D17",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D17.webp",
+      "sha256": "74a15aebd17e38a4415e1a4253f1cc3ac7da2dfbe46cd28b077ae3eca4f5b3ad",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D17.png",
+      "sourceSha256": "9f1b2156c661b38e07ce1bd697bbb79d011ed888b90e6f7e1457d60932cdf917",
+      "snapshotSha256": "74a15aebd17e38a4415e1a4253f1cc3ac7da2dfbe46cd28b077ae3eca4f5b3ad",
+      "snapshotSourceSha256": "9f1b2156c661b38e07ce1bd697bbb79d011ed888b90e6f7e1457d60932cdf917",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597",
+          "snapshotSha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D17.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "One glove lifts the loose wrapping strip from the empty anti-slip floor beside the disposal pocket.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D18",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D18",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D18.webp",
+      "sha256": "aad65c716251b78e8c1c9be59ea690c9526afe8098d26eb442fb665f302bfc1d",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D18.png",
+      "sourceSha256": "7522358f23754fd0f78acdb9b24124afbd7d7d30d13f7f3a0adb4fc41613a0b7",
+      "snapshotSha256": "aad65c716251b78e8c1c9be59ea690c9526afe8098d26eb442fb665f302bfc1d",
+      "snapshotSourceSha256": "7522358f23754fd0f78acdb9b24124afbd7d7d30d13f7f3a0adb4fc41613a0b7",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597",
+          "snapshotSha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D18.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "A five-digit glove rests on the paired corridor conduits. The separate wall speaker, caged lamp and ventilation grille are coherent.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D19",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D19",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D19.webp",
+      "sha256": "22780aa2a8b04babd0c13c3ab8a4a1e06de46fe5bf3f8fe56d35e6bd131828bc",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D19.png",
+      "sourceSha256": "505abbf877fd8105ed0dbbbccf630038d455a6859b8887b2aed4643ad29aa644",
+      "snapshotSha256": "22780aa2a8b04babd0c13c3ab8a4a1e06de46fe5bf3f8fe56d35e6bd131828bc",
+      "snapshotSourceSha256": "505abbf877fd8105ed0dbbbccf630038d455a6859b8887b2aed4643ad29aa644",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/yoke.webp",
+          "sha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5",
+          "snapshotSha256": "2d01a2daf77e8562d1626b0d94dc6f141e36943006aa48f0e16840f8a65dedd5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597",
+          "snapshotSha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D19.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/yoke.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The triangular yoke retains three sockets, black handle and single braided lead connected to the base service box. Both hands have coherent grips.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "D20",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/D20",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D20.webp",
+      "sha256": "2374344fce362a506806fd1fa23a1ce2e2704b5e428f3569dfafca1a965f5b9f",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/D20.png",
+      "sourceSha256": "041810ac1d0155c87131ebd5bb3ac9f5c39199d5c33fbb3c63c48c10df45d4f2",
+      "snapshotSha256": "2374344fce362a506806fd1fa23a1ce2e2704b5e428f3569dfafca1a965f5b9f",
+      "snapshotSourceSha256": "041810ac1d0155c87131ebd5bb3ac9f5c39199d5c33fbb3c63c48c10df45d4f2",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a",
+          "snapshotSha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/D20.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Three square amber windows, manual jacks left, grille right and empty crescent desk match the relay-vault board. No repeater is installed.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E01",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E01",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E01.webp",
+      "sha256": "34cf2012d489614d6c15b1c74fc7025a7c48e5d05d3b021825358619b348b218",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E01.png",
+      "sourceSha256": "868295903f4f83b267f203b27d7bf22e61a57187fdb5306ec9609ecc159dee17",
+      "snapshotSha256": "34cf2012d489614d6c15b1c74fc7025a7c48e5d05d3b021825358619b348b218",
+      "snapshotSourceSha256": "868295903f4f83b267f203b27d7bf22e61a57187fdb5306ec9609ecc159dee17",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a",
+          "snapshotSha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E01.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The three amber screens, left jack bank and narrow printer strip retain the established room geometry. No extra hands or readable print.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E02",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E02",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E02.webp",
+      "sha256": "4c8038adff19cce8df37e5beb0ef9be54ef59f6eed303662202ffcd8184c4ade",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E02.png",
+      "sourceSha256": "dd2c3a304e703f875b801ea6746f6643f7b5c480ca58be3c4adf13741589972b",
+      "snapshotSha256": "4c8038adff19cce8df37e5beb0ef9be54ef59f6eed303662202ffcd8184c4ade",
+      "snapshotSourceSha256": "dd2c3a304e703f875b801ea6746f6643f7b5c480ca58be3c4adf13741589972b",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133",
+          "snapshotSha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a",
+          "snapshotSha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E02.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/comlink.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The comlink has one perforated head, orange side switch and ribbed handle. One green acknowledgement appears at the manual panel.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E03",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E03",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E03.webp",
+      "sha256": "9fc91f097508fb977e4dc1fa1e041f28706d725f611723de13116ce281de2e93",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E03.png",
+      "sourceSha256": "894b23494d479ba941b17fce5d8ef6d3cb735c5be7655693712501e970b5d583",
+      "snapshotSha256": "9fc91f097508fb977e4dc1fa1e041f28706d725f611723de13116ce281de2e93",
+      "snapshotSourceSha256": "894b23494d479ba941b17fce5d8ef6d3cb735c5be7655693712501e970b5d583",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/repeater.webp",
+          "sha256": "f6ac7ec02c80ac65b913d67e9328225ff6026e2d7a27d90672e5d0a63da06d7f",
+          "snapshotSha256": "f6ac7ec02c80ac65b913d67e9328225ff6026e2d7a27d90672e5d0a63da06d7f"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a",
+          "snapshotSha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E03.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/repeater.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The orange repeater is lifted from under the desk. It has two black aerials, the one ivory button and dark green front lens.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E04",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E04",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E04.webp",
+      "sha256": "b8efe35790e7a376e9319b12b001e8f22d2b3dbb7a47374337840b0981994d7c",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E04.png",
+      "sourceSha256": "cb84832bce6f19bc87352ba4bfda93376b0dd8f9f826caf464dedb99cb8826b7",
+      "snapshotSha256": "b8efe35790e7a376e9319b12b001e8f22d2b3dbb7a47374337840b0981994d7c",
+      "snapshotSourceSha256": "cb84832bce6f19bc87352ba4bfda93376b0dd8f9f826caf464dedb99cb8826b7",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a",
+          "snapshotSha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E04.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The one gloved hand hovers by the closed playback cover. All three amber windows remain active and there is no green success indicator.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E05",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E05",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E05.webp",
+      "sha256": "c266e53af011472da99f68e378283b8304c989287b3e942198e0f06c8a58bedc",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E05.png",
+      "sourceSha256": "029e1e6c8424475eddba1065889c539a721a2d4e4626857adac297982062dca9",
+      "snapshotSha256": "c266e53af011472da99f68e378283b8304c989287b3e942198e0f06c8a58bedc",
+      "snapshotSourceSha256": "029e1e6c8424475eddba1065889c539a721a2d4e4626857adac297982062dca9",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a",
+          "snapshotSha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E05.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E04.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E05.png"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The clear side-stair opening is at right. Both gloves have five digits, confirmed in the source PNG. Four leads occupy the same middle-row positions as E04.",
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E04.webp",
+          "sha256": "b8efe35790e7a376e9319b12b001e8f22d2b3dbb7a47374337840b0981994d7c"
+        }
+      ],
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E06",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E06",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E06.webp",
+      "sha256": "d64a3db0d539ce39fe06ff748846620ca084e6ea73cec18874c9ae4d785556ec",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E06.png",
+      "sourceSha256": "92ee619e1ae2fd26c1f79daa6412e347f5b079dcfdcf4fe6df559a159e8e62cc",
+      "snapshotSha256": "d64a3db0d539ce39fe06ff748846620ca084e6ea73cec18874c9ae4d785556ec",
+      "snapshotSourceSha256": "92ee619e1ae2fd26c1f79daa6412e347f5b079dcfdcf4fe6df559a159e8e62cc",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a",
+          "snapshotSha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E06.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E05.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The removed lead is clearly free, the three other middle-row leads remain seated and the green acknowledgement is off.",
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E05.webp",
+          "sha256": "c266e53af011472da99f68e378283b8304c989287b3e942198e0f06c8a58bedc"
+        }
+      ],
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E07",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E07",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E07.webp",
+      "sha256": "ed37819d7c2d037666cf5cee4e14564507b691adda2915f06f87b8699a8e8297",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E07.png",
+      "sourceSha256": "02d7d9881b7fad0024030ad95f7e2362ccc22f2e7eef44c55e4b58f3d43ccb07",
+      "snapshotSha256": "ed37819d7c2d037666cf5cee4e14564507b691adda2915f06f87b8699a8e8297",
+      "snapshotSourceSha256": "02d7d9881b7fad0024030ad95f7e2362ccc22f2e7eef44c55e4b58f3d43ccb07",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/comlink.webp",
+          "sha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133",
+          "snapshotSha256": "fad8ee01845d5506f231f17eb0000b92fa403a93d033ed0531cad798a1b58133"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a",
+          "snapshotSha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E07.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/comlink.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E06.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The correct comlink and cropped contact gesture are visible. Three screens are dark and three seated leads match E06.",
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E06.webp",
+          "sha256": "d64a3db0d539ce39fe06ff748846620ca084e6ea73cec18874c9ae4d785556ec"
+        }
+      ],
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E08",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E08",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E08.webp",
+      "sha256": "122eac8d8f58f447a751d7e08f73b5e79e3ede11923c4b578d32263732d36ea2",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E08.png",
+      "sourceSha256": "3a675ff82cbabba4da98fb937c5d97549b5b85c25bf7d1f84c683dc9b2d2e474",
+      "snapshotSha256": "122eac8d8f58f447a751d7e08f73b5e79e3ede11923c4b578d32263732d36ea2",
+      "snapshotSourceSha256": "3a675ff82cbabba4da98fb937c5d97549b5b85c25bf7d1f84c683dc9b2d2e474",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a",
+          "snapshotSha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E08.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E07.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Both gloves hold the plain count card. All three amber windows remain dark and the three seated leads remain unchanged.",
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E07.webp",
+          "sha256": "ed37819d7c2d037666cf5cee4e14564507b691adda2915f06f87b8699a8e8297"
+        }
+      ],
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E09",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E09",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E09.webp",
+      "sha256": "e5b33d13409ee2cfca6908d0846a7892655f441bd30d38fdadcbbd7f8f54901a",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E09.png",
+      "sourceSha256": "2307fd672d69049803e9b22485a96a5d4b32362652dad27066afcdca3cc1753e",
+      "snapshotSha256": "e5b33d13409ee2cfca6908d0846a7892655f441bd30d38fdadcbbd7f8f54901a",
+      "snapshotSourceSha256": "2307fd672d69049803e9b22485a96a5d4b32362652dad27066afcdca3cc1753e",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a",
+          "snapshotSha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E09.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E08.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "A rolled printer strip and the note card are separate on the desk. Three leads remain seated and there is no optional slate.",
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E08.webp",
+          "sha256": "122eac8d8f58f447a751d7e08f73b5e79e3ede11923c4b578d32263732d36ea2"
+        }
+      ],
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E10",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E10",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E10.webp",
+      "sha256": "df9c9ee907961a0fc4eaba1dd93af47d150fd1eae2964635795d51c192011b90",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E10.png",
+      "sourceSha256": "64f7a61b8e7e65f95c2379d6d042c3d7e1d8a45750843b1b604f143155a2661b",
+      "snapshotSha256": "df9c9ee907961a0fc4eaba1dd93af47d150fd1eae2964635795d51c192011b90",
+      "snapshotSourceSha256": "64f7a61b8e7e65f95c2379d6d042c3d7e1d8a45750843b1b604f143155a2661b",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/repeater.webp",
+          "sha256": "f6ac7ec02c80ac65b913d67e9328225ff6026e2d7a27d90672e5d0a63da06d7f",
+          "snapshotSha256": "f6ac7ec02c80ac65b913d67e9328225ff6026e2d7a27d90672e5d0a63da06d7f"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+          "sha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a",
+          "snapshotSha256": "98555b200971cd1fdb8a30c4e9ce50989d44c1e9e6bc8885494cfb681bec019a"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E10.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/repeater.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/relayRoom.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E03.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E09.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The repeater’s two aerials, broad ivory button and single green front lamp match the reference while the player actively tests it. The three jacks remain seated.",
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E03.webp",
+          "sha256": "9fc91f097508fb977e4dc1fa1e041f28706d725f611723de13116ce281de2e93"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E09.webp",
+          "sha256": "e5b33d13409ee2cfca6908d0846a7892655f441bd30d38fdadcbbd7f8f54901a"
+        }
+      ],
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E11",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E11",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E11.webp",
+      "sha256": "b4e4cbe76ce9976ee58578c1e21439417a4e949d32d259ebad0db9c2e6082a31",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E11.png",
+      "sourceSha256": "009bc172f3f8d4a8c0ff93e5353da5a4312986acd1f08c7bdad87c5df801b6f0",
+      "snapshotSha256": "b4e4cbe76ce9976ee58578c1e21439417a4e949d32d259ebad0db9c2e6082a31",
+      "snapshotSourceSha256": "009bc172f3f8d4a8c0ff93e5353da5a4312986acd1f08c7bdad87c5df801b6f0",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597",
+          "snapshotSha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E11.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The enclosed stair descends into a blue connector. One five-digit glove closes the gray cover while the other grips the rail. No optional repeater is visible.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E12",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E12",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E12.webp",
+      "sha256": "bb12618546e717392ba5c00ffa9768400c5ab9a33a57723ae26d12108ecedc0c",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E12.png",
+      "sourceSha256": "e444bead0f826df7ea791b8b4c15958dd05019b5e9f4c1d407f20216ce9dcd0d",
+      "snapshotSha256": "bb12618546e717392ba5c00ffa9768400c5ab9a33a57723ae26d12108ecedc0c",
+      "snapshotSourceSha256": "e444bead0f826df7ea791b8b4c15958dd05019b5e9f4c1d407f20216ce9dcd0d",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597",
+          "snapshotSha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E12.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The temporary call box has two square buttons and one short cable. One glove supports the unit while the other seats the plug.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E13",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E13",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E13.webp",
+      "sha256": "d28aeeb3e32d14d25e8633d4b88e2f4d79845aa8f7c32aa253732417da93998c",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E13.png",
+      "sourceSha256": "9635f7a2ed90864bdad62c96e4755e0922090aa56ff68a4597f03d3861851c6c",
+      "snapshotSha256": "d28aeeb3e32d14d25e8633d4b88e2f4d79845aa8f7c32aa253732417da93998c",
+      "snapshotSourceSha256": "9635f7a2ed90864bdad62c96e4755e0922090aa56ff68a4597f03d3861851c6c",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+          "sha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5",
+          "snapshotSha256": "58897a33a87d43b34f31d845e9ae430c1188dc3e62120267bc080f3d0d4f54b5"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E13.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/player.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E12.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "The connected call box retains E12’s yellow/gray button order, fasteners and right-hand socket. The card carries one mark and no passengers are visible.",
+      "continuityHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E12.webp",
+          "sha256": "bb12618546e717392ba5c00ffa9768400c5ab9a33a57723ae26d12108ecedc0c"
+        }
+      ],
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    },
+    {
+      "id": "E14",
+      "kind": "scene",
+      "key": "echoes-of-hoth/scene/E14",
+      "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E14.webp",
+      "sha256": "143a9fa3a45ddf84081672caaa890c70ec54f1f7cbb041762f8f1eb320e61365",
+      "source": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/art-src/E14.png",
+      "sourceSha256": "b54f997d7723956a68e86a8c366b55afecec5ce9e33e439943280a5fdcab90b8",
+      "snapshotSha256": "143a9fa3a45ddf84081672caaa890c70ec54f1f7cbb041762f8f1eb320e61365",
+      "snapshotSourceSha256": "b54f997d7723956a68e86a8c366b55afecec5ce9e33e439943280a5fdcab90b8",
+      "referenceHashes": [
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/drav.webp",
+          "sha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5",
+          "snapshotSha256": "840f89fcbf4e6e995ff3115ce783a3d890529b43029e6ea526f7efab8322ccf5"
+        },
+        {
+          "file": "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp",
+          "sha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597",
+          "snapshotSha256": "574de92ef7f6fedee7fce6c4a66f4dfe79b1979a08d211cea0ab58e9404fb597"
+        }
+      ],
+      "inspectedFiles": [
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/images/E14.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/drav.webp",
+        "/Users/carl/src/create-your-own-adventure-opus/stories/echoes-of-hoth/references/corridor.webp"
+      ],
+      "result": "pass",
+      "visualResult": "pass",
+      "issues": [],
+      "observation": "Drav matches the updated face, quilted parka, rust scarf and anatomical left upper-sleeve patch. He is alone beside the thermal screen.",
+      "provenanceCheck": "Canonical PNG recompresses to the exact final WebP using cwebp q75 resized to 1200 by 800."
+    }
+  ],
+  "sourceProvenance": {
+    "exactRecompressions": 30,
+    "checked": 30
+  }
+}
