@@ -1,3 +1,17 @@
+/* Only the time-circuit story uses the segmented typefaces. */
+@font-face {
+  font-family: 'DSEG14';
+  src: url('dseg/fonts/DSEG14-Classic/DSEG14Classic-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DSEG7';
+  src: url('dseg/fonts/DSEG7-Classic/DSEG7Classic-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
 /* Core reader styles. Era colors come from the story pack's theme.css via these tokens.
    :where() keeps these defaults at zero specificity so any story theme overrides them. */
 :where(:root) {

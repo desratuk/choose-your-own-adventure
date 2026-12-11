@@ -5,18 +5,6 @@ import { startReader } from './reader/app';
 import { syncThemeColor } from './reader/chrome';
 import { startPicker } from './reader/picker';
 import { esc } from './reader/text';
-import seg14 from 'dseg/fonts/DSEG14-Classic/DSEG14Classic-Bold.woff2?url';
-import seg7 from 'dseg/fonts/DSEG7-Classic/DSEG7Classic-Bold.woff2?url';
-
-// Segment-display fonts used by the time-circuits header.
-for (const [family, url] of [
-  ['DSEG14', seg14],
-  ['DSEG7', seg7],
-]) {
-  const face = new FontFace(family, `url(${url})`, { weight: '700' });
-  document.fonts.add(face);
-  face.load().catch(() => {});
-}
 
 // Each story pack may ship a theme.css; load them all (they're scoped by data-story).
 import.meta.glob('../stories/*/theme.css', { eager: true });

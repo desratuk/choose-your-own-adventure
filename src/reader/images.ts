@@ -1,11 +1,5 @@
 import { coverPages } from './covers';
-
-// Illustrations are picked up by filename: stories/<story-id>/images/<PAGE_ID>.(webp|png|jpg|jpeg)
-const files = import.meta.glob('../../stories/*/images/*.{webp,png,jpg,jpeg}', {
-  eager: true,
-  query: '?url',
-  import: 'default',
-}) as Record<string, string>;
+import { files } from './image-files';
 
 const byPage = new Map<string, string>();
 for (const [path, url] of Object.entries(files)) {
@@ -16,10 +10,7 @@ for (const [path, url] of Object.entries(files)) {
 export const imageFor = (storyId: string, pageId: string) => byPage.get(`${storyId}/${pageId}`);
 
 // Cover art is separate from the first scene. Saved games always show the actual page.
-const artwork = import.meta.glob<string>('../../stories/*/{cover,library}.webp', {
-  eager: true, query: '?url', import: 'default',
-});
 export const coverFor = (id: string, start: string) =>
-  artwork[`../../stories/${id}/cover.webp`] ?? imageFor(id, coverPages[id] ?? start);
+  files[`/stories/${id}/cover.webp`] ?? imageFor(id, coverPages[id] ?? start);
 
-export const thumbnailFor = (id: string) => artwork[`../../stories/${id}/library.webp`];
+export const thumbnailFor = (id: string) => files[`/stories/${id}/library.webp`];
