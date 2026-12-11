@@ -25,18 +25,21 @@ const DIFFICULTIES: { id: Difficulty; name: string; note: string }[] = [
   { id: 'hard', name: 'Hard', note: 'No undo. Every choice is final.' },
 ];
 
-// Only offer a jump when the choices are off screen. When they come into
-// view, the same control takes the reader back to the illustration.
-const choicePosition = new IntersectionObserver(entries => {
-  for (const { target, isIntersecting } of entries) {
-    const jump = target.closest('.reader')?.querySelector<HTMLButtonElement>('[data-act="jump"]');
-    if (!jump) continue;
-    jump.hidden = isIntersecting && window.scrollY === 0;
-    jump.dataset.target = isIntersecting ? 'top' : 'choices';
-    jump.textContent = isIntersecting ? 'Top ↑' : 'Choices ↓';
-    jump.setAttribute('aria-label', isIntersecting ? 'Back to top' : 'Jump to choices');
-  }
-}, { rootMargin: '0px 0px -90px' });
+// A partially visible first choice can hide the other options below the bar.
+// Only hide the shortcut when the entire group fits on the opening screen.
+function updateChoiceJump() {
+  const jump = document.querySelector<HTMLButtonElement>('.reader [data-act="jump"]');
+  if (!jump) return;
+  const choices = document.querySelector('.reader .choices')!.getBoundingClientRect();
+  const bar = jump.parentElement!.getBoundingClientRect();
+  const showTop = choices.top < bar.top && window.scrollY > 0;
+  jump.hidden = choices.bottom <= bar.top && window.scrollY <= 0;
+  jump.dataset.target = showTop ? 'top' : 'choices';
+  jump.textContent = showTop ? 'Top ↑' : 'Choices ↓';
+  jump.setAttribute('aria-label', showTop ? 'Back to top' : 'Jump to choices');
+}
+const choicePosition = new IntersectionObserver(updateChoiceJump, { rootMargin: '0px 0px -80px', threshold: [0, 1] });
+window.addEventListener('resize', updateChoiceJump);
 
 /** Map previews use the normal reader and undo stack, but never read or write a player's run. */
 export function startReader(

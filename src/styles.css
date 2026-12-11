@@ -329,6 +329,9 @@ h1[tabindex="-1"] {
 }
 
 /* ── Reader ──────────────────────────────────────────────────── */
+html:has(.reader) {
+  scroll-padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
 .reader {
   max-width: 76rem;
   margin: 0 auto;
@@ -590,7 +593,7 @@ body:has(dialog[open]) {
     display: grid;
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
     column-gap: 2.5rem;
-    padding: 1.5rem 1.5rem 5.5rem;
+    padding: 1.5rem 1.5rem calc(5.5rem + env(safe-area-inset-bottom));
   }
   .side {
     align-self: start;
