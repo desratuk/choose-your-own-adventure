@@ -9,17 +9,15 @@ export function startPicker(root: HTMLElement, stories: StorySummary[], open: (s
   delete document.documentElement.dataset.era;
   document.title = 'Choose your adventure';
   const cards = stories.map((story, i) => {
-    const saved = loadRun(story.id);
-    const current = saved && (saved.revision ?? 1) === (story.revision ?? 1)
-      ? story.pages.find((p) => p.id === saved.current.pageId)
-      : undefined;
+    const { run } = loadRun(story);
+    const current = run && story.pages.find(p => p.id === run.current.pageId);
     const page = current ?? story.pages.find((p) => p.id === story.start)!;
     const cover = current ? imageFor(story.id, page.id) : coverFor(story.id, story.start);
     const endings = story.pages.filter((p) => p.ending);
     const collected = loadEndings(story.id);
     const found = endings.filter((p) => collected.includes(p.id)).length;
     return {
-      inProgress: !!current && !current.ending,
+      recent: current && !current.ending ? run?.savedAt ?? 1 : 0,
       html: `<li>
         <button class="story-card" data-story="${esc(story.id)}" data-era="${esc(page.era)}" data-i="${i}">
           <span class="story-cover">
@@ -35,7 +33,7 @@ export function startPicker(root: HTMLElement, stories: StorySummary[], open: (s
       </li>`,
     };
   });
-  cards.sort((a, b) => Number(b.inProgress) - Number(a.inProgress));
+  cards.sort((a, b) => b.recent - a.recent);
   root.innerHTML = `
     <main class="picker">
       <h1 class="picker-title">Choose your adventure</h1>

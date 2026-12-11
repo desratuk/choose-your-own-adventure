@@ -29,11 +29,9 @@ export function startReader(
   preview?: { snapshot: Snapshot; exit: () => void },
 ) {
   const difficulties = DIFFICULTIES.map((d) => ({ ...d, note: story.difficultyNotes?.[d.id] ?? d.note }));
-  let run: Run | null = preview ? { difficulty: 'easy', current: preview.snapshot, history: [] } : loadRun(story.id);
-  const outdatedRun = !preview && !!run && ((run.revision ?? 1) !== (story.revision ?? 1)
-    || !story.pages.some((p) => p.id === run!.current.pageId));
-  // A save from an older version of the story may point at a page that no longer exists.
-  if (outdatedRun) run = null;
+  const saved = preview ? null : loadRun(story);
+  let run: Run | null = preview ? { difficulty: 'easy', current: preview.snapshot, history: [] } : saved?.run ?? null;
+  let notice = saved?.notice;
   let busy = false;
 
   const endings = story.pages.filter((p) => p.ending);
@@ -41,6 +39,7 @@ export function startReader(
   const foundEndings = () => loadEndings(story.id).filter((id) => endings.some((p) => p.id === id));
 
   function persist() {
+    notice = undefined;
     if (!preview) saveRun(story.id, run);
   }
 
@@ -81,6 +80,7 @@ export function startReader(
     document.documentElement.dataset.era = getPage(story, story.start).era;
     syncThemeColor();
     const found = foundEndings().length;
+    const finished = run && getPage(story, run.current.pageId).ending;
     const startPage = getPage(story, story.start);
     const cover = coverFor(story.id, startPage.id);
     const header = titleHeader(story, startPage.time);
@@ -94,19 +94,19 @@ export function startReader(
           <p class="title-blurb">${esc(story.blurb)}</p>
         </div>
         <div class="title-body">
-          ${outdatedRun && !run ? '<p class="muted">This adventure has been revised. Start a new run to play the new story; your collected endings are still here.</p>' : ''}
-          ${run ? `<button class="btn primary" data-act="continue">Continue your adventure</button>` : ''}
+          ${notice ? `<p class="muted" role="status">${esc(notice)}</p>` : ''}
+          ${run ? `<button class="btn ${finished ? '' : 'primary'}" data-act="continue">${finished ? 'View your last ending' : 'Continue your adventure'}</button>` : ''}
           <fieldset class="difficulty">
             <legend>${run ? 'Or start again' : 'Choose a difficulty'}</legend>
             ${difficulties.map(
-              (d, i) => `
+              (d) => `
               <label class="diff">
-                <input type="radio" name="difficulty" value="${d.id}" ${i === 1 ? 'checked' : ''} />
+                <input type="radio" name="difficulty" value="${d.id}" ${d.id === (run?.difficulty ?? 'medium') ? 'checked' : ''} />
                 <span><strong>${d.name}</strong> ${esc(d.note)}</span>
               </label>`,
             ).join('')}
           </fieldset>
-          <button class="btn ${run ? '' : 'primary'}" data-act="new">Start a new adventure</button>
+          <button class="btn ${run && !finished ? '' : 'primary'}" data-act="new">Start a new adventure</button>
           <button class="btn ghost" data-act="endings">Endings found: ${found} of ${endings.length}</button>
           ${chooseAnother ? `<button class="btn ghost" data-act="stories">Choose another story</button>` : ''}
         </div>
@@ -237,7 +237,7 @@ export function startReader(
           <header class="dash">
             ${pageHeader(story, snap, clock ? (snap.state[clock.flag] as number) : null)}
           </header>
-          <figure class="art" data-page="${esc(page.id)}" data-era="${page.era}">
+          <figure class="art" data-page="${esc(page.id)}" data-era="${esc(page.era)}">
             ${img ? `<button class="enlarge" aria-label="Enlarge illustration for ${esc(page.title)}">
               <img src="${img}" alt="" /><span>Enlarge</span>
             </button>` : placeholder(page)}
@@ -246,6 +246,7 @@ export function startReader(
         <main class="page" id="page">
           <article class="story">
             <h1 class="page-title" tabindex="-1">${esc(page.title)}</h1>
+            ${notice ? `<p class="muted" role="status">${esc(notice)}</p>` : ''}
             ${paragraphs}
             ${page.ending ? endingCard(page) : choiceList(choices, snap.era)}
           </article>
@@ -281,11 +282,7 @@ export function startReader(
     });
     root.querySelector('[data-act="undo"]')?.addEventListener('click', undo);
     root.querySelector('[data-act="menu"]')!.addEventListener('click', preview?.exit ?? showMenu);
-    root.querySelector('[data-act="again"]')?.addEventListener('click', () => {
-      run = null;
-      persist();
-      showTitle();
-    });
+    root.querySelector('[data-act="again"]')?.addEventListener('click', showTitle);
     root.querySelector('[data-act="gallery"]')?.addEventListener('click', showEndings);
   }
 

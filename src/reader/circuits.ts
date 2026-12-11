@@ -1,3 +1,5 @@
+import { esc } from './text';
+
 // The time-circuit display: three rows of segment readouts, like the dashboard prop.
 
 type RowName = 'destination' | 'present' | 'last';
@@ -23,15 +25,15 @@ function row(name: RowName, label: string, time: string | null) {
   const cell = (text: string | undefined, ghost: string, caption: string) =>
     `<span class="tc-cell">${seg(text ?? '', ghost)}<small>${caption}</small></span>`;
   return `
-    <div class="tc-row ${name}${f ? '' : ' off'}" aria-label="${label}: ${time ?? 'not set'}">
-      <div class="tc-cells">
+    <div class="tc-row ${name}${f ? '' : ' off'}" role="group" aria-label="${label}: ${esc(time || 'not set')}">
+      <div class="tc-cells" aria-hidden="true">
         ${cell(f?.month, '~~~', 'Month')}
         ${cell(f?.day, '~~', 'Day')}
         ${cell(f?.year, '~~~~', 'Year')}
         <span class="tc-cell ampm"><span class="lamp${f?.ampm === 'AM' ? ' on' : ''}"></span><small>AM</small><span class="lamp${f?.ampm === 'PM' ? ' on' : ''}"></span><small>PM</small></span>
         ${cell(f ? `${f.hour}:${f.min}` : undefined, '~~:~~', 'Time')}
       </div>
-      <div class="tc-plate">${label}</div>
+      <div class="tc-plate" aria-hidden="true">${label}</div>
     </div>`;
 }
 
@@ -41,7 +43,7 @@ export function circuits(times: { destination: string | null; present: string | 
 }
 
 export function clockReadout(label: string, text: string, urgent: boolean) {
-  return `<div class="clock${urgent ? ' urgent' : ''}" role="timer" aria-label="${label} ${text}">
-    <span class="clock-label">${label}</span>${seg(text, '~:~~')}
+  return `<div class="clock${urgent ? ' urgent' : ''}" role="timer" aria-label="${esc(label)} ${esc(text)}">
+    <span class="clock-label">${esc(label)}</span>${seg(esc(text), '~:~~')}
   </div>`;
 }

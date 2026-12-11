@@ -1,25 +1,36 @@
 import assert from 'node:assert/strict';
-import { test } from 'node:test';
+import { test, type TestContext } from 'node:test';
+import type { Story } from '../src/engine/types';
+import { circuits } from '../src/reader/circuits';
 import { hasTemporaryProgress, loadEndings, loadRun, recordEnding, saveRun, type Run } from '../src/reader/storage';
 
+const one: Story = {
+  id: 'one', title: '', subtitle: '', blurb: '', start: 'A01', flags: {},
+  eras: { base: { label: 'Base' } }, art: { cast: {}, stylePrefix: '' },
+  pages: [
+    { id: 'A01', title: 'Start', era: 'base', text: [], imagePrompt: '', choices: [{ to: 'E01', text: 'Go' }] },
+    { id: 'E01', title: 'End', era: 'base', text: [], imagePrompt: '', ending: { kind: 'good' } },
+  ],
+};
+const two = { ...one, id: 'two' };
 const run: Run = {
   difficulty: 'medium',
   current: { pageId: 'A01', state: {}, era: 'base', time: '', lastDeparted: null },
   history: [],
 };
 
-test('blocked saves survive story switches and return to normal when storage recovers', (t) => {
+function storage(t: TestContext) {
   const original = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
   t.after(() => {
     if (original) Object.defineProperty(globalThis, 'localStorage', original);
     else Reflect.deleteProperty(globalThis, 'localStorage');
   });
   const data = new Map<string, string>();
-  let blocked = true;
+  const store = { data, blocked: false };
   Object.defineProperty(globalThis, 'localStorage', {
     configurable: true,
     get() {
-      if (blocked) throw new Error('Storage blocked');
+      if (store.blocked) throw new Error('Storage blocked');
       return {
         getItem: (key: string) => data.get(key),
         setItem: (key: string, value: string) => data.set(key, value),
@@ -28,25 +39,84 @@ test('blocked saves survive story switches and return to normal when storage rec
     },
   });
 
+  return store;
+}
+
+test('blocked saves survive story switches and return to normal when storage recovers', (t) => {
+  const store = storage(t);
+  const { data } = store;
+  store.blocked = true;
   saveRun('one', run);
   recordEnding('one', 'E01');
   assert.equal(hasTemporaryProgress('one'), true);
-  assert.equal(loadRun('two'), null);
-  assert.deepEqual(loadRun('one'), run);
+  assert.equal(loadRun(two).run, null);
+  assert.deepEqual(loadRun(one).run?.current, run.current);
   assert.deepEqual(loadEndings('one'), ['E01']);
 
-  blocked = false;
+  store.blocked = false;
   saveRun('one', run);
   assert.equal(hasTemporaryProgress('one'), true);
   recordEnding('one', 'E02');
   assert.equal(hasTemporaryProgress('one'), false);
   assert.deepEqual(loadEndings('one'), ['E01', 'E02']);
-  assert.deepEqual(loadRun('one'), run);
+  assert.deepEqual(loadRun(one).run?.current, run.current);
   saveRun('one', null);
-  assert.equal(loadRun('one'), null);
+  assert.equal(loadRun(one).run, null);
 
   data.set('cyoa:two:run', '{}');
   data.set('cyoa:two:endings', 'false');
-  assert.equal(loadRun('two'), null);
+  assert.equal(loadRun(two).run, null);
   assert.deepEqual(loadEndings('two'), []);
+});
+
+test('compatible saves receive new flags, canonical page data and bounded undo history', (t) => {
+  storage(t);
+  const story = { ...one, flags: { key: { default: false } } };
+  const history = [run.current, run.current, run.current];
+  for (const [difficulty, expected] of [['easy', 3], ['medium', 2], ['hard', 0]] as const) {
+    saveRun('one', { ...run, difficulty, current: { ...run.current, era: 'old' }, history });
+    const loaded = loadRun(story).run!;
+    assert.ok(loaded.savedAt);
+    assert.equal(loaded.current.era, 'base');
+    assert.equal(loaded.current.state.key, false);
+    assert.equal(loaded.history.length, expected);
+    assert.ok(loaded.history.every(snap => snap.state.key === false));
+  }
+});
+
+test('corrupt entries cannot crash undo or skip across a gap in the history', (t) => {
+  const { data } = storage(t);
+  data.set('cyoa:one:run', JSON.stringify({
+    ...run, difficulty: 'easy', history: [run.current, null, run.current],
+  }));
+  assert.deepEqual(loadRun(one).run?.history, [run.current]);
+});
+
+test('an invalid current scene falls back to the last playable page without overwriting storage', (t) => {
+  const { data } = storage(t);
+  const story = { ...one, flags: { route: { default: 'east', values: ['east', 'west'] }, minutes: { default: 3 } } };
+  for (const current of [null, { ...run.current, pageId: 'removed' }, { ...run.current, state: { route: 'bad' } },
+    { ...run.current, state: { minutes: 'NaN' } }]) {
+    const raw = JSON.stringify({ ...run, current, history: [run.current] });
+    data.set('cyoa:one:run', raw);
+    const loaded = loadRun(story);
+    assert.equal(loaded.run?.current.pageId, 'A01');
+    assert.deepEqual(loaded.run?.history, []);
+    assert.ok(loaded.notice);
+    assert.equal(data.get('cyoa:one:run'), raw);
+  }
+});
+
+test('a changed revision and a state without playable choices both prevent a broken resume', (t) => {
+  storage(t);
+  saveRun('one', { ...run, history: [run.current] });
+  assert.equal(loadRun({ ...one, revision: 2 }).run, null);
+  const blocked = { ...one.pages[0], choices: [{ to: 'E01', text: 'Go', if: { flag: 'key' } }] };
+  assert.equal(loadRun({ ...one, pages: [blocked], flags: { key: { default: false } } }).run, null);
+});
+
+test('time circuits expose a single accessible label and escape restored readings', () => {
+  const header = circuits({ destination: null, present: 'NOV 12 1985 10:04 PM', last: '"<extra>' });
+  assert.match(header, /role="group" aria-label="Present time: NOV 12 1985 10:04 PM"/);
+  assert.doesNotMatch(header, /<extra>/);
 });

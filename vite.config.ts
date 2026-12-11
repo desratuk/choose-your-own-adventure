@@ -4,8 +4,8 @@ import { checkStories } from './scripts/check-story';
 import { checkStory } from './src/engine/check';
 
 // Keep the picker in sync with the registered packs without shipping their prose.
-const catalog = stories.map(({ id, title, subtitle, revision, start, pages }) => ({
-  id, title, subtitle, revision, start,
+const catalog = stories.map(({ id, title, subtitle, revision, start, flags, pages }) => ({
+  id, title, subtitle, revision, start, flags,
   pages: pages.map(({ id, era, ending }) => ({ id, era, ending: ending ? true : undefined })),
 }));
 
