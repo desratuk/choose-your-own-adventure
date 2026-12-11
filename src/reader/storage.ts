@@ -46,6 +46,16 @@ function write(key: string, value: unknown) {
   }
 }
 
+export const TEXT_SIZES = ['Standard', 'Large', 'Extra large'] as const;
+type TextSize = typeof TEXT_SIZES[number];
+
+export function loadTextSize(): TextSize {
+  const size = read<TextSize>('cyoa:text-size');
+  return size && TEXT_SIZES.includes(size) ? size : 'Standard';
+}
+
+export const saveTextSize = (size: TextSize) => write('cyoa:text-size', size);
+
 export const hasTemporaryProgress = (storyId: string) =>
   temporary.has(`cyoa:${storyId}:run`) || temporary.has(`cyoa:${storyId}:endings`);
 

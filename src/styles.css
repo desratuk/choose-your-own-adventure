@@ -327,7 +327,7 @@ h1[tabindex="-1"] {
 .reader {
   max-width: 76rem;
   margin: 0 auto;
-  padding: max(0.75rem, env(safe-area-inset-top)) 0.75rem 5.5rem;
+  padding: max(0.75rem, env(safe-area-inset-top)) 0.75rem calc(5.5rem + env(safe-area-inset-bottom));
 }
 .dash {
   margin-bottom: 0.9rem;
@@ -431,7 +431,14 @@ body:has(dialog[open]) {
   color: var(--muted);
 }
 
+[data-text-size="Large"] {
+  --reading-scale: 1.15;
+}
+[data-text-size="Extra large"] {
+  --reading-scale: 1.3;
+}
 .story {
+  font-size: calc(1.0625rem * var(--reading-scale, 1));
   max-width: 38rem;
   margin: auto;
   overflow-wrap: anywhere;
@@ -451,6 +458,7 @@ body:has(dialog[open]) {
 }
 
 .choices {
+  scroll-margin-top: 1.25rem;
   margin-top: 1.6rem;
   display: grid;
   gap: 0.7rem;
@@ -466,7 +474,7 @@ body:has(dialog[open]) {
   border: 2px solid color-mix(in srgb, var(--accent) 35%, transparent);
   border-left: 6px solid var(--accent);
   border-radius: 10px;
-  font: 600 1.02rem/1.35 var(--body);
+  font: 600 calc(1.02rem * var(--reading-scale, 1)) / 1.35 var(--body);
   cursor: pointer;
   transition:
     border-color 0.15s,
@@ -474,7 +482,11 @@ body:has(dialog[open]) {
 }
 .choice:hover {
   border-color: var(--accent);
-  transform: translateX(3px);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .choice:hover {
+    transform: translateX(3px);
+  }
 }
 .choice.travel {
   --c: var(--tc-red);
@@ -547,13 +559,21 @@ body:has(dialog[open]) {
   text-align: center;
   padding-inline: 0.5rem;
 }
+.jump {
+  border-color: transparent;
+  background: transparent;
+  color: var(--accent);
+}
+.jump[hidden] {
+  display: none;
+}
 .bar {
   position: fixed;
   inset: auto 0 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0.6rem max(0.9rem, env(safe-area-inset-left)) max(0.6rem, env(safe-area-inset-bottom));
+  padding: 0.6rem max(0.9rem, env(safe-area-inset-right)) max(0.6rem, env(safe-area-inset-bottom)) max(0.9rem, env(safe-area-inset-left));
   background: color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter: blur(10px);
   border-top: 1px solid var(--rule);
@@ -612,6 +632,64 @@ body:has(dialog[open]) {
   font: 900 1.9rem var(--display);
   text-transform: uppercase;
   color: var(--accent);
+}
+.text-size {
+  display: flex;
+  gap: 0.4rem;
+  min-width: 0;
+  margin: 1rem 0;
+  border: none;
+  padding: 0;
+  font: 700 1.05rem var(--display);
+}
+.text-size legend {
+  margin-bottom: 0.5rem;
+  color: var(--muted);
+}
+.text-size label {
+  position: relative;
+  flex: 1;
+  display: grid;
+  place-items: center;
+  min-height: 2.8rem;
+  padding: 0.3rem;
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid var(--rule);
+  border-radius: 8px;
+}
+.text-size input {
+  position: absolute;
+  opacity: 0;
+}
+.text-size label:has(:checked) {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.text-size label:has(:focus-visible) {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+@media (max-height: 720px) {
+  .sheet {
+    padding: 0.9rem;
+  }
+  .sheet h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.6rem;
+  }
+  .sheet p {
+    margin: 0.5rem 0;
+    font-size: 0.96rem;
+    line-height: 1.45;
+  }
+  .sheet .btn {
+    padding-block: 0.4rem;
+    margin: 0.3rem 0;
+  }
+  .text-size {
+    margin: 0.55rem 0;
+  }
 }
 .gallery {
   max-height: 55dvh;

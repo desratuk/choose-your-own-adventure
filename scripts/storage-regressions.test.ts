@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test, type TestContext } from 'node:test';
 import type { Story } from '../src/engine/types';
 import { circuits } from '../src/reader/circuits';
-import { hasTemporaryProgress, loadEndings, loadRun, recordEnding, saveRun, type Run } from '../src/reader/storage';
+import { hasTemporaryProgress, loadEndings, loadRun, loadTextSize, recordEnding, saveRun, saveTextSize, type Run } from '../src/reader/storage';
 
 const one: Story = {
   id: 'one', title: '', subtitle: '', blurb: '', start: 'A01', flags: {},
@@ -119,4 +119,15 @@ test('time circuits expose a single accessible label and escape restored reading
   const header = circuits({ destination: null, present: 'NOV 12 1985 10:04 PM', last: '"<extra>' });
   assert.match(header, /role="group" aria-label="Present time: NOV 12 1985 10:04 PM"/);
   assert.doesNotMatch(header, /<extra>/);
+});
+
+test('text size persists independently from saves and falls back for invalid settings', (t) => {
+  const { data } = storage(t);
+  assert.equal(loadTextSize(), 'Standard');
+  saveTextSize('Extra large');
+  saveRun('one', run);
+  assert.equal(loadTextSize(), 'Extra large');
+  data.set('cyoa:text-size', '"unsupported"');
+  assert.equal(loadTextSize(), 'Standard');
+  assert.deepEqual(loadRun(one).run?.current, run.current);
 });

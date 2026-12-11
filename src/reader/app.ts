@@ -4,12 +4,15 @@ import { pageHeader, playTransition, previewDestination, syncThemeColor, titleHe
 import { coverFor, imageFor } from './images';
 import { formatText, esc } from './text';
 import {
+  TEXT_SIZES,
   UNDO_LIMIT,
   hasTemporaryProgress,
   loadEndings,
   loadRun,
+  loadTextSize,
   recordEnding,
   saveRun,
+  saveTextSize,
   type Difficulty,
   type Run,
   type Snapshot,
@@ -21,6 +24,19 @@ const DIFFICULTIES: { id: Difficulty; name: string; note: string }[] = [
   { id: 'hard', name: 'Hard', note: 'No undo. Every choice is final.' },
 ];
 
+// Only offer a jump when the choices are off screen. When they come into
+// view, the same control takes the reader back to the illustration.
+const choicePosition = new IntersectionObserver(entries => {
+  for (const { target, isIntersecting } of entries) {
+    const jump = target.closest('.reader')?.querySelector<HTMLButtonElement>('[data-act="jump"]');
+    if (!jump) continue;
+    jump.hidden = isIntersecting && window.scrollY === 0;
+    jump.dataset.target = isIntersecting ? 'top' : 'choices';
+    jump.textContent = isIntersecting ? 'Top ↑' : 'Choices ↓';
+    jump.setAttribute('aria-label', isIntersecting ? 'Back to top' : 'Jump to choices');
+  }
+}, { rootMargin: '0px 0px -90px' });
+
 /** Map previews use the normal reader and undo stack, but never read or write a player's run. */
 export function startReader(
   root: HTMLElement,
@@ -28,6 +44,7 @@ export function startReader(
   chooseAnother?: () => void,
   preview?: { snapshot: Snapshot; exit: () => void },
 ) {
+  root.dataset.textSize = loadTextSize();
   const difficulties = DIFFICULTIES.map((d) => ({ ...d, note: story.difficultyNotes?.[d.id] ?? d.note }));
   const saved = preview ? null : loadRun(story);
   let run: Run | null = preview ? { difficulty: 'easy', current: preview.snapshot, history: [] } : saved?.run ?? null;
@@ -76,6 +93,7 @@ export function startReader(
 
   // ── Title screen ────────────────────────────────────────────
   function showTitle() {
+    choicePosition.disconnect();
     delete root.dataset.era;
     document.documentElement.dataset.era = getPage(story, story.start).era;
     syncThemeColor();
@@ -195,12 +213,27 @@ export function startReader(
     dialog.innerHTML = `
       <h2 id="menu-title">Paused</h2>
       <p class="muted">Difficulty: <strong>${diff.name}</strong>. ${esc(diff.note)} ${saveNote}</p>
-      <button class="btn primary" data-act="resume">Keep playing</button>
+      <fieldset class="text-size">
+        <legend>Text size</legend>
+        ${TEXT_SIZES.map(size => `<label><input type="radio" name="text-size" value="${size}" ${size === root.dataset.textSize ? 'checked' : ''} />${size}</label>`).join('')}
+      </fieldset>
+      <button class="btn primary" data-act="resume" autofocus>Keep playing</button>
       <button class="btn" data-act="endings">Endings found: ${foundEndings().length} of ${endings.length}</button>
       <button class="btn" data-act="title">Back to the title screen</button>
       ${chooseAnother ? '<button class="btn" data-act="stories">Choose another story</button>' : ''}
       <button class="btn danger" data-act="restart">Restart from the beginning</button>`;
     root.append(dialog);
+    dialog.querySelectorAll<HTMLInputElement>('[name="text-size"]').forEach((input, i) => {
+      input.addEventListener('change', () => {
+        const atEnd = window.scrollY > 0 && window.scrollY + innerHeight >= document.documentElement.scrollHeight - 1;
+        const anchor = Array.from(root.querySelectorAll('.story > p, .choice')).find(el => el.getBoundingClientRect().bottom > 0);
+        const before = anchor?.getBoundingClientRect().top;
+        root.dataset.textSize = TEXT_SIZES[i];
+        saveTextSize(TEXT_SIZES[i]);
+        if (atEnd) window.scrollTo(0, document.documentElement.scrollHeight);
+        else if (anchor && before !== undefined) window.scrollBy(0, anchor.getBoundingClientRect().top - before);
+      });
+    });
     const on = (act: string, fn: () => void) =>
       dialog.querySelector(`[data-act="${act}"]`)!.addEventListener('click', () => {
         dialog.close();
@@ -217,6 +250,7 @@ export function startReader(
 
   // ── Page ────────────────────────────────────────────────────
   function showPage() {
+    choicePosition.disconnect();
     const snap = run!.current;
     const page = getPage(story, snap.pageId);
     root.dataset.era = page.era;
@@ -251,7 +285,7 @@ export function startReader(
             ${page.ending ? endingCard(page) : choiceList(choices, snap.era)}
           </article>
         </main>
-        <nav class="bar">
+        <nav class="bar" aria-label="Reading controls">
           ${
             UNDO_LIMIT[run!.difficulty] > 0
               ? `<button class="btn small" data-act="undo" ${undoLeft ? '' : 'disabled'}>Undo${
@@ -260,7 +294,8 @@ export function startReader(
               : `<span class="muted small">Hard mode: no undo</span>`
           }
           ${preview ? '<span class="muted small">Preview</span>' :
-            hasTemporaryProgress(story.id) ? '<span class="save-warning" role="status">Unsaved · lost on reload</span>' : ''}
+            hasTemporaryProgress(story.id) ? '<span class="save-warning" role="status">Unsaved · lost on reload</span>' :
+            page.ending ? '' : '<button class="btn small jump" data-act="jump" hidden></button>'}
           <button class="btn small" data-act="menu">${preview ? 'Back to map' : 'Menu'}</button>
         </nav>
       </div>`;
@@ -280,6 +315,20 @@ export function startReader(
       }
       btn.addEventListener('click', () => pick(choice));
     });
+    const jump = root.querySelector<HTMLButtonElement>('[data-act="jump"]');
+    if (jump) {
+      const group = root.querySelector<HTMLElement>('.choices')!;
+      choicePosition.observe(group);
+      jump.addEventListener('click', () => {
+        if (jump.dataset.target === 'top') {
+          window.scrollTo(0, 0);
+          root.querySelector<HTMLElement>('.page-title')!.focus({ preventScroll: true });
+        } else {
+          group.scrollIntoView({ block: 'start' });
+          group.focus({ preventScroll: true });
+        }
+      });
+    }
     root.querySelector('[data-act="undo"]')?.addEventListener('click', undo);
     root.querySelector('[data-act="menu"]')!.addEventListener('click', preview?.exit ?? showMenu);
     root.querySelector('[data-act="again"]')?.addEventListener('click', showTitle);
@@ -323,7 +372,7 @@ export function startReader(
   }
 
   function choiceList(choices: Choice[], era: string) {
-    return `<div class="choices">${choices
+    return `<div class="choices" role="group" aria-label="Choices" tabindex="-1">${choices
       .map((c) => {
         const target = getPage(story, c.to);
         const travel = target.era !== era;
