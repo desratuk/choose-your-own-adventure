@@ -107,7 +107,7 @@ export function startReader(
     root.innerHTML = `
       <div class="title-screen">
         <div class="title-intro">
-          ${header || (cover ? `<img class="title-cover" src="${cover}" alt="" />` : '')}
+          ${header || (cover ? `<img class="title-cover" src="${cover}" alt="" loading="lazy" />` : '')}
           <h1 class="title-mark" tabindex="-1">${esc(story.title)}</h1>
           <p class="title-sub">${esc(story.subtitle)}</p>
           <p class="title-blurb">${esc(story.blurb)}</p>
@@ -131,6 +131,8 @@ export function startReader(
         </div>
       </div>`;
     root.querySelector<HTMLElement>('.title-mark')!.focus({ preventScroll: true });
+    const artwork = root.querySelector('.title-cover');
+    artwork?.addEventListener('error', () => artwork.remove());
     root.querySelector('[data-act="stories"]')?.addEventListener('click', () => chooseAnother!());
     root.querySelector('[data-act="continue"]')?.addEventListener('click', () => showPage());
     root.querySelector('[data-act="new"]')!.addEventListener('click', () => {
@@ -140,6 +142,29 @@ export function startReader(
     root.querySelector('[data-act="endings"]')!.addEventListener('click', showEndings);
   }
 
+  function bindIllustration(button: HTMLButtonElement) {
+    const image = button.querySelector('img')!;
+    const label = button.getAttribute('aria-label')!;
+    image.addEventListener('error', () => {
+      button.dataset.retry = 'Retry image';
+      button.setAttribute('aria-label', `Retry image for ${image.alt}`);
+    });
+    image.addEventListener('load', () => {
+      delete button.dataset.retry;
+      button.setAttribute('aria-label', label);
+    });
+    button.addEventListener('click', () => {
+      if (!image.complete) return;
+      if (!image.naturalWidth) {
+        button.dataset.retry = 'Loading…';
+        image.loading = 'eager';
+        image.src = image.src;
+      } else {
+        showIllustration(image.src, image.alt);
+      }
+    });
+  }
+
   function showIllustration(url: string, title: string) {
     const dialog = document.createElement('dialog');
     dialog.className = 'illustration';
@@ -147,7 +172,7 @@ export function startReader(
     dialog.innerHTML = `
       <div class="viewport"><img src="${url}" alt="${esc(title)}" /></div>
       <div class="art-controls">
-        <button class="btn small" data-act="zoom">Full size</button>
+        <button class="btn small" data-act="zoom" hidden>Full size</button>
         <button class="btn small" data-act="close" autofocus>Close</button>
       </div>`;
     const viewport = dialog.querySelector<HTMLElement>('.viewport')!;
@@ -164,12 +189,18 @@ export function startReader(
     dialog.addEventListener('click', (event) => {
       if (event.target === dialog || event.target === viewport) dialog.close();
     });
-    dialog.addEventListener('close', () => dialog.remove());
+    const size = new ResizeObserver(() => {
+      zoom.hidden = viewport.clientWidth >= image.naturalWidth && viewport.clientHeight >= image.naturalHeight;
+    });
+    dialog.addEventListener('close', () => {
+      size.disconnect();
+      dialog.remove();
+    });
     root.append(dialog);
     dialog.showModal();
     image.addEventListener('load', () => {
-      zoom.hidden = image.clientWidth === image.naturalWidth;
-      if (!zoom.hidden && viewport.clientWidth <= 560) toggleZoom();
+      if (viewport.clientWidth <= 560 && image.clientWidth < image.naturalWidth) toggleZoom();
+      size.observe(viewport);
     }, { once: true });
   }
 
@@ -205,10 +236,7 @@ export function startReader(
         if (text) showCollectedEnding(page, text);
       });
     });
-    dialog.querySelectorAll<HTMLButtonElement>('.thumb').forEach((button) => {
-      const img = button.querySelector('img')!;
-      button.addEventListener('click', () => showIllustration(img.src, img.alt));
-    });
+    dialog.querySelectorAll<HTMLButtonElement>('.thumb').forEach(bindIllustration);
     dialog.querySelector('[data-act="close"]')!.addEventListener('click', () => dialog.close());
     dialog.addEventListener('close', () => dialog.remove());
     dialog.showModal();
@@ -302,7 +330,7 @@ export function startReader(
           </header>
           <figure class="art" data-page="${esc(page.id)}" data-era="${esc(page.era)}">
             ${img ? `<button class="enlarge" aria-label="Enlarge illustration for ${esc(page.title)}">
-              <img src="${img}" alt="" /><span>Enlarge</span>
+              <img src="${img}" alt="${esc(page.title)}" /><span>Enlarge</span>
             </button>` : placeholder(page)}
           </figure>
         </div>
@@ -330,7 +358,7 @@ export function startReader(
       </div>`;
 
     root.querySelector<HTMLElement>('.page-title')!.focus({ preventScroll: true });
-    if (img) root.querySelector('.enlarge')!.addEventListener('click', () => showIllustration(img, page.title));
+    if (img) bindIllustration(root.querySelector<HTMLButtonElement>('.enlarge')!);
     root.querySelectorAll<HTMLButtonElement>('.choice').forEach((btn, i) => {
       const choice = choices[i];
       const target = getPage(story, choice.to);
@@ -383,6 +411,9 @@ export function startReader(
     run!.current = next;
     persist();
     if (travelling) {
+      // Only request the destination the player actually chose.
+      const art = imageFor(story.id, target.id);
+      if (art) new Image().src = art;
       root.inert = true;
       await playTransition(story, root, time);
       if (!root.isConnected) return;

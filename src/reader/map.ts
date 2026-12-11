@@ -130,6 +130,8 @@ function startMap(root: HTMLElement, story: Story, report: MapReport) {
       <h3>Text</h3>
       ${page.text.map((t) => (typeof t === 'string' ? `<p>${esc(t)}</p>` : `<p><code>if ${esc(cond(t.if))}</code><br>${esc(t.text)}${t.else ? `<br><code>else</code><br>${esc(t.else)}` : ''}</p>`)).join('')}
       <details><summary>Image prompt</summary><pre>${esc(imagePrompt(story, page))}</pre></details>`;
+    const artwork = detail.querySelector('.map-art');
+    artwork?.addEventListener('error', () => artwork.remove());
     detail.querySelectorAll<HTMLAnchorElement>('[data-go]').forEach((a) =>
       a.addEventListener('click', (e) => {
         e.preventDefault();

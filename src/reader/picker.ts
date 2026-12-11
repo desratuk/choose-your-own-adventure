@@ -10,7 +10,10 @@ export function startPicker(root: HTMLElement, stories: StorySummary[], map: boo
     const run = map ? null : loadRun(story).run;
     const current = run && story.pages.find(p => p.id === run.current.pageId);
     const page = current ?? story.pages.find((p) => p.id === story.start)!;
-    const cover = current ? imageFor(story.id, page.id) : thumbnailFor(story.id) ?? coverFor(story.id, story.start);
+    const full = coverFor(story.id, story.start);
+    const thumbnail = thumbnailFor(story.id);
+    const cover = current ? imageFor(story.id, page.id) : thumbnail ?? full;
+    const fallback = current ? thumbnail ?? full : full;
     const endings = story.pages.filter((p) => p.ending);
     const collected = map ? [] : loadEndings(story.id);
     const found = endings.filter((p) => collected.includes(p.id)).length;
@@ -20,7 +23,7 @@ export function startPicker(root: HTMLElement, stories: StorySummary[], map: boo
         <a class="story-card" data-route href="?story=${encodeURIComponent(story.id)}${map ? '&amp;map' : ''}"
           data-story="${esc(story.id)}" data-era="${esc(page.era)}">
           <span class="story-cover">
-            ${cover ? `<img src="${cover}" width="600" height="400" alt="" loading="lazy" />` : ''}
+            ${cover ? `<img src="${cover}" ${fallback && fallback !== cover ? `data-fallback="${fallback}"` : ''} width="600" height="400" alt="" loading="lazy" />` : ''}
             ${current ? `<span class="resume">${current.ending ? 'View ending' : 'Continue'}</span>` : ''}
           </span>
           <span class="story-info">
@@ -40,6 +43,13 @@ export function startPicker(root: HTMLElement, stories: StorySummary[], map: boo
       ${map ? `<p>These maps reveal all scenes and endings. <a data-route href="${esc(location.pathname)}">Back to the library</a></p>` : ''}
       <ul class="picker-list">${cards.map((card) => card.html).join('')}</ul>
     </main>`;
+  root.querySelectorAll<HTMLImageElement>('.story-cover img').forEach(image => {
+    image.addEventListener('error', () => {
+      if (!image.dataset.fallback) return image.remove();
+      image.src = image.dataset.fallback;
+      delete image.dataset.fallback;
+    });
+  });
   const card = Array.from(root.querySelectorAll<HTMLAnchorElement>('.story-card')).find(c => c.dataset.story === previous);
   if (card) card.focus();
   else root.querySelector('h1')!.focus({ preventScroll: true });

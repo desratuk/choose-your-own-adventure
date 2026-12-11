@@ -782,6 +782,21 @@ body:has(dialog[open]) {
   height: 100%;
   object-fit: cover;
 }
+button[data-retry].thumb,
+button[data-retry].enlarge {
+  cursor: pointer;
+}
+.thumb[data-retry] img,
+.enlarge[data-retry] img,
+.enlarge[data-retry] span {
+  display: none;
+}
+button[data-retry]::after {
+  content: attr(data-retry);
+  font: 700 1rem var(--display);
+  color: var(--accent);
+  text-decoration: underline;
+}
 .gallery strong {
   display: block;
   font-family: var(--display);
