@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test, type TestContext } from 'node:test';
 import type { Story } from '../src/engine/types';
 import { circuits } from '../src/reader/circuits';
-import { hasTemporaryProgress, loadEndings, loadRun, loadTextSize, recordEnding, saveRun, saveTextSize, type Run } from '../src/reader/storage';
+import { hasTemporaryProgress, loadEndings, loadEndingText, loadRun, loadTextSize, recordEnding, saveRun, saveTextSize, type Run } from '../src/reader/storage';
 
 const one: Story = {
   id: 'one', title: '', subtitle: '', blurb: '', start: 'A01', flags: {},
@@ -47,7 +47,7 @@ test('blocked saves survive story switches and return to normal when storage rec
   const { data } = store;
   store.blocked = true;
   saveRun('one', run);
-  recordEnding('one', 'E01');
+  recordEnding('one', 'E01', ['One']);
   assert.equal(hasTemporaryProgress('one'), true);
   assert.equal(loadRun(two).run, null);
   assert.deepEqual(loadRun(one).run?.current, run.current);
@@ -55,8 +55,9 @@ test('blocked saves survive story switches and return to normal when storage rec
 
   store.blocked = false;
   saveRun('one', run);
-  assert.equal(hasTemporaryProgress('one'), true);
-  recordEnding('one', 'E02');
+  assert.equal(hasTemporaryProgress('one'), false);
+  assert.deepEqual(loadEndingText('one', one.pages[1]), ['One']);
+  recordEnding('one', 'E02', ['Two']);
   assert.equal(hasTemporaryProgress('one'), false);
   assert.deepEqual(loadEndings('one'), ['E01', 'E02']);
   assert.deepEqual(loadRun(one).run?.current, run.current);
@@ -130,4 +131,42 @@ test('text size persists independently from saves and falls back for invalid set
   data.set('cyoa:text-size', '"unsupported"');
   assert.equal(loadTextSize(), 'Standard');
   assert.deepEqual(loadRun(one).run?.current, run.current);
+});
+
+test('the gallery keeps the latest earned wording without changing progress or duplicating an ending', (t) => {
+  storage(t);
+  saveRun('one', run);
+  const end = one.pages[1];
+  recordEnding('one', end.id, ['With your companion.', '3:20 left.']);
+  assert.deepEqual(loadEndingText('one', end), ['With your companion.', '3:20 left.']);
+  recordEnding('one', end.id, ['On your own.', '1:20 left.']);
+  assert.deepEqual(loadEndings('one'), [end.id]);
+  assert.deepEqual(loadEndingText('one', end), ['On your own.', '1:20 left.']);
+  assert.deepEqual(loadRun(one).run?.current, run.current);
+  assert.equal(loadEndingText('two', { ...end, text: ['{{clock}}'] }), null);
+});
+
+test('older or damaged gallery entries never invent conditional text or meter readings', (t) => {
+  const { data } = storage(t);
+  const end = one.pages[1];
+  data.set('cyoa:one:endings', '["E01", "E01", null]');
+  assert.deepEqual(loadEndings('one'), ['E01']);
+  assert.deepEqual(loadEndingText('one', { ...end, text: ['Home at last.'] }), ['Home at last.']);
+  assert.equal(loadEndingText('one', { ...end, text: ['{{clock}} left.'] }), null);
+  data.set('cyoa:one:ending:E01', '["Saved text", 42]');
+  assert.equal(loadEndingText('one', { ...end, text: [{ if: { flag: 'won' }, text: 'Won' }] }), null);
+});
+
+test('progress saved in memory merges with the earlier collection when access returns', (t) => {
+  const store = storage(t);
+  recordEnding('one', 'E01', ['Original ending']);
+  store.blocked = true;
+  recordEnding('one', 'E02', ['New ending']);
+  assert.equal(hasTemporaryProgress('one'), true);
+  store.blocked = false;
+  saveRun('one', run);
+  assert.equal(hasTemporaryProgress('one'), false);
+  assert.deepEqual(loadEndings('one'), ['E01', 'E02']);
+  assert.deepEqual(loadEndingText('one', one.pages[1]), ['Original ending']);
+  assert.deepEqual(loadEndingText('one', { ...one.pages[1], id: 'E02' }), ['New ending']);
 });

@@ -8,6 +8,7 @@ import {
   UNDO_LIMIT,
   hasTemporaryProgress,
   loadEndings,
+  loadEndingText,
   loadRun,
   loadTextSize,
   recordEnding,
@@ -176,29 +177,56 @@ export function startReader(
   function showEndings() {
     const found = new Set(foundEndings());
     const dialog = document.createElement('dialog');
-    dialog.className = 'sheet';
+    dialog.className = 'sheet gallery-sheet';
     dialog.setAttribute('aria-labelledby', 'gallery-title');
     dialog.innerHTML = `
       <h2 id="gallery-title">Endings found: ${found.size} of ${endings.length}</h2>
-      ${found.size ? '' : '<p>Reach an ending to collect its illustration here.</p>'}
+      ${found.size ? '' : '<p>Reach an ending to collect its story and illustration here.</p>'}
       <ul class="gallery">
         ${endings.filter((p) => found.has(p.id))
           .map((p) => {
             const img = imageFor(story.id, p.id);
+            const caption = `<strong>${esc(p.title)}</strong><em>${endingLabel(p)}</em>`;
             return `<li class="${p.ending!.best ? 'best' : p.ending!.kind}">
-              ${img ? `<button class="thumb" data-era="${esc(p.era)}" aria-label="Enlarge ${esc(p.title)}"><img src="${img}" alt="${esc(p.title)}" /></button>` : ''}
-              <span><strong>${esc(p.title)}</strong><em>${endingLabel(p)}</em></span>
+              ${img ? `<button class="thumb" data-era="${esc(p.era)}" aria-label="Enlarge ${esc(p.title)}"><img src="${img}" alt="${esc(p.title)}" loading="lazy" /></button>` : ''}
+              ${loadEndingText(story.id, p)
+                ? `<button class="read-ending" data-read="${esc(p.id)}">${caption}<span>Read ending →</span></button>`
+                : `<span>${caption}<small>Reach this ending again to save its text.</small></span>`}
             </li>`;
           })
           .join('')}
       </ul>
       <button class="btn" data-act="close">Close</button>`;
     root.append(dialog);
+    dialog.querySelectorAll<HTMLButtonElement>('[data-read]').forEach(button => {
+      button.addEventListener('click', () => {
+        const page = getPage(story, button.dataset.read!);
+        const text = loadEndingText(story.id, page);
+        if (text) showCollectedEnding(page, text);
+      });
+    });
     dialog.querySelectorAll<HTMLButtonElement>('.thumb').forEach((button) => {
       const img = button.querySelector('img')!;
       button.addEventListener('click', () => showIllustration(img.src, img.alt));
     });
     dialog.querySelector('[data-act="close"]')!.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('close', () => dialog.remove());
+    dialog.showModal();
+  }
+
+  function showCollectedEnding(page: Page, text: string[]) {
+    const dialog = document.createElement('dialog');
+    dialog.className = 'sheet ending-sheet';
+    dialog.setAttribute('aria-labelledby', 'collected-title');
+    dialog.innerHTML = `
+      <article class="story" tabindex="0" autofocus>
+        <h2 id="collected-title">${esc(page.title)}</h2>
+        <p class="ending-kind">${endingLabel(page)}</p>
+        ${text.map(t => `<p>${formatText(t)}</p>`).join('')}
+      </article>
+      <button class="btn" data-act="close">Back to endings</button>`;
+    root.append(dialog);
+    dialog.querySelector('button')!.addEventListener('click', () => dialog.close());
     dialog.addEventListener('close', () => dialog.remove());
     dialog.showModal();
   }
@@ -256,9 +284,10 @@ export function startReader(
     root.dataset.era = page.era;
     document.documentElement.dataset.era = page.era;
     syncThemeColor();
-    if (page.ending && !preview) recordEnding(story.id, page.id);
+    const text = renderText(story, page, snap.state);
+    if (page.ending && !preview) recordEnding(story.id, page.id, text);
 
-    const paragraphs = renderText(story, page, snap.state).map((t) => `<p>${formatText(t)}</p>`).join('');
+    const paragraphs = text.map(t => `<p>${formatText(t)}</p>`).join('');
     const choices = visibleChoices(page, snap.state);
     const clock = story.clock && evaluate(story.clock.visibleWhen, snap.state) ? story.clock : null;
     const undoLeft = Math.min(run!.history.length, UNDO_LIMIT[run!.difficulty]);

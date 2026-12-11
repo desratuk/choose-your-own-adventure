@@ -678,7 +678,7 @@ body:has(dialog[open]) {
     margin: 0 0 0.5rem;
     font-size: 1.6rem;
   }
-  .sheet p {
+  .sheet > p {
     margin: 0.5rem 0;
     font-size: 0.96rem;
     line-height: 1.45;
@@ -690,6 +690,31 @@ body:has(dialog[open]) {
   .text-size {
     margin: 0.55rem 0;
   }
+}
+.gallery-sheet[open],
+.ending-sheet[open] {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 2rem);
+}
+.gallery-sheet > .btn,
+.ending-sheet > .btn {
+  flex: none;
+  margin: 0;
+}
+.ending-sheet {
+  width: min(42rem, calc(100% - 2rem));
+  background: var(--bg);
+}
+.ending-sheet .story {
+  margin: 0 0 1rem;
+  padding: 0 0.5rem 0 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.ending-sheet .ending-kind {
+  font: 700 1.15rem var(--display);
+  color: var(--accent-2);
 }
 .gallery {
   max-height: 55dvh;
@@ -714,6 +739,25 @@ body:has(dialog[open]) {
 }
 .gallery li.best {
   --c: var(--tc-amber);
+}
+.read-ending {
+  flex: 1;
+  padding: 0.1rem 0.2rem;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: left;
+}
+.read-ending span,
+.gallery small {
+  display: block;
+  font: 700 1rem var(--display);
+  color: var(--accent);
+  margin-top: 0.15rem;
+}
+.read-ending:hover span {
+  text-decoration: underline;
 }
 .gallery .thumb {
   cursor: zoom-in;

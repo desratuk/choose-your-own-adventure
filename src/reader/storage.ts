@@ -1,6 +1,6 @@
 import type { StorySummary } from '../../vite.config';
-import { visibleChoices } from '../engine/engine';
-import { DIFFICULTIES, type Difficulty, type State, type Story } from '../engine/types';
+import { placeholders, visibleChoices } from '../engine/engine';
+import { DIFFICULTIES, type Difficulty, type Page, type State, type Story } from '../engine/types';
 
 export type { Difficulty };
 
@@ -26,8 +26,7 @@ export interface Run {
 // Keep progress available while switching stories even if the browser blocks storage.
 const temporary = new Map<string, unknown>();
 
-function read<T>(key: string): T | null {
-  if (temporary.has(key)) return temporary.get(key) as T | null;
+function readStored<T>(key: string): T | null {
   try {
     const raw = localStorage.getItem(key);
     return raw ? (JSON.parse(raw) as T) : null;
@@ -36,13 +35,27 @@ function read<T>(key: string): T | null {
   }
 }
 
+function read<T>(key: string): T | null {
+  return temporary.has(key) ? temporary.get(key) as T | null : readStored<T>(key);
+}
+
 function write(key: string, value: unknown) {
-  try {
-    if (value === null) localStorage.removeItem(key);
-    else localStorage.setItem(key, JSON.stringify(value));
-    temporary.delete(key);
-  } catch {
-    temporary.set(key, value);
+  // When storage becomes available, retry the pending entries too. A collection
+  // earned in memory may not include endings already stored on this device.
+  temporary.set(key, value);
+  for (const [name, pending] of temporary) {
+    try {
+      let data = pending;
+      if (name.endsWith(':endings') && Array.isArray(pending)) {
+        const stored = readStored<string[]>(name);
+        if (Array.isArray(stored)) data = [...new Set([...stored, ...pending])];
+      }
+      if (data === null) localStorage.removeItem(name);
+      else localStorage.setItem(name, JSON.stringify(data));
+      temporary.delete(name);
+    } catch {
+      // Keep this entry in memory. A smaller pending entry may still fit.
+    }
   }
 }
 
@@ -57,7 +70,7 @@ export function loadTextSize(): TextSize {
 export const saveTextSize = (size: TextSize) => write('cyoa:text-size', size);
 
 export const hasTemporaryProgress = (storyId: string) =>
-  temporary.has(`cyoa:${storyId}:run`) || temporary.has(`cyoa:${storyId}:endings`);
+  [...temporary.keys()].some(key => key.startsWith(`cyoa:${storyId}:`));
 
 /** Restore only compatible snapshots. A damaged undo entry must not strand a good save. */
 export function loadRun(story: Story | StorySummary): { run: Run | null; notice?: string } {
@@ -112,7 +125,17 @@ export function loadEndings(storyId: string): string[] {
   const found = read<string[]>(`cyoa:${storyId}:endings`);
   return Array.isArray(found) ? [...new Set(found.filter(id => typeof id === 'string'))] : [];
 }
-export function recordEnding(storyId: string, pageId: string) {
+// Older galleries stored IDs alone. Only static prose is safe to reconstruct
+// without knowing which route or meter reading the player actually saw.
+export function loadEndingText(storyId: string, page: Page): string[] | null {
+  const saved = read<string[]>(`cyoa:${storyId}:ending:${page.id}`);
+  if (Array.isArray(saved) && saved.length && saved.every(p => typeof p === 'string')) return saved;
+  if (page.text.every((p): p is string => typeof p === 'string' && !placeholders(p).length)) return page.text;
+  return null;
+}
+
+export function recordEnding(storyId: string, pageId: string, paragraphs: string[]) {
   const found = loadEndings(storyId);
   if (!found.includes(pageId)) write(`cyoa:${storyId}:endings`, [...found, pageId]);
+  write(`cyoa:${storyId}:ending:${pageId}`, paragraphs);
 }
