@@ -1,5 +1,5 @@
 import { choose, evaluate, getPage, initialState, placeholders, startState, visibleChoices } from './engine';
-import { DIFFICULTIES, type Cond, type Effects, type State, type Story, type Value } from './types';
+import { DIFFICULTIES, type Cond, type Effects, type Page, type State, type Story, type Value } from './types';
 
 export interface CheckReport {
   errors: string[];
@@ -12,15 +12,24 @@ export interface CheckReport {
     /** Distinct playthroughs from start to an ending, or null if the state graph has a cycle. */
     paths: number | null;
   };
-  /** One reachable state per page, for the story map's "play from here". */
+  /** One reachable state per page, for the story map's preview. */
   samples: Record<string, State>;
+  /** The first route to each sample, including the start and destination. */
+  sampleRoutes: Record<string, string[]>;
   /** Every value each flag can have on arriving at each page. */
   arrivals: Record<string, Record<string, Value[]>>;
 }
 
 const MAX_STATES = 3_000_000;
 
-const key = (pageId: string, state: State) => pageId + '|' + JSON.stringify(state);
+interface Visit {
+  page: Page;
+  state: State;
+  previous: Visit[];
+  remaining: number;
+  paths: number;
+  canFinish: boolean;
+}
 
 export function checkStory(story: Story): CheckReport {
   const errors: string[] = [];
@@ -28,36 +37,57 @@ export function checkStory(story: Story): CheckReport {
   checkStatic(story, errors);
 
   const stats = { pages: story.pages.length, endings: 0, endingsReached: 0, states: 0, paths: null as number | null };
-  const samples: Record<string, State> = {};
-  const arrivals: Record<string, Record<string, Value[]>> = {};
-  if (errors.length) return { errors, warnings, stats, samples, arrivals };
+  const samples: Record<string, State> = Object.create(null);
+  const sampleRoutes: Record<string, string[]> = Object.create(null);
+  const arrivals: Record<string, Record<string, Value[]>> = Object.create(null);
+  const report = { errors, warnings, stats, samples, sampleRoutes, arrivals };
+  if (errors.length) return report;
 
-  // Exhaustive walk over (page, state).
-  const nodes = new Map<string, { pageId: string; state: State; next: string[] }>();
+  // Keep one visit per (page, state). Effects only update declared flags, so their
+  // order is fixed and we don't need a copy of every flag name in every key.
+  const flags = Object.keys(story.flags);
+  const visits = new Map(story.pages.map(page => [page.id, new Map<string, Visit>()]));
+  const queue: Visit[] = [];
   const choiceSeen = new Set<string>();
   const passageSeen = new Set<string>();
-  const queue: string[] = [];
-  const add = (pageId: string, state: State) => {
-    const k = key(pageId, state);
-    if (!nodes.has(k)) {
-      nodes.set(k, { pageId, state, next: [] });
-      queue.push(k);
+  const add = (pageId: string, state: State, parent?: Visit) => {
+    const pageVisits = visits.get(pageId)!;
+    const key = JSON.stringify(Object.values(state));
+    let visit = pageVisits.get(key);
+    if (!visit) {
+      visit = { page: getPage(story, pageId), state, previous: parent ? [parent] : [], remaining: 0, paths: 0, canFinish: false };
+      pageVisits.set(key, visit);
+      queue.push(visit);
+    } else if (parent) {
+      visit.previous.push(parent);
     }
-    return k;
+    return visit;
   };
-  // Explore from every difficulty's starting state (they differ only if the story says so).
+  // Different difficulties can share the same start or merge later.
   const starts = [...new Set((story.difficulties ? DIFFICULTIES : (['medium'] as const)).map((d) => add(story.start, startState(story, d))))];
 
   for (let head = 0; head < queue.length; head++) {
-    if (nodes.size > MAX_STATES) {
+    if (queue.length > MAX_STATES) {
       errors.push(`State space exceeds ${MAX_STATES}; a flag is probably growing without bound.`);
-      break;
+      stats.states = queue.length;
+      return report;
     }
-    const node = nodes.get(queue[head])!;
-    const page = getPage(story, node.pageId);
-    samples[page.id] ??= node.state;
-    const seen = (arrivals[page.id] ??= {});
-    for (const [flag, value] of Object.entries(node.state)) {
+    const node = queue[head];
+    const { page } = node;
+    if (!samples[page.id]) {
+      samples[page.id] = node.state;
+      const route = [page.id];
+      // The first incoming edge is the discovery edge. Stop at a start even if
+      // another path subsequently loops back to it.
+      for (let at = node; !starts.includes(at);) {
+        at = at.previous[0];
+        route.push(at.page.id);
+      }
+      sampleRoutes[page.id] = route.reverse();
+    }
+    const seen = (arrivals[page.id] ??= Object.create(null));
+    for (const flag of flags) {
+      const value = node.state[flag];
       const values = (seen[flag] ??= []);
       if (!values.includes(value)) values.push(value);
     }
@@ -74,18 +104,19 @@ export function checkStory(story: Story): CheckReport {
     if (page.ending) continue;
     const choices = visibleChoices(page, node.state);
     if (!choices.length) errors.push(`Dead end: no choices on ${page.id} with ${fmt(node.state)}`);
+    node.remaining = choices.length;
     for (const choice of choices) {
       choiceSeen.add(`${page.id}#${page.choices!.indexOf(choice)}`);
-      node.next.push(add(choice.to, choose(story, node.state, choice)));
+      add(choice.to, choose(story, node.state, choice), node);
     }
   }
-  stats.states = nodes.size;
+  stats.states = queue.length;
+  visits.clear();
 
   // Coverage.
-  const reachedPages = new Set([...nodes.values()].map((n) => n.pageId));
   for (const page of story.pages) {
     if (page.ending) stats.endings++;
-    if (!reachedPages.has(page.id)) {
+    if (!samples[page.id]) {
       errors.push(`${page.ending ? 'Ending' : 'Page'} ${page.id} is unreachable`);
       continue;
     }
@@ -102,50 +133,44 @@ export function checkStory(story: Story): CheckReport {
     });
   }
 
-  // Every reachable state must be able to reach an ending.
-  // Walk backwards from every ending state.
-  const prev = new Map<string, string[]>();
-  for (const [k, n] of nodes) for (const x of n.next) (prev.get(x) ?? prev.set(x, []).get(x)!).push(k);
-  const canFinish = new Set<string>();
-  const back: string[] = [];
-  for (const [k, n] of nodes) if (getPage(story, n.pageId).ending) canFinish.add(k) && back.push(k);
+  // Work backwards from endings. A cycle with an exit is finishable, even
+  // though it has no finite path count.
+  const back: Visit[] = [];
+  for (const node of queue) {
+    if (node.page.ending) {
+      node.canFinish = true;
+      back.push(node);
+    }
+  }
   while (back.length) {
-    for (const p of prev.get(back.pop()!) ?? []) {
-      if (!canFinish.has(p)) {
-        canFinish.add(p);
-        back.push(p);
+    for (const parent of back.pop()!.previous) {
+      if (!parent.canFinish) {
+        parent.canFinish = true;
+        back.push(parent);
       }
     }
   }
-  for (const [k, n] of nodes) {
-    if (!canFinish.has(k)) errors.push(`Trapped: ${n.pageId} with ${fmt(n.state)} can never reach an ending`);
-  }
 
-  const counts = starts.map((k) => countPaths(nodes, k));
-  stats.paths = counts.includes(null) ? null : counts.reduce((a, b) => a! + b!, 0);
-  return { errors, warnings, stats, samples, arrivals };
-}
-
-function countPaths(nodes: Map<string, { next: string[] }>, start: string): number | null {
-  const memo = new Map<string, number>();
-  const onStack = new Set<string>();
-  const visit = (k: string): number | null => {
-    if (memo.has(k)) return memo.get(k)!;
-    if (onStack.has(k)) return null;
-    const next = nodes.get(k)!.next;
-    if (!next.length) return 1;
-    onStack.add(k);
-    let total = 0;
-    for (const n of next) {
-      const c = visit(n);
-      if (c === null) return null;
-      total += c;
+  // Count shared suffixes just once, without recursion. Each choice contributes
+  // separately, including two choices leading to the same state.
+  for (const node of queue) {
+    if (!node.canFinish) errors.push(`Trapped: ${node.page.id} with ${fmt(node.state)} can never reach an ending`);
+    if (!node.remaining) {
+      node.paths = node.page.ending ? 1 : 0;
+      back.push(node);
     }
-    onStack.delete(k);
-    memo.set(k, total);
-    return total;
-  };
-  return visit(start);
+  }
+  let counted = 0;
+  while (back.length) {
+    const node = back.pop()!;
+    counted++;
+    for (const parent of node.previous) {
+      parent.paths += node.paths;
+      if (--parent.remaining === 0) back.push(parent);
+    }
+  }
+  if (counted === queue.length) stats.paths = starts.reduce((sum, node) => sum + node.paths, 0);
+  return report;
 }
 
 function checkStatic(story: Story, errors: string[]) {
