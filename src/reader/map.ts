@@ -24,7 +24,7 @@ export async function loadMap(story: Story) {
 }
 
 function startMap(root: HTMLElement, story: Story, report: MapReport) {
-  const backLink = `<a href="?story=${encodeURIComponent(story.id)}">Back to the game</a>`;
+  const backLink = `<a data-route href="?story=${encodeURIComponent(story.id)}">Back to the game</a> · <a data-route href="?map">Story maps</a>`;
   if (report.errors.length && !report.stats.states) {
     root.innerHTML = `<main class="map-head"><h1>${esc(story.title)}: map unavailable</h1>
       ${backLink}<ul>${report.errors.map(e => `<li>${esc(e)}</li>`).join('')}</ul></main>`;
@@ -86,7 +86,7 @@ function startMap(root: HTMLElement, story: Story, report: MapReport) {
             ${story.pages.map(p => `<option value="${esc(p.id)}">${esc(p.id)} · ${esc(p.title)}</option>`).join('')}
           </select>
         </label>
-        <h1>${esc(story.title)}: story map</h1>
+        <h1 tabindex="-1">${esc(story.title)}: story map</h1>
         <p>${stats.pages} pages, ${stats.endingsReached} of ${stats.endings} endings reachable, ${stats.states.toLocaleString()} page/state combinations, ${
           stats.paths?.toLocaleString() ?? 'cyclic'
         } playthroughs.
@@ -172,4 +172,5 @@ function startMap(root: HTMLElement, story: Story, report: MapReport) {
     });
   }
   select(story.start);
+  map.querySelector('h1')!.focus({ preventScroll: true });
 }

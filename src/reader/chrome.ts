@@ -60,56 +60,51 @@ export async function playTransition(story: Story, root: HTMLElement, destinatio
   if (kind === 'none') return;
   previewDestination(story, root, destinationTime);
   if (reducedMotion()) return;
-  if (kind === 'fade') return fade();
-  if (kind === 'vhs') return vhs();
-  if (kind === 'slime') return slime();
-  return eightyEight();
+  const overlay = document.createElement('div');
+  overlay.inert = true;
+  root.after(overlay);
+  if (kind === 'fade') return fade(overlay);
+  if (kind === 'vhs') return vhs(overlay);
+  if (kind === 'slime') return slime(overlay);
+  return eightyEight(overlay);
 }
 
 function wait(ms: number) {
   return new Promise((r) => setTimeout(r, ms));
 }
 
-async function fade() {
-  const overlay = document.createElement('div');
+async function fade(overlay: HTMLElement) {
   overlay.className = 'fade-out';
-  document.body.append(overlay);
   await wait(450);
   overlay.classList.add('out');
   setTimeout(() => overlay.remove(), 500);
 }
 
 // Ghostbusters: green ooze drops over the page, then drains away.
-async function slime() {
-  const overlay = document.createElement('div');
+async function slime(overlay: HTMLElement) {
   overlay.className = 'slime';
   overlay.innerHTML = `<div class="slime-wall"></div><div class="slime-blob b1"></div><div class="slime-blob b2"></div><div class="slime-blob b3"></div>`;
-  document.body.append(overlay);
   await wait(650);
   overlay.classList.add('out');
   setTimeout(() => overlay.remove(), 600);
 }
 
 // Videotape tracking glitch: noise bars and a rolling tear, a PLAY label, then the picture settles.
-async function vhs() {
-  const overlay = document.createElement('div');
+async function vhs(overlay: HTMLElement) {
   overlay.className = 'vhs';
   overlay.innerHTML = `<div class="vhs-noise"></div><div class="vhs-tear"></div><div class="vhs-osd"><span>&#9654;</span> PLAY</div>`;
-  document.body.append(overlay);
   await wait(650);
   overlay.classList.add('out');
   setTimeout(() => overlay.remove(), 400);
 }
 
 // Back to the Future: speedometer climbs to 88 mph, then a flash and fire trails.
-async function eightyEight() {
-  const overlay = document.createElement('div');
+async function eightyEight(overlay: HTMLElement) {
   overlay.className = 'warp';
   overlay.innerHTML = `
     <div class="speedo"><span class="seg7"><i>88</i><b>0</b></span><small>mph</small></div>
     <div class="trail one"></div><div class="trail two"></div>
     <div class="flash"></div>`;
-  document.body.append(overlay);
   const readout = overlay.querySelector('b')!;
   const start = performance.now();
   // Timer-driven rather than requestAnimationFrame so the jump still completes in a background tab.

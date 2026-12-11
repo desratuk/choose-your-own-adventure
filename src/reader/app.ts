@@ -64,7 +64,7 @@ export function startReader(
       <p>This will replace your progress in <strong>${esc(story.title)}</strong>. You’ll keep the endings you’ve found.</p>
       <button class="btn primary" data-act="cancel">Cancel</button>
       <button class="btn danger" data-act="confirm">Start over</button>`;
-    document.body.append(dialog);
+    root.append(dialog);
     dialog.querySelector('[data-act="cancel"]')!.addEventListener('click', () => dialog.close());
     dialog.querySelector('[data-act="confirm"]')!.addEventListener('click', () => {
       dialog.close();
@@ -146,7 +146,7 @@ export function startReader(
       if (event.target === dialog || event.target === viewport) dialog.close();
     });
     dialog.addEventListener('close', () => dialog.remove());
-    document.body.append(dialog);
+    root.append(dialog);
     dialog.showModal();
     image.addEventListener('load', () => {
       zoom.hidden = image.clientWidth === image.naturalWidth;
@@ -175,7 +175,7 @@ export function startReader(
           .join('')}
       </ul>
       <button class="btn" data-act="close">Close</button>`;
-    document.body.append(dialog);
+    root.append(dialog);
     dialog.querySelectorAll<HTMLButtonElement>('.thumb').forEach((button) => {
       const img = button.querySelector('img')!;
       button.addEventListener('click', () => showIllustration(img.src, img.alt));
@@ -200,7 +200,7 @@ export function startReader(
       <button class="btn" data-act="title">Back to the title screen</button>
       ${chooseAnother ? '<button class="btn" data-act="stories">Choose another story</button>' : ''}
       <button class="btn danger" data-act="restart">Restart from the beginning</button>`;
-    document.body.append(dialog);
+    root.append(dialog);
     const on = (act: string, fn: () => void) =>
       dialog.querySelector(`[data-act="${act}"]`)!.addEventListener('click', () => {
         dialog.close();
@@ -307,6 +307,7 @@ export function startReader(
     if (travelling) {
       root.inert = true;
       await playTransition(story, root, time);
+      if (!root.isConnected) return;
       root.inert = false;
     }
     busy = false;

@@ -649,11 +649,19 @@ body:has(dialog[open]) {
   color: var(--c);
 }
 
-/* ── Time travel ─────────────────────────────────────────────── */
-.warp {
+/* The reader becomes interactive while the transition fades away. */
+.warp,
+.fade-out,
+.vhs,
+.slime {
   position: fixed;
   inset: 0;
   z-index: 20;
+  pointer-events: none;
+}
+
+/* ── Time travel ─────────────────────────────────────────────── */
+.warp {
   display: grid;
   place-items: center;
   background: radial-gradient(circle at 50% 55%, #1b2a6b 0%, #05060d 70%);
@@ -790,9 +798,6 @@ body:has(dialog[open]) {
 
 /* ── Fade transition between settings ───────────────────────── */
 .fade-out {
-  position: fixed;
-  inset: 0;
-  z-index: 20;
   background: var(--bg);
   animation: fade-in 0.35s;
 }
@@ -803,9 +808,6 @@ body:has(dialog[open]) {
 
 /* ── VHS transition between settings ────────────────────────── */
 .vhs {
-  position: fixed;
-  inset: 0;
-  z-index: 20;
   background: #0b0b0f;
   overflow: hidden;
   animation: fade-in 0.1s;
@@ -877,9 +879,6 @@ body:has(dialog[open]) {
 
 /* ── Slime transition between settings ──────────────────────── */
 .slime {
-  position: fixed;
-  inset: 0;
-  z-index: 20;
   overflow: hidden;
 }
 .slime-wall {
@@ -923,6 +922,19 @@ body:has(dialog[open]) {
 }
 
 /* ── Story picker (shown when several stories are installed) ── */
+.route-message {
+  max-width: 24rem;
+  margin: 0 auto;
+  padding: 20vh 1rem 2rem;
+  text-align: center;
+}
+.route-message a,
+.story-card {
+  text-decoration: none;
+}
+.picker p a {
+  color: var(--accent-2);
+}
 .picker {
   max-width: 74rem;
   margin: 0 auto;
