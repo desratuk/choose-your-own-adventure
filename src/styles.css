@@ -1,3 +1,7 @@
+@import '@fontsource-variable/big-shoulders-display';
+@import '@fontsource-variable/literata/standard.css';
+@import '@fontsource-variable/literata/standard-italic.css';
+
 /* Only the time-circuit story uses the segmented typefaces. */
 @font-face {
   font-family: 'DSEG14';
@@ -28,8 +32,8 @@
   --tc-green: #3cf06a;
   --tc-amber: #ffb020;
 
-  --display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
-  --body: 'Literata', Georgia, serif;
+  --display: 'Big Shoulders Display Variable', 'Arial Narrow', sans-serif;
+  --body: 'Literata Variable', Georgia, serif;
   --seg14: 'DSEG14', ui-monospace, monospace;
   --seg7: 'DSEG7', ui-monospace, monospace;
 
