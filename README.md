@@ -124,14 +124,15 @@ Open http://localhost:5173.
 |---|---|
 | `npm run dev` | Starts the dev server. |
 | `npm run check` | Runs the type check, checks that story ids are unique and themes are scoped, and runs the coherence checker for every story. Run it after every story edit. |
-| `npm run build` | Runs `check`, then builds a static site into `dist/`, which can be hosted anywhere (GitHub Pages, Netlify and so on). |
+| `npm run build` | Runs the same checks as `npm run check` and builds a static site into `dist/`, which can be hosted anywhere (GitHub Pages, Netlify and so on). |
 | `npm run prompts` | Regenerates the image-generation prompts for each page. |
 | `npm run images` | Converts new or updated illustrations to the WebP files the game uses. |
+| `npm run test:story` | Checks story routes, the engine, saved games and the review gate. |
 | `npm run test:art` | Checks game WebPs and reviewed references. The three extended games also require unique scene images and two independent GPT‑6.1‑Sol reviews at High or Extra High for every current image and its current references. |
 | `npm run story-dump -- <id>` | Prints a story as plain text with its branching logic, for review. |
 
 - `?story=<id>` opens a specific story, skipping the picker.
-- **Author tool (contains spoilers):** `?story=<id>&map` shows the whole story as a map, with the checker's report, each page's logic, and its illustration. Jump to a page and use **Preview from here** to try its choices with unlimited undo. Previews leave saved games and collected endings untouched. With several stories installed, `/?map` opens a story picker.
+- **Author tool (contains spoilers):** `?story=<id>&map` shows the whole story as a map, with the checker's report, each page's logic, and its illustration. Jump to a page, inspect an example route and use **Preview from here** to try its choices with unlimited undo. The preview inherits the route’s flags and time readings. Production maps use the report from the build. The development server checks the selected story on demand. Previews leave saved games and collected endings untouched. With several stories installed, `/?map` opens a story picker.
 
 ## How it fits together
 

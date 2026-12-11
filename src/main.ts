@@ -32,10 +32,10 @@ async function open(summary: StorySummary) {
   root.setAttribute('aria-busy', 'true');
   const current = new URLSearchParams(location.search);
   let story: Story;
-  let map: typeof import('./reader/map') | undefined;
+  let map: ((root: HTMLElement) => void) | undefined;
   try {
     story = await packs[`../stories/${summary.id}/story.ts`]();
-    if (current.has('map')) map = await import('./reader/map');
+    if (current.has('map')) map = await (await import('./reader/map')).loadMap(story);
   } catch {
     root.innerHTML = `<main class="picker">
       <p role="alert">The adventure couldn’t load. Check your connection and try again.</p>
@@ -52,7 +52,7 @@ async function open(summary: StorySummary) {
   }
   document.documentElement.dataset.story = story.id;
   document.title = story.title;
-  if (map) return map.startMap(root, story);
+  if (map) return map(root);
   // With several stories, the address records which one is open so reloads and "back" work.
   if (stories.length > 1 && current.get('story') !== story.id) history.pushState(null, '', `?story=${story.id}`);
   startReader(root, story, stories.length > 1 ? showPicker : undefined);

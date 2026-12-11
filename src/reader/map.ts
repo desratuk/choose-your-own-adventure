@@ -1,4 +1,4 @@
-import { checkStory } from '../engine/check';
+import type { CheckReport } from '../engine/check';
 import { getPage, imagePrompt } from '../engine/engine';
 import { describeCond as cond, describeEffects as effects } from '../engine/describe';
 import type { Page, Story } from '../engine/types';
@@ -15,8 +15,15 @@ const H = 46;
 const GX = 64;
 const GY = 18;
 
-export function startMap(root: HTMLElement, story: Story) {
-  const report = checkStory(story);
+type MapReport = Omit<CheckReport, 'arrivals'>;
+const reports = import.meta.glob<MapReport>('../../stories/*/story.ts', { import: 'default', query: '?map-report' });
+
+export async function loadMap(story: Story) {
+  const report = await reports[`../../stories/${story.id}/story.ts`]();
+  return (root: HTMLElement) => startMap(root, story, report);
+}
+
+function startMap(root: HTMLElement, story: Story, report: MapReport) {
   const backLink = `<a href="?story=${encodeURIComponent(story.id)}">Back to the game</a>`;
   if (report.errors.length && !report.stats.states) {
     root.innerHTML = `<main class="map-head"><h1>${esc(story.title)}: map unavailable</h1>
@@ -101,6 +108,7 @@ export function startMap(root: HTMLElement, story: Story) {
   const select = (id: string) => {
     const page = getPage(story, id);
     const img = imageFor(story.id, id);
+    const route = report.sampleRoutes[id];
     jump.value = id;
     if (selected) {
       selected.setAttribute('aria-pressed', 'false');
@@ -116,6 +124,7 @@ export function startMap(root: HTMLElement, story: Story) {
       ${img ? `<img class="map-art" src="${img}" alt="" />` : ''}
       ${report.samples[id] ? '<button class="btn primary" data-play>Preview from here</button>' : ''}
       <p class="muted">Era ${esc(page.era)}${page.time ? `, ${esc(page.time)}` : ''}${page.ending ? `, ${page.ending.best ? 'best' : page.ending.kind} ending` : ''}</p>
+      ${route ? `<details><summary>Example route</summary><p>${route.map(esc).join(' → ')}</p></details>` : ''}
       ${page.onEnter ? `<p><strong>On enter:</strong> ${esc(effects(page.onEnter))}</p>` : ''}
       ${page.choices ? `<h3>Choices</h3><ol>${page.choices.map((c) => `<li><a href="#" data-go="${esc(c.to)}">${esc(c.to)}</a> ${esc(c.text)}${c.if ? `<br><code>if ${esc(cond(c.if))}</code>` : ''}${c.set || c.add ? `<br><code>${esc(effects(c))}</code>` : ''}</li>`).join('')}</ol>` : ''}
       <h3>Text</h3>
@@ -130,8 +139,17 @@ export function startMap(root: HTMLElement, story: Story) {
     );
     const play = detail.querySelector<HTMLButtonElement>('[data-play]');
     play?.addEventListener('click', () => {
+      let time = '';
+      let lastDeparted: string | null = null;
+      let era = getPage(story, story.start).era;
+      for (const step of route) {
+        const scene = getPage(story, step);
+        if (scene.era !== era) lastDeparted = time;
+        time = scene.time ?? time;
+        era = scene.era;
+      }
       startReader(root, story, undefined, {
-        snapshot: { pageId: id, state: report.samples[id], era: page.era, time: page.time ?? '', lastDeparted: null },
+        snapshot: { pageId: id, state: report.samples[id], era, time, lastDeparted },
         exit: () => {
           delete root.dataset.era;
           delete document.documentElement.dataset.era;

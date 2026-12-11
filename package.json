@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --configLoader runner",
-    "build": "npm run check && vite build --configLoader runner",
+    "build": "npm run typecheck && vite build --configLoader runner",
     "preview": "vite preview --configLoader runner",
     "typecheck": "tsc --noEmit",
     "check-story": "tsx scripts/check-story.ts",

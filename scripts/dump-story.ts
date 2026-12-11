@@ -1,5 +1,7 @@
 import { checkStory } from '../src/engine/check';
 import { describeCond, describeEffects } from '../src/engine/describe';
+import { formatMeter, startState } from '../src/engine/engine';
+import { DIFFICULTIES } from '../src/engine/types';
 import { stories } from '../stories';
 
 // Prints a story as plain text for continuity review: every page, how you can arrive there,
@@ -22,11 +24,18 @@ for (const p of story.pages)
 
 const out: string[] = [`# ${story.title} (${story.id})`, '', story.blurb, '', '## Flags (defaults)'];
 for (const [f, d] of Object.entries(story.flags)) out.push(`- ${f} = ${d.default}${d.values ? ` (one of ${d.values.join(', ')})` : ''}`);
-if (story.clock)
-  out.push('', `## Visible clock`, `Flag "${story.clock.flag}" in minutes, shown as "${story.clock.label}" when ${describeCond(story.clock.visibleWhen)}.`);
+if (story.clock) {
+  const { flag, format, label, risesFrom, visibleWhen } = story.clock;
+  const reading = format !== 'number' ? `${flag} minutes in H:MM` : risesFrom === undefined ? flag : `${risesFrom} minus ${flag}`;
+  out.push('', '## Visible meter', `"${label}" displays ${reading} when ${describeCond(visibleWhen)}.`);
+  for (const difficulty of DIFFICULTIES) {
+    const value = startState(story, difficulty)[flag] as number;
+    out.push(`- ${difficulty} starts with ${flag} = ${value} (${formatMeter(story, value)})`);
+  }
+}
 
 for (const p of story.pages) {
-  out.push('', `## ${p.id}: ${p.title}`, `Era ${p.era}${p.time ? `, time-circuit reading ${p.time}` : ' (keeps previous time reading)'}${p.ending ? `, ENDING (${p.ending.best ? 'best' : p.ending.kind})` : ''}`);
+  out.push('', `## ${p.id}: ${p.title}`, `Era ${p.era}${p.time ? `, header reading ${p.time}` : ' (keeps previous header reading)'}${p.ending ? `, ENDING (${p.ending.best ? 'best' : p.ending.kind})` : ''}`);
   out.push(`Arrives from: ${p.id === story.start ? 'START' : (incoming.get(p.id) ?? ['(nothing)']).join('; ')}`);
   const varying = Object.entries(arrivals[p.id] ?? {}).filter(([, v]) => v.length > 1);
   const fixed = Object.entries(arrivals[p.id] ?? {}).filter(([, v]) => v.length === 1);
