@@ -34,3 +34,9 @@
   --accent: #ff7a2f; /* bonfire */
   --accent-2: #6fb7ff;
 }
+
+/* Lift shadow detail only in the small storm-drain previews. */
+[data-story='fratelli-run'][data-era='under'] .story-cover img,
+[data-story='fratelli-run'] .thumb[data-era='under'] img {
+  filter: brightness(1.28) contrast(0.94);
+}

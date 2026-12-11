@@ -39,3 +39,20 @@
   --accent: #89e0f3;
   --accent-2: #ffc576;
 }
+
+/* Cut from the wide cockpit to the chart, the trace and the output adapter. */
+[data-story='player-two'] .art[data-page='C02'] img {
+  transform: scale(1.68);
+  transform-origin: right 25%;
+}
+
+[data-story='player-two'] .art[data-page='C03'] img,
+[data-story='player-two'] .art[data-page='F03'] img {
+  transform: scale(1.45);
+  transform-origin: right 34%;
+}
+
+[data-story='player-two'] .art[data-page='F02'] img {
+  transform: scale(1.86);
+  transform-origin: right 60%;
+}

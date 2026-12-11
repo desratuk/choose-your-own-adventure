@@ -30,3 +30,9 @@
   --accent: #ffd58f;
   --accent-2: #9ddce9;
 }
+
+/* F03 shows the whole service port. F05 brings the connection into focus. */
+[data-story='echoes-of-hoth'] .art[data-page='F05'] img {
+  transform: scale(1.72);
+  transform-origin: 46% 56%;
+}

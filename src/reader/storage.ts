@@ -1,4 +1,4 @@
-import type { Difficulty, State } from '../engine/types';
+import { DIFFICULTIES, type Difficulty, type State } from '../engine/types';
 
 export type { Difficulty };
 
@@ -20,8 +20,11 @@ export interface Run {
   history: Snapshot[];
 }
 
-// Storage can be unavailable (private mode, blocked site data); the game still works without it.
+// Keep progress available while switching stories even if the browser blocks storage.
+const temporary = new Map<string, unknown>();
+
 function read<T>(key: string): T | null {
+  if (temporary.has(key)) return temporary.get(key) as T | null;
   try {
     const raw = localStorage.getItem(key);
     return raw ? (JSON.parse(raw) as T) : null;
@@ -34,14 +37,26 @@ function write(key: string, value: unknown) {
   try {
     if (value === null) localStorage.removeItem(key);
     else localStorage.setItem(key, JSON.stringify(value));
+    temporary.delete(key);
   } catch {
-    /* ignore */
+    temporary.set(key, value);
   }
 }
 
-export const loadRun = (storyId: string) => read<Run>(`cyoa:${storyId}:run`);
+export const hasTemporaryProgress = (storyId: string) =>
+  temporary.has(`cyoa:${storyId}:run`) || temporary.has(`cyoa:${storyId}:endings`);
+
+export function loadRun(storyId: string) {
+  const run = read<Run>(`cyoa:${storyId}:run`);
+  if (!run?.current?.pageId || !run.current.state || !DIFFICULTIES.includes(run.difficulty) || !Array.isArray(run.history)) return null;
+  return run;
+}
+
 export const saveRun = (storyId: string, run: Run | null) => write(`cyoa:${storyId}:run`, run);
-export const loadEndings = (storyId: string) => read<string[]>(`cyoa:${storyId}:endings`) ?? [];
+export function loadEndings(storyId: string): string[] {
+  const found = read<string[]>(`cyoa:${storyId}:endings`);
+  return Array.isArray(found) ? [...new Set(found)] : [];
+}
 export function recordEnding(storyId: string, pageId: string) {
   const found = loadEndings(storyId);
   if (!found.includes(pageId)) write(`cyoa:${storyId}:endings`, [...found, pageId]);

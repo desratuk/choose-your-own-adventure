@@ -1,10 +1,11 @@
 import { choose, evaluate, getPage, renderText, startState, visibleChoices } from '../engine/engine';
 import type { Choice, Page, Story } from '../engine/types';
-import { pageHeader, playTransition, previewDestination, titleHeader } from './chrome';
-import { imageFor } from './images';
+import { pageHeader, playTransition, previewDestination, syncThemeColor, titleHeader } from './chrome';
+import { coverFor, imageFor } from './images';
 import { formatText, esc } from './text';
 import {
   UNDO_LIMIT,
+  hasTemporaryProgress,
   loadEndings,
   loadRun,
   recordEnding,
@@ -20,19 +21,14 @@ const DIFFICULTIES: { id: Difficulty; name: string; note: string }[] = [
   { id: 'hard', name: 'Hard', note: 'No undo. Every choice is final.' },
 ];
 
-/** Sync the browser's theme colour (mobile address bar) with the current era's background. */
-function syncThemeColor() {
-  const bg = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
-  if (bg) document.querySelector('meta[name="theme-color"]')?.setAttribute('content', bg);
-}
-
 /** `chooseAnother` is set when other stories exist; it returns to the story picker. */
 export function startReader(root: HTMLElement, story: Story, chooseAnother?: () => void) {
   const difficulties = DIFFICULTIES.map((d) => ({ ...d, note: story.difficultyNotes?.[d.id] ?? d.note }));
   let run: Run | null = loadRun(story.id);
-  const outdatedRun = !!run && (run.revision ?? 1) !== (story.revision ?? 1);
+  const outdatedRun = !!run && ((run.revision ?? 1) !== (story.revision ?? 1)
+    || !story.pages.some((p) => p.id === run!.current.pageId));
   // A save from an older version of the story may point at a page that no longer exists.
-  if (outdatedRun || (run && !story.pages.some((p) => p.id === run!.current.pageId))) run = null;
+  if (outdatedRun) run = null;
   let busy = false;
 
   const endings = story.pages.filter((p) => p.ending);
@@ -44,6 +40,32 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
     return { pageId: page.id, state: startState(story, difficulty), era: page.era, time: page.time ?? '', lastDeparted: null };
   }
 
+  function startRun(difficulty: Difficulty) {
+    const start = () => {
+      run = { revision: story.revision ?? 1, difficulty, current: firstSnapshot(difficulty), history: [] };
+      saveRun(story.id, run);
+      showPage();
+    };
+    if (!run || getPage(story, run.current.pageId).ending) return start();
+
+    const dialog = document.createElement('dialog');
+    dialog.className = 'sheet';
+    dialog.setAttribute('aria-labelledby', 'restart-title');
+    dialog.innerHTML = `
+      <h2 id="restart-title">Start over?</h2>
+      <p>This will replace your progress in <strong>${esc(story.title)}</strong>. You’ll keep the endings you’ve found.</p>
+      <button class="btn primary" data-act="cancel">Cancel</button>
+      <button class="btn danger" data-act="confirm">Start over</button>`;
+    document.body.append(dialog);
+    dialog.querySelector('[data-act="cancel"]')!.addEventListener('click', () => dialog.close());
+    dialog.querySelector('[data-act="confirm"]')!.addEventListener('click', () => {
+      dialog.close();
+      start();
+    });
+    dialog.addEventListener('close', () => dialog.remove());
+    dialog.showModal();
+  }
+
   // ── Title screen ────────────────────────────────────────────
   function showTitle() {
     delete root.dataset.era;
@@ -51,14 +73,18 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
     syncThemeColor();
     const found = foundEndings().length;
     const startPage = getPage(story, story.start);
+    const cover = coverFor(story.id, startPage.id);
+    const header = titleHeader(story, startPage.time);
     window.scrollTo(0, 0);
     root.innerHTML = `
       <div class="title-screen">
-        ${titleHeader(story, startPage.time)}
-        <div class="title-body">
-          <h1 class="title-mark">${esc(story.title)}</h1>
+        <div class="title-intro">
+          ${header || (cover ? `<img class="title-cover" src="${cover}" alt="" />` : '')}
+          <h1 class="title-mark" tabindex="-1">${esc(story.title)}</h1>
           <p class="title-sub">${esc(story.subtitle)}</p>
           <p class="title-blurb">${esc(story.blurb)}</p>
+        </div>
+        <div class="title-body">
           ${outdatedRun && !run ? '<p class="muted">This adventure has been revised. Start a new run to play the new story; your collected endings are still here.</p>' : ''}
           ${run ? `<button class="btn primary" data-act="continue">Continue your adventure</button>` : ''}
           <fieldset class="difficulty">
@@ -67,7 +93,7 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
               (d, i) => `
               <label class="diff">
                 <input type="radio" name="difficulty" value="${d.id}" ${i === 1 ? 'checked' : ''} />
-                <span><strong>${d.name}</strong> ${d.note}</span>
+                <span><strong>${d.name}</strong> ${esc(d.note)}</span>
               </label>`,
             ).join('')}
           </fieldset>
@@ -76,15 +102,47 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
           ${chooseAnother ? `<button class="btn ghost" data-act="stories">Choose another story</button>` : ''}
         </div>
       </div>`;
+    root.querySelector<HTMLElement>('.title-mark')!.focus({ preventScroll: true });
     root.querySelector('[data-act="stories"]')?.addEventListener('click', () => chooseAnother!());
     root.querySelector('[data-act="continue"]')?.addEventListener('click', () => showPage());
     root.querySelector('[data-act="new"]')!.addEventListener('click', () => {
       const difficulty = (root.querySelector('input[name="difficulty"]:checked') as HTMLInputElement).value as Difficulty;
-      run = { revision: story.revision ?? 1, difficulty, current: firstSnapshot(difficulty), history: [] };
-      saveRun(story.id, run);
-      showPage();
+      startRun(difficulty);
     });
     root.querySelector('[data-act="endings"]')!.addEventListener('click', showEndings);
+  }
+
+  function showIllustration(url: string, title: string) {
+    const dialog = document.createElement('dialog');
+    dialog.className = 'illustration';
+    dialog.setAttribute('aria-label', title);
+    dialog.innerHTML = `
+      <div class="viewport"><img src="${url}" alt="${esc(title)}" /></div>
+      <div class="art-controls">
+        <button class="btn small" data-act="zoom">Full size</button>
+        <button class="btn small" data-act="close" autofocus>Close</button>
+      </div>`;
+    const viewport = dialog.querySelector<HTMLElement>('.viewport')!;
+    const zoom = dialog.querySelector<HTMLButtonElement>('[data-act="zoom"]')!;
+    const image = viewport.querySelector('img')!;
+    function toggleZoom() {
+      const full = viewport.classList.toggle('full');
+      zoom.textContent = full ? 'Fit to screen' : 'Full size';
+      viewport.scrollLeft = (viewport.scrollWidth - viewport.clientWidth) / 2;
+      viewport.scrollTop = (viewport.scrollHeight - viewport.clientHeight) / 2;
+    }
+    zoom.addEventListener('click', toggleZoom);
+    dialog.querySelector('[data-act="close"]')!.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog || event.target === viewport) dialog.close();
+    });
+    dialog.addEventListener('close', () => dialog.remove());
+    document.body.append(dialog);
+    dialog.showModal();
+    image.addEventListener('load', () => {
+      zoom.hidden = image.clientWidth === image.naturalWidth;
+      if (!zoom.hidden && viewport.clientWidth <= 560) toggleZoom();
+    }, { once: true });
   }
 
   // ── Endings gallery ─────────────────────────────────────────
@@ -92,15 +150,16 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
     const found = new Set(foundEndings());
     const dialog = document.createElement('dialog');
     dialog.className = 'sheet';
+    dialog.setAttribute('aria-labelledby', 'gallery-title');
     dialog.innerHTML = `
-      <h2>Endings found: ${found.size} of ${endings.length}</h2>
+      <h2 id="gallery-title">Endings found: ${found.size} of ${endings.length}</h2>
+      ${found.size ? '' : '<p>Reach an ending to collect its illustration here.</p>'}
       <ul class="gallery">
-        ${endings
+        ${endings.filter((p) => found.has(p.id))
           .map((p) => {
-            if (!found.has(p.id)) return `<li class="locked"><span class="thumb"></span><span>Not found yet</span></li>`;
             const img = imageFor(story.id, p.id);
-            return `<li class="${p.ending!.kind}">
-              <span class="thumb" data-era="${p.era}">${img ? `<img src="${img}" alt="" />` : ''}</span>
+            return `<li class="${p.ending!.best ? 'best' : p.ending!.kind}">
+              ${img ? `<button class="thumb" data-era="${esc(p.era)}" aria-label="Enlarge ${esc(p.title)}"><img src="${img}" alt="${esc(p.title)}" /></button>` : ''}
               <span><strong>${esc(p.title)}</strong><em>${endingLabel(p)}</em></span>
             </li>`;
           })
@@ -108,6 +167,10 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
       </ul>
       <button class="btn" data-act="close">Close</button>`;
     document.body.append(dialog);
+    dialog.querySelectorAll<HTMLButtonElement>('.thumb').forEach((button) => {
+      const img = button.querySelector('img')!;
+      button.addEventListener('click', () => showIllustration(img.src, img.alt));
+    });
     dialog.querySelector('[data-act="close"]')!.addEventListener('click', () => dialog.close());
     dialog.addEventListener('close', () => dialog.remove());
     dialog.showModal();
@@ -117,13 +180,16 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
   function showMenu() {
     const dialog = document.createElement('dialog');
     dialog.className = 'sheet';
+    dialog.setAttribute('aria-labelledby', 'menu-title');
+    const saveNote = hasTemporaryProgress(story.id) ? 'Progress is temporary and will be lost on reload.' : 'Your progress saves automatically.';
     const diff = difficulties.find((d) => d.id === run!.difficulty)!;
     dialog.innerHTML = `
-      <h2>Paused</h2>
-      <p class="muted">Difficulty: <strong>${diff.name}</strong>. ${diff.note} Your progress saves automatically.</p>
+      <h2 id="menu-title">Paused</h2>
+      <p class="muted">Difficulty: <strong>${diff.name}</strong>. ${esc(diff.note)} ${saveNote}</p>
       <button class="btn primary" data-act="resume">Keep playing</button>
       <button class="btn" data-act="endings">Endings found: ${foundEndings().length} of ${endings.length}</button>
       <button class="btn" data-act="title">Back to the title screen</button>
+      ${chooseAnother ? '<button class="btn" data-act="stories">Choose another story</button>' : ''}
       <button class="btn danger" data-act="restart">Restart from the beginning</button>`;
     document.body.append(dialog);
     const on = (act: string, fn: () => void) =>
@@ -134,11 +200,8 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
     on('resume', () => {});
     on('endings', showEndings);
     on('title', showTitle);
-    on('restart', () => {
-      run = { revision: story.revision ?? 1, difficulty: run!.difficulty, current: firstSnapshot(run!.difficulty), history: [] };
-      saveRun(story.id, run);
-      showPage();
-    });
+    if (chooseAnother) on('stories', chooseAnother);
+    on('restart', () => startRun(run!.difficulty));
     dialog.addEventListener('close', () => dialog.remove());
     dialog.showModal();
   }
@@ -160,20 +223,22 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
 
     window.scrollTo(0, 0);
     root.innerHTML = `
-      <div class="reader">
+      <div class="reader${story.ui?.header === 'time-circuits' ? ' time-circuits' : ''}">
         <div class="side">
           <header class="dash">
             ${pageHeader(story, snap, clock ? (snap.state[clock.flag] as number) : null)}
           </header>
-          <figure class="art" data-era="${page.era}">
-            ${img ? `<img src="${img}" alt="" />` : placeholder(page)}
+          <figure class="art" data-page="${esc(page.id)}" data-era="${page.era}">
+            ${img ? `<button class="enlarge" aria-label="Enlarge illustration for ${esc(page.title)}">
+              <img src="${img}" alt="" /><span>Enlarge</span>
+            </button>` : placeholder(page)}
           </figure>
         </div>
         <main class="page" id="page">
           <article class="story">
             <h1 class="page-title" tabindex="-1">${esc(page.title)}</h1>
             ${paragraphs}
-            ${page.ending ? endingCard(page) : choiceList(page, choices, snap.era)}
+            ${page.ending ? endingCard(page) : choiceList(choices, snap.era)}
           </article>
         </main>
         <nav class="bar">
@@ -184,10 +249,13 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
                 }</button>`
               : `<span class="muted small">Hard mode: no undo</span>`
           }
+          ${hasTemporaryProgress(story.id) ? '<span class="save-warning" role="status">Unsaved · lost on reload</span>' : ''}
           <button class="btn small" data-act="menu">Menu</button>
         </nav>
       </div>`;
 
+    root.querySelector<HTMLElement>('.page-title')!.focus({ preventScroll: true });
+    if (img) root.querySelector('.enlarge')!.addEventListener('click', () => showIllustration(img, page.title));
     root.querySelectorAll<HTMLButtonElement>('.choice').forEach((btn, i) => {
       const choice = choices[i];
       const target = getPage(story, choice.to);
@@ -225,30 +293,35 @@ export function startReader(root: HTMLElement, story: Story, chooseAnother?: () 
       time,
       lastDeparted: travelling ? prev.time : prev.lastDeparted,
     };
-    run!.history = [...run!.history, prev].slice(-Math.min(UNDO_LIMIT[run!.difficulty], 500));
+    const limit = UNDO_LIMIT[run!.difficulty];
+    run!.history = limit ? [...run!.history, prev].slice(-limit) : [];
     run!.current = next;
     saveRun(story.id, run);
-    if (travelling) await playTransition(story, root, time);
+    if (travelling) {
+      root.inert = true;
+      await playTransition(story, root, time);
+      root.inert = false;
+    }
     busy = false;
     showPage();
-    root.querySelector<HTMLElement>('.page-title')?.focus({ preventScroll: true });
   }
 
   function undo() {
-    if (!run!.history.length) return;
+    if (busy || !run!.history.length) return;
     run!.current = run!.history[run!.history.length - 1];
     run!.history = run!.history.slice(0, -1);
     saveRun(story.id, run);
     showPage();
   }
 
-  function choiceList(_page: Page, choices: Choice[], era: string) {
+  function choiceList(choices: Choice[], era: string) {
     return `<div class="choices">${choices
       .map((c) => {
         const target = getPage(story, c.to);
         const travel = target.era !== era;
+        const destination = story.ui?.header === 'time-circuits' ? target.era : story.eras[target.era].label;
         return `<button class="choice${travel ? ' travel' : ''}">
-          ${travel && story.ui?.eraBadges ? `<span class="to-era">${esc(target.era)}</span>` : ''}
+          ${travel && story.ui?.eraBadges ? `<span class="to-era">${esc(destination)}</span>` : ''}
           <span>${esc(c.text)}</span>
         </button>`;
       })

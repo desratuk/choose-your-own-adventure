@@ -41,3 +41,18 @@
   --accent: #f3b17e;
   --accent-2: #85d3bf;
 }
+
+[data-story='the-last-broadcast'] .art[data-page='J02'] img {
+  transform: scale(1.36);
+  transform-origin: bottom left;
+}
+
+[data-story='the-last-broadcast'] .art[data-page='J04'] img {
+  transform: scale(1.62);
+  transform-origin: bottom right;
+}
+
+[data-story='the-last-broadcast'] .art[data-page='J09'] img {
+  transform: scale(1.37);
+  transform-origin: 65% bottom;
+}

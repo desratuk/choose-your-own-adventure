@@ -9,6 +9,12 @@ import type { Snapshot } from './storage';
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const headerKind = (story: Story) => story.ui?.header ?? 'basic';
 
+/** Sync the browser's theme colour (mobile address bar) with the current era's background. */
+export function syncThemeColor() {
+  const bg = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
+  if (bg) document.querySelector('meta[name="theme-color"]')?.setAttribute('content', bg);
+}
+
 function meter(story: Story, value: number) {
   const c = story.clock!;
   if (headerKind(story) === 'time-circuits') {
