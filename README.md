@@ -126,7 +126,7 @@ Open http://localhost:5173.
 | `npm run check` | Runs the type check, checks that story ids are unique and themes are scoped, and runs the coherence checker for every story. Run it after every story edit. |
 | `npm run build` | Runs the same checks as `npm run check` and builds a static site into `dist/`, which can be hosted anywhere (GitHub Pages, Netlify and so on). |
 | `npm run prompts` | Regenerates the image-generation prompts for each page. |
-| `npm run images` | Converts new or updated illustrations to the WebP files the game uses. |
+| `npm run images` | Converts new or updated illustrations to game WebPs and refreshes the library thumbnails. Use `npm run images -- --covers-only` to rebuild just the thumbnails from the current game art. |
 | `npm run test:story` | Checks story routes, the engine, saved games and the review gate. |
 | `npm run test:art` | Checks game WebPs and reviewed references. The three extended games also require unique scene images and two independent GPT‑6.1‑Sol reviews at High or Extra High for every current image and its current references. |
 | `npm run story-dump -- <id>` | Prints a story as plain text with its branching logic, for review. |
@@ -145,6 +145,7 @@ stories/<id>/   A story pack:
   theme.css           colours; every selector scoped to [data-story='<id>']
   images/             <PAGE_ID>.webp illustrations used by the game
   cover.webp          optional library and desktop title art from art-src/cover.png
+  library.webp        600 × 400 thumbnail derived from the cover or selected page
   art-src/            full-size originals (not committed)
   image-prompts.md    generated prompts, one per page
 docs/<id>/      Each story's bible and design outline

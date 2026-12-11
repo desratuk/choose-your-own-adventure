@@ -1,5 +1,5 @@
 import type { StorySummary } from '../../vite.config';
-import { coverFor, imageFor } from './images';
+import { coverFor, imageFor, thumbnailFor } from './images';
 import { loadEndings, loadRun } from './storage';
 import { esc } from './text';
 
@@ -10,7 +10,7 @@ export function startPicker(root: HTMLElement, stories: StorySummary[], map: boo
     const run = map ? null : loadRun(story).run;
     const current = run && story.pages.find(p => p.id === run.current.pageId);
     const page = current ?? story.pages.find((p) => p.id === story.start)!;
-    const cover = current ? imageFor(story.id, page.id) : coverFor(story.id, story.start);
+    const cover = current ? imageFor(story.id, page.id) : thumbnailFor(story.id) ?? coverFor(story.id, story.start);
     const endings = story.pages.filter((p) => p.ending);
     const collected = map ? [] : loadEndings(story.id);
     const found = endings.filter((p) => collected.includes(p.id)).length;
@@ -20,13 +20,14 @@ export function startPicker(root: HTMLElement, stories: StorySummary[], map: boo
         <a class="story-card" data-route href="?story=${encodeURIComponent(story.id)}${map ? '&amp;map' : ''}"
           data-story="${esc(story.id)}" data-era="${esc(page.era)}">
           <span class="story-cover">
-            ${cover ? `<img src="${cover}" alt="" loading="lazy" />` : ''}
+            ${cover ? `<img src="${cover}" width="600" height="400" alt="" loading="lazy" />` : ''}
             ${current ? `<span class="resume">${current.ending ? 'View ending' : 'Continue'}</span>` : ''}
           </span>
           <span class="story-info">
             <strong>${esc(story.title)}</strong>
             <em>${esc(story.subtitle)}</em>
-            <small>${story.pages.length} pages · ${found ? `${found} of ${endings.length} endings found` : `${endings.length} endings`}</small>
+            <small>${story.pages.length} pages<span aria-hidden="true"> · </span>
+              ${found ? `${found} of ${endings.length} endings found` : `${endings.length} endings`}</small>
           </span>
         </a>
       </li>`,
