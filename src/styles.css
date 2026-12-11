@@ -150,10 +150,10 @@ h1[tabindex="-1"] {
   align-items: center;
 }
 .tc-cell small {
-  font: 700 0.5rem/1.4 var(--display);
+  font: 700 0.56rem/1.4 var(--display);
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #8b8f98;
+  color: #a8abb2;
 }
 .seg {
   position: relative;
@@ -206,7 +206,8 @@ h1[tabindex="-1"] {
   text-align: center;
 }
 .tc-row.off .tc-plate {
-  background: color-mix(in srgb, var(--c) 45%, #222);
+  background: color-mix(in srgb, var(--c) 22%, #151619);
+  color: color-mix(in srgb, var(--c) 25%, white);
 }
 
 .clock {
@@ -268,7 +269,7 @@ h1[tabindex="-1"] {
   font: 900 clamp(3.2rem, 15vw, 4.5rem) / 0.94 var(--display);
   text-transform: uppercase;
   letter-spacing: -0.01em;
-  background: linear-gradient(180deg, #fff6d5 0%, #ffc244 45%, #ff5a1f 55%, #b3200e 100%);
+  background: linear-gradient(180deg, #fff6d5 0%, #ffc244 45%, #ff702e 55%, #ec4830 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -663,6 +664,7 @@ body:has(dialog[open]) {
   opacity: 0;
 }
 .text-size label:has(:checked) {
+  font-weight: 900;
   color: var(--accent);
   border-color: var(--accent);
 }
@@ -1255,7 +1257,7 @@ body:has(dialog[open]) {
   color: var(--tc-green);
 }
 .map .bad {
-  color: var(--tc-red);
+  color: #ff9186;
 }
 .issues {
   max-height: 10rem;
@@ -1377,4 +1379,43 @@ body:has(dialog[open]) {
 }
 .map-detail a {
   color: var(--accent);
+}
+
+@media (prefers-contrast: more), (forced-colors: active) {
+  .title-mark {
+    filter: none;
+    background: none;
+    color: var(--ink);
+  }
+  .diff:has(input:checked),
+  .text-size label:has(:checked) {
+    border-style: double;
+    border-width: 4px;
+  }
+  .text-size input {
+    position: static;
+    opacity: 1;
+    accent-color: var(--accent);
+  }
+  .tc-cell .lamp {
+    border: 1px solid currentColor;
+  }
+  .tc-cell .lamp.on + small {
+    text-decoration: underline;
+  }
+}
+
+@media (forced-colors: active) {
+  .node rect {
+    fill: Canvas;
+    stroke: CanvasText;
+  }
+  .node text,
+  .node text.id {
+    fill: CanvasText;
+  }
+  .map-canvas .node[aria-pressed="true"] rect {
+    stroke: Highlight;
+    stroke-dasharray: 5 3;
+  }
 }

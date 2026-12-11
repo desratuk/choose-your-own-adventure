@@ -5,7 +5,7 @@
   --ink: #f6ead8;
   --muted: #c9ab9a;
   --accent: #e9b65a; /* brass */
-  --accent-2: #c8414f; /* velvet */
+  --accent-2: #e96572; /* velvet */
   --rule: rgb(233 182 90 / 0.18);
 }
 
@@ -14,7 +14,7 @@
   --surface: #33161e;
   --muted: #d1a99e;
   --accent: #f0be62;
-  --accent-2: #d2475a;
+  --accent-2: #ef6b7d;
 }
 
 [data-story='lantern-archive'][data-era='archive'] {
