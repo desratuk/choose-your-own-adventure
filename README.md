@@ -128,7 +128,7 @@ Unfinished games appear first, with the most recent save at the top. Use **Choic
 |---|---|
 | `npm run dev` | Starts the dev server. |
 | `npm run check` | Runs the type check, checks that story ids are unique and themes are scoped, and runs the coherence checker for every story. Run it after every story edit. |
-| `npm run build` | Runs the same checks as `npm run check` and builds a static site into `dist/`, which can be hosted anywhere (GitHub Pages, Netlify and so on). |
+| `npm run build` | Runs the same checks as `npm run check` and builds a static site in `dist/`. Serve the folder at the domain root or a project path such as `/adventures/`. Fonts and illustrations are included. |
 | `npm run prompts` | Regenerates the image-generation prompts for each page. |
 | `npm run images` | Converts new or updated illustrations to game WebPs and refreshes the library thumbnails. Use `npm run images -- --covers-only` to rebuild just the thumbnails from the current game art. |
 | `npm run test:story` | Checks story routes, the engine, saved games and the review gate. |

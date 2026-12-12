@@ -16,6 +16,7 @@ export default defineConfig(({ command }) => {
   // story when its map is requested. Neither path builds a graph in the browser.
   const reports = command === 'build' ? checkStories() : undefined;
   return {
+    base: './',
     resolve: command === 'serve' ? { alias: { './image-files': resolve(import.meta.dirname, 'src/reader/image-files.dev.ts') } } : {},
     define: { __STORIES__: JSON.stringify(catalog) },
     plugins: [{
