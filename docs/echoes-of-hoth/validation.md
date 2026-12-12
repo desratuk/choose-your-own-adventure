@@ -3,7 +3,7 @@
 Replayed on 12 December 2026 after the shared assignments and earlier handovers were added. The independent reviewer approved the revised story. The [continuity stamp](../../stories/echoes-of-hoth/.continuity-review) and the checks against the reviewed artwork both pass.
 
 - 160 pages; eight reachable endings (four good including one best, four bad).
-- 35,787 narrative words counting the primary text of each conditional passage, or 36,176 including alternative passages. This excludes titles, choices, image prompts and art descriptions.
+- 35,731 narrative words counting the primary text of each conditional passage, or 36,116 including alternative passages. This excludes titles, choices, image prompts and art descriptions.
 - Smallest primary page: 202 words. Every page is a substantial scene, not a one-line transit stop.
 - `npm run check` found 32,836 reachable states across all difficulties and 21,347,160 distinct paths to the eight endings, with no errors or warnings.
 - Each row counts the pages and words rendered by the engine, including the ending.
@@ -14,10 +14,10 @@ Replayed on 12 December 2026 after the shared assignments and earlier handovers 
 | Medium | H20 | 110 | 23,876 | 20 |
 | Hard | H20 | 110 | 23,876 | 10 |
 | Medium, one correction | H20 | 110 | 23,887 | 10 |
-| Hard, one correction | H19 | 111 | 24,103 | 5 |
-| Medium, alternate jobs | H18 | 108 | 23,441 | 55 |
+| Hard, one correction | H19 | 111 | 24,097 | 5 |
+| Medium, alternate jobs | H18 | 108 | 23,440 | 55 |
 | Hard, shared assignments | H20 | 100 | 22,190 | 10 |
-| Hard, scheduled lift and early handover | H18 | 81 | 17,563 | 25 |
+| Hard, scheduled lift and early handover | H18 | 81 | 17,561 | 25 |
 
 ## Clean route decisions
 

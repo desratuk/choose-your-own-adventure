@@ -47,8 +47,8 @@ alternate('B18', 'B20', 'Ask Kesh to check the far end as you work the pressure 
 
 alternate('C06', 'C08', 'Follow the rail by touch and test it for a gloved grip',
   'You keep your eyes on your boots and let one hand find the way. At the bend your cuff snags on a curled strip of binding. You press it flat. A dozen people could pass this way in blowing snow, and every one of them would have needed that hand free.');
-alternate('C14', 'C17', 'Put the receiver in charge of the crossing and watch the rear wheels',
-  'At the yellow stripe you call the receiving attendant forward. She guides the load through while you watch the last wheel clear the joint. At the desk she signs for the three bins and the floor crossing. You send Sella the freight receipt with the personnel question still open. The attendant points out the stair.');
+alternate('C14', 'C17', 'Let the attendant guide the carrier in while you watch the rear wheels',
+  'At the yellow stripe you call the receiving attendant forward. She guides the load through while you watch the rear wheels clear the doorway. At the desk she signs for the three bins and the floor crossing. You send Sella the freight receipt with the personnel question still open. The attendant points out the stair.');
 alternate('C18', 'C20', 'Call Kesh for a gap in the freight traffic',
   'Kesh stops the next load at his desk. You descend the stairs, cross the grated bridge in the sudden quiet and wave the carrier through behind you. At the panel the fans and lamps check out. The green occupancy light tells you nothing about the latches hidden under the cradle.');
 
