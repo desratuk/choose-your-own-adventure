@@ -111,3 +111,20 @@ test('Broadcast shared duties preserve the hearing costs and let the operator st
   assert.equal(play(extended[2], { ...duties, J22: 1 }).ending, 'E13');
   assert.equal(play(extended[2], { ...duties, H17: 1 }).ending, 'E12');
 });
+
+test('Broadcast names each missing piece of evidence and reports the remaining power', () => {
+  const story = extended[2];
+  for (const edited of [0, 1]) {
+    for (const summary of [0, 1]) {
+      const run = play(story, { H14: edited, J20: summary });
+      assert.equal(run.ending, edited || summary ? 'E14' : 'E16');
+      const text = renderText(story, getPage(story, run.ending), run.state).join(' ');
+      assert.equal(text.includes('edited recording'), Boolean(edited));
+      assert.equal(text.includes('summary of the evacuation'), Boolean(summary));
+    }
+  }
+  const partial = play(story, { B04: 1 });
+  assert.equal(partial.ending, 'E15');
+  assert.equal(partial.state.power, 5);
+  assert.match(renderText(story, getPage(story, 'E15'), partial.state).join(' '), /5 units/);
+});

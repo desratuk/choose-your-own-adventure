@@ -119,7 +119,11 @@ const partial = all(full, le(19));
 const unsupported = any(not(is('signed')), not(is('complete')));
 page('J27').text.push({ if: best, text: 'The complete closing order is recorded: the unsupported assessment is rejected, and approval for the Briar depot is withdrawn. The receiving office’s identifying mark follows it intact.' });
 page('J27').text.push({ if: partial, text: 'The complete evidence reached the office, and the reply began to challenge the site. Reserve forced the return to end before its authenticated closing order. No one can honestly claim a final withdrawal from that unfinished record.' });
-page('J27').text.push({ if: unsupported, text: 'The receiving office has put approval on hold for further inquiry. The selected source or final summary did not satisfy the complete archival request, so a final withdrawal has not been issued.' });
+page('J27').text.push({ if: unsupported, text: 'The receiving office has put approval on hold for further inquiry. The depot cannot go ahead tonight, but the office has stopped short of withdrawing the proposal.' });
+page('E14').text.unshift(
+  { if: not(is('signed')), text: 'At the relay desk, Miriam points to the receipt for the edited recording. Every voice on it is genuine, but the edits broke the match with Krail’s seal. His command still wants the original observations.' },
+  { if: not(is('complete')), text: 'You find the summary of the evacuation on the relay desk. It says how everyone got clear. The receiving office wanted the full account of what a permanent depot would do to the people who live here.' },
+);
 setChoices('J28', [
   { text: 'Record the result and return the village to ordinary use', to: 'E16', if: best },
   { text: 'Record the result and return the village to ordinary use', to: 'E15', if: partial },

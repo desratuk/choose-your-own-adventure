@@ -4,15 +4,15 @@ s('E01','A Useful Witness','village',['doctor','tardis'],`Early next morning aft
 
 You reach home by the allotments and call the exchange on a local line. Miriam confirms that she has heard from Arthur. Your report is now in two places, attached to an actual time rather than a rumour about something on the fell.
 
-During the night, the Doctor and the station staff arrange a controlled shutdown and release the missing workers. By morning, the village green is occupied by utility vans and people comparing notes. The wider survey will need an investigation, but nobody has vanished from the shelter and no uncontrolled uplink leaves Briar Fell.
+During the night, the Doctor and the station staff shut down the strange transmission and get Patel and Evans out of a locked shelter at the quarry. By morning, the village green is full of utility vans and people comparing notes. The investigators have questions about the extra signal. Your job this morning is to tell them exactly what you heard before it began.
 
 The Doctor is at the blue box when you pass. He remembers the teaspoon, the interruption and the useful distinction you made between an official voice and a familiar one.
 
 “Reporting a thing accurately,” he says, “is often the beginning of stopping it.”
 
-He does not offer you a medal or imply that refusing a dangerous role made you smaller. You chose a responsibility you could fulfil and carried it through. The village has a morning because several people did useful work, including the person who first said something was wrong.
+You ask what became of the teaspoon with the grey grit on it. “Washed it,” he says promptly. “I did consider keeping it for scientific purposes, but the tea was getting cold.”
 
-You go home with a clear account to give. It is enough for this ending.`),
+When you get home, the kitchen radio is playing music. You listen all the way through to the first word the announcer says afterwards. It’s the voice you were expecting.`),
 s('E02','The Reassurance He Wanted','relay',['krail','console'],`Krail stands alone at the relay control desk under coral warning light, no weapons; cream telephone off-hook, programme toggles changed.`, `You select PROGRAMME RETURN and read the assurance into the cream telephone. The sentence is calm, official and almost true if you consider only the people in this room. You have not seen the rest of the village.
 
 The visitor hears it through his survey channel. He enters the control room before Arthur can remove the patch and announces himself: “Field-Major Krail, Sontaran survey command.” He declares the statement a local certification and positions himself between the desk and the isolation handle. The Doctor objects at once, but the visitor no longer needs a careful conversation to obtain the wording he wanted.
@@ -77,7 +77,7 @@ By morning, Miriam's exchange window carries a temporary notice about restricted
 
 The Doctor stays to help the valley contest the arrangement. There is work still possible, and no one has been abandoned. But the first question has changed from whether the depot may come to which conditions its command will impose.
 
-You look at the word protected in Miriam's copy. It sounded like an ending when Krail offered it. In the full sentence, with the qualification left attached, it is a permission that somebody else can withdraw.
+You look at the word protected in Miriam’s copy. It sounded so reassuring in the control room. Here, with the rest of the sentence on the same sheet, you can see how easily somebody else could take that protection away.
 
 The village has peace for the night. It has traded away the right to call that peace its own decision.`),
 s('E07','The Reserve Is Gone From the Plan','relay',['arthur','console'],`Arthur isolates a low-reading relay console under dim amber light; loopback socket area cropped so no optional plug state is shown.`, `The next operation asks more of the protected controls than the reserve can safely provide. Arthur tries the required preparation, sees the return voltage fall and isolates the load before the local telephone is damaged. The automatic guard drops the distant channel out of supervision.
@@ -99,7 +99,7 @@ The Doctor stops the final alignment while the teams rebuild contact. Nobody is 
 
 By the time everyone is accounted for, Krail has used the interval to send an abbreviated assessment from his own authorised path. The local certification of completion gives him a convenient claim that his interference has ended and the site is manageable.
 
-The workers and villagers are eventually safe. There is no permanent disappearance to make the error obvious enough for a dramatic lesson. Instead, the cost lies in lost coordination, spent reserve and a report leaving before the contradiction can be delivered in its strongest form.
+The workers and villagers are eventually safe. The last confirmation takes three calls to trace back to the person who saw the arrival. By the time Miriam can draw a line under the figures, the survey is already beyond the aerials.
 
 Miriam keeps the original false all-clear in the ledger with a correction beside it. She will not make the paperwork look more competent than the operation was. Arthur agrees.
 
@@ -116,9 +116,9 @@ Nobody at the school is hurt. People are angry, frightened and entitled to ask w
 
 Your local evidence remains useful. UNIT will receive the call logs, the recorder and a clear account of the wrong route. What the valley does not receive tonight is an authenticated withdrawal from the fleet that might come here.
 
-The Doctor closes the public microphone. “A great many people heard,” he says. “We still have to make the right listener understand.”
+The Doctor sits down beside you. “A great many people heard,” he says. “We still have to make the right listener understand.”
 
-Beyond the glass, the nearer mast's red lamp continues its ordinary warning. It has not become a beacon of victory because the story was spoken loudly. The truth needed a route, a source and a patient audience. You gave it volume before giving it those things.`),
+Beyond the glass, the nearer mast’s red lamp glows steadily in the rain. You reach for the list of people who have asked for an explanation. Miriam has filled one side of the sheet. When you turn it over, the writing goes on.`),
 s('E10','Aerials for the Village','village',['relay'],`Briar Fell relay after midnight, paired aerials dark except near red safety lamp; ordinary warm control-room light, wet quiet moor, no people.`, `You choose the controlled stop. Arthur isolates the survey carrier, disconnects the protected bridge and confirms the ordinary programme remains safe. The aerials stay standing above Briar Fell, useful structures again rather than a route for somebody else's concealed deployment.
 
 Krail protests, then examines the local evidence already preserved. He cannot force a competent alignment without the people he has alienated, and the Doctor makes clear that coercion would end every remaining agreement. The officer takes his case back to the scout and departs without tonight's accepted survey.
@@ -138,7 +138,7 @@ The Doctor refuses to add his own approval. Arthur shuts the carrier down as soo
 
 The school remains full of people who moved to avoid a hazard, not to offer their homes as a military facility. Miriam tells them the truth before the false interpretation can return as another reassuring announcement.
 
-UNIT will have evidence to contest the authorisation. The Doctor will stay to help. This ending is a failure of consent, not a world without another chance: the valley's argument must now begin by undoing a permission its residents never gave.
+The Doctor stays to help prepare the objection for UNIT. The village will have a chance to contest the order. First, though, its residents will have to explain why somebody else was able to give permission on their behalf.
 
 Krail leaves with his case held close to his chest. He thanks the local operator for cooperation. It is the first courteous phrase he has offered you all evening, and the least welcome.
 
@@ -169,39 +169,39 @@ The Doctor calls it a good result because it is one. He does not add the words c
 You help Arthur put the loopback plug away. The drawer closes on an ordinary useful tool. Above the hill, the aerials return to their familiar duty, carrying programmes for people whose presence has become inconveniently difficult to omit.
 
 The ledger ends with a limitation and a real achievement on the same line. Both deserve to remain there.`),
-s('E14','A Question Left Open','village',['doctor','exchange'],`The Doctor stands outside the chapel exchange at dawn, teal windows and a pale coral sky, no crowds or unreferenced people.`, `The receiving office refuses immediate approval and asks for a properly supported follow-up. The material you sent has raised a real question, but its source or final constraints do not satisfy the complete archival request. There is no authenticated final withdrawal of the depot proposal to record.
+s('E14','A Question Left Open','village',['doctor','exchange'],`The Doctor stands outside the chapel exchange at dawn, teal windows and a pale coral sky, no crowds or unreferenced people.`, `The receiving office wants another submission before it will consider the site. For now, the depot cannot go ahead. That is as far as the order goes. You read the transcript again from the beginning, looking for a permanent withdrawal. There isn’t one.
 
-Arthur shuts the carrier down safely. Miriam writes the limited result without calling it worthless. The village is accounted for, the workers are free and the local originals remain available. Krail cannot claim that nobody noticed his survey or that no contradictory evidence exists.
+With the carrier safely off, Miriam slips a copy of the reply into the folder for UNIT. The village is accounted for, the workers are free and the local originals are still here. Krail can hardly claim that nobody noticed his survey.
 
-The Doctor lets the officer return to his ship once the foreign connection is isolated. Krail takes his case and the uncomfortable knowledge that his receiving command has seen enough to hesitate. He has not been defeated in every argument. He has lost the effortless report he expected to send from an obedient relay.
+At the service door, the Doctor stands aside to let Krail return to his ship. The officer tucks his case under his arm. Halfway across the yard he stops and looks up at the aerials. The report he expected to settle everything has come back to him with questions.
 
-By dawn, the school hall is empty except for cups and a mitten somebody finds beneath a chair. Miriam checks the final homeward reports and prepares copies for UNIT. The next stage will require patience, more records and an authority able to examine what tonight could not settle.
+Arthur checks the cable and Miriam gives the all-clear. By dawn, the school hall is empty except for cups and a mitten somebody finds beneath a chair. You and the Doctor walk down to the exchange with Miriam, carrying the records she needs to make copies for UNIT.
 
 Outside the exchange, the Doctor asks what you would do differently. He listens to the answer as a practical engineering discussion, not a confession.
 
-You obtained a meaningful hold on a dangerous proposal. You did not carry the proof all the way through the standard the receiving office required. That difference will guide the work after this ending.
+The exchange telephone rings. The Doctor waits for you to finish your answer before he opens the door. Inside, Miriam has a pencil poised over a fresh sheet of paper.
 
 The first ordinary call of the morning is about the bus timetable. Miriam answers it with undisguised pleasure.`),
-s('E15','Before the Closing Words','relay',['recorder','console'],`The reply recorder has stopped beside dim amber meters, yellow-white pilot dark and loopback plug removed; no people visible.`, `The final reply begins strongly enough for the Doctor to identify a serious challenge to Krail's assessment. The original source and complete constraints have reached the receiving office. Then the control reserve falls below what the full authenticated close requires.
+s('E15','Before the Closing Words','relay',['recorder','console'],`The reply recorder has stopped beside dim amber meters, yellow-white pilot dark and loopback plug removed; no people visible.`, `At the quiet relay desk, the Doctor runs a finger down your entry. The receiving office got the original observations and the full account of what the depot would cost the valley. It had begun to challenge Krail’s assessment when the return broke off.
 
-Arthur isolates the return before the local line is lost. The recorder stops with an unfinished passage. The Doctor will not complete it from expectation, even though he believes he knows where the decision was going. Belief is not a closing order bearing the recipient's mark.
+The last line ends halfway across the page. The Doctor thinks he knows what the next few words would have been. When Miriam offers him the pencil, he shakes his head. Nothing on the reel carries the identifying mark that would make those words an order.
 
-Miriam writes the result precisely: the evidence was delivered, the proposal challenged, the final disposition not fully received. Krail has no accepted approval to use tonight. He leaves after Arthur disconnects the foreign bridge, carrying an archive whose contradiction has now reached his own command.
+Miriam tells the school that the evidence got through and that Krail has no approval to use tonight. He leaves the relay with his case under his arm. His own command has the voices of the people he tried to leave out of his account.
 
-The people at the school return home safely. Patel and Evans are free. UNIT will receive a much stronger record than a local complaint alone: the signed data travelled outward, and the receiving office began to act on it. A later inquiry must obtain the completed decision.
+Once Arthur has inspected the cable and given the all-clear, the people at the school return home safely. Patel and Evans are free. UNIT will have the signed observations, the start of the reply and the name of the office to ask for the rest.
 
-You look at the meter and remember the avoidable allowances spent earlier. Each correction seemed small enough by itself. Together they used the margin that would have held the answer until its last identifying words.
+Arthur’s last reading was {{clock}}. It would have taken twenty units to keep the return open for the identifying mark. You trace the column back to the first extra fifteen you spent and remember how little it seemed at the time.
 
-The Doctor says the good work remains good. He does not pretend that the missing close is a matter of style. You have saved the valley tonight and delivered its evidence. You have left one necessary sentence for others to secure.
+“They’ll have to answer the question now,” the Doctor says. He taps the page beside the last few words. “We’ve even got proof that they heard it.”
 
-Arthur labels the reel with its unfinished end intact. The next person will know exactly where the truth stops and expectation begins.`),
+Arthur puts the labelled reel in its tin. Beneath the three signatures in the ledger, Miriam rules a fresh line for whoever gets the answer.`),
 s('E16','The Last Broadcast','village',['doctor','tardis'],`Dawn after rain on Briar End green, a quiet wide composition from low across wet gravel: the closed cobalt TARDIS and the Doctor small together to one side, his striped scarf a thin warm accent; broad teal sky with a narrow coral horizon. The two relay aerials remain tiny on the distant hill. No crowds, departing-box effect, interior, captions or new foreground props.`, `The complete reply is on the reel, including the receiving office's identifying close. The Doctor translates the order twice for Miriam: Krail's assessment is rejected as unsupported by its own authenticated observations. Approval for a depot at the Briar site is withdrawn. The scout must leave and submit its officer for review.
 
-Miriam reads it back. Arthur waits until the last word is checked before he isolates the foreign bridge.
+Miriam reads it back from the ledger. Arthur checks every word against the transcript, then draws a line beneath the order. He sets his pencil down carefully in the groove at the top of the desk.
 
-Krail takes his case. Nobody follows him outside to cheer. The Doctor watches him go, then helps Arthur secure the recording. This proposal has been stopped by the authority that could have sent the fleet. The ancient war continues elsewhere. Here, there is a reply with a beginning, an end and no convenient gap in which to hide the village.
+Krail leaves with his case. Nobody follows him outside to cheer. The Doctor watches him go, then helps Arthur secure the recording. The authority that could have sent the fleet has stopped this proposal. The ancient war continues elsewhere. Here, there is a reply with a beginning, an end and no convenient gap in which to hide the village.
 
-By dawn the school is empty. The shelter bar is marked for removal. Copies of the evidence are on their way to UNIT; the originals have named custodians. Ordinary programmes return after the inspections.
+By dawn the school is empty. The shelter bar is marked for removal. Copies of the evidence are on their way to UNIT; the originals have named custodians. The morning programme carries on through the inspections.
 
 On the green, the Doctor asks whether you heard Arthur's final engineering notice.
 

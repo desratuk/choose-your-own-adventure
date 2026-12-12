@@ -17,7 +17,7 @@ The Doctor adds that shared work creates witnesses. If a step goes wrong, the re
 
 You check the two prepared source positions without changing them. The output tag records the package chosen earlier. The original case seal remains valid. The protected lead is isolated until the next operation is authorised.
 
-Miriam writes the exact holding power beside the start time. It is {{clock}}. She leaves space for deductions rather than drawing a confident line to an ending that has not happened.
+Miriam writes {{clock}} beside the start time. Arthur checks the figure over her shoulder. She rules a narrow column down the page for every deduction he calls out.
 
 The school calls with a mundane request about reopening the bakery in the morning. Miriam says she cannot give an all-clear yet and promises an update when there is one. The distant fleet has not made the bakery less important. It has made truthful information about the bakery rather more urgent.`),
 s('J03','The Surveyor Listens Too','relay',['krail','doctor'],`Krail and the Doctor stand beside the open survey case, studying an unchanging third data window, no hand on controls.`, `At the case, Krail translates one incoming term before the Doctor can. It identifies the receiving ship's logistics authority, the office that decides whether a depot's costs are worth its strategic position. Krail expects that authority to value the valley's concealed approach more highly than its inconvenient residents.
@@ -182,7 +182,7 @@ The Doctor translates only the framing messages. He does not speak over the samp
 
 You watch the two meters rather than imagining the evidence racing among the stars. Their needles hold. A useful connection depends on ordinary limits even when its destination is extraordinary.
 
-From the local telephone, Miriam hears the school caretaker testing his handset again. She confirms the line, gives no invented reassurance and returns her attention to the record. The people below remain part of the same operation, not an audience temporarily forgotten while the important aliens talk.
+The school caretaker tests his handset again. You can hear the scrape of a chair at his end of the line. “Still here,” Miriam tells him. She tucks the receiver against her shoulder, turns the page and carries on writing with her free hand.
 
 The sample transfer indicator advances. You have carried the evening from a suspicious interruption to a recorded contradiction. What comes next depends on whether the receiver can verify the source, whether the claim is complete and whether the station has enough reserve to hear the whole answer.`),
 s('J16','Voices Beyond the Valley','relay',['doctor','krail'],`Close opposing profiles of the Doctor and Krail listening in unusual stillness, separated by a broad strip of violet shadow; the tall Doctor inclines his head toward the sound, Krail's gaze fixed downward at the source outside the crop. Ink contours and flat coral light pick out two very different expressions. No machinery, display, captions or extra people in frame; rain on distant glass.`, `The transfer fills the control room with a sound you recognise: somebody trying to be heard through a poor connection.
@@ -311,11 +311,11 @@ Krail tries to supply a more favourable interpretation. The Doctor asks him to w
 
 You have heard the evening generate many kinds of certainty: an official announcement, a reassuring all-clear, a zero on a printer and an officer's conviction that his purpose makes its costs unimportant. The little room now asks for a narrower discipline. What exact words have arrived? What source do they refer to? What follows from them, and what does not?
 
-Miriam repeats the translation back, identifying the receiving office rather than attributing the statement vaguely to space. The Doctor confirms her wording. A later reader can assess the record without having to trust how excited anyone looked.
+Miriam reads back the translation. When she reaches the name of the receiving office, Krail interrupts to correct her pronunciation. She makes him say it twice, writes it out in syllables and reads the whole statement again. This time he lets it stand.
 
-The reply has a further section. Its progress depends on the validity of the source, the completeness of the constraints and the remaining control reserve. Those are consequences of work already done, not a fresh riddle to rescue a careless route.
+Another line of marks builds up behind the glass. Arthur calls the reading from the control meter. Miriam writes it down without taking her eyes off the Doctor for more than a second. There is still room for half a dozen lines on the sheet.
 
-You stay at the desk while the next line arrives. The best possible ending has become specific enough to be tested against a record. That is more demanding, and more valuable, than merely feeling victorious.`),
+The Doctor raises a finger for quiet. Everyone in the room obliges. From the little monitor comes a bright burst of applause for the end of a song. Arthur turns the volume down.`),
 s('J25','The Human Line Answers','relay',['miriam'],`Intimate close portrait of Miriam alone in three-quarter profile with the console's cream handset at her ear, her round brass spectacles catching a narrow teal reflection. One natural five-digit hand supports the receiver; its cord leads down out of frame. Closed ledger low in foreground; wet glass falls into violet shadow. No duplicate phone, glowing symbols or other people.`, `The school calls before the distant reply has closed. Miriam answers at once.
 
 Medicine has been left in a kitchen cupboard. May someone go back for it?
@@ -350,20 +350,20 @@ s('J27','What Can Be Claimed','relay',['miriam','doctor'],`Miriam and the Doctor
 
 Some outcomes are stronger than others. A challenged survey is not automatically a withdrawn depot. A statement received without a closing mark is not the same as a complete authenticated order. An edited summary may convince somebody that an investigation is needed while failing the standard demanded for a final rejection.
 
-The Doctor will not borrow the strongest phrase from a result you did not obtain. He also refuses to treat an ordinary good result as worthless simply because a more complete one was possible. The workers are free. The village is accounted for. Tonight's uncontrolled uplink can be stopped safely. Those facts will remain true when the desk is switched off.
+Miriam puts the names of the people at the school beside the transcript. Patel and Evans are free. Every household is accounted for. The Doctor asks Krail to look at the list while he reads out the part of the survey that described the valley as empty. Krail looks.
 
 Krail asks whether he is being detained. The Doctor says no. His ship will be allowed to leave once the foreign connection is isolated and his own command's actual instructions have been recorded. Miriam notes the assurance separately from the reply.
 
-You take one last look at the meter and source tag. The operation has reached the point where its ending must follow from evidence, not hope. The next entry will name what happened. After that, there will be practical work to return the relay and the village to ordinary use.`),
-s('J28','Close the Ledger','relay',['arthur','miriam','doctor','console'],`Arthur isolates the relay carrier while Miriam closes her ledger and the Doctor stands back; loopback plug removed and set dry beside TEST socket.`, `Arthur isolates the carrier in the proper order, waits for the meters to settle and removes the loopback plug by its fabric loop. He puts it back in its dry drawer. The original case remains separate from the local recording, whose reel has stopped and been labelled.
+You check the source tag against the first receipt. Arthur reads the last figure on the meter. Miriam moves her pencil down the page until its point rests in the little space she left for the decision.`),
+s('J28','Close the Ledger','relay',['arthur','miriam','doctor','console'],`Arthur isolates the relay carrier while Miriam closes her ledger and the Doctor stands back; loopback plug removed and set dry beside TEST socket.`, `Arthur isolates the carrier, waits for the meters to settle and pulls the plug out by its fabric loop. He lays it beside the TEST socket while he checks the desk, then puts it back in its dry drawer. The recorder stops. Arthur labels the reel and puts it well away from Krail’s case.
 
-Miriam checks the school line before closing the ledger. The hall remains occupied, the necessary medicine trip has returned and no one has mistaken the return of ordinary programming for permission to cross the bridge. She will give the actual all-clear once Arthur has inspected the Earth-side cable.
+The school rings back. The medicine is in the hall and the person who fetched it is safely back with it. Miriam draws a small tick beside the address. The bridge stays closed until Arthur can inspect the cable. She makes sure the caretaker knows it.
 
 The Doctor asks you to make the final outcome entry. The words will determine what the village is told and what later investigators can rely on. They must match the source, the final record and the amount of reply the station could preserve.
 
 Krail stands by the service door with his case. For the first time tonight, he has no useful instruction to give the human operators. His own procedure has produced a record he cannot simply replace with an announcement.
 
-You write the result that was actually earned. There is room on the page for a limitation; there is room for a complete withdrawal if the recorded order supports it. There is no need to make the handwriting heroic.
+You name the receiving office and copy the last words the relay caught into the ledger. Where the recording stops, so do you. Your writing goes uphill towards the end of the line. You have been pressing so hard that you can feel the shape of the pencil in your finger.
 
-Arthur takes the ledger back, reads the line and nods. The controls are safe. The people are accounted for. The evening can finally move toward an ending that tells the truth about what you did.`),
+Arthur takes the ledger, reads the line and nods. He signs beneath it. So does Miriam. The Doctor waits for you to add your name, then turns the book round so that Krail can read it too.`),
 ];
