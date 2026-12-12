@@ -138,7 +138,7 @@ Unfinished games appear first, with the most recent save at the top. Use **Choic
 | `npm run story-dump -- <id>` | Prints a story as plain text with its branching logic, for review. |
 
 - `?story=<id>` opens a specific story, skipping the picker.
-- **Author tool (contains spoilers):** `?story=<id>&map` shows the whole story as a map, with the checker's report, each page's logic, and its illustration. Jump to a page, inspect an example route and use **Preview from here** to try its choices with unlimited undo. The preview inherits the route’s flags and time readings. Production maps use the report from the build. The development server checks the selected story on demand. Previews leave saved games and collected endings untouched. With several stories installed, `/?map` opens a story picker.
+- **Author tool (contains spoilers)** — `?story=<id>&map` shows the whole story with the checker's report, each page's logic and its illustration. Jump to a page or focus a scene and use the arrow keys to move around. Highlighted lines show the selected scene’s choices. Dashed lines mark conditions. Inspect an example route and use **Preview from here** to try its choices with unlimited undo. The preview inherits the route’s flags and time readings. Production maps use the report from the build. The development server checks the selected story on demand. Previews leave saved games and collected endings untouched. With several stories installed, `/?map` opens a story picker.
 
 ## How it fits together
 

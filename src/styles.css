@@ -1306,6 +1306,10 @@ button[data-retry]::after {
   .map-head {
     padding: 0.65rem 0.85rem;
   }
+  .map-head h1 {
+    font-size: 1.4rem;
+    text-wrap: balance;
+  }
   .map-jump {
     display: block;
     float: none;
@@ -1314,6 +1318,9 @@ button[data-retry]::after {
   .map-head p {
     font-size: 0.8rem;
     margin-bottom: 0;
+  }
+  .map-keys {
+    display: none;
   }
   .map-body {
     grid-template-columns: minmax(0, 1fr);
@@ -1326,6 +1333,17 @@ button[data-retry]::after {
   }
   .map-body {
     height: 95dvh;
+  }
+}
+@media (min-width: 500px) and (max-height: 560px) {
+  .map-jump {
+    float: right;
+    width: 42%;
+    margin-left: 0.75rem;
+  }
+  .map-body {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: minmax(0, 1fr);
   }
 }
 .map-canvas {
@@ -1342,6 +1360,10 @@ button[data-retry]::after {
 }
 .map-canvas path.back {
   stroke: color-mix(in srgb, var(--accent-2) 60%, transparent);
+}
+.map-canvas path.outgoing {
+  stroke: var(--accent);
+  stroke-width: 2.5;
 }
 .node {
   cursor: pointer;
@@ -1401,6 +1423,28 @@ button[data-retry]::after {
 }
 .map-detail a {
   color: var(--accent);
+}
+@media (max-width: 800px) and (max-height: 760px), (max-height: 560px) {
+  .map-detail {
+    padding-inline: 0.85rem;
+  }
+  .map-detail h2 {
+    font-size: 1.25rem;
+    margin-block: 0.6rem;
+  }
+  .map-preview {
+    display: flex;
+    gap: 0.7rem;
+    align-items: center;
+  }
+  .map-preview img {
+    width: 40%;
+  }
+  .map-preview .btn {
+    font-size: 1rem;
+    line-height: 1.2;
+    padding: 0.6rem 0.35rem;
+  }
 }
 
 @media (prefers-contrast: more), (forced-colors: active) {

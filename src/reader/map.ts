@@ -45,8 +45,10 @@ function startMap(root: HTMLElement, story: Story, report: MapReport) {
   }
   const columns: Page[][] = [];
   for (const p of story.pages) (columns[depth.get(p.id) ?? columns.length] ??= []).push(p);
-  const pos = new Map<string, { x: number; y: number }>();
-  columns.forEach((col, ci) => col.forEach((p, ri) => pos.set(p.id, { x: 20 + ci * (W + GX), y: 20 + ri * (H + GY) })));
+  const pos = new Map<string, { x: number; y: number; column: number; row: number }>();
+  columns.forEach((pages, column) => pages.forEach((p, row) => pos.set(p.id, {
+    x: 20 + column * (W + GX), y: 20 + row * (H + GY), column, row,
+  })));
   const width = 40 + columns.length * (W + GX);
   const height = 40 + Math.max(...columns.map((c) => c.length)) * (H + GY);
 
@@ -62,7 +64,7 @@ function startMap(root: HTMLElement, story: Story, report: MapReport) {
       const d = back
         ? `M${x1},${y1} C${x1 + 60},${y1 - 80} ${x2 - 60},${y2 - 80} ${x2},${y2}`
         : `M${x1},${y1} C${(x1 + x2) / 2},${y1} ${(x1 + x2) / 2},${y2} ${x2},${y2}`;
-      return `<path d="${d}" class="${c.if ? 'cond' : ''}${back ? ' back' : ''}" />`;
+      return `<path data-from="${esc(p.id)}" d="${d}" class="${c.if ? 'cond' : ''}${back ? ' back' : ''}" />`;
     }),
   );
   const nodes = story.pages.map((p) => {
@@ -91,7 +93,7 @@ function startMap(root: HTMLElement, story: Story, report: MapReport) {
           stats.paths?.toLocaleString() ?? 'cyclic'
         } playthroughs.
         ${report.errors.length ? `<strong class="bad">${report.errors.length} errors</strong>` : '<strong class="good">Every reachable state has a route to an ending.</strong>'}
-        Dashed links are conditional. ${backLink}</p>
+        Dashed links are conditional. <span class="map-keys">Use the arrow keys on a scene to move around.</span> ${backLink}</p>
         ${report.errors.length || report.warnings.length ? `<ul class="issues">${[...report.errors, ...report.warnings].slice(0, 50).map((e) => `<li>${esc(e)}</li>`).join('')}</ul>` : ''}
       </header>
       <div class="map-body">
@@ -101,10 +103,20 @@ function startMap(root: HTMLElement, story: Story, report: MapReport) {
     </div>`;
 
   const map = root.querySelector<HTMLElement>('.map')!;
+  const canvas = map.querySelector<HTMLElement>('.map-canvas')!;
+  const paths = canvas.querySelectorAll<SVGPathElement>('path');
   const detail = map.querySelector<HTMLElement>('.map-detail')!;
   const jump = map.querySelector('select')!;
   const nodesById = new Map(Array.from(map.querySelectorAll<SVGGElement>('.node'), node => [node.dataset.id!, node]));
   let selected: SVGGElement | undefined;
+  // Keep the scene in view when rotating a phone, without scrolling the document.
+  function revealSelection() {
+    if (!selected || !canvas.isConnected) return;
+    const { x, y } = pos.get(selected.dataset.id!)!;
+    canvas.scrollLeft = x + (W - canvas.clientWidth) / 2;
+    canvas.scrollTop = y + (H - canvas.clientHeight) / 2;
+  }
+  new ResizeObserver(revealSelection).observe(canvas);
   const select = (id: string) => {
     const page = getPage(story, id);
     const img = imageFor(story.id, id);
@@ -117,12 +129,15 @@ function startMap(root: HTMLElement, story: Story, report: MapReport) {
     selected = nodesById.get(id)!;
     selected.setAttribute('aria-pressed', 'true');
     selected.tabIndex = 0;
-    selected.scrollIntoView({ block: 'nearest', inline: 'center' });
+    paths.forEach(path => path.classList.toggle('outgoing', path.dataset.from === id));
+    revealSelection();
     detail.scrollTop = 0;
     detail.innerHTML = `
       <h2 tabindex="-1">${esc(page.id)} · ${esc(page.title)}</h2>
-      ${img ? `<img class="map-art" src="${img}" alt="" />` : ''}
-      ${report.samples[id] ? '<button class="btn primary" data-play>Preview from here</button>' : ''}
+      <div class="map-preview">
+        ${img ? `<img class="map-art" src="${img}" alt="" />` : ''}
+        ${report.samples[id] ? '<button class="btn primary" data-play>Preview from here</button>' : ''}
+      </div>
       <p class="muted">Era ${esc(page.era)}${page.time ? `, ${esc(page.time)}` : ''}${page.ending ? `, ${page.ending.best ? 'best' : page.ending.kind} ending` : ''}</p>
       ${route ? `<details><summary>Example route</summary><p>${route.map(esc).join(' → ')}</p></details>` : ''}
       ${page.onEnter ? `<p><strong>On enter:</strong> ${esc(effects(page.onEnter))}</p>` : ''}
@@ -157,7 +172,7 @@ function startMap(root: HTMLElement, story: Story, report: MapReport) {
           delete document.documentElement.dataset.era;
           syncThemeColor();
           root.replaceChildren(map);
-          selected?.scrollIntoView({ block: 'nearest', inline: 'center' });
+          revealSelection();
           play.focus();
         },
       });
@@ -167,10 +182,24 @@ function startMap(root: HTMLElement, story: Story, report: MapReport) {
   for (const [id, node] of nodesById) {
     node.addEventListener('click', () => select(id));
     node.addEventListener('keydown', (event) => {
+      if (event.altKey || event.ctrlKey || event.metaKey) return;
       if (event.key === 'Enter' || event.key === ' ') {
         event.preventDefault();
-        select(id);
+        return select(id);
       }
+      let { column, row } = pos.get(id)!;
+      if (event.key === 'ArrowLeft') column--;
+      else if (event.key === 'ArrowRight') column++;
+      else if (event.key === 'ArrowUp') row--;
+      else if (event.key === 'ArrowDown') row++;
+      else return;
+      event.preventDefault();
+      const pages = columns[column];
+      if (!pages || row < 0) return;
+      const next = pages[Math.min(row, pages.length - 1)];
+      if (next.id === id) return;
+      select(next.id);
+      selected!.focus({ preventScroll: true });
     });
   }
   select(story.start);
