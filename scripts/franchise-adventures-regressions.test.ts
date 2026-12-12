@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { choose, getPage, startState, visibleChoices } from '../src/engine/engine';
+import { choose, getPage, renderText, startState, visibleChoices } from '../src/engine/engine';
 import { stories } from '../stories';
 import type { Story } from '../src/engine/types';
 
@@ -78,6 +78,28 @@ test('Isla allows one rehearsal at either location and honours its later stop si
     assert.equal(late.state.margin, early.state.margin);
     assert.equal(late.ending, early.ending);
   }
+});
+
+test('Isla recalls where the transfer stopped and which shore work remains', () => {
+  const story = extended[1];
+  function endingText(decisions: Record<string, number>, ending: string) {
+    const run = play(story, decisions);
+    assert.equal(run.ending, ending);
+    return renderText(story, getPage(story, ending), run.state).join(' ');
+  }
+
+  const slips = { P10: 1, A05: 1, A10: 1, A13: 1 };
+  const wheel = /wheel gives under your hard pull/;
+  assert.doesNotMatch(endingText({ ...slips, M04: 1, C08: 1 }, 'Z07'), wheel);
+  assert.match(endingText({ ...slips, M04: 1, G03: 1 }, 'Z07'), wheel);
+  assert.doesNotMatch(endingText({ ...slips, G04: 1, G05: 1 }, 'Z07'), wheel);
+
+  const blocked = endingText({ G05: 1 }, 'Z08');
+  const seated = endingText({ G04: 1, G05: 1, G12: 1 }, 'Z08');
+  assert.match(blocked, /Debris caught under the screen/);
+  assert.doesNotMatch(blocked, /against the sill/);
+  assert.match(seated, /against the sill/);
+  assert.doesNotMatch(seated, /Debris caught/);
 });
 
 test('Broadcast shared duties preserve the hearing costs and let the operator stop on a hold', () => {

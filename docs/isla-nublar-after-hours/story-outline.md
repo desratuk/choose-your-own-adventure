@@ -52,7 +52,7 @@ Each key reference is its own sheet in `references/manifest.json`; only the Dilo
 
 ## Implemented route and meter audit
 
-Final implementation: 160 pages, ten endings (five good, five bad), one best. Narrative body is 39,024 words, counting authored paragraph strings and both conditional arms but excluding titles, choices and image prompts. A clean rendered playthrough reads approximately 23,000 words. All eight combinations of the three long branch pairs reach the best in 99 pages on every difficulty. Alternate reports at A17/B17, C15/D15 and R02 can shorten the account without changing crossing costs. `route-audit.json` records each exact ID sequence, final state and rendered word count.
+Final implementation: 160 pages, ten endings (five good, five bad), one best. Narrative body is 39,016 words, counting authored paragraph strings and both conditional arms but excluding titles, choices and image prompts. A clean rendered playthrough reads approximately 23,000 words. All eight combinations of the three long branch pairs reach the best in 99 pages on every difficulty. Alternate reports at A17/B17, C15/D15 and R02 can shorten the account without changing crossing costs. `route-audit.json` records each exact ID sequence, final state and rendered word count.
 
 | Stage | Charged choice | Margin cost |
 |---|---|---:|
@@ -70,7 +70,7 @@ Core cost before the optional final shore check is 110. Easy starts 175, Medium 
 
 Five-point recoveries include A13 waiting for silence, B14 fixing the loose sign, D03 waiting for dry boards, P10 road inspection; A05 chair approach; A10 premature door check; B05 bright torch approach; B10 forced model catch; M04 platform weight test; C08 knock; D08 trunk shortcut; R06 ladder shortcut; E06 sharp tread test; F06 incomplete brake test; G03 hard wheel pull. A/B, C/D and E/F are exclusive, so their costs never accumulate across the unused paired route. The optional boarding rehearsal at R12 (at least 26 remaining) or later at E12/F12 (at least six, if missed) also costs five and has a real benefit: Lin catches an unacknowledged G09 premature advance, enabling G10 instead of bad Z09. It is not required for best.
 
-G01 and G08 are explicit exhausted-reserve decision points. Their normal onward choices require positive margin and their exhausted alternatives go to Z07. G03's five-point hard-pull choice goes directly to Z07 when fewer than six remain, so there is no expired intermediate page. There are no replenishment loops and no unbounded state.
+G01 and G08 are explicit exhausted-reserve decision points. Their normal onward choices require positive margin and their exhausted alternatives go to Z07. G03's five-point hard pull goes directly to Z07 when fewer than six remain. It sets the same local quick-action flag as the recoverable pull, so Z07 can describe the return to the shelter only on that route. Z08 uses the observed water phase to distinguish a seated screen awaiting inspection from one blocked by debris. There are no replenishment loops and no unbounded state.
 
 ### Clean route choice sequence
 
@@ -138,4 +138,4 @@ The final location pass clarified the distinction between the south stair string
 
 ### Revised routes · 12 December 2026
 
-The independent reviewer approved the shorter reports, late rehearsal and revised transfers. The [continuity stamp](../../stories/isla-nublar-after-hours/.continuity-review) is current. Engine replays of all 27 [audited routes](route-audit.json) matched their page sequences, rendered word counts, endings and margins. The checker reached all ten endings across 3,731 states and 2,282,883 paths. All 160 scene exports and 14 reference sheets passed the artwork checks.
+The independent reviewer approved the shorter reports, late rehearsal and revised transfers. The [continuity stamp](../../stories/isla-nublar-after-hours/.continuity-review) is current. Engine replays of all 27 [audited routes](route-audit.json) matched their page sequences, rendered word counts, endings and margins. The checker reached all ten endings across 3,733 states and 2,282,883 paths. All 160 scene exports and 14 reference sheets passed the artwork checks.
