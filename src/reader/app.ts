@@ -6,6 +6,7 @@ import { formatText, esc } from './text';
 import {
   TEXT_SIZES,
   UNDO_LIMIT,
+  changedRun,
   hasTemporaryProgress,
   loadEndings,
   loadEndingText,
@@ -61,7 +62,17 @@ export function startReader(
 
   function persist() {
     notice = undefined;
-    if (!preview) saveRun(story.id, run);
+    if (!preview) run = saveRun(story.id, run);
+  }
+
+  function resumeIfChanged() {
+    if (preview) return false;
+    const latest = changedRun(story, run);
+    if (!latest) return false;
+    run = latest;
+    notice = 'This adventure changed in another tab. We opened the latest save without applying your last action.';
+    showPage();
+    return true;
   }
 
   function firstSnapshot(difficulty: Difficulty): Snapshot {
@@ -71,6 +82,7 @@ export function startReader(
 
   function startRun(difficulty: Difficulty) {
     const start = () => {
+      if (resumeIfChanged()) return;
       run = { revision: story.revision ?? 1, difficulty, current: firstSnapshot(difficulty), history: [] };
       persist();
       showPage();
@@ -137,7 +149,9 @@ export function startReader(
     const artwork = root.querySelector('.title-cover');
     artwork?.addEventListener('error', () => artwork.remove());
     root.querySelector('[data-act="stories"]')?.addEventListener('click', () => chooseAnother!());
-    root.querySelector('[data-act="continue"]')?.addEventListener('click', () => showPage());
+    root.querySelector('[data-act="continue"]')?.addEventListener('click', () => {
+      if (!resumeIfChanged()) showPage();
+    });
     root.querySelector('[data-act="new"]')!.addEventListener('click', () => {
       const difficulty = (root.querySelector('input[name="difficulty"]:checked') as HTMLInputElement).value as Difficulty;
       startRun(difficulty);
@@ -396,7 +410,7 @@ export function startReader(
   }
 
   async function pick(choice: Choice) {
-    if (busy) return;
+    if (busy || resumeIfChanged()) return;
     busy = true;
     const prev = run!.current;
     const target = getPage(story, choice.to);
@@ -427,7 +441,7 @@ export function startReader(
   }
 
   function undo() {
-    if (busy || !run!.history.length) return;
+    if (busy || !run!.history.length || resumeIfChanged()) return;
     run!.current = run!.history[run!.history.length - 1];
     run!.history = run!.history.slice(0, -1);
     persist();

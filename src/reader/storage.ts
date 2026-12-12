@@ -119,8 +119,19 @@ export function loadRun(story: Story | StorySummary): { run: Run | null; notice?
   };
 }
 
-export const saveRun = (storyId: string, run: Run | null) =>
-  write(`cyoa:${storyId}:run`, run ? { ...run, savedAt: Date.now() } : null);
+// Compare the last save this reader saw, not page numbers. A later run can
+// deliberately return to an earlier scene with different choices or history.
+export function changedRun(story: Story, current: Run | null): Run | null {
+  const stored = read<Run>(`cyoa:${story.id}:run`);
+  if (!stored || (current && stored.savedAt === current.savedAt)) return null;
+  return loadRun(story).run;
+}
+
+export function saveRun(storyId: string, run: Run | null) {
+  const saved = run ? { ...run, savedAt: Date.now() } : null;
+  write(`cyoa:${storyId}:run`, saved);
+  return saved;
+}
 export function loadEndings(storyId: string): string[] {
   const found = read<string[]>(`cyoa:${storyId}:endings`);
   return Array.isArray(found) ? [...new Set(found.filter(id => typeof id === 'string'))] : [];

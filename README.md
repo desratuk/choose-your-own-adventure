@@ -122,7 +122,7 @@ npm run dev
 
 Open http://localhost:5173.
 
-Unfinished games appear first, with the most recent save at the top. Use **Choices** to jump to the available actions and **Top** to return to the illustration. **Menu** lets you change the size of the story text and choices across the library. If your browser blocks storage, progress lasts until you reload or close the tab. **Play again** keeps your final scene and undo history until you start a new run.
+Unfinished games appear first, with the most recent save at the top. Use **Choices** to jump to the available actions and **Top** to return to the illustration. **Menu** lets you change the size of the story text and choices across the library. If another tab has saved a different point in the same story, the reader opens that save before an older choice, undo or restart can replace it. If your browser blocks storage, progress lasts until you reload or close the tab. **Play again** keeps your final scene and undo history until you start a new run.
 
 **Endings found** lets you enlarge each earned illustration or reread the last version of that ending you reached. Older saves only contain ending IDs. If an older ending depends on your choices or meter, reach it again to save its exact wording.
 

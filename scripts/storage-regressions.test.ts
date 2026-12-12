@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test, type TestContext } from 'node:test';
 import type { Story } from '../src/engine/types';
 import { circuits } from '../src/reader/circuits';
-import { hasTemporaryProgress, loadEndings, loadEndingText, loadRun, loadTextSize, recordEnding, saveRun, saveTextSize, type Run } from '../src/reader/storage';
+import { changedRun, hasTemporaryProgress, loadEndings, loadEndingText, loadRun, loadTextSize, recordEnding, saveRun, saveTextSize, type Run } from '../src/reader/storage';
 
 const one: Story = {
   id: 'one', title: '', subtitle: '', blurb: '', start: 'A01', flags: {},
@@ -106,6 +106,35 @@ test('an invalid current scene falls back to the last playable page without over
     assert.ok(loaded.notice);
     assert.equal(data.get('cyoa:one:run'), raw);
   }
+});
+
+test('a stale tab recognises a changed save even at the same scene, without overwriting it', (t) => {
+  const { data } = storage(t);
+  const here = saveRun('one', run)!;
+  assert.equal(changedRun(one, here), null);
+  assert.equal(changedRun(two, here), null);
+  assert.deepEqual(changedRun(one, null), here);
+
+  const other = { ...here, history: [run.current], savedAt: here.savedAt + 1 };
+  data.set('cyoa:one:run', JSON.stringify(other));
+  const resumed = changedRun(one, here);
+  assert.deepEqual(resumed, other);
+  assert.equal(changedRun(one, resumed), null);
+  assert.equal(data.get('cyoa:one:run'), JSON.stringify(other));
+  assert.deepEqual(here.history, []);
+  data.set('cyoa:one:run', JSON.stringify({ ...other, revision: 2 }));
+  assert.equal(changedRun(one, here), null);
+});
+
+test('a reader with blocked storage recognises its own pending save', (t) => {
+  const store = storage(t);
+  store.blocked = true;
+  const pending = saveRun('one', run);
+  assert.equal(changedRun(one, pending), null);
+  store.blocked = false;
+  saveTextSize('Large');
+  assert.equal(changedRun(one, pending), null);
+  assert.deepEqual(loadRun(one).run, pending);
 });
 
 test('a changed revision and a state without playable choices both prevent a broken resume', (t) => {
