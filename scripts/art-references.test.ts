@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
+import { coverPages } from '../src/reader/covers';
 import { stories } from '../stories';
 import { readReferencePlan, referencePath, referencesForPage, validateReferences } from './art-references';
 
@@ -29,6 +30,34 @@ const imageReviews: ImageReview[] = readdirSync('docs/art-reviews')
 const sha256 = (file: string) => createHash('sha256').update(readFileSync(file)).digest('hex');
 const sameFile = (reviewedFile: string, file: string) => reviewedFile === file || reviewedFile.endsWith(`/${file}`);
 
+// Check the WebP container and canvas size without requiring the image conversion tools.
+// https://developers.google.com/speed/webp/docs/riff_container
+function webpSize(file: string) {
+  const image = readFileSync(file);
+  assert.ok(image.length >= 30, `Incomplete WebP: ${file}`);
+  assert.equal(image.toString('ascii', 0, 4), 'RIFF', file);
+  assert.equal(image.toString('ascii', 8, 12), 'WEBP', file);
+  assert.equal(image.readUInt32LE(4) + 8, image.length, `Wrong WebP file length: ${file}`);
+  const format = image.toString('ascii', 12, 16);
+  if (format === 'VP8X') return [image.readUIntLE(24, 3) + 1, image.readUIntLE(27, 3) + 1];
+  if (format === 'VP8L') {
+    const bits = image.readUInt32LE(21);
+    return [(bits & 0x3fff) + 1, ((bits >>> 14) & 0x3fff) + 1];
+  }
+  assert.equal(format, 'VP8 ', file);
+  return [image.readUInt16LE(26) & 0x3fff, image.readUInt16LE(28) & 0x3fff];
+}
+
+test('library thumbnails and their full covers have the intended dimensions', () => {
+  for (const { id, start } of stories) {
+    const dir = `stories/${id}`;
+    const cover = `${dir}/cover.webp`;
+    const source = existsSync(cover) ? cover : `${dir}/images/${coverPages[id] ?? start}.webp`;
+    assert.deepEqual(webpSize(source), [1200, 800], source);
+    assert.deepEqual(webpSize(`${dir}/library.webp`), [600, 400], id);
+  }
+});
+
 for (const story of stories) {
   test(`${story.id}: every page has a game WebP illustration`, () => {
     const files = story.pages.map((page) => `stories/${story.id}/images/${page.id}.webp`);
@@ -36,12 +65,7 @@ for (const story of stories) {
     const unused = readdirSync(`stories/${story.id}/images`).filter((file) =>
       file.endsWith('.webp') && !files.includes(`stories/${story.id}/images/${file}`));
     assert.deepEqual(unused, [], 'Move retired illustrations out of the game bundle');
-    for (const file of files) {
-      const image = readFileSync(file);
-      assert.equal(image.toString('ascii', 0, 4), 'RIFF', file);
-      assert.equal(image.toString('ascii', 8, 12), 'WEBP', file);
-      assert.ok(image.length > 12, `Empty WebP: ${file}`);
-    }
+    for (const file of files) assert.deepEqual(webpSize(file), [1200, 800], file);
   });
   if (['echoes-of-hoth', 'isla-nublar-after-hours', 'the-last-broadcast'].includes(story.id)) {
     test(`${story.id}: every extended-game page has its own illustration`, () => {
