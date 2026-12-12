@@ -134,4 +134,8 @@ E01 and F01 now show the inspection cards in their established places. F02 parag
 
 All 14 reference hashes validated. `npm run check` and the four extended adventure tests passed. An independent engine replay verified the ending, final margin and rendered word count for all 27 audited routes. The updated body count is 38,415 words. The reviewer recorded the new passing TypeScript hash `9d4b5ea992ab7f134da44d2814f40d0712baabebf677ce2204c2e3c01efd7686` with the continuity gate.
 
-The final location pass clarified the distinction between the south stair stringers and the landing guards, and added trolley references to R04, R05 and F02. The body count at that point was 38,419 words. The [final independent review](../art-reviews/critic-seven-jurassic-location-final-replacements.json) verified all 27 routes against the [refreshed audit](route-audit.json) and recorded the current passing TypeScript stamp.
+The final location pass clarified the distinction between the south stair stringers and the landing guards, and added trolley references to R04, R05 and F02. The body count at that point was 38,419 words. The [independent location review](../art-reviews/critic-seven-jurassic-location-final-replacements.json) verified the 27 routes and recorded the passing stamp for that version.
+
+### Revised routes · 12 December 2026
+
+The independent reviewer approved the shorter reports, late rehearsal and revised transfers. The [continuity stamp](../../stories/isla-nublar-after-hours/.continuity-review) is current. Engine replays of all 27 [audited routes](route-audit.json) matched their page sequences, rendered word counts, endings and margins. The checker reached all ten endings across 3,731 states and 2,282,883 paths. All 160 scene exports and 14 reference sheets passed the artwork checks.

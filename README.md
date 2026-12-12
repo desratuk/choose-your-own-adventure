@@ -107,7 +107,9 @@ A *Doctor Who* adventure in a rain-soaked northern English valley in 1976. The F
 - **A visible holding-power reserve.** Keeping village communications alive competes with investigating the quarry and challenging the survey.
 - **1970s British science-fiction paperback art:** expressive black ink, flat gouache and offset-print texture in violet, teal and coral.
 
-All three extended adventures introduce their worlds for newcomers and use original player characters. They are unofficial fan works, unaffiliated with their respective franchise owners. Each of the 480 pages has its own illustration. Two independent reviewers approved the final scenes and 49 reference boards. A separate pass compared recurring locations across scenes. See the [review status](docs/art-reviews/status.json) and [location decisions](docs/art-reviews/location-continuity-decisions.md).
+All three extended adventures introduce their worlds for newcomers and use original player characters. They are unofficial fan works, unaffiliated with their respective franchise owners. Each of the 480 pages has its own illustration. Two independent reviewers approved the final scenes and 49 reference boards. A separate pass compared recurring locations across scenes. See the [November artwork review](docs/art-reviews/status.json) and [location decisions](docs/art-reviews/location-continuity-decisions.md).
+
+**Author notes with spoilers** cover the [Hoth routes and reserve](docs/echoes-of-hoth/validation.md), [Isla crossings and rescue margin](docs/isla-nublar-after-hours/story-outline.md#implemented-route-and-meter-audit) and [Broadcast hearing outcomes](docs/the-last-broadcast/story-outline.md#validation).
 
 ## Running it
 

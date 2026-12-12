@@ -53,9 +53,17 @@ test('Hoth preserves the full rescue and distinguishes taking the scheduled lift
   assert.equal(full.ending, 'H20');
   assert.equal(full.visited.length, 110);
   assert.equal(full.state.reserve, 10);
+  const shared = play(extended[0], {
+    ...evidence, A09: 1, A18: 1, B18: 1, C06: 1, C18: 1, D18: 1, E08: 1, E18: 1, F07: 1,
+  });
+  assert.equal(shared.ending, full.ending);
+  assert.equal(shared.visited.length, 100);
+  assert.equal(shared.state.reserve, full.state.reserve);
   const lift = play(extended[0], { ...evidence, F02: 1, F18: 1 });
   assert.ok(lift.visited.includes('F12') && !lift.visited.includes('F03'));
   assert.equal(lift.ending, 'H18');
+  assert.equal(lift.visited.length, 81);
+  assert.equal(lift.state.reserve, 25);
   assert.equal(lift.state.crew, false);
 });
 
