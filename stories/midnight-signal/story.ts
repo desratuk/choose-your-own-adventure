@@ -159,7 +159,7 @@ const story: Story = {
           "to": "A04"
         },
         {
-          "text": "Hand the notes to the adults and go home with the relief driver",
+          "text": "Check the message with Jo and go home with the relief driver",
           "to": "E01"
         },
         {
@@ -1255,10 +1255,9 @@ const story: Story = {
       "title": "The Responsible Handover",
       "era": "station",
       "text": [
-        "You hand Mara your notes in the studio and explain every word you heard. A relief driver takes you home by the inland road while Mara and Jo continue the investigation. You have not secretly erased the call or decided that it cannot matter because it is strange.",
+        "At the studio telephone, you read Mara’s notes to Jo. As Jo repeats the message, you follow along on the page, one finger under each word. When you’re sure Jo has it all, you leave them to investigate. A relief driver takes you home by the inland road.",
         "In the morning, Mara telephones. Jo had told the crew to wait in the upper lobby above the pump chamber, away from the rising water, and they were brought out safely. The basin will remain shut for a survey. There are things nobody measured in time, and the impossible broadcast remains an unanswered question.",
-        "Your next volunteer shift is still on the rota. Mara has added one instruction beside your name: CHECK THE SHELF BRACKETS. You can accept that assignment without a discussion of the nature of time.",
-        "Good ending — You passed on a serious warning and let the duty team take responsibility."
+        "Your next volunteer shift is still on the rota. Mara has added one instruction beside your name: CHECK THE SHELF BRACKETS. You can accept that assignment without a discussion of the nature of time."
       ],
       "imagePrompt": "Next morning after storm, studio rota beside repaired shelf bracket, warm grey daylight, no people.",
       "cast": [
@@ -1275,8 +1274,7 @@ const story: Story = {
       "text": [
         "From Gull's studio, you put the unverified message on air as a disaster already happening. Within moments the telephone fills with questions. People drive toward the closed harbour to look for relatives who are not there. Mara cuts the broadcast and gives a correction.",
         "Jo keeps the Petrel crew waiting in the upper lobby above the flooding chamber and the rescue service eventually brings them out. Nobody is lost, but volunteers spend the rest of the night turning cars around instead of checking the sluice. The basin stays shut and the station must explain why it presented a prediction as a fact.",
-        "By morning, your weather slot has become supervised training. The strange voice deserved attention. Your listeners deserved the difference between what you heard and what you knew.",
-        "Bad ending — The warning became a rumour, and useful work disappeared beneath it."
+        "By morning, your weather slot has become supervised training. You sit beside Mara and answer the telephone. Even now, hours after the correction, people are ringing to ask if their families are safe."
       ],
       "imagePrompt": "Stormy night studio, several telephone message slips beside lit switchboard, stopped microphone safely on stand; no people.",
       "cast": [
@@ -1293,8 +1291,7 @@ const story: Story = {
       "text": [
         "At the covered pier gate, you insist that the search concentrate on Petrel because the voice used its name. Jo refuses to leave the crew unsupported and calls the rescue service with their actual location. Your repeated boat report nevertheless occupies the harbour channel until Jo takes back the handset.",
         "You wait in the office while the adults sort the conflicting messages. The three crew are brought out of the basin's upper lobby safely, but the lower workshop floods before anyone can make a controlled drain. Petrel remains exactly where it was, empty and tied up.",
-        "When Mara asks for your account, you write both destinations and which one Ellis had actually confirmed. It is an uncomfortable piece of paper. It is also finally accurate.",
-        "Bad ending — You kept the name of a boat and lost track of its people."
+        "When Mara asks for your account, you write both destinations and which one Ellis had actually confirmed. It is an uncomfortable piece of paper. It is also finally accurate."
       ],
       "imagePrompt": "Stormy night harbour office window looking toward dark empty moored launch, rain reflections, no people.",
       "cast": [
@@ -1317,8 +1314,7 @@ const story: Story = {
           "else": "You tell Jo you are stopping the investigation. Jo makes sure the relief worker is at the harbour office desk before leaving you there to continue with the rescue team. You stay dry and help the relief worker record names and pass on messages."
         },
         "By the time everyone returns to the customs house, the Petrel crew are safe. The basin must close for a survey; there was no complete controlled-drain evidence packet to clear a quick repair. That is work for tomorrow, with daylight and more people.",
-        "Mara finds you downstairs sorting dry gloves into actual pairs. She thanks you for saying where you were and what you could do. You have helped without pretending that help only counts at the dangerous end of a corridor.",
-        "Good ending — You chose a safe supporting role and stayed useful."
+        "Mara finds you downstairs sorting dry gloves into pairs. She thanks you for keeping track of everyone, then holds out two cold hands. You find her a pair that fits."
       ],
       "imagePrompt": "After midnight rainy harbour office, paired dry gloves arranged on bench beside warm lamp, no people.",
       "cast": [
@@ -1334,9 +1330,8 @@ const story: Story = {
       "era": "basin",
       "text": [
         "In the control gallery, you call the job finished after Jo stops the surge. Jo corrects that report at once: the inlet has been shut manually, but the basin outlet is still closed. Rainwater continues collecting below the lobby.",
-        "The rescue team reaches the crew by the upper service connection and takes all three to the shelter. Jo keeps you in the dry gallery while they work. The flooded workshop cannot be saved by writing DONE on an unfinished operation.",
-        "Back at the office, you help Jo record the failed sequence and the incomplete drain. Nobody asks you to pretend it was a success. The repair basin will stay closed until a full survey can account for the damage.",
-        "Bad ending — You stopped after stopping the mistake, before finishing the repair."
+        "The rescue team reaches the crew by the upper service connection and takes all three to the shelter. Jo keeps you in the dry gallery while they work. Beyond the lower landing window, the water is still rising.",
+        "Back at the office, you help Jo copy the failed sequence from your log into the damage report. The repair basin will stay closed until a full survey can account for the damage. There’s a space on the form for the time the water began to fall. You leave it blank."
       ],
       "imagePrompt": "Stormy night dry control gallery, closed outlet indicator and dark water high beyond window, no people.",
       "cast": [
@@ -1353,8 +1348,7 @@ const story: Story = {
       "text": [
         "You leave the gallery paperwork with Jo and join the rescue team in the brick shelter. Ellis, Nessa and Kit sit together on the bench. Someone has found three cups; nobody complains that they do not match.",
         "You confirm the names for the rescue log, then ride back to the customs house with the relief party. Any successful drainage work is recorded, but without a completed authenticated evidence transmission the basin will still await an inspector's survey. Jo has the operational handover.",
-        "Ellis asks whether the radio really spoke from tomorrow. You answer that it spoke early enough to make you call. The engineer turns that over, then says, “Good enough for tonight.”",
-        "Good ending — The crew are safe. You leave the remaining investigation to the people taking the next shift."
+        "Ellis asks whether the radio really spoke from tomorrow. You answer that it spoke early enough to make you call. The engineer turns that over, then says, “Good enough for tonight.”"
       ],
       "imagePrompt": "Stormy night brick service shelter, three mismatched cups on bench, empty frame with people outside crop; no proof of any optional repair.",
       "cast": [
@@ -1371,8 +1365,7 @@ const story: Story = {
       "text": [
         "In the studio, you play the material into the black return socket and close the transmission log without an acknowledgement. The needle moves, and your own speaker sounds clear. Jo, still on the line, relays the inspector’s answer: no report was received.",
         "Mara reopens the log and marks the failed transmission. The crew remain safe, but the evidence has not reached the inspector in the promised form. Jo makes a closure report by telephone. The workshop will await a full survey, and the next shift must untangle a record that says SENT when it means PLAYED.",
-        "You unplug the black lead. It is a small action compared with everything tonight, and the one you should have taken while someone was still waiting at the far end.",
-        "Bad ending — A working monitor was mistaken for a completed handover."
+        "You unplug the black lead. It is a small action compared with everything tonight, and the one you should have taken while someone was still waiting at the far end."
       ],
       "imagePrompt": "Stormy late night studio, single lead removed from black socket lying beside crossed-out transmission log, no people.",
       "cast": [
@@ -1389,8 +1382,7 @@ const story: Story = {
       "text": [
         "As the generator steadies outside the customs house, you help Mara leave Gull ready for the morning shift. Jo's telephone report has reached the duty inspector. The three Petrel crew are safe; the repair basin is closed pending a survey.",
         "It is not the quickest route to reopening the workshop. It is a clear, honest end to a difficult night. The next team will know the limits of your report instead of discovering them while standing beside an open gate.",
-        "Mara gives you the last unbroken biscuit. The impossible call is still impossible. Nobody tries to improve the biscuit by calling that impossible too.",
-        "Good ending — You secured a responsible handover and brought everyone home."
+        "Mara offers you the last unbroken biscuit. Neither of you can explain how a voice from tomorrow got through to Gull. You break the biscuit in two and give her half."
       ],
       "imagePrompt": "After midnight storm easing, studio desk with single plain biscuit on saucer beside on-hook telephone, warm light, no people.",
       "cast": [
@@ -1407,8 +1399,7 @@ const story: Story = {
       "text": [
         "The relief generator takes over at Gull, and Mara checks that the recorded acknowledgement is intact. Your partial report has reached the duty inspector. Its gaps are labelled, its observations are usable, and no one has mistaken it for clearance to reopen the basin.",
         "Jo pins the survey appointment to the harbour board downstairs. The Petrel crew have gone home with the rescue team. There will be lost working days and more questions, but there will also be a record that another person can trust.",
-        "You write HILL REPEATER on a fresh label above the blue socket before your shift ends. Tomorrow’s volunteer should not have to solve every mystery you solved tonight.",
-        "Good ending — You sent a truthful record and left the unfinished work visible."
+        "You write HILL REPEATER on a fresh label above the blue socket before your shift ends. Tomorrow’s volunteer should not have to solve every mystery you solved tonight."
       ],
       "imagePrompt": "Grey dawn after storm in studio, black and blue patch sockets with a fresh cream label above ONLY the blue socket, black socket unlabelled. No legible words needed, quiet warm desk, no people.",
       "cast": [
@@ -1426,7 +1417,7 @@ const story: Story = {
         "Morning brings pale sun to Gull's studio. You return after sleep to find Mara reading the inspector's report: coupling replaced, gates tested, repair basin cleared to reopen. The three Petrel crew have signed a thank-you card with an extremely detailed drawing of a kettle.",
         "Your complete record made a precise repair possible. The early call remains sealed beside the ordinary midnight reply, two different accounts of a night that happened only once. Experts may argue about the aerial later. The workshop's apprentices have jobs to return to now.",
         "Jo comes upstairs with a replacement shelf bracket. You help hold it level while Mara tightens the screws. The red spool goes back between its dictionaries, less dramatically than it left.",
-        "Best ending — You changed the distress call, saved the crew and preserved the evidence that kept their harbour working. Tomorrow is not perfect. It is open."
+        "Tomorrow is not perfect. It is open."
       ],
       "imagePrompt": "Clear pale morning after storm in radio studio, red spool securely between dictionaries on repaired shelf, kettle thank-you drawing and sealed envelope on desk, no people.",
       "cast": [

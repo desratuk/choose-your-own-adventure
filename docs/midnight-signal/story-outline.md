@@ -47,7 +47,7 @@ Ordinary manual rescue: opening→A08→B01→B02→B07→B08→B10→C01→C02�
 
 - **A01 — The Weather Slot** (station): A02 Raise the harbour receiver.
 - **A02 — A Voice Ahead** (station): A03 Call the harbour office downstairs.
-- **A03 — Ask Someone Living** (station): A04 Work with Jo and Mara; E01 Hand the notes to the adults and go home with the relief driver; E02 Put the unverified call straight on air.
+- **A03 — Ask Someone Living** (station): A04 Work with Jo and Mara; E01 Check the message with Jo and go home with the relief driver; E02 Put the unverified call straight on air.
 - **A04 — The Reserve Bank** (station): A05 Copy the strange call onto a labelled cassette [cost 5] [gate {"all": [{"not": {"flag": "copy", "is": true}}, {"flag": "charge", "gte": 6}]}]; A06 Trace the receiver and transmitter sockets [gate {"not": {"flag": "wiring", "is": true}}]; A07 Try the transmitter at full power [cost 15] [gate {"all": [{"not": {"flag": "test", "is": true}}, {"flag": "charge", "gte": 6}]}]; A08 Take the stairs to Jo.
 - **A05 — Keep the Original** (station): A04 Return to the reserve alcove.
   Arrival sets: {"copy": true}.
